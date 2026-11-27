@@ -1,0 +1,312 @@
+{
+ "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 35 au maximum. retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. Les plus récentes en premier dans chaque catégorie.",
+ "maj": "2026-11-27",
+ "actus": [
+  {
+   "id": "AC01",
+   "categorie": "Rappels de lots",
+   "date": "17/11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-01-31",
+   "titre": "Rappel : capteurs FreeStyle Libre 2 Plus, lot 260930P",
+   "a_retenir": "Prévenir les patients servis depuis le 12 octobre et retirer le lot du stock."
+  },
+  {
+   "id": "AC02",
+   "categorie": "Rappels de lots",
+   "date": "12/11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-01-31",
+   "titre": "Rappel : Fucithalmic 1 % gel ophtalmique, lot L49511",
+   "a_retenir": "Vérifier le stock et retirer le lot concerné."
+  },
+  {
+   "id": "AC03",
+   "categorie": "Rappels de lots",
+   "date": "30/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-01-31",
+   "titre": "Préservatifs ultrafins : 34 lots retirés de la vente",
+   "a_retenir": "Dont 11 lots de My Lubie Ultra Fin. Contrôler notre stock avec la liste publiée sur RappelConso."
+  },
+  {
+   "id": "AC04",
+   "categorie": "Rappels de lots",
+   "date": "30/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-01-31",
+   "titre": "Rappel : Afiveg lot 2461572 et Mynzepli lot 2393229 (aflibercept)",
+   "a_retenir": "Défaut sur la seringue. Contacter les patients servis avec ces lots et échanger les boîtes rapportées."
+  },
+  {
+   "id": "AC05",
+   "categorie": "Ruptures et remplacements",
+   "date": "18/11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Furosémide 20 et 40 mg : remplacement possible",
+   "a_retenir": "Des gélules magistrales peuvent remplacer la spécialité sans nouvelle ordonnance. Le noter sur l'ordonnance et prévenir le prescripteur."
+  },
+  {
+   "id": "AC06",
+   "categorie": "Ruptures et remplacements",
+   "date": "10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-09-30",
+   "titre": "NovoRapid PumpCart contingenté jusqu'au 3e trimestre 2027",
+   "a_retenir": "Aucun nouveau patient. Ne pas reporter les demandes sur Fiasp PumpCart."
+  },
+  {
+   "id": "AC07",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-11-30",
+   "titre": "Creon en tension jusqu'en 2027",
+   "a_retenir": "Retours annoncés : fin janvier 2027 pour le 25 000 U, février pour le 10 000 U, fin novembre pour le 5 000 U. Pas de date pour le 35 000 U."
+  },
+  {
+   "id": "AC08",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Arrêt de 4 insulines et analogues Novo Nordisk au 31/12/2026",
+   "a_retenir": "Fiasp PumpCart, Levemir, NovoMix 50 et Victoza ne seront plus commercialisés. Repérer nos patients et les inviter à voir leur prescripteur pour organiser le relais."
+  },
+  {
+   "id": "AC09",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Bicafres en rupture jusqu'en juin 2027",
+   "a_retenir": "Remplacement possible par des gélules de bicarbonate de sodium sans nouvelle ordonnance. Le noter sur l'ordonnance et prévenir le médecin."
+  },
+  {
+   "id": "AC10",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-01-31",
+   "titre": "Verkazia : retour annoncé en décembre 2026",
+   "a_retenir": "En attendant, Ikervis peut être délivré sans nouvelle ordonnance aux enfants et adolescents. Commande directe chez Santen."
+  },
+  {
+   "id": "AC11",
+   "categorie": "Ruptures et remplacements",
+   "date": "15/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Quétiapine LP 50 mg : remplacement possible",
+   "a_retenir": "Des gélules magistrales à libération immédiate peuvent la remplacer sans nouvelle ordonnance. Le noter sur l'ordonnance et informer le prescripteur."
+  },
+  {
+   "id": "AC12",
+   "categorie": "Ruptures et remplacements",
+   "date": "01/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-04-30",
+   "titre": "Victan 2 mg en rupture",
+   "a_retenir": "Retour attendu au 1er trimestre 2027. L'alternative est choisie par le prescripteur."
+  },
+  {
+   "id": "AC13",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Vitamine B12 Delagrange 1000 µg/2 ml contingentée",
+   "a_retenir": "Servir en priorité les patients déjà traités."
+  },
+  {
+   "id": "AC14",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Rifinah 300/150 mg en tension",
+   "a_retenir": "S'il manque : rifampicine seule et isoniazide seule, sans nouvelle ordonnance. Écrire les noms et posologies sur l'ordonnance, informer le patient et le prescripteur. Voir un pharmacien."
+  },
+  {
+   "id": "AC15",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-01-31",
+   "titre": "Solumedrol 120 mg/2 ml : retour attendu fin décembre 2026",
+   "a_retenir": "En attendant, un Solu-Medrol 125 mg importé de Belgique circule : concentration différente, reconstitution selon l'étui, scanner le code de la contre-étiquette."
+  },
+  {
+   "id": "AC16",
+   "categorie": "Ruptures et remplacements",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Diamox 250 mg contingenté",
+   "a_retenir": "Commande par le grossiste uniquement, un mois de traitement par patient. Ne jamais laisser un patient glaucomateux sans traitement : prévenir un pharmacien."
+  },
+  {
+   "id": "AC17",
+   "categorie": "Délivrance et remboursement",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Tentin et Xurta : justificatif obligatoire",
+   "a_retenir": "Remboursement seulement avec le justificatif du prescripteur. Code traceur PRR à saisir. Voir la formation « Délivrer Tentin ou Xurta »."
+  },
+  {
+   "id": "AC18",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/09/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-09-01",
+   "titre": "Dispositifs implantables : traçabilité jusqu'au patient",
+   "a_retenir": "Concerne par exemple les DIU au cuivre et les viscosuppléments. Les données sont à conserver 15 ans."
+  },
+  {
+   "id": "AC19",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/09/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Tiers payant contre biosimilaires et hybrides",
+   "a_retenir": "Depuis le 1er septembre 2026, la règle « tiers payant contre générique » s'étend aux biosimilaires et aux hybrides."
+  },
+  {
+   "id": "AC20",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-10-01",
+   "titre": "Protections menstruelles réutilisables remboursées",
+   "a_retenir": "Deux produits au maximum par période de 12 mois. Vérifier l'historique du patient avant de facturer : un dépassement expose à un indu."
+  },
+  {
+   "id": "AC21",
+   "categorie": "Délivrance et remboursement",
+   "date": "15/12/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Zoladex 3,6 et 10,8 mg : plus remboursé à partir du 15/12/2026",
+   "a_retenir": "Repérer nos patients et les inviter à voir leur prescripteur pour un relais."
+  },
+  {
+   "id": "AC22",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/01/2027",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Baisse de remboursement annoncée au 1er janvier 2027",
+   "a_retenir": "Médicaments à service médical faible : 5 % au lieu de 15 %. Service modéré : 15 % au lieu de 30 %. Dispositifs médicaux : 50 % au lieu de 60 %, hors ALD et C2S. Sous réserve de la parution des textes : prévoir l'explication au comptoir."
+  },
+  {
+   "id": "AC23",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Franchises : plafonds annuels relevés",
+   "a_retenir": "Depuis le 1er octobre 2026, le plafond annuel est de 70 € pour les franchises et de 70 € pour les participations forfaitaires. La franchise par boîte ne change pas."
+  },
+  {
+   "id": "AC24",
+   "categorie": "Délivrance et remboursement",
+   "date": "16/09/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Les kinésithérapeutes peuvent prescrire",
+   "a_retenir": "Antalgiques de palier 1, myorelaxants non injectables, mucolytiques et une liste de produits. Ces ordonnances sont recevables."
+  },
+  {
+   "id": "AC25",
+   "categorie": "Délivrance et remboursement",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Versatis en dehors du zona",
+   "a_retenir": "Avec la mention « accès compassionnel » : pas de délivrance en ville, réorienter vers le médecin. Hors indication sans mention : voir un pharmacien, pas de tiers payant."
+  },
+  {
+   "id": "AC26",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "ALD : les médicaments à service médical faible ne sont plus à 100 %",
+   "a_retenir": "Ils sont remboursés à 15 %, même prescrits en ALD. Un reste à charge est possible selon la mutuelle : l'expliquer au patient."
+  },
+  {
+   "id": "AC27",
+   "categorie": "Délivrance et remboursement",
+   "date": "26/11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-05-17",
+   "titre": "Marchandises autorisées en officine : délai jusqu'au 16/05/2027",
+   "a_retenir": "Les produits de l'ancienne liste restent vendables jusqu'à cette date. À partir du 17/05/2027, seule la nouvelle liste s'applique."
+  },
+  {
+   "id": "AC28",
+   "categorie": "Conseil au comptoir",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-11-30",
+   "titre": "Mounjaro et pilule contraceptive",
+   "a_retenir": "Conseiller une méthode barrière en plus de la pilule pendant 4 semaines après chaque augmentation de dose."
+  },
+  {
+   "id": "AC29",
+   "categorie": "Conseil au comptoir",
+   "date": "02/11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Wegovy en comprimés : disponible, non remboursé",
+   "a_retenir": "Sur prescription. À prendre à jeun, puis attendre 30 minutes sans rien avaler. À expliquer à chaque première délivrance."
+  },
+  {
+   "id": "AC30",
+   "categorie": "Vaccination",
+   "date": "11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Covid : deux présentations de Comirnaty",
+   "a_retenir": "Couvercle gris 30 µg : à partir de 12 ans. Couvercle bleu 10 µg : de 6 mois à 11 ans. Un flacon entamé s'utilise dans les 12 heures."
+  },
+  {
+   "id": "AC31",
+   "categorie": "Vaccination",
+   "date": "07/07/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Vaccin grippe : délivrance sans ordonnance possible",
+   "a_retenir": "Possible aussi pour un patient qui se fera vacciner ailleurs. Seul le prix du vaccin est alors facturé."
+  },
+  {
+   "id": "AC32",
+   "categorie": "Vaccination",
+   "date": "13/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Vaccins grippe et Covid fournis aux autres professionnels",
+   "a_retenir": "Pour le stock des médecins, infirmiers et sages-femmes : pas d'honoraire par boîte selon le syndicat. Vérifier le paramétrage dans Winpharma."
+  },
+  {
+   "id": "AC33",
+   "categorie": "Vaccination",
+   "date": "23/10/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-03-31",
+   "titre": "Prescription des vaccins grippe et Covid par le pharmacien",
+   "a_retenir": "Un pharmacien formé à la seule administration peut les prescrire, sans déclaration à l'Ordre."
+  },
+  {
+   "id": "AC34",
+   "categorie": "Génériques et biosimilaires",
+   "date": "21/11/2026",
+   "ajoute_le": "2026-11-27",
+   "retirer_le": "2027-06-30",
+   "titre": "Eliquis (apixaban) est substituable",
+   "a_retenir": "Le brevet a pris fin le 21 novembre 2026. Les génériques 2,5 et 5 mg arrivent chez plusieurs laboratoires."
+  }
+ ]
+}
