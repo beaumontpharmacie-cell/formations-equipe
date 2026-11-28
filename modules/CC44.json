@@ -1,0 +1,194 @@
+{
+ "id": "CC44",
+ "titre": "Nausées et vomissements induits par les anticancéreux",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre l'ordonnance antiémétique et son calendrier.",
+  "Repérer les signes d'alerte.",
+  "Proposer les produits d'appoint compatibles.",
+  "Écarter ce qui interfère avec le traitement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "p": "Trois moments : nausées anticipées (avant la cure), aiguës (premières 24 heures), retardées (jours 2 à 5). La prévention vaut mieux que le rattrapage : les antiémétiques se prennent à l'heure, même sans nausée."
+    },
+    {
+     "ul": [
+      "Sétrons (ondansétron, granisétron) : avant la cure puis selon prescription. Constipation et céphalées fréquentes ; allongement du QT à signaler si association à risque.",
+      "Aprépitant et apparentés : 3 jours, à heure fixe. Interactions : contraception hormonale moins fiable jusqu'à 2 mois après, anticoagulants, certains anticancéreux oraux.",
+      "Corticoïde (dexaméthasone) : le matin ; insomnie, excitation, glycémie à surveiller chez le diabétique.",
+      "Métoclopramide, métopimazine, alizapride : en secours ; durée courte pour le métoclopramide.",
+      "Olanzapine à faible dose parfois prescrite : somnolence."
+     ]
+    },
+    {
+     "alerte": "Appel du service ou urgences",
+     "ul": [
+      "Vomissements plus de 24 heures, impossibilité de boire ou de prendre le traitement oral.",
+      "Signes de déshydratation : bouche sèche, urines rares, vertiges.",
+      "Fièvre à 38 °C ou plus.",
+      "Douleur abdominale, ventre ballonné, arrêt des gaz.",
+      "Vomissement d'un anticancéreux oral : ne pas reprendre la dose sans avis."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Par petites gorgées fraîches, dès les premiers vomissements.",
+       "e": "Adiaril, Fanolyte"
+      },
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique",
+       "q": "À proposer avec tout sétron.",
+       "e": "Macrogol"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins de bouche : brosse ultra-souple, bain de bouche sans alcool au bicarbonate",
+       "q": "Après chaque vomissement, pour protéger les muqueuses et le goût.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Gingembre en gélules ou en infusion",
+       "q": "Appoint sur les nausées légères, après validation par un pharmacien : prudence sous anticoagulant.",
+       "e": "Gélules de gingembre"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bracelets d'acupression",
+       "q": "Sans interaction ; utiles pour les nausées anticipées.",
+       "e": "Sea-Band"
+      },
+      {
+       "t": "Classique",
+       "n": "Compléments nutritionnels oraux",
+       "q": "Perte d'appétit ou de poids : à signaler pour prescription, à boire frais et fractionnés.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Citron ou menthe poivrée en olfaction sur un mouchoir",
+       "q": "Uniquement à respirer, jamais par voie orale. Pas chez l'épileptique pour la menthe.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Millepertuis, pamplemousse, curcuma, « détox » et antioxydants à forte dose.",
+      "Antiémétiques en automédication en plus de l'ordonnance sans avis.",
+      "Huiles essentielles par voie orale.",
+      "Charbon et argile, qui captent les médicaments."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les conseils qui comptent",
+   "blocs": [
+    {
+     "ul": [
+      "Tenir un calendrier des prises : c'est l'oubli du jour 2 ou 3 qui provoque les vomissements retardés.",
+      "Repas froids, fractionnés, peu odorants ; boire en dehors des repas.",
+      "Nausées anticipées : en parler à l'équipe, un traitement existe."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient en cure revient au jour 3 : il a arrêté ses antiémétiques hier « parce que ça allait » et vomit depuis ce matin.",
+   "reponse": "On explique les vomissements retardés et l'intérêt de la prise systématique. Réhydratation, reprise selon l'ordonnance, appel du service s'il ne garde rien. On vérifie qu'il n'a pas vomi son anticancéreux oral."
+  },
+  {
+   "situation": "Une patiente sous aprépitant prend une pilule estroprogestative.",
+   "reponse": "Efficacité contraceptive diminuée pendant le traitement et jusqu'à 2 mois après : contraception mécanique en plus, à valider avec le médecin. On prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quand prendre les antiémétiques prescrits ?",
+   "choix": [
+    "Seulement en cas de nausée",
+    "À l'heure, même sans nausée",
+    "Après avoir vomi",
+    "Un jour sur deux"
+   ],
+   "bon": 1,
+   "expl": "La prévention est plus efficace."
+  },
+  {
+   "q": "Quel produit associer à un sétron ?",
+   "choix": [
+    "Un laxatif osmotique",
+    "Du millepertuis",
+    "Un anti-inflammatoire",
+    "Du charbon"
+   ],
+   "bon": 0,
+   "expl": "La constipation est l'effet le plus fréquent."
+  },
+  {
+   "q": "Quelle interaction signaler avec l'aprépitant ?",
+   "choix": [
+    "Paracétamol",
+    "Contraception hormonale",
+    "Vitamine D",
+    "Macrogol"
+   ],
+   "bon": 1,
+   "expl": "Efficacité réduite jusqu'à 2 mois après."
+  },
+  {
+   "q": "Vomissement une heure après un anticancéreux oral : conduite ?",
+   "choix": [
+    "Reprendre un comprimé",
+    "Ne pas reprendre sans avis, appeler le service",
+    "Doubler le lendemain",
+    "Arrêter le traitement"
+   ],
+   "bon": 1,
+   "expl": "Risque de surdosage."
+  },
+  {
+   "q": "Quel produit naturel est possible après validation ?",
+   "choix": [
+    "Millepertuis",
+    "Gingembre",
+    "Curcuma à forte dose",
+    "Pamplemousse"
+   ],
+   "bon": 1,
+   "expl": "Effet modeste sur les nausées légères."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Institut national du cancer",
+   "url": "https://www.e-cancer.fr"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

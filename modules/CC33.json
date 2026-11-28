@@ -1,0 +1,192 @@
+{
+ "id": "CC33",
+ "titre": "Le diabète de type 1",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Sécuriser la délivrance de l'insuline et du matériel.",
+  "Reconnaître et traiter une hypoglycémie, repérer une acidocétose.",
+  "Accompagner les capteurs et les pompes.",
+  "Proposer tous les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Les deux urgences",
+   "blocs": [
+    {
+     "alerte": "Hypoglycémie",
+     "ul": [
+      "Sueurs, tremblements, pâleur, faim, troubles de la vue ou du comportement.",
+      "Patient conscient : 15 g de sucre (3 morceaux, un petit jus de fruit, un gel de glucose), contrôle 15 minutes plus tard, puis collation si le repas est loin.",
+      "Patient inconscient : rien par la bouche, glucagon par l'entourage, 15."
+     ]
+    },
+    {
+     "alerte": "Acidocétose",
+     "ul": [
+      "Glycémie élevée persistante avec soif intense, nausées, douleurs abdominales, respiration rapide, haleine fruitée.",
+      "Mesure des corps cétoniques dès 2,5 g/L de glycémie, en cas de fièvre ou de vomissements, ou de panne de pompe.",
+      "Cétones élevées ou vomissements : urgences. On n'arrête jamais l'insuline basale."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Insuline : au réfrigérateur avant ouverture, jamais congelée ; stylo entamé à température ambiante, 4 semaines en général. Vérifier le nom complet : rapide, lente, mélange.",
+      "Aiguilles : une par injection, 4 mm pour la plupart des patients ; rotation des sites pour éviter les lipodystrophies.",
+      "Capteur de glucose : pose, durée de port, lecteur ou application ; garder un lecteur capillaire de secours.",
+      "Glucagon : stylo injectable ou forme nasale ; vérifier la date de péremption à chaque renouvellement d'insuline.",
+      "Collecteur d'aiguilles remis gratuitement."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Resucrage : gels et comprimés de glucose",
+       "q": "À avoir sur soi, dans la voiture, au travail, au sport.",
+       "e": "Glucopulse, Dextro Energy, Gluc Up"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bandelettes de cétonémie ou de cétonurie",
+       "q": "Indispensables, surtout sous pompe ; vérifier qu'elles ne sont pas périmées.",
+       "e": "FreeStyle Optium bêta-cétone, Keto-Diastix"
+      },
+      {
+       "t": "Matériel",
+       "n": "Lecteur de glycémie de secours, bandelettes, lancettes",
+       "q": "Même avec un capteur.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Patchs de maintien et sprays protecteurs pour capteur ou cathéter",
+       "q": "Sport, baignade, peau sensible.",
+       "e": "Patchs Fixic, Cavilon"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins de la peau des sites : émollient, crème réparatrice",
+       "q": "Irritations sous les adhésifs.",
+       "e": "Cicalfate, Cicaplast"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pochette isotherme pour insuline",
+       "q": "Été, voyages.",
+       "e": "Frio, Medactiv"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins des pieds : crème à l'urée, chaussettes sans couture",
+       "q": "Après plusieurs années de diabète.",
+       "e": "Akiléïne, Xérial"
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Jours de maladie : boire, surveiller glycémie et cétones, ne pas arrêter l'insuline.",
+       "e": "Adiaril"
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Coricides et bains de pieds chauds.",
+      "Compléments « glycémie » (chrome, cannelle, berbérine) : inutiles ici et sources de confusion.",
+      "Sirops et pastilles sucrés sans le signaler ; préférer les formes sans sucre.",
+      "Huiles essentielles sur les pieds ou sur une plaie."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un adolescent sous pompe a 3,2 g/L depuis ce matin, des nausées et mal au ventre.",
+   "reponse": "Acidocétose à écarter : mesure des cétones tout de suite ; si elles sont élevées ou s'il vomit, urgences. Vérifier le cathéter, injection au stylo selon son protocole. On prévient un pharmacien."
+  },
+  {
+   "situation": "Une patiente vient renouveler son insuline avant de partir courir un semi-marathon.",
+   "reponse": "On vérifie le resucrage emporté (gels de glucose), le patch de maintien du capteur, le glucagon non périmé, et on rappelle la mesure avant, pendant et après l'effort."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle quantité de sucre pour une hypoglycémie chez un patient conscient ?",
+   "choix": [
+    "5 g",
+    "15 g",
+    "40 g",
+    "100 g"
+   ],
+   "bon": 1,
+   "expl": "Puis contrôle 15 minutes plus tard."
+  },
+  {
+   "q": "Patient diabétique inconscient : conduite ?",
+   "choix": [
+    "Jus de fruit",
+    "Glucagon et 15",
+    "Attendre",
+    "Insuline"
+   ],
+   "bon": 1,
+   "expl": "Rien par la bouche."
+  },
+  {
+   "q": "Quand mesurer les corps cétoniques ?",
+   "choix": [
+    "Jamais",
+    "Glycémie élevée persistante, fièvre, vomissements",
+    "Chaque matin",
+    "Après le sport seulement"
+   ],
+   "bon": 1,
+   "expl": "C'est le dépistage de l'acidocétose."
+  },
+  {
+   "q": "En cas de gastro-entérite, l'insuline basale…",
+   "choix": [
+    "S'arrête",
+    "Ne s'arrête jamais",
+    "Se double",
+    "Se remplace par des comprimés"
+   ],
+   "bon": 1,
+   "expl": "L'arrêt conduit à l'acidocétose."
+  },
+  {
+   "q": "Quel matériel garder même avec un capteur ?",
+   "choix": [
+    "Aucun",
+    "Un lecteur capillaire de secours",
+    "Un tensiomètre",
+    "Un oxymètre"
+   ],
+   "bon": 1,
+   "expl": "Panne, décollement ou valeur douteuse."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

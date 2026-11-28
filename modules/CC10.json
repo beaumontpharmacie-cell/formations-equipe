@@ -1,0 +1,191 @@
+{
+ "id": "CC10",
+ "titre": "Les biosimilaires",
+ "duree": "6 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Expliquer simplement ce qu'est un biosimilaire.",
+  "Connaître les règles de substitution par le pharmacien.",
+  "Accompagner le patient lors du changement.",
+  "Proposer le matériel utile aux traitements injectables."
+ ],
+ "sections": [
+  {
+   "titre": "1. Ce qu'il faut savoir",
+   "blocs": [
+    {
+     "ul": [
+      "Un biosimilaire est un médicament biologique équivalent à un médicament biologique de référence : même efficacité, même sécurité, démontrées par des essais comparatifs.",
+      "Ce n'est pas un générique : la molécule est produite par des cellules vivantes, d'où des règles propres.",
+      "La substitution par le pharmacien n'est permise que dans les groupes inscrits sur la liste officielle, qui s'élargit régulièrement : vérifier le groupe dans le logiciel avant de proposer."
+     ]
+    },
+    {
+     "cle": "Trois obligations à chaque substitution : informer le patient, inscrire le nom du produit délivré sur l'ordonnance et dans le dossier, informer le prescripteur."
+    },
+    {
+     "ul": [
+      "Pas de substitution si le prescripteur l'a exclue par une mention justifiée.",
+      "Continuité : pour un même patient, garder le même produit d'une délivrance à l'autre.",
+      "Stylo ou seringue différents du produit habituel : montrer le dispositif, c'est là que se jouent les erreurs."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Phrase utile : « C'est le même médicament biologique, fabriqué par un autre laboratoire et contrôlé de la même façon. »",
+      "Effet nocebo : un patient inquiet ressent plus d'effets indésirables. Prendre deux minutes pour expliquer vaut mieux qu'un changement subi.",
+      "Conservation au réfrigérateur, sortie 30 minutes avant l'injection, jamais de congélation.",
+      "Tout effet inattendu après un changement : le noter et le signaler au prescripteur."
+     ]
+    },
+    {
+     "alerte": "Voir un pharmacien",
+     "ul": [
+      "Patient qui refuse ou qui a mal toléré un précédent changement.",
+      "Enfant, grossesse, traitement récemment équilibré.",
+      "Dispositif d'injection que le patient ne sait pas utiliser."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Collecteur d'aiguilles",
+       "q": "Remis gratuitement, à rapporter plein.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pochette isotherme",
+       "q": "Transport et voyages.",
+       "e": "Frio, Medactiv"
+      },
+      {
+       "t": "Classique",
+       "n": "Compresses, antiseptique, pansements",
+       "q": "Soin du point d'injection.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Poche de froid, crème apaisante",
+       "q": "Réaction locale après l'injection : froid 10 minutes ; rougeur étendue ou persistante à signaler.",
+       "e": "Actipoche"
+      },
+      {
+       "t": "Matériel",
+       "n": "Aiguilles pour stylo adaptées",
+       "q": "Insulines et héparines : vérifier la compatibilité avec le nouveau stylo.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Thermomètre de réfrigérateur",
+       "q": "Pour les patients qui stockent plusieurs mois de traitement.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Sous biothérapie immunosuppressive",
+     "ul": [
+      "Pas d'échinacée ni de « stimulants de l'immunité ».",
+      "Vaccins vivants contre-indiqués.",
+      "Fièvre : appel du médecin avant l'injection."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente sous adalimumab reçoit pour la première fois un biosimilaire. Elle craint qu'il soit « moins fort ».",
+   "reponse": "On explique l'équivalence démontrée, on montre le nouveau stylo, on note le produit délivré sur l'ordonnance et dans le dossier, on informe le prescripteur."
+  },
+  {
+   "situation": "Le produit habituel d'un patient est en rupture ; un autre biosimilaire du même groupe est en stock.",
+   "reponse": "Changement possible dans le groupe, avec les trois obligations. On explique le dispositif et on reviendra au même produit ensuite pour la continuité."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Un biosimilaire est…",
+   "choix": [
+    "Un générique",
+    "Un médicament biologique équivalent à un médicament de référence",
+    "Un complément alimentaire",
+    "Une copie non contrôlée"
+   ],
+   "bon": 1,
+   "expl": "Équivalence démontrée par des essais comparatifs."
+  },
+  {
+   "q": "Quelles sont les obligations lors d'une substitution ?",
+   "choix": [
+    "Aucune",
+    "Informer le patient, tracer le produit délivré, informer le prescripteur",
+    "Seulement facturer",
+    "Prévenir la caisse"
+   ],
+   "bon": 1,
+   "expl": "Les trois sont obligatoires."
+  },
+  {
+   "q": "Peut-on substituer n'importe quel médicament biologique ?",
+   "choix": [
+    "Oui",
+    "Non, seulement dans les groupes de la liste officielle",
+    "Seulement à l'hôpital",
+    "Seulement les insulines"
+   ],
+   "bon": 1,
+   "expl": "La liste évolue : vérifier dans le logiciel."
+  },
+  {
+   "q": "Quel point montrer au patient lors du changement ?",
+   "choix": [
+    "Le prix",
+    "Le dispositif d'injection",
+    "Le code-barres",
+    "Rien"
+   ],
+   "bon": 1,
+   "expl": "Les erreurs viennent surtout du stylo ou de la seringue."
+  },
+  {
+   "q": "Fièvre le jour de l'injection d'une biothérapie immunosuppressive : conduite ?",
+   "choix": [
+    "Injecter",
+    "Appeler le médecin avant",
+    "Doubler la dose",
+    "Prendre de l'échinacée"
+   ],
+   "bon": 1,
+   "expl": "Risque infectieux."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

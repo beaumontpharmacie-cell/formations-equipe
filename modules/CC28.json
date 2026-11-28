@@ -1,0 +1,187 @@
+{
+ "id": "CC28",
+ "titre": "La maladie rénale chronique",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Protéger le rein : bloquer les produits néphrotoxiques en conseil.",
+  "Comprendre les traitements et les adaptations de dose.",
+  "Repérer les situations d'alerte.",
+  "Proposer les produits compatibles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Le réflexe au comptoir",
+   "blocs": [
+    {
+     "cle": "Chez un insuffisant rénal, chaque demande de conseil commence par : « Avez-vous un problème de rein ? Que prenez-vous ? » La plupart des accidents viennent de l'automédication."
+    },
+    {
+     "alerte": "À ne jamais conseiller",
+     "ul": [
+      "Anti-inflammatoires par voie orale, et en gel sur de grandes surfaces.",
+      "Comprimés effervescents (sodium), sels de régime et compléments au potassium.",
+      "Antiacides et laxatifs contenant du magnésium ou de l'aluminium au long cours ; lavements au phosphate.",
+      "Compléments hyperprotéinés, créatine, vitamine C à forte dose, vitamine D sans avis.",
+      "Phytothérapie « drainante » ou « détox », réglisse, plantes chinoises non identifiées.",
+      "Aspirine à dose antalgique."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Inhibiteur de l'enzyme de conversion ou sartan, gliflozine : protecteurs du rein, à ne pas arrêter sans avis.",
+      "Règle des jours de maladie : en cas de vomissements, diarrhée ou fièvre avec déshydratation, le médecin fait souvent suspendre temporairement ces médicaments, les diurétiques et la metformine. Le patient doit appeler.",
+      "Chélateurs du phosphore : au milieu des repas. Résines contre le potassium : à distance des autres médicaments.",
+      "Agents stimulant l'érythropoïèse : au réfrigérateur. Fer : à distance du calcium et des chélateurs.",
+      "Doses à adapter au débit de filtration : antibiotiques, anticoagulants oraux directs, metformine, gabapentinoïdes, colchicine, opioïdes."
+     ]
+    },
+    {
+     "alerte": "Avis médical rapide",
+     "ul": [
+      "Prise de poids rapide, œdèmes, essoufflement.",
+      "Urines rares, vomissements ou diarrhée persistants.",
+      "Crampes, faiblesse musculaire, palpitations (potassium).",
+      "Démangeaisons intenses, grande fatigue."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Antalgique de référence, sous forme non effervescente.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre au bras",
+       "q": "La tension est le premier levier de protection du rein.",
+       "e": "Omron, Microlife"
+      },
+      {
+       "t": "Classique",
+       "n": "Émollient relipidant et soin anti-démangeaisons",
+       "q": "Peau sèche et prurit très fréquents.",
+       "e": "Dexeryl, Lipikar AP+, XeraCalm, Sarna"
+      },
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique à base de macrogol",
+       "q": "Constipation fréquente ; pas de laxatif au magnésium.",
+       "e": "Macrogol"
+      },
+      {
+       "t": "Classique",
+       "n": "Substitut salivaire, pastilles sans sucre",
+       "q": "Soif chez le patient en restriction hydrique.",
+       "e": "Aequasyal"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier",
+       "q": "Traitements nombreux, horaires précis par rapport aux repas.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vaccins : grippe, Covid, pneumocoque, hépatite B",
+       "q": "Patients fragiles : vérifier le carnet.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Naturel et aromathérapie : aucun complément ni plante par voie orale sans validation par un pharmacien ; les huiles essentielles par voie orale sont à écarter."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 72 ans, suivi pour une maladie rénale, demande de l'ibuprofène pour une lombalgie.",
+   "reponse": "Refus : risque d'aggravation brutale. Paracétamol non effervescent, chaleur locale, avis médical si la douleur persiste."
+  },
+  {
+   "situation": "Une patiente sous sartan, diurétique et metformine a une gastro-entérite depuis deux jours et boit peu.",
+   "reponse": "Risque d'insuffisance rénale aiguë : elle appelle son médecin aujourd'hui, qui décidera de suspendre certains médicaments. Soluté de réhydratation en attendant, on prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel antalgique conseiller à un insuffisant rénal ?",
+   "choix": [
+    "Ibuprofène",
+    "Paracétamol non effervescent",
+    "Aspirine",
+    "Kétoprofène"
+   ],
+   "bon": 1,
+   "expl": "Les anti-inflammatoires sont néphrotoxiques ; l'effervescent apporte du sodium."
+  },
+  {
+   "q": "Quel produit de régime est dangereux ?",
+   "choix": [
+    "Herbes aromatiques",
+    "Sel au potassium",
+    "Poivre",
+    "Citron"
+   ],
+   "bon": 1,
+   "expl": "Risque d'hyperkaliémie."
+  },
+  {
+   "q": "Quel laxatif choisir ?",
+   "choix": [
+    "Au magnésium",
+    "Macrogol",
+    "Lavement au phosphate",
+    "Séné au long cours"
+   ],
+   "bon": 1,
+   "expl": "Magnésium et phosphate s'accumulent."
+  },
+  {
+   "q": "Diarrhée et vomissements chez un patient sous sartan et diurétique : conduite ?",
+   "choix": [
+    "Continuer sans rien dire",
+    "Appeler le médecin : suspension temporaire possible",
+    "Doubler le diurétique",
+    "Anti-inflammatoire"
+   ],
+   "bon": 1,
+   "expl": "La déshydratation expose à une insuffisance rénale aiguë."
+  },
+  {
+   "q": "Quand prendre un chélateur du phosphore ?",
+   "choix": [
+    "À jeun",
+    "Au milieu des repas",
+    "Au coucher",
+    "À distance des repas"
+   ],
+   "bon": 1,
+   "expl": "Il capte le phosphore des aliments."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

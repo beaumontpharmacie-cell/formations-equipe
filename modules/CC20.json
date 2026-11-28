@@ -1,0 +1,187 @@
+{
+ "id": "CC20",
+ "titre": "Rougeole, oreillons et rubéole",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître une rougeole et les situations à risque.",
+  "Connaître le schéma vaccinal et le rattrapage.",
+  "Savoir qui ne doit pas recevoir ce vaccin vivant.",
+  "Conseiller les produits adaptés."
+ ],
+ "sections": [
+  {
+   "titre": "1. Reconnaître et orienter",
+   "blocs": [
+    {
+     "p": "Rougeole : fièvre élevée, toux, nez qui coule, yeux rouges, puis éruption qui débute derrière les oreilles et descend. Contagieuse 5 jours avant et 5 jours après l'éruption. Déclaration obligatoire."
+    },
+    {
+     "alerte": "Médecin, en prévenant avant de se déplacer",
+     "ul": [
+      "Toute suspicion de rougeole : le patient ne doit pas attendre en salle d'attente ni rester dans l'officine.",
+      "Nourrisson, femme enceinte ou personne immunodéprimée exposés : avis dans les 72 heures (vaccination ou immunoglobulines).",
+      "Difficulté à respirer, somnolence, convulsions : 15."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. La vaccination",
+   "blocs": [
+    {
+     "ul": [
+      "Deux doses : 12 mois, puis 16-18 mois. Obligatoire pour les enfants nés depuis 2018.",
+      "Rattrapage : toute personne née depuis 1980 doit avoir reçu deux doses.",
+      "Autour d'un cas : vaccination dans les 72 heures suivant le contact.",
+      "Vaccin vivant atténué : contre-indiqué pendant la grossesse et chez l'immunodéprimé ; éviter une grossesse dans le mois qui suit.",
+      "Le pharmacien peut prescrire et administrer à partir de 11 ans, hors personnes immunodéprimées."
+     ]
+    },
+    {
+     "cle": "Occasions de vérifier le carnet : départ en voyage, projet de grossesse, entrée dans une profession de santé ou de la petite enfance, jeune adulte né après 1980."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Fièvre et douleurs. Pas d'anti-inflammatoire ni d'aspirine.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Fièvre élevée et diarrhée chez l'enfant.",
+       "e": "Adiaril, Fanolyte"
+      },
+      {
+       "t": "Classique",
+       "n": "Lavage oculaire et larmes artificielles",
+       "q": "Conjonctivite de la rougeole.",
+       "e": "Dacryosérum, sérum physiologique"
+      },
+      {
+       "t": "Classique",
+       "n": "Sérum physiologique et spray nasal isotonique",
+       "q": "Rhinite.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soin émollient sans parfum",
+       "q": "Peau qui desquame après l'éruption.",
+       "e": "Dexeryl, Lipikar"
+      },
+      {
+       "t": "Matériel",
+       "n": "Masques, thermomètre",
+       "q": "Limiter la transmission à la maison.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vaccin ROR",
+       "q": "Rattrapage de l'entourage non à jour.",
+       "e": "Priorix, M-M-RVaxPro"
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Anti-inflammatoires et aspirine chez un enfant fébrile avec éruption.",
+      "Huiles essentielles chez l'enfant fébrile.",
+      "Oreillons : pas d'anti-inflammatoire sans avis ; douleur testiculaire chez l'adolescent ou l'adulte = médecin."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une étudiante de 22 ans part en stage à l'étranger. Son carnet ne montre qu'une dose de ROR.",
+   "reponse": "Deuxième dose à faire, possible à l'officine : on vérifie l'absence de grossesse et on rappelle d'éviter une grossesse pendant un mois."
+  },
+  {
+   "situation": "Un père demande du paracétamol pour sa fille de 3 ans : 39,5 °C, yeux rouges, boutons apparus sur le visage ce matin. Elle n'est pas vaccinée.",
+   "reponse": "Suspicion de rougeole : appeler le médecin avant de s'y rendre, ne pas rester dans l'officine avec l'enfant. Paracétamol à dose poids, réhydratation, pas d'anti-inflammatoire."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de doses pour une personne née en 1995 ?",
+   "choix": [
+    "Une",
+    "Deux",
+    "Trois",
+    "Aucune"
+   ],
+   "bon": 1,
+   "expl": "Deux doses pour toute personne née depuis 1980."
+  },
+  {
+   "q": "Dans quel délai vacciner après un contact avec un cas ?",
+   "choix": [
+    "72 heures",
+    "10 jours",
+    "1 mois",
+    "Inutile"
+   ],
+   "bon": 0,
+   "expl": "La vaccination rapide peut éviter la maladie."
+  },
+  {
+   "q": "Chez qui le vaccin est-il contre-indiqué ?",
+   "choix": [
+    "Femme enceinte",
+    "Adolescent",
+    "Adulte de 40 ans",
+    "Asthmatique"
+   ],
+   "bon": 0,
+   "expl": "Vaccin vivant atténué."
+  },
+  {
+   "q": "Quel antipyrétique pour un enfant suspect de rougeole ?",
+   "choix": [
+    "Ibuprofène",
+    "Aspirine",
+    "Paracétamol",
+    "Kétoprofène"
+   ],
+   "bon": 2,
+   "expl": "Les anti-inflammatoires sont à éviter."
+  },
+  {
+   "q": "Que dire à un patient suspect de rougeole qui veut consulter ?",
+   "choix": [
+    "Aller en salle d'attente",
+    "Prévenir le médecin avant de se déplacer",
+    "Attendre 10 jours",
+    "Venir à l'officine chaque jour"
+   ],
+   "bon": 1,
+   "expl": "Pour éviter de contaminer d'autres patients."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la santé : calendrier des vaccinations",
+   "url": "https://www.sante.fr/le-calendrier-des-vaccinations"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

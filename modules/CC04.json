@@ -1,0 +1,186 @@
+{
+ "id": "CC04",
+ "titre": "La coqueluche",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Repérer une toux suspecte et protéger les nourrissons.",
+  "Comprendre l'ordonnance et les règles d'éviction.",
+  "Proposer la vaccination aux bonnes personnes.",
+  "Conseiller les produits utiles et écarter les inutiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "p": "Toux qui dure plus de 7 jours, en quintes, surtout la nuit, parfois suivies de vomissements ou d'une reprise inspiratoire bruyante, sans fièvre. Très contagieuse ; grave avant 6 mois."
+    },
+    {
+     "alerte": "Médecin sans attendre",
+     "ul": [
+      "Nourrisson de moins de 6 mois qui tousse, ou avec pauses respiratoires, malaise, teint bleu : 15.",
+      "Toux en quintes de plus d'une semaine chez un proche de nourrisson ou de femme enceinte.",
+      "Femme enceinte, personne âgée ou asthmatique qui tousse dans un entourage atteint."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Macrolide : azithromycine 3 jours ou clarithromycine 7 jours. Il réduit la contagion plus que la toux, qui peut durer des semaines.",
+      "Éviction de la collectivité : 3 jours après le début de l'azithromycine, 5 jours avec un autre antibiotique ; 3 semaines sans traitement.",
+      "Antibiotique préventif pour les proches non protégés, surtout autour d'un nourrisson.",
+      "Vérifier les interactions des macrolides : statines, colchicine, anticoagulants, médicaments allongeant le QT."
+     ]
+    },
+    {
+     "alerte": "À ne pas délivrer",
+     "ul": [
+      "Antitussifs et fluidifiants : inefficaces, et contre-indiqués chez le nourrisson.",
+      "Anti-inflammatoires."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Le premier « produit » à proposer est la vaccination de l'entourage : le pharmacien peut la prescrire et la faire à partir de 11 ans."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Vaccin de rappel diphtérie-tétanos-coqueluche-polio",
+       "q": "Femme enceinte à chaque grossesse, entre 20 et 36 semaines d'aménorrhée ; entourage d'un nourrisson si le dernier rappel date de plus de 5 à 10 ans selon l'âge ; rappels de 11-13 ans et 25 ans ; professionnels de la petite enfance et de santé.",
+       "e": "Boostrixtetra, Repevax"
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotique avec le macrolide",
+       "q": "Troubles digestifs fréquents.",
+       "e": "Ultra-levure, Lactibiane ATB"
+      },
+      {
+       "t": "Matériel",
+       "n": "Masques chirurgicaux",
+       "q": "Pour le malade pendant la période contagieuse, surtout en présence d'un nourrisson.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Douleurs thoraciques et musculaires liées aux quintes.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Miel, pastilles adoucissantes, tisane de thym",
+       "q": "Confort de la gorge chez l'adulte et l'enfant de plus d'un an ; sans effet sur la durée.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation",
+       "q": "Vomissements après les quintes chez l'enfant.",
+       "e": "Adiaril"
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie",
+     "ul": [
+      "Aucune huile essentielle chez le nourrisson ni en diffusion en sa présence.",
+      "Chez l'adulte, pas d'effet démontré sur la coqueluche : ne pas la présenter comme un traitement."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un futur grand-père vient chercher son traitement. Sa fille accouche dans deux mois.",
+   "reponse": "On vérifie son dernier rappel coqueluche : s'il date de plus de 10 ans, vaccination à l'officine. On rappelle que la future mère doit être vaccinée pendant la grossesse."
+  },
+  {
+   "situation": "Une mère tousse en quintes depuis 10 jours et demande un sirop. Elle a un bébé de 2 mois.",
+   "reponse": "Pas de sirop : suspicion de coqueluche avec un nourrisson exposé. Médecin aujourd'hui pour elle, avis pour le bébé, masque en attendant."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quand vacciner la femme enceinte contre la coqueluche ?",
+   "choix": [
+    "Avant la grossesse seulement",
+    "À chaque grossesse, entre 20 et 36 semaines d'aménorrhée",
+    "Après l'accouchement",
+    "Jamais"
+   ],
+   "bon": 1,
+   "expl": "Les anticorps maternels protègent le nouveau-né."
+  },
+  {
+   "q": "Durée d'éviction sous azithromycine ?",
+   "choix": [
+    "1 jour",
+    "3 jours",
+    "10 jours",
+    "3 semaines"
+   ],
+   "bon": 1,
+   "expl": "3 semaines en l'absence de traitement."
+  },
+  {
+   "q": "Quel produit ne pas délivrer pour une toux de coqueluche ?",
+   "choix": [
+    "Paracétamol",
+    "Antitussif",
+    "Probiotique",
+    "Masque"
+   ],
+   "bon": 1,
+   "expl": "Inefficace, et contre-indiqué chez le nourrisson."
+  },
+  {
+   "q": "Nourrisson de 2 mois qui tousse avec des pauses respiratoires : conduite ?",
+   "choix": [
+    "Lavage de nez",
+    "15",
+    "Sirop",
+    "Rendez-vous dans la semaine"
+   ],
+   "bon": 1,
+   "expl": "Forme grave possible."
+  },
+  {
+   "q": "À partir de quel âge le pharmacien peut-il faire le rappel ?",
+   "choix": [
+    "2 ans",
+    "6 ans",
+    "11 ans",
+    "18 ans"
+   ],
+   "bon": 2,
+   "expl": "Prescription et administration à partir de 11 ans."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Ministère de la santé : calendrier des vaccinations",
+   "url": "https://www.sante.fr/le-calendrier-des-vaccinations"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}
