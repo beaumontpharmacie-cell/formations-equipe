@@ -1,0 +1,179 @@
+{
+ "id": "CC17",
+ "titre": "Médicaments à dispensation particulière",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Savoir quels médicaments exigent une mention ou un document avant délivrance.",
+  "Vérifier les délais et les durées.",
+  "Passer la main à un pharmacien au bon moment.",
+  "Proposer les produits d'accompagnement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Programmes de prévention des grossesses",
+   "blocs": [
+    {
+     "cle": "Sans le document exigé, on ne délivre pas : on appelle un pharmacien, qui contacte le prescripteur."
+    },
+    {
+     "ul": [
+      "Isotrétinoïne orale : prescription initiale par un dermatologue ; chez la femme en âge de procréer, carnet de suivi, test de grossesse mensuel négatif daté de 3 jours au plus avant la prescription, délivrance dans les 7 jours suivant la prescription, pour un mois. Contraception jusqu'à un mois après l'arrêt. Pas de don du sang.",
+      "Acitrétine : mêmes principes ; contraception 3 ans après l'arrêt, alcool interdit pendant le traitement et 2 mois après.",
+      "Valproate et dérivés : accord de soins annuel signé, prescription initiale annuelle d'un spécialiste, boîte entière, carte patient ; attestation d'information annuelle pour les hommes.",
+      "Topiramate, carbamazépine : dispositifs d'information et d'accord de soins selon la spécialité et le sexe.",
+      "Thalidomide, lénalidomide, pomalidomide : accord de soins, carnet, délai strict entre prescription et délivrance.",
+      "Mycophénolate : accord de soins pour les femmes en âge de procréer."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Carnets, attestations et ordonnances particulières",
+   "blocs": [
+    {
+     "ul": [
+      "Clozapine : carnet de suivi avec numération conforme.",
+      "Acétate de cyprotérone, nomégestrol, chlormadinone, médrogestone, médroxyprogestérone : attestation d'information annuelle cosignée (risque de méningiome) au-delà d'un an de traitement.",
+      "Méthotrexate oral : prise hebdomadaire, jour de prise à faire préciser.",
+      "Stupéfiants : ordonnance sécurisée, dose en toutes lettres, 28 jours au plus (moins pour certains), présentation dans les 3 jours pour une délivrance complète, pas de chevauchement sans mention.",
+      "Assimilés stupéfiants sur ordonnance sécurisée : zolpidem (28 jours), prégabaline (6 mois), tramadol et codéine (12 semaines), buprénorphine, clonazépam.",
+      "Méthylphénidate : stupéfiant, 28 jours, prescription initiale par un spécialiste.",
+      "Médicaments d'exception : ordonnance à quatre volets conforme à la fiche d'information thérapeutique.",
+      "Prescription restreinte : vérifier la qualité du prescripteur (hospitalier, spécialiste) et la date de la prescription initiale."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Tests de grossesse",
+       "q": "Programmes de prévention des grossesses ; le test du carnet est celui prescrit, mais la patiente doit savoir en disposer.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Préservatifs",
+       "q": "En complément de la contraception exigée.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Isotrétinoïne : baume à lèvres, émollient, larmes artificielles, écran solaire indice 50+",
+       "q": "Sécheresse constante ; à proposer dès la première boîte.",
+       "e": "Cicaplast lèvres, Lipikar, Hylo-Confort, Anthelios"
+      },
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique",
+       "q": "Avec tout opioïde, et sous clozapine.",
+       "e": "Macrogol"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier hebdomadaire",
+       "q": "Méthotrexate : case unique du jour de prise.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Boîte fermée à clé",
+       "q": "Stupéfiants à domicile.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Vitamine A et compléments qui en contiennent avec l'isotrétinoïne ou l'acitrétine.",
+      "Millepertuis avec tous ces traitements.",
+      "Épilation à la cire et gommages sous isotrétinoïne."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une jeune femme de 19 ans présente une ordonnance d'isotrétinoïne datée d'il y a 10 jours.",
+   "reponse": "Délai de 7 jours dépassé : pas de délivrance. On appelle un pharmacien ; il faut une nouvelle prescription avec un test de grossesse récent."
+  },
+  {
+   "situation": "Une patiente prend de l'acétate de nomégestrol depuis 3 ans et vient sans attestation.",
+   "reponse": "Attestation d'information annuelle exigée au-delà d'un an : on appelle un pharmacien, qui contacte le prescripteur. On ne laisse pas la patiente sans explication."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Délai de délivrance de l'isotrétinoïne chez une femme en âge de procréer ?",
+   "choix": [
+    "3 jours",
+    "7 jours après la prescription",
+    "1 mois",
+    "3 mois"
+   ],
+   "bon": 1,
+   "expl": "Avec un test de grossesse négatif récent."
+  },
+  {
+   "q": "Quel document pour la clozapine ?",
+   "choix": [
+    "Carnet de suivi avec numération",
+    "Attestation de méningiome",
+    "Aucun",
+    "Accord de soins"
+   ],
+   "bon": 0,
+   "expl": "Surveillance des globules blancs."
+  },
+  {
+   "q": "Durée maximale d'une ordonnance de prégabaline ?",
+   "choix": [
+    "28 jours",
+    "12 semaines",
+    "6 mois",
+    "1 an"
+   ],
+   "bon": 2,
+   "expl": "Sur ordonnance sécurisée."
+  },
+  {
+   "q": "Que faire s'il manque le document exigé ?",
+   "choix": [
+    "Délivrer une boîte",
+    "Ne pas délivrer et appeler un pharmacien",
+    "Délivrer la moitié",
+    "Demander au patient de revenir dans un an"
+   ],
+   "bon": 1,
+   "expl": "Le pharmacien contacte le prescripteur."
+  },
+  {
+   "q": "Quel produit proposer avec l'isotrétinoïne ?",
+   "choix": [
+    "Vitamine A",
+    "Baume à lèvres, émollient et écran solaire",
+    "Gommage",
+    "Cire à épiler"
+   ],
+   "bon": 1,
+   "expl": "La sécheresse est constante."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

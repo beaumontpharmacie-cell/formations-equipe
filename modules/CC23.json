@@ -1,0 +1,178 @@
+{
+ "id": "CC23",
+ "titre": "La drépanocytose",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre le traitement de fond et celui des crises.",
+  "Reconnaître les urgences.",
+  "Bloquer les produits à risque.",
+  "Proposer les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Hydroxycarbamide (hydroxyurée) : réduit les crises ; numération régulière, contraception pour les deux sexes, ne pas ouvrir les gélules.",
+      "Acide folique quotidien.",
+      "Enfant : pénicilline V en prévention quotidienne, vaccins renforcés (pneumocoque, méningocoques, grippe).",
+      "Crise douloureuse : paracétamol, anti-inflammatoire si prescrit, opioïde selon un protocole ; hydratation abondante et chaleur locale."
+     ]
+    },
+    {
+     "alerte": "Urgences",
+     "ul": [
+      "Fièvre à 38,5 °C ou plus.",
+      "Douleur non calmée par le traitement habituel, douleur thoracique, essoufflement.",
+      "Pâleur ou fatigue brutale, augmentation du volume de la rate chez l'enfant.",
+      "Érection prolongée et douloureuse de plus d'une heure.",
+      "Trouble de la parole, de la vision, faiblesse d'un côté, maux de tête violents."
+     ]
+    },
+    {
+     "cle": "Un patient drépanocytaire qui a de la fièvre ne repart pas avec un simple antipyrétique : avis médical le jour même."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Thermomètre",
+       "q": "Indispensable à la maison.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "À avoir d'avance, avec le protocole de crise remis par le centre.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Bouillotte, patchs chauffants",
+       "q": "La chaleur soulage ; le froid est proscrit.",
+       "e": "Thermacare"
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale, gourde",
+       "q": "Boire beaucoup en cas de fièvre, de chaleur, d'effort.",
+       "e": "Adiaril"
+      },
+      {
+       "t": "Classique",
+       "n": "Émollient, soin des jambes, pansements adaptés",
+       "q": "Peau sèche et ulcères de jambe : toute plaie se montre.",
+       "e": "Dexeryl, Lipikar"
+      },
+      {
+       "t": "Classique",
+       "n": "Vaccins",
+       "q": "Vérifier le carnet à chaque passage.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Vêtements chauds, chaussettes",
+       "q": "Éviter le refroidissement.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Poche de froid ou glace sur une zone douloureuse.",
+      "Diurétiques, laxatifs stimulants, « détox » : déshydratation.",
+      "Vasoconstricteurs contre le rhume.",
+      "Fer sans avis médical.",
+      "Corticoïdes sans avis du centre de référence : ils peuvent déclencher une crise."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande du paracétamol pour son fils drépanocytaire de 6 ans : il a 39 °C depuis ce matin.",
+   "reponse": "Fièvre chez un enfant drépanocytaire : urgences ou centre de référence aujourd'hui. On délivre le paracétamol, on ne retarde pas la consultation."
+  },
+  {
+   "situation": "Un adulte drépanocytaire a mal au genou après le sport et demande une poche de froid.",
+   "reponse": "Pas de froid : chaleur locale, paracétamol, hydratation. Si la douleur n'est pas calmée, application du protocole et avis médical."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Que proposer sur une zone douloureuse ?",
+   "choix": [
+    "Glace",
+    "Chaleur",
+    "Rien",
+    "Spray réfrigérant"
+   ],
+   "bon": 1,
+   "expl": "Le froid favorise la crise."
+  },
+  {
+   "q": "Fièvre à 39 °C chez un patient drépanocytaire : conduite ?",
+   "choix": [
+    "Paracétamol et attendre 3 jours",
+    "Avis médical le jour même",
+    "Bain froid",
+    "Aspirine"
+   ],
+   "bon": 1,
+   "expl": "Risque infectieux grave."
+  },
+  {
+   "q": "Quelle vitamine est prescrite au quotidien ?",
+   "choix": [
+    "Vitamine K",
+    "Acide folique",
+    "Vitamine A",
+    "Vitamine E"
+   ],
+   "bon": 1,
+   "expl": "Besoins accrus par le renouvellement des globules rouges."
+  },
+  {
+   "q": "Quel produit de conseil éviter ?",
+   "choix": [
+    "Soluté de réhydratation",
+    "Vasoconstricteur nasal",
+    "Thermomètre",
+    "Émollient"
+   ],
+   "bon": 1,
+   "expl": "Effet vasculaire défavorable."
+  },
+  {
+   "q": "Hydroxycarbamide : quelle précaution ?",
+   "choix": [
+    "Aucune",
+    "Contraception et numération régulière",
+    "À prendre à jeun strict",
+    "Arrêt l'été"
+   ],
+   "bon": 1,
+   "expl": "Pour les deux sexes."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

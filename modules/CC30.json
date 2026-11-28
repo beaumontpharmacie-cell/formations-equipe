@@ -1,0 +1,183 @@
+{
+ "id": "CC30",
+ "titre": "La mucoviscidose",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre une ordonnance longue et l'ordre des soins.",
+  "Sécuriser les modulateurs de la protéine CFTR.",
+  "Délivrer et entretenir le matériel d'aérosol.",
+  "Proposer les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Modulateurs (élexacaftor-tézacaftor-ivacaftor, ivacaftor) : à prendre avec un repas ou une collation contenant des graisses ; interactions avec les inducteurs et inhibiteurs enzymatiques ; bilan hépatique et suivi ophtalmologique chez l'enfant.",
+      "Extraits pancréatiques : au début de chaque repas et collation contenant des graisses ; gélules avalées entières ou ouvertes sans croquer les granules.",
+      "Vitamines A, D, E, K ; supplément de sel en cas de chaleur, d'effort ou de fièvre.",
+      "Ordre des soins respiratoires : bronchodilatateur, puis fluidifiant (sérum salé hypertonique ou dornase alfa), puis kinésithérapie, puis antibiotique inhalé.",
+      "Dornase alfa : au réfrigérateur, jamais mélangée à un autre produit dans la cuve.",
+      "Antibiotiques inhalés (tobramycine, colistine, aztréonam) : cures alternées, nébuliseur adapté à chaque produit."
+     ]
+    },
+    {
+     "alerte": "Appel du centre de ressources",
+     "ul": [
+      "Fièvre, toux ou crachats augmentés ou modifiés, sang dans les crachats.",
+      "Essoufflement inhabituel, perte de poids, perte d'appétit.",
+      "Douleur abdominale avec arrêt des selles.",
+      "Jaunisse, urines foncées sous modulateur."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Associations à bloquer",
+   "blocs": [
+    {
+     "alerte": "En conseil",
+     "ul": [
+      "Antitussifs : ils empêchent l'évacuation des sécrétions.",
+      "Millepertuis, pamplemousse et orange amère sous modulateur.",
+      "Anti-inflammatoires sans avis (rein, aminosides associés).",
+      "Tout nouvel antibiotique ou antifongique sous modulateur : à signaler à un pharmacien."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Nébuliseur et consommables",
+       "q": "Cuve, masque ou embout, filtres : renouvellement régulier sur prescription. Nettoyage après chaque séance et désinfection quotidienne selon la notice.",
+       "e": "eFlow, Pari"
+      },
+      {
+       "t": "Classique",
+       "n": "Sérum physiologique et sérum salé hypertonique en unidoses",
+       "q": "Lavage de nez et aérosols.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation et gélules de sel",
+       "q": "Chaleur, sport, fièvre : pertes de sel importantes.",
+       "e": "Adiaril"
+      },
+      {
+       "t": "Classique",
+       "n": "Compléments nutritionnels oraux hypercaloriques",
+       "q": "Sur prescription, à prendre avec les extraits pancréatiques.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotique pendant les cures d'antibiotiques",
+       "q": "Après avis d'un pharmacien.",
+       "e": "Ultra-levure"
+      },
+      {
+       "t": "Matériel",
+       "n": "Solution hydroalcoolique, masques",
+       "q": "Limiter les contaminations croisées, surtout en salle d'attente.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire",
+       "q": "Photosensibilisation sous certains antibiotiques (fluoroquinolones, cyclines).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Aromathérapie : pas d'huile essentielle en aérosol ni en inhalation ; elles irritent les bronches et encrassent le matériel."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un père vient chercher l'ordonnance mensuelle de sa fille : dornase alfa, tobramycine inhalée, sérum hypertonique. Il demande s'il peut tout mettre dans la même cuve « pour gagner du temps ».",
+   "reponse": "Non : chaque produit se nébulise seul, dans l'ordre fluidifiant, kinésithérapie, antibiotique. On vérifie le matériel et son entretien."
+  },
+  {
+   "situation": "Un jeune adulte sous modulateur demande un complément au millepertuis pour le moral.",
+   "reponse": "Refus : le millepertuis fait chuter l'efficacité du modulateur. On propose une alternative compatible après avis d'un pharmacien et on l'encourage à en parler à son centre."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Comment prendre un modulateur de CFTR ?",
+   "choix": [
+    "À jeun",
+    "Avec un repas contenant des graisses",
+    "Au coucher",
+    "Avec un jus de pamplemousse"
+   ],
+   "bon": 1,
+   "expl": "L'absorption dépend des graisses."
+  },
+  {
+   "q": "Quand prendre les extraits pancréatiques ?",
+   "choix": [
+    "Au début des repas",
+    "À jeun",
+    "Au coucher",
+    "Une fois par semaine"
+   ],
+   "bon": 0,
+   "expl": "Avec chaque repas ou collation contenant des graisses."
+  },
+  {
+   "q": "Quel produit ne pas délivrer ?",
+   "choix": [
+    "Sérum physiologique",
+    "Antitussif",
+    "Soluté de réhydratation",
+    "Solution hydroalcoolique"
+   ],
+   "bon": 1,
+   "expl": "La toux évacue les sécrétions."
+  },
+  {
+   "q": "Dans quel ordre faire les soins ?",
+   "choix": [
+    "Antibiotique puis fluidifiant",
+    "Fluidifiant, kinésithérapie, puis antibiotique inhalé",
+    "Peu importe",
+    "Kinésithérapie en dernier"
+   ],
+   "bon": 1,
+   "expl": "L'antibiotique agit mieux sur des bronches dégagées."
+  },
+  {
+   "q": "Où conserver la dornase alfa ?",
+   "choix": [
+    "À température ambiante",
+    "Au réfrigérateur",
+    "Au congélateur",
+    "Au soleil"
+   ],
+   "bon": 1,
+   "expl": "Et jamais mélangée dans la cuve."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

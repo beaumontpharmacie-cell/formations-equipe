@@ -1,0 +1,172 @@
+{
+ "id": "CC31",
+ "titre": "La narcolepsie",
+ "duree": "6 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre les traitements et leurs règles de délivrance.",
+  "Repérer les interactions, dont la contraception.",
+  "Bloquer les produits sédatifs en conseil.",
+  "Proposer les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "p": "Maladie rare du sommeil : accès de sommeil irrésistibles dans la journée, parfois avec des chutes brutales du tonus musculaire déclenchées par une émotion (cataplexie)."
+    },
+    {
+     "ul": [
+      "Modafinil : prescription initiale annuelle par un spécialiste ; le matin et à midi, pas après 15 heures ; rend la contraception hormonale moins fiable jusqu'à 2 mois après l'arrêt ; éruption cutanée = avis en urgence.",
+      "Pitolisant : le matin ; interactions avec certains antidépresseurs et antihistaminiques ; contraception hormonale possiblement moins efficace.",
+      "Solriamfétol : le matin, surveillance de la tension et du pouls.",
+      "Méthylphénidate : stupéfiant, 28 jours, ordonnance sécurisée.",
+      "Oxybate de sodium : stupéfiant délivré par l'hôpital ; deux prises la nuit, jamais avec de l'alcool ou un sédatif.",
+      "Cataplexie : antidépresseur à faible dose, à ne jamais arrêter brutalement."
+     ]
+    },
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Palpitations, tension élevée, anxiété ou insomnie majeures.",
+      "Idées noires.",
+      "Grossesse ou projet de grossesse.",
+      "Somnolence au volant : la conduite est encadrée par un avis médical."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "alerte": "D'abord, ce qu'on ne délivre pas",
+     "ul": [
+      "Antihistaminiques sédatifs, somnifères en vente libre, sirops contre la toux sédatifs.",
+      "Alcool, et tout sédatif chez un patient sous oxybate.",
+      "Millepertuis.",
+      "Compléments « énergie » à la caféine ou au guarana, vasoconstricteurs nasaux : addition des effets stimulants."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Préservatifs",
+       "q": "Sous modafinil ou pitolisant, en complément d'une contraception à revoir avec le médecin.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier avec alarme",
+       "q": "Horaires précis, dont les prises de nuit.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre",
+       "q": "Suivi sous stimulant.",
+       "e": "Omron, Microlife"
+      },
+      {
+       "t": "Matériel",
+       "n": "Lampe de luminothérapie, réveil lumineux",
+       "q": "Aide au réveil et au rythme, en complément des siestes programmées.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium",
+       "q": "Fatigue, sans interaction notable.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Antihistaminique non sédatif",
+       "q": "Si une allergie doit être traitée : choisir une molécule de deuxième génération, après avis d'un pharmacien.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une étudiante de 21 ans sous modafinil prend une pilule estroprogestative.",
+   "reponse": "Efficacité contraceptive réduite : préservatifs dès maintenant, et rendez-vous pour adapter la contraception. On prévient un pharmacien."
+  },
+  {
+   "situation": "Un patient sous oxybate de sodium demande de la doxylamine pour mieux dormir.",
+   "reponse": "Refus : association dangereuse avec un sédatif. On l'oriente vers son centre du sommeil."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle précaution avec le modafinil chez une femme ?",
+   "choix": [
+    "Aucune",
+    "Contraception hormonale moins fiable",
+    "Arrêt pendant les règles",
+    "Double dose"
+   ],
+   "bon": 1,
+   "expl": "Jusqu'à 2 mois après l'arrêt."
+  },
+  {
+   "q": "Quand prendre le modafinil ?",
+   "choix": [
+    "Le soir",
+    "Le matin et à midi",
+    "La nuit",
+    "Au coucher"
+   ],
+   "bon": 1,
+   "expl": "Pas après 15 heures, pour préserver le sommeil."
+  },
+  {
+   "q": "Quel produit de conseil refuser ?",
+   "choix": [
+    "Magnésium",
+    "Antihistaminique sédatif",
+    "Pilulier",
+    "Préservatifs"
+   ],
+   "bon": 1,
+   "expl": "Il aggrave la somnolence."
+  },
+  {
+   "q": "L'oxybate de sodium ne doit jamais être associé à…",
+   "choix": [
+    "De l'eau",
+    "De l'alcool ou un sédatif",
+    "Un repas",
+    "Du paracétamol"
+   ],
+   "bon": 1,
+   "expl": "Risque de dépression respiratoire."
+  },
+  {
+   "q": "Qu'est-ce qu'une cataplexie ?",
+   "choix": [
+    "Une crise d'épilepsie",
+    "Une chute brutale du tonus déclenchée par une émotion",
+    "Une insomnie",
+    "Une allergie"
+   ],
+   "bon": 1,
+   "expl": "Signe caractéristique de la maladie."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

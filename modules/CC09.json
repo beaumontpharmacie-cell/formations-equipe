@@ -1,0 +1,185 @@
+{
+ "id": "CC09",
+ "titre": "Les bilans de prévention",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Connaître les personnes concernées et le déroulé.",
+  "Repérer et inviter au comptoir.",
+  "Relier chaque thème à un produit ou à un service de l'officine."
+ ],
+ "sections": [
+  {
+   "titre": "1. Le dispositif",
+   "blocs": [
+    {
+     "ul": [
+      "Mon bilan prévention : quatre âges clés, 18-25 ans, 45-50 ans, 60-65 ans, 70-75 ans.",
+      "Un rendez-vous de 30 à 45 minutes, pris en charge à 100 %, sans avance de frais, réalisable par un médecin, un infirmier, une sage-femme ou un pharmacien.",
+      "Trois temps : auto-questionnaire rempli avant, échange sur les priorités du patient, plan personnalisé de prévention avec un ou deux objectifs.",
+      "Le bilan n'est pas une consultation : en cas de signe d'alerte, on oriente."
+     ]
+    },
+    {
+     "cle": "Rôle de toute l'équipe : repérer la personne dans la bonne tranche d'âge et lui proposer le rendez-vous. Le bilan lui-même est fait par un pharmacien formé."
+    }
+   ]
+  },
+  {
+   "titre": "2. Inviter au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "L'âge s'affiche à la lecture de la carte Vitale : c'est le déclencheur.",
+      "Phrase simple : « À votre âge, l'Assurance maladie offre un bilan de prévention. Nous le faisons ici, voulez-vous un rendez-vous ? »",
+      "Remettre l'auto-questionnaire ou indiquer où le trouver.",
+      "Bons moments : délivrance d'un substitut nicotinique, d'un antihypertenseur débuté, vaccination, demande de complément « fatigue »."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits et services à conseiller",
+   "blocs": [
+    {
+     "p": "Chaque objectif du plan de prévention correspond à une solution concrète de l'officine."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Substituts nicotiniques",
+       "q": "Objectif tabac : patch et forme orale, suivi rapproché.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vaccins à jour",
+       "q": "Rappels, grippe, Covid, zona à partir de 65 ans, pneumocoque, papillomavirus chez les 18-25 ans.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre",
+       "q": "Tension limite ou antécédents familiaux.",
+       "e": "Omron, Microlife"
+      },
+      {
+       "t": "Matériel",
+       "n": "Kit de dépistage du cancer colorectal",
+       "q": "De 50 à 74 ans : à remettre pendant ou après le bilan.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Préservatifs, autotest VIH, contraception d'urgence",
+       "q": "Tranche 18-25 ans.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire, soins de la peau",
+       "q": "Prévention des cancers cutanés.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vitamine D, calcium",
+       "q": "Après 60 ans, sur avis médical ; prévention des chutes.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier, chaussures et aides à la marche, barres d'appui",
+       "q": "Tranche 70-75 ans : autonomie et chutes.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Plantes du sommeil et de l'anxiété, magnésium",
+       "q": "Stress et sommeil, sans somnifère en automédication.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une cliente de 47 ans vient chercher une crème. Elle dit mal dormir depuis deux semaines.",
+   "reponse": "On propose le bilan de prévention de la tranche 45-50 ans et un rendez-vous ; pour ce soir, un conseil sommeil adapté."
+  },
+  {
+   "situation": "Un homme de 62 ans vient pour son vaccin grippe.",
+   "reponse": "On propose le bilan 60-65 ans, on vérifie le dépistage colorectal et les rappels de vaccins."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelles sont les tranches d'âge ?",
+   "choix": [
+    "Tous les 10 ans",
+    "18-25, 45-50, 60-65, 70-75 ans",
+    "Après 65 ans seulement",
+    "20-30 et 50-60 ans"
+   ],
+   "bon": 1,
+   "expl": "Quatre âges clés."
+  },
+  {
+   "q": "Le bilan est-il payant pour le patient ?",
+   "choix": [
+    "Oui",
+    "Non, pris en charge à 100 %",
+    "Seulement après 60 ans",
+    "Selon la mutuelle"
+   ],
+   "bon": 1,
+   "expl": "Sans avance de frais."
+  },
+  {
+   "q": "Quel est le rôle du préparateur ?",
+   "choix": [
+    "Faire le bilan",
+    "Repérer et proposer le rendez-vous",
+    "Rien",
+    "Facturer seul"
+   ],
+   "bon": 1,
+   "expl": "Le bilan est réalisé par un pharmacien formé."
+  },
+  {
+   "q": "Quel produit relier à la tranche 50-74 ans ?",
+   "choix": [
+    "Kit de dépistage colorectal",
+    "Autotest de grossesse",
+    "Biberon",
+    "Aucun"
+   ],
+   "bon": 0,
+   "expl": "À proposer systématiquement."
+  },
+  {
+   "q": "Signe d'alerte repéré pendant le bilan : conduite ?",
+   "choix": [
+    "Le traiter soi-même",
+    "Orienter vers le médecin",
+    "L'ignorer",
+    "Reporter d'un an"
+   ],
+   "bon": 1,
+   "expl": "Le bilan n'est pas une consultation."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la santé : Mon bilan prévention",
+   "url": "https://www.sante.fr"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  }
+ ]
+}

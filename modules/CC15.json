@@ -1,0 +1,189 @@
+{
+ "id": "CC15",
+ "titre": "L'entretien court opioïdes",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Connaître les règles de prescription des opioïdes de palier II.",
+  "Repérer un mésusage ou un surdosage.",
+  "Savoir qui relève de l'entretien et ce qu'on y fait.",
+  "Proposer les produits utiles, dont la naloxone."
+ ],
+ "sections": [
+  {
+   "titre": "1. Les règles",
+   "blocs": [
+    {
+     "ul": [
+      "Tramadol, codéine, dihydrocodéine : ordonnance sécurisée depuis le 1er mars 2025, dose et durée en toutes lettres, 12 semaines au plus.",
+      "Entretien pharmaceutique : adulte sous opioïde de palier II, à partir de la deuxième délivrance, une fois par an. Il évalue la douleur, le bon usage et le risque de dépendance.",
+      "Outil de repérage : questionnaire POMI en 6 questions ; deux réponses positives ou plus évoquent un mésusage.",
+      "Facturation et déroulé dans Winpharma : voir la formation « Entretien antalgiques de palier II »."
+     ]
+    },
+    {
+     "alerte": "Signes de mésusage à signaler à un pharmacien",
+     "ul": [
+      "Renouvellements anticipés, ordonnances de plusieurs prescripteurs, demandes de dépannage.",
+      "Prise pour dormir, se détendre ou « tenir », plutôt que pour la douleur.",
+      "Augmentation des doses par le patient, impossibilité de diminuer."
+     ]
+    },
+    {
+     "alerte": "Surdosage : 15",
+     "ul": [
+      "Somnolence profonde, respiration lente ou irrégulière, pupilles très serrées.",
+      "Tramadol : convulsions ; avec un antidépresseur : agitation, fièvre, tremblements."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Associations à risque",
+   "blocs": [
+    {
+     "ul": [
+      "Benzodiazépines, somnifères, antihistaminiques sédatifs, prégabaline, gabapentine, alcool : dépression respiratoire.",
+      "Tramadol avec antidépresseurs, triptans, millepertuis : syndrome sérotoninergique ; abaisse le seuil épileptogène.",
+      "Codéine : inefficace ou dangereuse selon le métabolisme du patient ; contre-indiquée avant 12 ans et pendant l'allaitement.",
+      "Sujet âgé : chutes, confusion, constipation sévère."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique",
+       "q": "Systématique, dès la première délivrance et pendant toute la durée du traitement.",
+       "e": "Macrogol"
+      },
+      {
+       "t": "Classique",
+       "n": "Naloxone prête à l'emploi",
+       "q": "Antidote à proposer aux patients à risque et à leur entourage : fortes doses, association à des sédatifs, antécédent de surdosage. Disponible sans ordonnance pour certaines spécialités.",
+       "e": "Prenoxad, Ventizolve"
+      },
+      {
+       "t": "Classique",
+       "n": "Gingembre ou antinauséeux d'appoint",
+       "q": "Nausées des premiers jours.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Neurostimulation transcutanée, patch chauffant, ceinture lombaire",
+       "q": "Compléments non médicamenteux qui aident à réduire les doses.",
+       "e": "Thermacare, Cefar"
+      },
+      {
+       "t": "Classique",
+       "n": "Anti-inflammatoire en gel",
+       "q": "Douleur localisée, si le terrain le permet.",
+       "e": "Voltarène Emulgel, Flector"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier, boîte fermée à clé",
+       "q": "Prises régulières, et mise hors de portée des enfants et des adolescents du foyer.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Somnifères et antihistaminiques sédatifs en vente libre.",
+      "Millepertuis, griffonia avec le tramadol.",
+      "Arrêt brutal après un traitement prolongé : la diminution se fait par paliers avec le médecin."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient vient pour la troisième fois en six semaines avec une ordonnance de tramadol d'un médecin différent.",
+   "reponse": "Signalement à un pharmacien : risque de mésusage. Entretien proposé, questionnaire POMI, contact avec le médecin traitant, naloxone à discuter."
+  },
+  {
+   "situation": "Une femme de 78 ans sous codéine se plaint de ne plus aller à la selle depuis 5 jours.",
+   "reponse": "Constipation sous opioïde : laxatif osmotique tout de suite et en continu. Douleur abdominale, vomissements ou ventre ballonné : médecin sans attendre."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle ordonnance pour le tramadol ?",
+   "choix": [
+    "Ordonnance simple",
+    "Ordonnance sécurisée, 12 semaines au plus",
+    "Ordonnance bizone",
+    "Sans ordonnance"
+   ],
+   "bon": 1,
+   "expl": "Depuis le 1er mars 2025."
+  },
+  {
+   "q": "À partir de quand proposer l'entretien ?",
+   "choix": [
+    "Première délivrance",
+    "Deuxième délivrance",
+    "Après un an",
+    "Jamais"
+   ],
+   "bon": 1,
+   "expl": "Une fois par an."
+  },
+  {
+   "q": "Quel produit est systématique sous opioïde ?",
+   "choix": [
+    "Laxatif osmotique",
+    "Somnifère",
+    "Millepertuis",
+    "Aucun"
+   ],
+   "bon": 0,
+   "expl": "Dès la première délivrance."
+  },
+  {
+   "q": "À quoi sert la naloxone ?",
+   "choix": [
+    "À dormir",
+    "À traiter un surdosage en opioïde",
+    "À soulager la douleur",
+    "À rien"
+   ],
+   "bon": 1,
+   "expl": "C'est l'antidote, à avoir à la maison chez les patients à risque."
+  },
+  {
+   "q": "Respiration lente et somnolence profonde sous opioïde : conduite ?",
+   "choix": [
+    "Café",
+    "15",
+    "Attendre",
+    "Laxatif"
+   ],
+   "bon": 1,
+   "expl": "Surdosage."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

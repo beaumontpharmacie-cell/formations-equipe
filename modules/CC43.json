@@ -1,0 +1,194 @@
+{
+ "id": "CC43",
+ "titre": "L'épilepsie de l'enfant",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Savoir quoi faire devant une crise et quand appeler le 15.",
+  "Sécuriser la délivrance des traitements de fond et d'urgence.",
+  "Bloquer les produits qui abaissent le seuil épileptogène.",
+  "Proposer les produits utiles aux familles."
+ ],
+ "sections": [
+  {
+   "titre": "1. La crise",
+   "blocs": [
+    {
+     "ol": [
+      "Noter l'heure du début.",
+      "Allonger l'enfant sur le côté, écarter ce qui peut le blesser, ne rien mettre dans sa bouche, ne pas le maintenir.",
+      "Si le traitement d'urgence est prescrit : l'administrer selon le protocole quand la crise dépasse la durée indiquée (en général 5 minutes)."
+     ]
+    },
+    {
+     "alerte": "15",
+     "ul": [
+      "Crise de plus de 5 minutes, ou crises qui se répètent sans reprise de conscience.",
+      "Première crise.",
+      "Crise avec fièvre chez un nourrisson, difficulté à respirer, blessure.",
+      "Enfant qui ne se réveille pas normalement après la crise."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Ne jamais laisser l'enfant sans traitement : dépannage ou commande en urgence, même spécialité à chaque fois.",
+      "Doses au poids : vérifier le poids à chaque renouvellement, la seringue doseuse et la concentration du sirop.",
+      "Valproate chez la fille : traitement de dernier recours, avec le dispositif de prévention des grossesses dès la puberté.",
+      "Midazolam buccal : seringue préremplie à la dose de l'âge, à glisser entre la joue et la gencive ; vérifier la péremption et que la famille, l'école et la crèche savent l'utiliser.",
+      "Régime cétogène : aucun sirop ni comprimé sucré ; choisir des formes sans sucre et le signaler à un pharmacien.",
+      "Projet d'accueil individualisé à l'école : proposer une seconde boîte du traitement d'urgence."
+     ]
+    },
+    {
+     "cle": "Chaque renouvellement est l'occasion de demander : « La seringue d'urgence est-elle toujours valable, et qui sait s'en servir ? »"
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol pédiatrique",
+       "q": "La fièvre favorise les crises : la traiter tôt, avec la dose au poids.",
+       "e": "Doliprane 2,4 %"
+      },
+      {
+       "t": "Matériel",
+       "n": "Thermomètre",
+       "q": "Suivi de la fièvre.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Seringues doseuses de rechange, pilulier",
+       "q": "Doses précises et régulières.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Trousse isotherme pour le traitement d'urgence",
+       "q": "École, sorties, voyages.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Formes sans sucre : sirops, pastilles, compléments",
+       "q": "Enfants sous régime cétogène.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vitamine D",
+       "q": "Sous certains antiépileptiques, sur prescription.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Carte ou bracelet d'information médicale",
+       "q": "Pour les enfants autonomes.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Baumes, inhalations et suppositoires contenant du camphre, de l'eucalyptol ou du menthol.",
+      "Huiles essentielles, en particulier menthe poivrée, eucalyptus, romarin, sauge.",
+      "Antihistaminiques sédatifs, antitussifs opiacés.",
+      "Compléments stimulants."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande un baume pectoral pour son fils épileptique de 5 ans, enrhumé.",
+   "reponse": "Refus : camphre, eucalyptol et menthol peuvent déclencher une crise. Lavage de nez, paracétamol si fièvre."
+  },
+  {
+   "situation": "Un père renouvelle le traitement de sa fille de 8 ans ; la seringue de midazolam buccal date de 3 ans.",
+   "reponse": "On vérifie la date : périmée, à renouveler sur prescription. On propose une seconde seringue pour l'école et on revoit le geste avec lui."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Que faire pendant une crise ?",
+   "choix": [
+    "Mettre un objet dans la bouche",
+    "Allonger sur le côté et noter l'heure",
+    "Maintenir l'enfant",
+    "Donner à boire"
+   ],
+   "bon": 1,
+   "expl": "Protéger sans contraindre."
+  },
+  {
+   "q": "Au-delà de quelle durée appeler le 15 ?",
+   "choix": [
+    "1 minute",
+    "5 minutes",
+    "30 minutes",
+    "Jamais"
+   ],
+   "bon": 1,
+   "expl": "Et administrer le traitement d'urgence s'il est prescrit."
+  },
+  {
+   "q": "Quel produit de conseil est contre-indiqué ?",
+   "choix": [
+    "Sérum physiologique",
+    "Baume au camphre",
+    "Paracétamol",
+    "Thermomètre"
+   ],
+   "bon": 1,
+   "expl": "Dérivés terpéniques convulsivants."
+  },
+  {
+   "q": "Comment s'administre le midazolam buccal ?",
+   "choix": [
+    "Avalé avec de l'eau",
+    "Entre la joue et la gencive",
+    "Dans le nez",
+    "Sur la peau"
+   ],
+   "bon": 1,
+   "expl": "Absorption par la muqueuse."
+  },
+  {
+   "q": "Enfant sous régime cétogène : quelle précaution ?",
+   "choix": [
+    "Aucune",
+    "Éviter les formes sucrées",
+    "Doubler les doses",
+    "Arrêter le traitement"
+   ],
+   "bon": 1,
+   "expl": "Le sucre rompt la cétose."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

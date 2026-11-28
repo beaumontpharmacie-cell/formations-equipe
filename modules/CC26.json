@@ -1,0 +1,192 @@
+{
+ "id": "CC26",
+ "titre": "La greffe rénale",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Sécuriser la délivrance des immunosuppresseurs.",
+  "Bloquer les interactions en conseil.",
+  "Reconnaître les signes d'alerte.",
+  "Proposer les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Les immunosuppresseurs",
+   "blocs": [
+    {
+     "cle": "Aucune substitution ni changement de marque pour le tacrolimus et la ciclosporine : les formes ne sont pas interchangeables. Une rupture se gère avec le centre de greffe, jamais au comptoir."
+    },
+    {
+     "ul": [
+      "Tacrolimus : à heure fixe, à distance régulière des repas ; formes à une ou deux prises par jour à ne pas confondre.",
+      "Ciclosporine : à heure fixe, toujours de la même façon par rapport aux repas.",
+      "Mycophénolate : tératogène, accord de soins et contraception pour les femmes en âge de procréer ; troubles digestifs fréquents.",
+      "Évérolimus, sirolimus ; corticoïdes à faible dose.",
+      "Oubli : la conduite dépend du délai, appeler le centre ; ne jamais doubler. Vomissements dans l'heure qui suit la prise : appeler.",
+      "Dosages sanguins réguliers : la prise du matin se fait après la prise de sang."
+     ]
+    },
+    {
+     "alerte": "Appel du centre de greffe",
+     "ul": [
+      "Fièvre, brûlures urinaires, toux, diarrhée de plus de 24 heures.",
+      "Baisse des urines, prise de poids rapide, œdèmes, douleur du greffon.",
+      "Tension élevée, tremblements importants, maux de tête.",
+      "Lésion de la peau qui ne guérit pas."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Associations à bloquer",
+   "blocs": [
+    {
+     "alerte": "En conseil",
+     "ul": [
+      "Anti-inflammatoires : toxiques pour le greffon.",
+      "Millepertuis : contre-indiqué, fait chuter les concentrations.",
+      "Pamplemousse, pomelo, orange amère, grenade.",
+      "Échinacée et « stimulants de l'immunité » ; levure de riz rouge ; curcuma et berbérine.",
+      "Antiacides, charbon, argile à proximité des prises.",
+      "Tout antibiotique ou antifongique nouvellement prescrit (macrolides, azolés, rifampicine) : à signaler à un pharmacien."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+ et vêtements couvrants",
+       "q": "Toute l'année : le risque de cancer de la peau est très augmenté. Consultation dermatologique annuelle.",
+       "e": "Anthelios, Photoderm, Avène 50+"
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre, thermomètre, pèse-personne",
+       "q": "Autosurveillance quotidienne demandée par le centre.",
+       "e": "Omron, Microlife"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier avec alarme",
+       "q": "Horaires stricts.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Seul antalgique de conseil.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Diarrhée : elle modifie les concentrations de tacrolimus, appeler le centre.",
+       "e": "Adiaril"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins de bouche : brosse souple, bain de bouche sans alcool",
+       "q": "Gencives sous ciclosporine, mycoses buccales.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vaccins inactivés à jour",
+       "q": "Grippe, Covid, pneumocoque, zona (vaccin non vivant). Vaccins vivants contre-indiqués.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Naturel et aromathérapie : aucun complément, plante ou huile essentielle par voie orale sans validation par un pharmacien et le centre."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient greffé demande un gel d'ibuprofène et des gélules d'échinacée « pour l'hiver ».",
+   "reponse": "Refus des deux. Paracétamol et chaleur pour la douleur ; pour l'hiver, vaccins à jour. On explique pourquoi."
+  },
+  {
+   "situation": "Le tacrolimus habituel est en rupture chez le grossiste ; une autre marque est disponible.",
+   "reponse": "Pas de changement au comptoir : dépannage auprès d'une autre officine ou commande en urgence, et appel du centre de greffe si le patient risque de manquer une prise."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Peut-on changer de marque de tacrolimus ?",
+   "choix": [
+    "Oui, librement",
+    "Non, jamais sans le centre de greffe",
+    "Oui si le prix est le même",
+    "Oui pour un mois"
+   ],
+   "bon": 1,
+   "expl": "Les formes ne sont pas interchangeables."
+  },
+  {
+   "q": "Quel fruit est interdit ?",
+   "choix": [
+    "Pomme",
+    "Pamplemousse",
+    "Banane",
+    "Fraise"
+   ],
+   "bon": 1,
+   "expl": "Il augmente les concentrations."
+  },
+  {
+   "q": "Quel antalgique de conseil ?",
+   "choix": [
+    "Ibuprofène",
+    "Paracétamol",
+    "Aspirine",
+    "Kétoprofène en gel"
+   ],
+   "bon": 1,
+   "expl": "Les anti-inflammatoires sont toxiques pour le rein greffé."
+  },
+  {
+   "q": "Quel produit proposer toute l'année ?",
+   "choix": [
+    "Écran solaire indice 50+",
+    "Échinacée",
+    "Millepertuis",
+    "Charbon"
+   ],
+   "bon": 0,
+   "expl": "Risque de cancer cutané très augmenté."
+  },
+  {
+   "q": "Diarrhée depuis 24 heures chez un greffé : conduite ?",
+   "choix": [
+    "Lopéramide et attendre",
+    "Appeler le centre de greffe",
+    "Arrêter le traitement",
+    "Doubler la dose"
+   ],
+   "bon": 1,
+   "expl": "Les concentrations de tacrolimus varient."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Agence de la biomédecine",
+   "url": "https://www.agence-biomedecine.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

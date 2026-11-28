@@ -1,0 +1,179 @@
+{
+ "id": "CC01",
+ "titre": "L'intervention pharmaceutique",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Savoir ce qu'est une intervention pharmaceutique et qui la fait.",
+  "Repérer les problèmes les plus fréquents sur une ordonnance.",
+  "Transformer l'analyse d'ordonnance en conseil associé utile.",
+  "Tracer l'intervention."
+ ],
+ "sections": [
+  {
+   "titre": "1. De quoi parle-t-on",
+   "blocs": [
+    {
+     "p": "Une intervention pharmaceutique est une proposition de modification du traitement, faite par le pharmacien au prescripteur, à la suite de l'analyse de l'ordonnance, dans l'intérêt du patient. Toute l'équipe y contribue en signalant ce qu'elle repère."
+    },
+    {
+     "ul": [
+      "Problèmes les plus fréquents : dose inadaptée (âge, rein, poids), interaction, contre-indication, redondance, durée ou forme inadaptée, médicament manquant, oubli de surveillance.",
+      "Réponses possibles : adaptation de dose, arrêt, remplacement, ajout, changement de forme ou de moment de prise, suivi biologique.",
+      "Une intervention non tracée n'existe pas : elle se note dans le logiciel (opinion pharmaceutique dans Winpharma) et peut être déclarée sur la plateforme Act-IP officine de la Société française de pharmacie clinique."
+     ]
+    },
+    {
+     "cle": "Rôle du préparateur : repérer et passer la main à un pharmacien, tout de suite, avant la délivrance."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les signaux à ne pas laisser passer",
+   "blocs": [
+    {
+     "alerte": "À signaler à un pharmacien avant de délivrer",
+     "ul": [
+      "Patient âgé avec une nouvelle ligne : dose, fonction rénale, risque de chute.",
+      "Deux médicaments de la même famille, ou deux ordonnances de prescripteurs différents.",
+      "Anticoagulant, méthotrexate, lithium, antiépileptique, immunosuppresseur avec tout nouveau médicament.",
+      "Anti-inflammatoire avec un antihypertenseur, un anticoagulant ou une maladie rénale.",
+      "Médicament à dose pédiatrique sans le poids de l'enfant.",
+      "Femme enceinte ou allaitante."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "p": "L'analyse d'ordonnance débouche souvent sur un produit associé qui évite un effet indésirable prévisible. C'est du conseil utile, pas de la vente forcée."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique",
+       "q": "Avec tout opioïde, y compris codéine et tramadol.",
+       "e": "Macrogol"
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotique",
+       "q": "Avec un antibiotique à large spectre.",
+       "e": "Ultra-levure, Lactibiane ATB"
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+",
+       "q": "Médicaments photosensibilisants : amiodarone, cyclines, isotrétinoïne, méthotrexate, diurétiques thiazidiques.",
+       "e": "Anthelios, Photoderm"
+      },
+      {
+       "t": "Classique",
+       "n": "Substitut salivaire, larmes artificielles",
+       "q": "Médicaments atropiniques, isotrétinoïne.",
+       "e": "Aequasyal ; Hylo-Confort"
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol à la place d'un anti-inflammatoire demandé",
+       "q": "Chez le patient sous anticoagulant, antihypertenseur ou insuffisant rénal.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier, autotensiomètre, chambre d'inhalation",
+       "q": "Selon l'ordonnance : traitement complexe, antihypertenseur débuté, corticoïde inhalé chez l'enfant.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Antifongique buccal préventif : rinçage de bouche",
+       "q": "Corticoïde inhalé : se rincer la bouche après chaque prise.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Ordonnance pour un homme de 84 ans : tramadol ajouté à un traitement comprenant déjà un antidépresseur et un somnifère.",
+   "reponse": "Signalement immédiat à un pharmacien : risque de chute, de confusion et de syndrome sérotoninergique. Si le prescripteur maintient : laxatif osmotique, conseils de prudence. L'intervention est tracée."
+  },
+  {
+   "situation": "Une cliente sous anticoagulant demande de l'ibuprofène pour un mal de dos.",
+   "reponse": "Pas d'ibuprofène : paracétamol, chaleur locale. C'est une intervention sur une demande spontanée : on le note."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Qu'est-ce qu'une intervention pharmaceutique ?",
+   "choix": [
+    "Une vente associée",
+    "Une proposition de modification du traitement faite au prescripteur",
+    "Un rappel de lot",
+    "Une commande urgente"
+   ],
+   "bon": 1,
+   "expl": "Elle découle de l'analyse de l'ordonnance."
+  },
+  {
+   "q": "Que fait le préparateur qui repère une anomalie ?",
+   "choix": [
+    "Il délivre et note",
+    "Il passe la main à un pharmacien avant de délivrer",
+    "Il appelle le patient le lendemain",
+    "Rien"
+   ],
+   "bon": 1,
+   "expl": "L'intervention relève du pharmacien."
+  },
+  {
+   "q": "Quel produit associer à une ordonnance de codéine ?",
+   "choix": [
+    "Un laxatif osmotique",
+    "Un anti-inflammatoire",
+    "Du millepertuis",
+    "Un somnifère"
+   ],
+   "bon": 0,
+   "expl": "La constipation est constante sous opioïde."
+  },
+  {
+   "q": "Pourquoi tracer l'intervention ?",
+   "choix": [
+    "Pour la décoration",
+    "Pour la sécurité du patient et la preuve du travail fait",
+    "Ce n'est pas utile",
+    "Pour le grossiste"
+   ],
+   "bon": 1,
+   "expl": "Sans trace, l'intervention n'existe pas."
+  },
+  {
+   "q": "Quel produit associer à l'amiodarone ?",
+   "choix": [
+    "Écran solaire indice 50+",
+    "Laxatif",
+    "Probiotique",
+    "Aucun"
+   ],
+   "bon": 0,
+   "expl": "Photosensibilisation intense."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Société française de pharmacie clinique",
+   "url": "https://sfpc.eu"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  }
+ ]
+}

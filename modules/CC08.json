@@ -1,0 +1,176 @@
+{
+ "id": "CC08",
+ "titre": "Les bases de la communication au comptoir",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Poser les bonnes questions en peu de temps.",
+  "Proposer un produit de façon claire et assumée.",
+  "Répondre aux objections sans insister.",
+  "Gérer une situation tendue."
+ ],
+ "sections": [
+  {
+   "titre": "1. Écouter et questionner",
+   "blocs": [
+    {
+     "ul": [
+      "Une question ouverte pour commencer : « Qu'est-ce qui vous amène ? », « Racontez-moi ».",
+      "Trois questions fermées pour préciser : pour qui, depuis quand, qu'avez-vous déjà essayé.",
+      "Reformuler en une phrase : « Si je comprends bien… ». Le patient corrige ou confirme, et se sent écouté.",
+      "Vérifier le terrain : traitements en cours, grossesse, âge, allergies."
+     ]
+    },
+    {
+     "cle": "Deux minutes de questions bien posées évitent le mauvais produit et le retour mécontent."
+    }
+   ]
+  },
+  {
+   "titre": "2. Proposer un produit",
+   "blocs": [
+    {
+     "ol": [
+      "Une proposition, pas un catalogue : « Je vous conseille ceci ».",
+      "Un bénéfice concret pour ce patient : « Il agit en 15 minutes et ne fait pas dormir ».",
+      "Le mode d'emploi en une phrase, puis la limite : « Si ça ne va pas mieux dans 3 jours, on consulte ».",
+      "Le produit complémentaire qui a du sens : « Avec cet antibiotique, je vous propose un probiotique pour éviter les troubles digestifs ».",
+      "Le prix annoncé simplement, avec une alternative si besoin."
+     ]
+    },
+    {
+     "ul": [
+      "À éviter : « Vous voulez autre chose ? », « Il faut boire beaucoup d'eau », « Ça dépend », trois produits posés sur le comptoir sans avis.",
+      "Objection sur le prix : rappeler le bénéfice, proposer un format ou une alternative, ne pas insister.",
+      "Refus : « Très bien, vous savez où me trouver ». Un refus respecté prépare la prochaine vente."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les situations tendues",
+   "blocs": [
+    {
+     "ul": [
+      "Laisser parler sans couper, puis reformuler le problème.",
+      "Parler plus bas et plus lentement que le patient.",
+      "Proposer une solution ou un relais : « Je vais chercher le pharmacien ».",
+      "Confidentialité : espace à l'écart pour tout sujet intime ou toute mauvaise nouvelle."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les outils à avoir sous la main",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Testeurs et échantillons de dermocosmétique",
+       "q": "Faire toucher et sentir vaut mieux qu'un long discours.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Dispositifs de démonstration",
+       "q": "Inhalateur placebo, stylo d'entraînement, chambre d'inhalation, tensiomètre : montrer le geste.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Fiches conseils remises au patient",
+       "q": "Lavage de nez, oubli de pilule, plan de prise : le patient repart avec une trace.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier de démonstration",
+       "q": "Pour proposer la préparation des doses.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Une « ordonnance conseil » type par situation",
+       "q": "Rhume, mal de gorge, diarrhée, jambes lourdes : savoir d'avance les deux ou trois produits que l'on propose ensemble.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un client demande « quelque chose pour le rhume » et le collègue répond : « Vous avez quoi comme symptômes ? Bon, lavez-vous le nez et buvez beaucoup. »",
+   "reponse": "Mieux : préciser (nez bouché ou qui coule, fièvre, terrain), puis proposer un spray hypertonique, du paracétamol, et un produit complémentaire adapté, avec la limite des 5 jours."
+  },
+  {
+   "situation": "Une patiente s'énerve parce que son médicament n'est pas arrivé.",
+   "reponse": "On la laisse dire, on reformule, on donne une heure précise de disponibilité ou une solution de dépannage, et on propose de la prévenir par SMS."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle question ouvre le mieux l'échange ?",
+   "choix": [
+    "« C'est pour vous ? »",
+    "« Qu'est-ce qui vous amène ? »",
+    "« Vous avez votre carte ? »",
+    "« Vous voulez un sac ? »"
+   ],
+   "bon": 1,
+   "expl": "Une question ouverte laisse le patient décrire sa demande."
+  },
+  {
+   "q": "Comment proposer un produit ?",
+   "choix": [
+    "En poser trois sur le comptoir",
+    "Une proposition avec un bénéfice concret",
+    "En donnant seulement le prix",
+    "En attendant que le patient choisisse"
+   ],
+   "bon": 1,
+   "expl": "Le patient attend un avis."
+  },
+  {
+   "q": "Quelle phrase éviter ?",
+   "choix": [
+    "« Je vous conseille ceci »",
+    "« Vous voulez autre chose ? »",
+    "« Avec cet antibiotique, je vous propose un probiotique »",
+    "« Si ça ne passe pas en 3 jours, on consulte »"
+   ],
+   "bon": 1,
+   "expl": "Elle appelle un non."
+  },
+  {
+   "q": "Face à un patient en colère ?",
+   "choix": [
+    "Parler plus fort",
+    "Laisser parler puis reformuler",
+    "Tourner le dos",
+    "Rappeler le règlement"
+   ],
+   "bon": 1,
+   "expl": "Être écouté fait retomber la tension."
+  },
+  {
+   "q": "À quoi sert la reformulation ?",
+   "choix": [
+    "À gagner du temps",
+    "À vérifier qu'on a compris et à montrer qu'on écoute",
+    "À vendre plus cher",
+    "À rien"
+   ],
+   "bon": 1,
+   "expl": "Elle sécurise le conseil."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  }
+ ]
+}
