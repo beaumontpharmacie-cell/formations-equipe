@@ -1,0 +1,161 @@
+{
+ "id": "CC36",
+ "titre": "Le vitiligo",
+ "duree": "6 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre les traitements prescrits.",
+  "Conseiller la photoprotection et le camouflage.",
+  "Répondre aux demandes de produits naturels sans rien promettre."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "p": "Maladie auto-immune qui détruit les cellules pigmentaires : taches blanches, souvent sur le visage, les mains, les zones de frottement. Ni contagieuse ni liée à l'hygiène. Le retentissement psychologique est souvent important."
+    },
+    {
+     "ul": [
+      "Dermocorticoïde d'activité forte en cures, ou tacrolimus pommade (visage, plis) deux fois par jour ; sensation de brûlure au début pour le tacrolimus.",
+      "Ruxolitinib crème dans le vitiligo non segmentaire avec atteinte du visage : deux applications par jour, résultat à évaluer sur plusieurs mois, prescription spécialisée.",
+      "Photothérapie UVB en cabinet, souvent associée aux traitements locaux.",
+      "La repigmentation est lente : 6 à 12 mois de traitement régulier. C'est l'information qui évite les abandons."
+     ]
+    },
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Extension rapide des taches.",
+      "Fatigue, prise ou perte de poids, palpitations : une maladie thyroïdienne est souvent associée.",
+      "Souffrance psychologique marquée."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+ sur les zones dépigmentées",
+       "q": "Elles brûlent très vite ; une exposition modérée et protégée reste utile selon l'avis du dermatologue.",
+       "e": "Anthelios, Photoderm, Avène 50+"
+      },
+      {
+       "t": "Classique",
+       "n": "Maquillage correcteur à haute couvrance",
+       "q": "Fond de teint et stick correcteur résistants à l'eau, à la bonne teinte : proposer un essai.",
+       "e": "Couvrance (Avène), Dermablend (Vichy), Tolériane Corrective"
+      },
+      {
+       "t": "Classique",
+       "n": "Autobronzant",
+       "q": "Camouflage durable des mains et des jambes ; ne protège pas du soleil.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Émollient et produits lavants doux",
+       "q": "Limiter les frottements et les irritations, qui favorisent de nouvelles taches.",
+       "e": "Lipikar, Atoderm"
+      },
+      {
+       "t": "Naturel",
+       "n": "Antioxydants par voie orale (vitamines C, E, extrait de polypodium, ginkgo)",
+       "q": "Parfois associés à la photothérapie ; bénéfice modeste, à présenter comme tel. Ginkgo : pas sous anticoagulant.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Huiles essentielles photosensibilisantes (agrumes, bergamote) sur les taches.",
+      "Produits « repigmentants » achetés en ligne.",
+      "Gommages et frottements répétés."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une jeune femme a des taches blanches autour des yeux et de la bouche ; elle a un entretien d'embauche la semaine prochaine.",
+   "reponse": "Maquillage correcteur à haute couvrance, essayé à l'officine pour la teinte, et écran solaire. On l'encourage à consulter un dermatologue : des traitements existent pour le visage."
+  },
+  {
+   "situation": "Un patient a commencé le tacrolimus il y a un mois et dit que « ça ne marche pas ».",
+   "reponse": "On explique le délai de 6 à 12 mois et l'importance de la régularité, on rappelle la protection solaire, et on propose le camouflage en attendant."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Le vitiligo est-il contagieux ?",
+   "choix": [
+    "Oui",
+    "Non",
+    "Seulement en poussée",
+    "Par le linge"
+   ],
+   "bon": 1,
+   "expl": "C'est une maladie auto-immune."
+  },
+  {
+   "q": "Délai habituel avant de juger un traitement ?",
+   "choix": [
+    "2 semaines",
+    "6 à 12 mois",
+    "3 jours",
+    "5 ans"
+   ],
+   "bon": 1,
+   "expl": "La repigmentation est lente."
+  },
+  {
+   "q": "Quel produit est indispensable sur les taches ?",
+   "choix": [
+    "Écran solaire indice 50+",
+    "Gommage",
+    "Huile essentielle de bergamote",
+    "Aucun"
+   ],
+   "bon": 0,
+   "expl": "La peau dépigmentée brûle très vite."
+  },
+  {
+   "q": "L'autobronzant protège-t-il du soleil ?",
+   "choix": [
+    "Oui",
+    "Non",
+    "Un peu",
+    "Seulement le visage"
+   ],
+   "bon": 1,
+   "expl": "Il colore sans protéger."
+  },
+  {
+   "q": "Quelle maladie est souvent associée ?",
+   "choix": [
+    "Thyroïdienne",
+    "Rénale",
+    "Osseuse",
+    "Aucune"
+   ],
+   "bon": 0,
+   "expl": "Signes thyroïdiens à signaler."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

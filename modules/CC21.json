@@ -1,0 +1,182 @@
+{
+ "id": "CC21",
+ "titre": "VIH : dépistage et prévention",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Proposer et expliquer l'autotest.",
+  "Connaître la prévention : préservatifs, traitement préventif, traitement d'urgence.",
+  "Orienter sans délai après une exposition.",
+  "Sécuriser la délivrance des antirétroviraux."
+ ],
+ "sections": [
+  {
+   "titre": "1. Le dépistage",
+   "blocs": [
+    {
+     "ul": [
+      "Autotest en vente à l'officine : résultat en 15 à 30 minutes sur une goutte de sang. Fiable pour une prise de risque datant de plus de 3 mois.",
+      "Résultat positif : à confirmer par une prise de sang ; donner les coordonnées du centre de dépistage et de Sida info service.",
+      "Dépistage sans ordonnance et sans avance de frais en laboratoire de biologie médicale.",
+      "Une personne traitée efficacement, avec une charge virale indétectable, ne transmet pas le virus."
+     ]
+    },
+    {
+     "cle": "On remet un autotest dans un espace de confidentialité, avec deux phrases : le délai de 3 mois, et quoi faire si le test est positif."
+    }
+   ]
+  },
+  {
+   "titre": "2. Après une prise de risque",
+   "blocs": [
+    {
+     "alerte": "Urgences sans attendre",
+     "ul": [
+      "Rapport non protégé à risque, rupture de préservatif, piqûre accidentelle : le traitement d'urgence doit commencer dans les 4 heures si possible, au plus tard 48 heures.",
+      "Il se délivre aux urgences ou en centre spécialisé, pour 28 jours.",
+      "Penser à la contraception d'urgence et au dépistage des autres infections."
+     ]
+    },
+    {
+     "p": "Traitement préventif (PrEP) : un comprimé quotidien ou à la demande, prescrit par tout médecin, pris en charge à 100 %. Suivi tous les 3 mois (rein, dépistages). Il ne protège pas des autres infections."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Autotest VIH",
+       "q": "Avec explication et documentation ; boîte de récupération des déchets à proposer.",
+       "e": "Autotest VIH, Exacto"
+      },
+      {
+       "t": "Matériel",
+       "n": "Préservatifs masculins et féminins",
+       "q": "Pris en charge à 100 % sans ordonnance pour les moins de 26 ans (marques concernées) ; sur prescription au-delà.",
+       "e": "Eden, Sortez couverts ; préservatif interne"
+      },
+      {
+       "t": "Classique",
+       "n": "Lubrifiant à base d'eau ou de silicone",
+       "q": "Réduit le risque de rupture ; jamais de corps gras avec le latex.",
+       "e": "Durex, Manix"
+      },
+      {
+       "t": "Classique",
+       "n": "Contraception d'urgence",
+       "q": "Après un rapport non protégé.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier, alarme de prise",
+       "q": "L'observance conditionne l'efficacité des antirétroviraux et de la PrEP.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vaccins : hépatite B, hépatite A, papillomavirus, mpox selon le profil",
+       "q": "Vérifier le carnet et orienter.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Antirétroviraux : associations à signaler",
+     "ul": [
+      "Millepertuis : contre-indiqué.",
+      "Antiacides, calcium, fer, magnésium, zinc : à distance des inhibiteurs d'intégrase.",
+      "Inhibiteurs de la pompe à protons avec la rilpivirine et l'atazanavir.",
+      "Corticoïdes inhalés ou nasaux, statines, contraceptifs avec les traitements « boostés ».",
+      "Aucun complément ni phytothérapie sans vérification par un pharmacien."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 30 ans demande un autotest : il a eu un rapport non protégé il y a 3 semaines.",
+   "reponse": "Trop tôt pour l'autotest : on explique le délai de 3 mois et on oriente vers un dépistage en laboratoire ou en centre, possible plus tôt. On remet des préservatifs et on parle de la PrEP."
+  },
+  {
+   "situation": "Une jeune femme dit que le préservatif a craqué cette nuit avec un partenaire dont elle ne connaît pas le statut.",
+   "reponse": "Urgences maintenant pour évaluer un traitement d'urgence (48 heures au plus). Contraception d'urgence délivrée tout de suite."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Après quel délai l'autotest est-il fiable ?",
+   "choix": [
+    "24 heures",
+    "3 semaines",
+    "3 mois",
+    "1 an"
+   ],
+   "bon": 2,
+   "expl": "Avant, préférer un test en laboratoire."
+  },
+  {
+   "q": "Dans quel délai débuter le traitement d'urgence ?",
+   "choix": [
+    "48 heures au plus",
+    "Une semaine",
+    "Un mois",
+    "Pas de délai"
+   ],
+   "bon": 0,
+   "expl": "Idéalement dans les 4 premières heures."
+  },
+  {
+   "q": "Quel produit de conseil est contre-indiqué avec les antirétroviraux ?",
+   "choix": [
+    "Paracétamol",
+    "Millepertuis",
+    "Sérum physiologique",
+    "Vitamine D"
+   ],
+   "bon": 1,
+   "expl": "Inducteur enzymatique."
+  },
+  {
+   "q": "La PrEP protège-t-elle des autres infections sexuellement transmissibles ?",
+   "choix": [
+    "Oui",
+    "Non",
+    "Seulement de la syphilis",
+    "Seulement avec un vaccin"
+   ],
+   "bon": 1,
+   "expl": "Le préservatif reste utile."
+  },
+  {
+   "q": "Quel lubrifiant avec un préservatif en latex ?",
+   "choix": [
+    "Vaseline",
+    "Huile de massage",
+    "À base d'eau ou de silicone",
+    "Crème hydratante"
+   ],
+   "bon": 2,
+   "expl": "Les corps gras fragilisent le latex."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Sida info service",
+   "url": "https://www.sida-info-service.org"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

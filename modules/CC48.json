@@ -1,0 +1,193 @@
+{
+ "id": "CC48",
+ "titre": "Les antipsychotiques",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Repérer les effets indésirables qui font arrêter le traitement.",
+  "Bloquer les associations à risque en conseil.",
+  "Accompagner les formes injectables à libération prolongée.",
+  "Proposer les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Effets à repérer",
+   "blocs": [
+    {
+     "ul": [
+      "Prise de poids, diabète, cholestérol : surtout olanzapine, clozapine, quétiapine. Suivi du poids et bilan régulier.",
+      "Somnolence, vertiges au lever, chutes chez le sujet âgé.",
+      "Effets moteurs : raideur, tremblements, impatience des jambes, mouvements anormaux du visage.",
+      "Bouche sèche, constipation, rétention urinaire ; hypersalivation sous clozapine.",
+      "Hausse de la prolactine : troubles des règles, écoulement mammaire, baisse de libido.",
+      "Allongement du QT : attention aux associations."
+     ]
+    },
+    {
+     "alerte": "Urgence",
+     "ul": [
+      "Fièvre élevée avec raideur musculaire, sueurs, confusion : syndrome malin, 15.",
+      "Sous clozapine : fièvre, angine, signes d'infection (risque sur les globules blancs) ; constipation sévère ou ventre ballonné.",
+      "Idées suicidaires, agitation majeure, arrêt brutal du traitement."
+     ]
+    },
+    {
+     "cle": "Clozapine : délivrance sur présentation du carnet de suivi avec une numération conforme. Pas de carnet à jour, pas de délivrance sans appel au prescripteur."
+    }
+   ]
+  },
+  {
+   "titre": "2. Associations à bloquer",
+   "blocs": [
+    {
+     "alerte": "En conseil",
+     "ul": [
+      "Antihistaminiques sédatifs, somnifères en vente libre, alcool.",
+      "Médicaments allongeant le QT : dompéridone, certains antitussifs et antihistaminiques anciens.",
+      "Métoclopramide et métopimazine : addition des effets moteurs.",
+      "Millepertuis (inducteur).",
+      "Laxatifs stimulants au long cours."
+     ]
+    },
+    {
+     "p": "Tabac : l'arrêt du tabac augmente les concentrations de clozapine et d'olanzapine ; toute tentative de sevrage est à signaler au prescripteur."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique et fibres",
+       "q": "Dès l'instauration, surtout sous clozapine où la constipation peut être grave.",
+       "e": "Macrogol, psyllium"
+      },
+      {
+       "t": "Classique",
+       "n": "Substitut salivaire, pastilles sans sucre, bain de bouche sans alcool",
+       "q": "Bouche sèche.",
+       "e": "Aequasyal, Artisial"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pèse-personne, autotensiomètre",
+       "q": "Suivi du poids et de la tension à la maison ou à l'officine.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+",
+       "q": "Photosensibilisation, en particulier sous chlorpromazine et cyamémazine.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier",
+       "q": "Observance ; rappel des dates d'injection pour les formes à libération prolongée.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Mélatonine, valériane, passiflore",
+       "q": "Sommeil, après avis d'un pharmacien.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Substituts nicotiniques",
+       "q": "Sevrage tabagique accompagné, en lien avec le prescripteur.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Formes injectables à libération prolongée : conservation selon la spécialité (certaines au réfrigérateur), remise au patient ou à l'infirmier pour la date prévue ; un retard d'injection se signale."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sous olanzapine a pris 8 kg en 4 mois et dit vouloir arrêter.",
+   "reponse": "On ne conseille pas l'arrêt : on l'incite à en parler vite à son psychiatre, on propose un suivi du poids à l'officine. Pas de brûle-graisses ni de coupe-faim."
+  },
+  {
+   "situation": "Une patiente sous clozapine vient sans son carnet ; elle a mal à la gorge et 38,5 °C.",
+   "reponse": "Pas de délivrance sans numération conforme, et fièvre avec angine sous clozapine : avis médical en urgence pour une prise de sang. On prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle condition pour délivrer la clozapine ?",
+   "choix": [
+    "Aucune",
+    "Carnet de suivi avec numération conforme",
+    "Ordonnance sécurisée seulement",
+    "Carte Vitale"
+   ],
+   "bon": 1,
+   "expl": "Risque d'agranulocytose."
+  },
+  {
+   "q": "Fièvre élevée, raideur et confusion sous neuroleptique : à quoi penser ?",
+   "choix": [
+    "Grippe",
+    "Syndrome malin",
+    "Allergie",
+    "Déshydratation simple"
+   ],
+   "bon": 1,
+   "expl": "Urgence vitale."
+  },
+  {
+   "q": "Quel produit proposer à l'instauration ?",
+   "choix": [
+    "Laxatif osmotique",
+    "Dompéridone",
+    "Millepertuis",
+    "Somnifère en vente libre"
+   ],
+   "bon": 0,
+   "expl": "La constipation est fréquente et parfois grave."
+  },
+  {
+   "q": "Pourquoi signaler un arrêt du tabac ?",
+   "choix": [
+    "Sans intérêt",
+    "Il augmente les concentrations de clozapine et d'olanzapine",
+    "Il annule le traitement",
+    "Pour la facturation"
+   ],
+   "bon": 1,
+   "expl": "Le tabac est inducteur enzymatique."
+  },
+  {
+   "q": "Quel antinauséeux éviter ?",
+   "choix": [
+    "Gingembre",
+    "Métoclopramide",
+    "Bracelet d'acupression",
+    "Aucun"
+   ],
+   "bon": 1,
+   "expl": "Addition des effets extrapyramidaux."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

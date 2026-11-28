@@ -1,0 +1,178 @@
+{
+ "id": "CC27",
+ "titre": "La maladie de Crohn",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre les traitements de fond et de la poussée.",
+  "Repérer les signes d'alerte.",
+  "Bloquer les produits qui aggravent.",
+  "Proposer les produits utiles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Poussée : budésonide ou corticoïde par voie générale, en cure avec décroissance ; jamais d'arrêt brutal.",
+      "Fond : azathioprine (bilan sanguin régulier, protection solaire stricte), méthotrexate hebdomadaire, biothérapies et inhibiteurs de JAK.",
+      "Biothérapies injectables : au réfrigérateur, sorties 30 minutes avant ; pas d'injection en cas de fièvre sans avis.",
+      "Vaccins vivants contre-indiqués sous immunosuppresseur ; grippe, pneumocoque, Covid recommandés.",
+      "Allopurinol et azathioprine : association dangereuse, à signaler."
+     ]
+    },
+    {
+     "alerte": "Avis médical rapide",
+     "ul": [
+      "Fièvre, douleurs abdominales intenses, ventre ballonné, vomissements.",
+      "Sang abondant dans les selles, plus de 6 selles par jour.",
+      "Douleur, gonflement ou écoulement près de l'anus.",
+      "Amaigrissement, grande fatigue."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "alerte": "D'abord, ce qu'on ne délivre pas",
+     "ul": [
+      "Anti-inflammatoires et aspirine : ils déclenchent des poussées.",
+      "Lopéramide pendant une poussée sévère ou fébrile, sans avis.",
+      "Laxatifs stimulants, argile et charbon à proximité des médicaments.",
+      "Probiotiques vivants et échinacée sous immunosuppresseur sans avis d'un pharmacien.",
+      "Tabac : il aggrave la maladie ; proposer le sevrage."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol, antispasmodique (phloroglucinol)",
+       "q": "Douleur et spasmes.",
+       "e": "Spasfon"
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Diarrhée de poussée.",
+       "e": "Adiaril, Fanolyte"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins de la marge anale : crème protectrice à l'oxyde de zinc, lingettes sans alcool, toilette douce",
+       "q": "Irritation liée aux selles fréquentes.",
+       "e": "Mitosyl, Cicalfate"
+      },
+      {
+       "t": "Classique",
+       "n": "Fer, vitamine B12, vitamine D, acide folique, calcium",
+       "q": "Carences fréquentes : sur bilan et prescription ; acide folique avec le méthotrexate.",
+       "e": "Selon prescription"
+      },
+      {
+       "t": "Classique",
+       "n": "Compléments nutritionnels oraux",
+       "q": "Dénutrition : à signaler pour prescription.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+",
+       "q": "Sous azathioprine et biothérapies : risque de cancers cutanés.",
+       "e": "Anthelios, Photoderm"
+      },
+      {
+       "t": "Matériel",
+       "n": "Collecteur d'aiguilles, pochette isotherme",
+       "q": "Biothérapies.",
+       "e": "Frio"
+      }
+     ]
+    },
+    {
+     "p": "Naturel et aromathérapie : curcuma, psyllium ou menthe poivrée gastro-résistante sont parfois évoqués ; rien sans validation par un pharmacien, à cause des immunosuppresseurs et du risque de sténose."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient suivi pour une maladie de Crohn demande de l'ibuprofène pour une entorse.",
+   "reponse": "Refus : risque de poussée. Paracétamol, froid, contention. Anti-inflammatoire local seulement après avis."
+  },
+  {
+   "situation": "Une patiente sous adalimumab a 38,8 °C et mal au ventre depuis hier ; son injection est prévue demain.",
+   "reponse": "Avis médical aujourd'hui, pas d'injection sans accord. On prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel antalgique éviter dans la maladie de Crohn ?",
+   "choix": [
+    "Paracétamol",
+    "Ibuprofène",
+    "Phloroglucinol",
+    "Aucun"
+   ],
+   "bon": 1,
+   "expl": "Les anti-inflammatoires déclenchent des poussées."
+  },
+  {
+   "q": "Quel produit proposer sous azathioprine ?",
+   "choix": [
+    "Écran solaire indice 50+",
+    "Échinacée",
+    "Laxatif stimulant",
+    "Charbon"
+   ],
+   "bon": 0,
+   "expl": "Risque cutané majoré."
+  },
+  {
+   "q": "Quelle association signaler avec l'azathioprine ?",
+   "choix": [
+    "Paracétamol",
+    "Allopurinol",
+    "Vitamine D",
+    "Fer"
+   ],
+   "bon": 1,
+   "expl": "Toxicité hématologique grave."
+  },
+  {
+   "q": "Fièvre sous biothérapie : conduite ?",
+   "choix": [
+    "Injecter comme prévu",
+    "Avis médical avant l'injection",
+    "Doubler la dose",
+    "Attendre une semaine"
+   ],
+   "bon": 1,
+   "expl": "Risque infectieux."
+  },
+  {
+   "q": "Quel facteur aggrave la maladie ?",
+   "choix": [
+    "Le café",
+    "Le tabac",
+    "Le sport",
+    "Le sommeil"
+   ],
+   "bon": 1,
+   "expl": "Le sevrage améliore l'évolution."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}
