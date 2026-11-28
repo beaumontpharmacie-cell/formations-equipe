@@ -1,0 +1,189 @@
+{
+ "id": "CC06",
+ "titre": "Le voyageur diabétique",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Préparer la trousse du voyageur diabétique.",
+  "Sécuriser le transport et la conservation de l'insuline.",
+  "Anticiper hypoglycémie, troubles digestifs et soins des pieds.",
+  "Proposer tous les produits utiles en une seule fois."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant le départ",
+   "blocs": [
+    {
+     "ul": [
+      "Quantités doubles de traitement et de matériel, réparties dans deux bagages, toujours en cabine : l'insuline gèle en soute.",
+      "Ordonnance en dénomination commune et certificat médical pour le transport des aiguilles, du capteur et de l'insuline, si possible en anglais.",
+      "Décalage horaire de plus de 3 heures sous insuline : schéma d'adaptation à demander au médecin.",
+      "Vaccins et traitements du voyage à vérifier."
+     ]
+    },
+    {
+     "cle": "Insuline : au réfrigérateur avant ouverture, jamais congelée ; en cours d'utilisation, à température ambiante à l'abri de la chaleur. Au-delà de 30 °C, pochette isotherme obligatoire."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Pochette isotherme pour insuline",
+       "q": "Pochettes à cristaux activées à l'eau, sans glace ni électricité.",
+       "e": "Frio, Medactiv"
+      },
+      {
+       "t": "Matériel",
+       "n": "Lecteur de glycémie de secours, bandelettes, lancettes, piles",
+       "q": "Même pour les porteurs de capteur : panne, décollement, chaleur.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Patchs de maintien pour capteur ou pompe",
+       "q": "Baignade, transpiration.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Resucrage : sucre en morceaux, gels ou comprimés de glucose",
+       "q": "15 g à portée de main en permanence ; glucagon sur prescription pour les patients sous insuline.",
+       "e": "Glucopulse, Dextro Energy, Gluc Up"
+      },
+      {
+       "t": "Matériel",
+       "n": "Collecteur d'aiguilles de voyage",
+       "q": "À rapporter à l'officine au retour.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soins des pieds : crème hydratante à l'urée, pansements, antiseptique, chaussettes sans couture",
+       "q": "Inspection des pieds chaque soir. Jamais de marche pieds nus, de coricide ni de bouillotte.",
+       "e": "Akiléïne, Xérial, Podexine"
+      },
+      {
+       "t": "Classique",
+       "n": "Trousse digestive : soluté de réhydratation, racécadotril ou lopéramide",
+       "q": "Une diarrhée déséquilibre vite le diabète ; metformine et iSGLT2 à suspendre sur avis en cas de déshydratation.",
+       "e": "Adiaril, Tiorfast, Imodium"
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire, répulsif antimoustiques, solution hydroalcoolique",
+       "q": "Mains propres et sèches avant chaque glycémie : le sucre et l'alcool faussent la mesure.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Probiotiques du voyage",
+       "q": "À débuter quelques jours avant le départ.",
+       "e": "Ultra-levure, Lactibiane Voyage"
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie",
+     "ul": [
+      "Pas d'huile essentielle sur les pieds d'un patient diabétique ni sur une plaie.",
+      "Répulsifs : préférer les molécules validées aux huiles essentielles en zone à risque."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Sur place",
+   "blocs": [
+    {
+     "ul": [
+      "Chaleur et activité physique inhabituelle : risque d'hypoglycémie, contrôles plus fréquents.",
+      "Vomissements ou impossibilité de s'alimenter sous insuline : ne jamais arrêter l'insuline basale, avis médical.",
+      "Toute plaie du pied : désinfection, pansement, avis médical sans attendre le retour."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient diabétique de type 1 part deux semaines en Thaïlande et vient chercher son insuline.",
+   "reponse": "Conseil complet : pochette isotherme, quantités doubles en cabine, lecteur de secours et bandelettes, resucrage, glucagon et certificat à demander au médecin, collecteur de voyage, trousse digestive, soins des pieds, écran solaire et répulsif."
+  },
+  {
+   "situation": "Une patiente sous metformine et gliflozine part en randonnée dans le désert.",
+   "reponse": "Risque de déshydratation : soluté de réhydratation, conduite à tenir en cas de vomissements ou de diarrhée à voir avec le médecin avant le départ, soins des pieds, chaussettes adaptées."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Où transporter l'insuline en avion ?",
+   "choix": [
+    "En soute",
+    "En cabine",
+    "Par colis",
+    "Peu importe"
+   ],
+   "bon": 1,
+   "expl": "Elle gèle en soute et perd son activité."
+  },
+  {
+   "q": "Quel produit proposer pour la conservation au chaud ?",
+   "choix": [
+    "Glacière avec glace au contact",
+    "Pochette isotherme à cristaux",
+    "Rien",
+    "Sac congélation"
+   ],
+   "bon": 1,
+   "expl": "La glace au contact direct peut congeler l'insuline."
+  },
+  {
+   "q": "Quelle quantité de sucre pour un resucrage ?",
+   "choix": [
+    "5 g",
+    "15 g",
+    "50 g",
+    "100 g"
+   ],
+   "bon": 1,
+   "expl": "15 g, soit 3 morceaux de sucre, puis contrôle."
+  },
+  {
+   "q": "Quel produit ne jamais délivrer pour les pieds d'un diabétique ?",
+   "choix": [
+    "Crème à l'urée",
+    "Coricide",
+    "Chaussettes sans couture",
+    "Antiseptique"
+   ],
+   "bon": 1,
+   "expl": "Risque de plaie grave."
+  },
+  {
+   "q": "Pourquoi un lecteur de secours chez un porteur de capteur ?",
+   "choix": [
+    "Inutile",
+    "En cas de panne ou de décollement",
+    "Pour le remboursement",
+    "Obligation légale"
+   ],
+   "bon": 1,
+   "expl": "Chaleur, baignade et décalage favorisent les incidents."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "CC13",
+ "titre": "L'accompagnement du patient hypertendu",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Expliquer l'automesure et vendre le bon tensiomètre.",
+  "Bloquer les produits de conseil qui font monter la tension.",
+  "Repérer les effets indésirables des traitements.",
+  "Proposer les produits utiles sans promettre de remplacer le traitement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "15",
+     "ul": [
+      "Tension très élevée avec céphalée intense, trouble de la vision ou de la parole, douleur thoracique, essoufflement, faiblesse d'un côté."
+     ]
+    },
+    {
+     "p": "Tension élevée sans symptôme : repos 5 minutes, nouvelle mesure, puis automesure sur 3 jours et rendez-vous médical. On ne modifie jamais un traitement au comptoir."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre au bras, validé, avec brassard à la bonne taille",
+       "q": "Le produit clé. Règle des 3 : 3 mesures le matin, 3 le soir, 3 jours de suite, assis au calme. Seuil en automesure : 135/85. Proposer le relevé à remettre au médecin.",
+       "e": "Omron, Microlife, Hartmann Veroval"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier",
+       "q": "Oublis fréquents dans une maladie sans symptôme.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+",
+       "q": "Patients sous diurétique thiazidique : photosensibilisation et sur-risque de cancers cutanés.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Feuille d'olivier, aubépine, hibiscus, ail",
+       "q": "Appoint chez le patient dont la tension est limite ou en complément du traitement, jamais à sa place. Ail : prudence sous anticoagulant.",
+       "e": "Arkogélules olivier, Oli-Tens, tisanes"
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium, oméga-3",
+       "q": "Terrain cardiovasculaire, crampes sous diurétique (après contrôle du potassium par le médecin).",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Lavande vraie, ylang-ylang, marjolaine à coquilles en olfaction ou en massage dilué",
+       "q": "Hypertension avec composante de stress, en accompagnement.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller à un hypertendu",
+     "ul": [
+      "Anti-inflammatoires par voie orale, y compris ibuprofène en conseil.",
+      "Vasoconstricteurs contre le rhume, par voie orale ou nasale.",
+      "Comprimés effervescents (sodium), réglisse et produits qui en contiennent.",
+      "Sels de régime au potassium sous IEC, sartan ou spironolactone.",
+      "Millepertuis, compléments « énergie » à la caféine ou au guarana, ginseng à forte dose."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Effets indésirables à repérer",
+   "blocs": [
+    {
+     "ul": [
+      "IEC : toux sèche persistante ; gonflement des lèvres ou du visage : urgence.",
+      "Inhibiteurs calciques : œdèmes des chevilles (proposer une compression après avis).",
+      "Diurétiques : crampes, déshydratation en cas de fièvre, diarrhée ou canicule.",
+      "Bêtabloquants : fatigue, extrémités froides ; ne jamais arrêter brutalement.",
+      "Tous : vertiges au lever chez le sujet âgé, risque de chute."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 62 ans hypertendu, enrhumé, demande « le comprimé jour et nuit pour le nez ».",
+   "reponse": "Refus du vasoconstricteur. Lavage de nez hypertonique, spray nasal non vasoconstricteur, paracétamol non effervescent, inhalations si pas de contre-indication."
+  },
+  {
+   "situation": "Une femme de 55 ans dit que sa tension « monte chez le médecin ». Elle hésite à se traiter.",
+   "reponse": "Automesure : tensiomètre au bras validé, brassard adapté, règle des 3, relevé à apporter au médecin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle est la règle des 3 en automesure ?",
+   "choix": [
+    "3 mesures par semaine",
+    "3 mesures matin et soir, 3 jours de suite",
+    "3 tensiomètres différents",
+    "3 minutes de mesure"
+   ],
+   "bon": 1,
+   "expl": "Le relevé complet est transmis au médecin."
+  },
+  {
+   "q": "Quel produit de conseil refuser à un hypertendu enrhumé ?",
+   "choix": [
+    "Sérum physiologique",
+    "Vasoconstricteur",
+    "Paracétamol en gélule",
+    "Spray hypertonique"
+   ],
+   "bon": 1,
+   "expl": "Il élève la pression artérielle et expose à des accidents vasculaires."
+  },
+  {
+   "q": "Quel substitut du sel est risqué sous sartan ?",
+   "choix": [
+    "Herbes aromatiques",
+    "Sel au potassium",
+    "Gomasio",
+    "Citron"
+   ],
+   "bon": 1,
+   "expl": "Risque d'hyperkaliémie."
+  },
+  {
+   "q": "Toux sèche depuis l'introduction d'un médicament en « -pril » : que faire ?",
+   "choix": [
+    "Sirop antitussif",
+    "Signaler au médecin : effet de l'IEC",
+    "Arrêter le traitement",
+    "Antibiotique"
+   ],
+   "bon": 1,
+   "expl": "Le médecin changera de classe."
+  },
+  {
+   "q": "Quel tensiomètre privilégier ?",
+   "choix": [
+    "Au poignet, le moins cher",
+    "Au bras, validé, brassard adapté",
+    "Au doigt",
+    "Montre connectée"
+   ],
+   "bon": 1,
+   "expl": "La mesure au bras est la plus fiable."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

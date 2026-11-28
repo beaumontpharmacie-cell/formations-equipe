@@ -1,0 +1,213 @@
+{
+ "id": "CC18",
+ "titre": "Oncologie : soins de la peau, des ongles et des muqueuses",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Anticiper les effets cutanés et muqueux des traitements.",
+  "Proposer la trousse de soins adaptée à chaque effet.",
+  "Connaître les produits à ne pas conseiller.",
+  "Repérer les urgences."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Appel du service ou 15",
+     "ul": [
+      "Fièvre à 38 °C ou plus sous chimiothérapie.",
+      "Mucite empêchant de boire ou de manger.",
+      "Éruption étendue, décollement cutané, cloques des mains et des pieds empêchant la marche.",
+      "Diarrhée ou vomissements persistants."
+     ]
+    },
+    {
+     "cle": "Aucun complément alimentaire, plante ou huile essentielle par voie orale sans validation par un pharmacien et l'équipe d'oncologie."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "h": "Peau sèche, syndrome mains-pieds, radiothérapie"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Émollient relipidant sans parfum, grand format",
+       "q": "Dès le début du traitement, matin et soir. Radiothérapie : jamais dans les heures qui précèdent la séance.",
+       "e": "Lipikar, Atoderm, XeraCalm, Dexeryl"
+      },
+      {
+       "t": "Classique",
+       "n": "Crème mains et pieds à l'urée",
+       "q": "En prévention du syndrome mains-pieds (capécitabine, certaines thérapies ciblées).",
+       "e": "Xérial 10 ou 30, Akérat, Eucerin UreaRepair"
+      },
+      {
+       "t": "Matériel",
+       "n": "Semelles en gel, chaussettes sans couture, gants de coton",
+       "q": "Limiter frottements et chaleur.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Lavant surgras sans savon, écran solaire indice 50+",
+       "q": "Photosensibilisation fréquente : protection toute l'année.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "h": "Ongles et cheveux"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Vernis protecteur au silicium et dissolvant sans acétone",
+       "q": "Deux couches, à renouveler chaque semaine, dès la première cure de taxane.",
+       "e": "Evonail, La Roche-Posay Silicium, Même"
+      },
+      {
+       "t": "Classique",
+       "n": "Shampooing doux, soin du cuir chevelu, soin des cils et sourcils",
+       "q": "Avant, pendant et à la repousse.",
+       "e": "Même, Ducray Sensinol"
+      }
+     ]
+    },
+    {
+     "h": "Bouche"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Brosse à dents ultra-souple 7/100 ou 15/100 et dentifrice doux sans menthol",
+       "q": "Dès le début du traitement.",
+       "e": "Inava 7/100, Elgydium Clinic"
+      },
+      {
+       "t": "Classique",
+       "n": "Bains de bouche au bicarbonate, sans alcool",
+       "q": "8 à 10 fois par jour en prévention de la mucite ; sur prescription pour le remboursement.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Gel buccal protecteur à l'acide hyaluronique, substitut salivaire",
+       "q": "Aphtes, bouche sèche.",
+       "e": "Hyalugel, Aequasyal, Artisial"
+      },
+      {
+       "t": "Classique",
+       "n": "Compléments nutritionnels oraux",
+       "q": "Perte d'appétit ou de poids : à signaler pour prescription.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Millepertuis, pamplemousse, curcuma, thé vert concentré, antioxydants à forte dose, desmodium et « détox » : interactions avec de nombreux anticancéreux.",
+      "Huiles essentielles à effet hormonal (sauge sclarée, cyprès, niaouli) dans les cancers hormonodépendants.",
+      "Produits parfumés ou alcoolisés sur la zone irradiée."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Faire vivre le conseil",
+   "blocs": [
+    {
+     "ul": [
+      "À la première ordonnance d'anticancéreux oral ou de retour d'hôpital de jour : proposer la trousse de départ (émollient, crème à l'urée, brosse souple, bain de bouche, écran solaire, vernis si taxane).",
+      "Demander à chaque passage : la bouche, les mains, les pieds, la peau."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente débute la capécitabine. Elle demande si elle doit « attendre d'avoir des problèmes » pour traiter ses mains.",
+   "reponse": "Non : prévention dès le premier jour. Crème à l'urée matin et soir sur mains et pieds, émollient corps, semelles en gel, pas d'eau très chaude. Rougeur douloureuse ou cloques : appel du service."
+  },
+  {
+   "situation": "Le mari d'une patiente sous chimiothérapie veut acheter du curcuma et un complexe antioxydant « pour la soutenir ».",
+   "reponse": "On explique le risque d'interaction et on ne délivre pas sans validation. On oriente vers ce qui aide vraiment : soins de bouche, émollients, compléments nutritionnels sur prescription."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quand débuter la crème à l'urée sous capécitabine ?",
+   "choix": [
+    "Aux premières lésions",
+    "Dès le début du traitement",
+    "À la fin du traitement",
+    "Jamais"
+   ],
+   "bon": 1,
+   "expl": "La prévention réduit la fréquence et la gravité du syndrome mains-pieds."
+  },
+  {
+   "q": "Quelle brosse à dents proposer ?",
+   "choix": [
+    "Dure",
+    "Médium",
+    "Ultra-souple",
+    "Électrique rotative"
+   ],
+   "bon": 2,
+   "expl": "7/100 ou 15/100, avec un dentifrice sans menthol."
+  },
+  {
+   "q": "38,2 °C sous chimiothérapie : conduite ?",
+   "choix": [
+    "Paracétamol et attendre",
+    "Appel du service ou 15 sans délai",
+    "Tisane",
+    "Rendez-vous dans la semaine"
+   ],
+   "bon": 1,
+   "expl": "Risque de neutropénie fébrile."
+  },
+  {
+   "q": "Quel produit ne pas délivrer sans validation ?",
+   "choix": [
+    "Émollient",
+    "Curcuma",
+    "Écran solaire",
+    "Brosse souple"
+   ],
+   "bon": 1,
+   "expl": "Interactions avec de nombreux anticancéreux."
+  },
+  {
+   "q": "Radiothérapie : quand appliquer l'émollient ?",
+   "choix": [
+    "Juste avant la séance",
+    "Après la séance et le soir, jamais juste avant",
+    "Jamais",
+    "Uniquement le week-end"
+   ],
+   "bon": 1,
+   "expl": "Peau propre et sans produit au moment de la séance."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Institut national du cancer",
+   "url": "https://www.e-cancer.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

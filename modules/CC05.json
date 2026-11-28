@@ -1,0 +1,183 @@
+{
+ "id": "CC05",
+ "titre": "Le sevrage tabagique dans les populations particulières",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Doser et associer les substituts nicotiniques.",
+  "Adapter le conseil : grossesse, maladie cardiaque, trouble psychiatrique, adolescent.",
+  "Repérer sous-dosage et surdosage.",
+  "Proposer les produits d'accompagnement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Le principe",
+   "blocs": [
+    {
+     "cle": "Le substitut qui marche est un substitut assez dosé : un patch pour le fond, une forme orale pour les envies. Le sous-dosage est la première cause d'échec."
+    },
+    {
+     "ul": [
+      "Repère de départ : 1 cigarette correspond à environ 1 mg de nicotine par jour.",
+      "Première cigarette dans les 30 minutes après le réveil : forte dépendance, patch dosé et forme orale à 4 mg ou équivalent.",
+      "Sous-dosage : irritabilité, envies fortes, fringales, insomnie. On augmente.",
+      "Surdosage : nausées, palpitations, céphalées, bouche pâteuse. On diminue.",
+      "Durée : 3 mois au moins, avec paliers dégressifs."
+     ]
+    },
+    {
+     "p": "Remboursement à 65 % sur prescription. Proposer au patient de demander une ordonnance, et délivrer sans attendre s'il est décidé aujourd'hui."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Patch nicotinique 24 heures ou 16 heures",
+       "q": "24 heures si envie de fumer au réveil, 16 heures si troubles du sommeil. Changer de site chaque jour.",
+       "e": "Nicopatch, Niquitin, Nicorette Skin, Nicotinell"
+      },
+      {
+       "t": "Classique",
+       "n": "Gommes ou comprimés à sucer 2 mg ou 4 mg",
+       "q": "À chaque envie, sans attendre. Gomme : mâcher lentement puis laisser contre la joue. Pas de café ni de soda acide dans le quart d'heure précédent.",
+       "e": "Nicorette, Nicotinell, Niquitin minis"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray buccal",
+       "q": "Action la plus rapide : pour les envies brutales chez le gros fumeur.",
+       "e": "Nicorette Spray"
+      },
+      {
+       "t": "Classique",
+       "n": "Inhaleur",
+       "q": "Pour ceux à qui le geste manque.",
+       "e": "Nicorette Inhaleur"
+      },
+      {
+       "t": "Naturel",
+       "n": "Plantes de l'anxiété et du sommeil : rhodiole, passiflore, valériane, aubépine",
+       "q": "Irritabilité et troubles du sommeil des premières semaines. Jamais de millepertuis sans vérification des traitements.",
+       "e": "Euphytose, Spasmine, Arkorelax"
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium, vitamine C",
+       "q": "Fatigue et nervosité ; le fumeur est souvent carencé en vitamine C.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Stick inhalateur : lavande vraie, marjolaine à coquilles, petit grain bigarade",
+       "q": "À respirer profondément à chaque envie. Pas chez la femme enceinte de moins de 3 mois ni l'asthmatique sans avis.",
+       "e": "Sticks anti-tabac Puressentiel, Pranarôm"
+      },
+      {
+       "t": "Classique",
+       "n": "Gommes sans sucre, pastilles, substituts de repas ou coupe-faim léger",
+       "q": "Pour les patients qui craignent la prise de poids.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les populations particulières",
+   "blocs": [
+    {
+     "ul": [
+      "Femme enceinte ou allaitante : substituts autorisés et préférables au tabac. Formes orales en première intention, patch 16 heures si besoin. Allaitement : forme orale juste après la tétée.",
+      "Patient cardiaque, y compris après un infarctus : substituts autorisés ; le risque est le tabac, pas la nicotine.",
+      "Trouble psychiatrique : dépendance souvent forte, doses élevées et durée longue. L'arrêt du tabac augmente les concentrations de clozapine, olanzapine, théophylline et l'effet de la caféine : signaler tout arrêt à un pharmacien.",
+      "Adolescent : substituts possibles dès 15 ans, avec avis médical avant 18 ans selon la spécialité.",
+      "Diabétique : surveillance glycémique renforcée les premières semaines.",
+      "La varénicline et le bupropion relèvent de la prescription."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 50 ans fume 25 cigarettes par jour, la première au lever. Il a essayé « un patch à 14 mg, ça n'a pas marché ».",
+   "reponse": "Sous-dosage. Patch le plus dosé sur 24 heures, associé à une forme orale à 4 mg ou au spray à chaque envie. Point à une semaine pour ajuster. Ordonnance à demander pour le remboursement."
+  },
+  {
+   "situation": "Une femme enceinte de 3 mois fume encore 8 cigarettes par jour et pense que les substituts sont interdits.",
+   "reponse": "On corrige : les substituts sont autorisés pendant la grossesse. Comprimés à sucer ou gommes à 2 mg à chaque envie, patch 16 heures si insuffisant, en lien avec la sage-femme ou le médecin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle association est la plus efficace chez un gros fumeur ?",
+   "choix": [
+    "Patch seul faiblement dosé",
+    "Patch et forme orale",
+    "Gommes à 2 mg seules",
+    "Inhaleur seul"
+   ],
+   "bon": 1,
+   "expl": "Le patch couvre le fond, la forme orale traite les envies."
+  },
+  {
+   "q": "Irritabilité et envies fortes sous patch : que conclure ?",
+   "choix": [
+    "Surdosage",
+    "Sous-dosage",
+    "Allergie",
+    "Effet normal, ne rien changer"
+   ],
+   "bon": 1,
+   "expl": "On augmente la dose ou on ajoute une forme orale."
+  },
+  {
+   "q": "Substituts nicotiniques et grossesse ?",
+   "choix": [
+    "Interdits",
+    "Autorisés, préférables au tabac",
+    "Réservés à l'hôpital",
+    "Seulement après l'accouchement"
+   ],
+   "bon": 1,
+   "expl": "Formes orales en première intention."
+  },
+  {
+   "q": "Quel patient signaler à un pharmacien lors d'un arrêt du tabac ?",
+   "choix": [
+    "Sous paracétamol",
+    "Sous clozapine",
+    "Sous vitamine D",
+    "Sous amoxicilline"
+   ],
+   "bon": 1,
+   "expl": "L'arrêt du tabac augmente ses concentrations."
+  },
+  {
+   "q": "Quel patch pour un fumeur qui allume sa première cigarette au réveil ?",
+   "choix": [
+    "16 heures",
+    "24 heures",
+    "Aucun",
+    "Un demi-patch"
+   ],
+   "bon": 1,
+   "expl": "Le patch 24 heures couvre l'envie matinale."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

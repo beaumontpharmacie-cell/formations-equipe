@@ -1,0 +1,173 @@
+{
+ "id": "CC22",
+ "titre": "La dermatite atopique",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre l'ordonnance : dermocorticoïde, immunomodulateur, biothérapie.",
+  "Lever la peur des corticoïdes.",
+  "Construire la routine émolliente et proposer les bons formats.",
+  "Repérer la surinfection."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin sans attendre",
+     "ul": [
+      "Vésicules groupées, érosions et fièvre sur une poussée : surinfection herpétique, urgence.",
+      "Croûtes jaunâtres, suintement, pus : surinfection bactérienne.",
+      "Poussée étendue non contrôlée malgré le traitement, retentissement sur le sommeil.",
+      "Nourrisson de moins de 3 mois."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Dermocorticoïde : une application par jour, le soir, sur les plaques, jusqu'à disparition complète, sans décroissance. Dose : l'unité phalangette (une phalange de crème couvre la surface de deux mains).",
+      "La sous-utilisation par crainte des corticoïdes est la première cause d'échec : rassurer sur l'usage bien conduit.",
+      "Tacrolimus pommade : visage et paupières, traitement d'entretien deux fois par semaine ; sensation de brûlure les premiers jours, protection solaire.",
+      "Formes sévères : dupilumab et autres biothérapies en stylo, à conserver au réfrigérateur ; conjonctivites fréquentes à signaler."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Chaque ordonnance de dermocorticoïde sort avec un émollient grand format et un produit lavant sans savon."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Émollient pour peau atopique, grand format",
+       "q": "Tous les jours, sur tout le corps, même hors poussée, dans les minutes qui suivent la toilette. Compter un flacon de 400 mL par mois chez l'adulte.",
+       "e": "Lipikar AP+M, Atoderm Intensive, XeraCalm AD, Exomega Control, Dexeryl"
+      },
+      {
+       "t": "Classique",
+       "n": "Huile lavante ou gel surgras sans savon ni parfum",
+       "q": "Douche courte et tiède.",
+       "e": "Lipikar huile lavante, Atoderm huile de douche, Xémose"
+      },
+      {
+       "t": "Classique",
+       "n": "Stick ou brume anti-grattage",
+       "q": "À la place du grattage, à garder sur soi ou dans le cartable.",
+       "e": "Lipikar Stick AP+, XeraCalm brume, Atoderm SOS spray"
+      },
+      {
+       "t": "Classique",
+       "n": "Soin réparateur des zones irritées et eau thermale",
+       "q": "Fissures, plis, contour de la bouche.",
+       "e": "Cicaplast, Cicalfate"
+      },
+      {
+       "t": "Matériel",
+       "n": "Lessive hypoallergénique, vêtements en coton, gants de coton pour la nuit",
+       "q": "Limiter les irritants chez l'enfant.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Huile de bourrache ou d'onagre par voie orale, probiotiques",
+       "q": "En cure de 3 mois, en complément : bénéfice modeste, à présenter comme tel.",
+       "e": "Capsules bourrache-onagre, Lactibiane, Probiolog"
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie",
+     "ul": [
+      "Aucune huile essentielle sur une peau atopique : risque d'irritation et de sensibilisation.",
+      "Éviter les cosmétiques parfumés et les produits « bio » riches en allergènes."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère vient avec une ordonnance de dermocorticoïde pour son fils de 5 ans. Elle dit : « je n'en mets qu'un tout petit peu, deux jours, j'ai peur de la cortisone ».",
+   "reponse": "On rassure et on explique : une fois par jour jusqu'à disparition des plaques, avec la règle de la phalangette. On ajoute l'émollient grand format quotidien, l'huile lavante et un stick anti-grattage."
+  },
+  {
+   "situation": "Un adulte atopique demande une huile essentielle « pour calmer les démangeaisons ».",
+   "reponse": "On déconseille : risque d'aggravation. On propose une brume anti-grattage, un émollient apaisant conservé au frais, et on vérifie qu'il a un traitement de poussée."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de temps appliquer le dermocorticoïde sur une plaque ?",
+   "choix": [
+    "2 jours",
+    "Jusqu'à disparition complète",
+    "Une semaine fixe",
+    "En alternance un jour sur deux"
+   ],
+   "bon": 1,
+   "expl": "L'arrêt trop précoce entretient les rechutes."
+  },
+  {
+   "q": "Quand appliquer l'émollient ?",
+   "choix": [
+    "Pendant les poussées seulement",
+    "Tous les jours, même hors poussée",
+    "Une fois par semaine",
+    "Avant la douche"
+   ],
+   "bon": 1,
+   "expl": "C'est le traitement de fond."
+  },
+  {
+   "q": "Quel produit associer systématiquement à une ordonnance de dermocorticoïde ?",
+   "choix": [
+    "Un antihistaminique",
+    "Un émollient grand format et un lavant sans savon",
+    "Une huile essentielle",
+    "Un antiseptique"
+   ],
+   "bon": 1,
+   "expl": "La routine émolliente espace les poussées."
+  },
+  {
+   "q": "Vésicules groupées et fièvre sur un eczéma : conduite ?",
+   "choix": [
+    "Émollient",
+    "Dermocorticoïde plus fort",
+    "Urgence médicale",
+    "Antihistaminique"
+   ],
+   "bon": 2,
+   "expl": "Surinfection herpétique possible."
+  },
+  {
+   "q": "Huiles essentielles et peau atopique ?",
+   "choix": [
+    "Recommandées",
+    "À éviter",
+    "Seulement la lavande",
+    "Seulement pures"
+   ],
+   "bon": 1,
+   "expl": "Elles irritent et sensibilisent."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}
