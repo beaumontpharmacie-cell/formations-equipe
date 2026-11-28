@@ -1,42 +1,45 @@
 {
- "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 35 au maximum. retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. Les plus récentes en premier dans chaque catégorie.",
- "maj": "2026-11-27",
+ "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 35 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
+ "maj": "2026-11-28",
  "actus": [
   {
-   "id": "AC01",
-   "categorie": "Rappels de lots",
-   "date": "17/11/2026",
-   "ajoute_le": "2026-11-15",
-   "retirer_le": "2027-01-31",
-   "titre": "Rappel : capteurs FreeStyle Libre 2 Plus, lot 260930P",
-   "a_retenir": "Prévenir les patients servis depuis le 12 octobre et retirer le lot du stock."
+   "id": "AC35",
+   "categorie": "Ruptures et remplacements",
+   "date": "27/11/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-03-31",
+   "titre": "Tamiflu suspension buvable : à réserver aux plus petits",
+   "a_retenir": "Stock limité. La suspension 6 mg/ml est réservée aux enfants de moins de 1 an ou de moins de 10 kg. Pour tous les autres : gélules.",
+   "detail": "Demande de l'ANSM du 27/11/2026, en pleine épidémie de grippe : la production a pris du retard. | Le critère : avoir besoin d'une dose inférieure à 30 mg. | Les gélules peuvent être ouvertes et mélangées à un aliment sucré."
   },
   {
-   "id": "AC02",
-   "categorie": "Rappels de lots",
-   "date": "12/11/2026",
-   "ajoute_le": "2026-11-15",
-   "retirer_le": "2027-01-31",
-   "titre": "Rappel : Fucithalmic 1 % gel ophtalmique, lot L49511",
-   "a_retenir": "Vérifier le stock et retirer le lot concerné."
+   "id": "AC36",
+   "categorie": "Génériques et biosimilaires",
+   "date": "19/11/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-05-19",
+   "titre": "Tafamidis 61 mg : des génériques, mais pas pour tous les patients",
+   "a_retenir": "Substituer seulement si l'ordonnance précise la forme héréditaire de l'amylose cardiaque. Sinon, vérifier auprès du prescripteur : risque d'indu. Voir un pharmacien.",
+   "detail": "Générique à 1 088 € la boîte, contre 6 548,20 € pour Vyndaqel. | Vyndaqel garde l'exclusivité dans la forme dite sauvage jusqu'au 19/02/2030."
   },
   {
-   "id": "AC03",
-   "categorie": "Rappels de lots",
-   "date": "30/10/2026",
-   "ajoute_le": "2026-11-15",
-   "retirer_le": "2027-01-31",
-   "titre": "Préservatifs ultrafins : 34 lots retirés de la vente",
-   "a_retenir": "Dont 11 lots de My Lubie Ultra Fin. Contrôler notre stock avec la liste publiée sur RappelConso."
+   "id": "AC37",
+   "categorie": "Délivrance et remboursement",
+   "date": "10/12/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-06-10",
+   "titre": "Dexcom G7 : remboursé avec la boucle CamAPS FX dès 2 ans",
+   "a_retenir": "À partir du 10/12/2026, pour le diabète de type 1. Prescription initiale par un centre initiateur, avec accord préalable.",
+   "detail": "Facturation : code 1128268, avec le code 1105920. | Capteurs et applicateurs usagés : filière Dastri."
   },
   {
-   "id": "AC04",
-   "categorie": "Rappels de lots",
-   "date": "30/10/2026",
-   "ajoute_le": "2026-11-15",
-   "retirer_le": "2027-01-31",
-   "titre": "Rappel : Afiveg lot 2461572 et Mynzepli lot 2393229 (aflibercept)",
-   "a_retenir": "Défaut sur la seringue. Contacter les patients servis avec ces lots et échanger les boîtes rapportées."
+   "id": "AC38",
+   "categorie": "Génériques et biosimilaires",
+   "date": "22/10/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-04-22",
+   "titre": "9 nouveaux groupes génériques",
+   "a_retenir": "Dont Mucomyst 200 mg sachet, Solupred 5 mg, Jakavi et Xeljanz : la substitution devient possible."
   },
   {
    "id": "AC05",
@@ -72,7 +75,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-03-31",
    "titre": "Arrêt de 4 insulines et analogues Novo Nordisk au 31/12/2026",
-   "a_retenir": "Fiasp PumpCart, Levemir, NovoMix 50 et Victoza ne seront plus commercialisés. Repérer nos patients et les inviter à voir leur prescripteur pour organiser le relais."
+   "a_retenir": "Fiasp PumpCart, Levemir, NovoMix 50 et Victoza ne seront plus commercialisés. Repérer nos patients et les inviter à voir leur prescripteur pour organiser le relais.",
+   "detail": "Présentations concernées : Fiasp PumpCart, Levemir FlexPen et Penfill, NovoMix 50 FlexPen, Victoza. | Le relais demande une adaptation de dose et une surveillance renforcée de la glycémie : c'est le prescripteur qui décide. | À faire dès maintenant : repérer dans l'historique les patients servis ces derniers mois."
   },
   {
    "id": "AC09",
@@ -81,7 +85,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Bicafres en rupture jusqu'en juin 2027",
-   "a_retenir": "Remplacement possible par des gélules de bicarbonate de sodium sans nouvelle ordonnance. Le noter sur l'ordonnance et prévenir le médecin."
+   "a_retenir": "Remplacement possible par des gélules de bicarbonate de sodium sans nouvelle ordonnance. Le noter sur l'ordonnance et prévenir le médecin.",
+   "detail": "Les prix des gélules de remplacement sont fixés par arrêté. | Rupture annoncée jusqu'en juin 2027."
   },
   {
    "id": "AC10",
@@ -99,7 +104,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Quétiapine LP 50 mg : remplacement possible",
-   "a_retenir": "Des gélules magistrales à libération immédiate peuvent la remplacer sans nouvelle ordonnance. Le noter sur l'ordonnance et informer le prescripteur."
+   "a_retenir": "Des gélules magistrales à libération immédiate peuvent la remplacer sans nouvelle ordonnance. Le noter sur l'ordonnance et informer le prescripteur.",
+   "detail": "Remplacement autorisé depuis le 15/10/2026, prix des gélules fixés le 21/10. | Les gélules de remplacement sont à libération immédiate, pas prolongée : le signaler au prescripteur."
   },
   {
    "id": "AC12",
@@ -126,7 +132,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Rifinah 300/150 mg en tension",
-   "a_retenir": "S'il manque : rifampicine seule et isoniazide seule, sans nouvelle ordonnance. Écrire les noms et posologies sur l'ordonnance, informer le patient et le prescripteur. Voir un pharmacien."
+   "a_retenir": "S'il manque : rifampicine seule et isoniazide seule, sans nouvelle ordonnance. Écrire les noms et posologies sur l'ordonnance, informer le patient et le prescripteur. Voir un pharmacien.",
+   "detail": "Rifampicine seule : Rifadine ou Rimactan 300 mg. | Isoniazide seule : Rimifon 150 mg."
   },
   {
    "id": "AC15",
@@ -144,7 +151,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-03-31",
    "titre": "Diamox 250 mg contingenté",
-   "a_retenir": "Commande par le grossiste uniquement, un mois de traitement par patient. Ne jamais laisser un patient glaucomateux sans traitement : prévenir un pharmacien."
+   "a_retenir": "Commande par le grossiste uniquement, un mois de traitement par patient. Ne jamais laisser un patient glaucomateux sans traitement : prévenir un pharmacien.",
+   "detail": "Contingentement au moins jusqu'en décembre 2026. | En cas de besoin urgent : un stock de dépannage existe chez Cooper."
   },
   {
    "id": "AC17",
@@ -180,7 +188,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-10-01",
    "titre": "Protections menstruelles réutilisables remboursées",
-   "a_retenir": "Deux produits au maximum par période de 12 mois. Vérifier l'historique du patient avant de facturer : un dépassement expose à un indu."
+   "a_retenir": "Deux produits au maximum par période de 12 mois. Vérifier l'historique du patient avant de facturer : un dépassement expose à un indu.",
+   "detail": "La limite se compte sur 12 mois glissants. | Un téléservice de vérification de l'historique est annoncé par l'Assurance maladie."
   },
   {
    "id": "AC21",
@@ -189,7 +198,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-03-31",
    "titre": "Zoladex 3,6 et 10,8 mg : plus remboursé à partir du 15/12/2026",
-   "a_retenir": "Repérer nos patients et les inviter à voir leur prescripteur pour un relais."
+   "a_retenir": "Repérer nos patients et les inviter à voir leur prescripteur pour un relais.",
+   "detail": "Relais possibles, à décider par le prescripteur : leuproréline ou triptoréline. | À faire dès maintenant : repérer les patients concernés dans l'historique."
   },
   {
    "id": "AC22",
@@ -207,7 +217,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Franchises : plafonds annuels relevés",
-   "a_retenir": "Depuis le 1er octobre 2026, le plafond annuel est de 70 € pour les franchises et de 70 € pour les participations forfaitaires. La franchise par boîte ne change pas."
+   "a_retenir": "Depuis le 1er octobre 2026, le plafond annuel est de 70 € pour les franchises et de 70 € pour les participations forfaitaires. La franchise par boîte ne change pas.",
+   "detail": "Soit 140 € au total sur l'année. | Les plafonds suivront l'inflation à partir de 2028."
   },
   {
    "id": "AC24",
@@ -216,7 +227,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Les kinésithérapeutes peuvent prescrire",
-   "a_retenir": "Antalgiques de palier 1, myorelaxants non injectables, mucolytiques et une liste de produits. Ces ordonnances sont recevables."
+   "a_retenir": "Antalgiques de palier 1, myorelaxants non injectables, mucolytiques et une liste de produits. Ces ordonnances sont recevables.",
+   "detail": "58 catégories de produits sont aussi prescriptibles par les kinésithérapeutes."
   },
   {
    "id": "AC25",
@@ -225,7 +237,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Versatis en dehors du zona",
-   "a_retenir": "Avec la mention « accès compassionnel » : pas de délivrance en ville, réorienter vers le médecin. Hors indication sans mention : voir un pharmacien, pas de tiers payant."
+   "a_retenir": "Avec la mention « accès compassionnel » : pas de délivrance en ville, réorienter vers le médecin. Hors indication sans mention : voir un pharmacien, pas de tiers payant.",
+   "detail": "Aucun texte n'autorise la délivrance en ville dans le cadre de l'accès compassionnel. | Hors indication sans cette mention : délivrance possible après analyse par un pharmacien, mais sans tiers payant, pour éviter un indu."
   },
   {
    "id": "AC26",
@@ -270,7 +283,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-03-31",
    "titre": "Covid : deux présentations de Comirnaty",
-   "a_retenir": "Couvercle gris 30 µg : à partir de 12 ans. Couvercle bleu 10 µg : de 6 mois à 11 ans. Un flacon entamé s'utilise dans les 12 heures."
+   "a_retenir": "Couvercle gris 30 µg : à partir de 12 ans. Couvercle bleu 10 µg : de 6 mois à 11 ans. Un flacon entamé s'utilise dans les 12 heures.",
+   "detail": "Vaccin adapté au variant XFG. | 12 ans et plus : une dose unique."
   },
   {
    "id": "AC31",
@@ -288,7 +302,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-03-31",
    "titre": "Vaccins grippe et Covid fournis aux autres professionnels",
-   "a_retenir": "Pour le stock des médecins, infirmiers et sages-femmes : pas d'honoraire par boîte selon le syndicat. Vérifier le paramétrage dans Winpharma."
+   "a_retenir": "Pour le stock des médecins, infirmiers et sages-femmes : pas d'honoraire par boîte selon le syndicat. Vérifier le paramétrage dans Winpharma.",
+   "detail": "L'honoraire de 1,02 € par boîte ne s'applique pas à ces fournitures, selon la FSPF."
   },
   {
    "id": "AC33",
@@ -306,7 +321,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "Eliquis (apixaban) est substituable",
-   "a_retenir": "Le brevet a pris fin le 21 novembre 2026. Les génériques 2,5 et 5 mg arrivent chez plusieurs laboratoires."
+   "a_retenir": "Le brevet a pris fin le 21 novembre 2026. Les génériques 2,5 et 5 mg arrivent chez plusieurs laboratoires.",
+   "detail": "Premier générique commercialisé le 23/11/2026, neuf autres laboratoires annoncés."
   }
  ]
 }
