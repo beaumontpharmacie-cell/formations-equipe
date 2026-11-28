@@ -19,8 +19,8 @@
     {
      "ul": [
       "Continuité de la marque : pour un patient équilibré, délivrer toujours la même spécialité (princeps ou même générique), surtout pour la lamotrigine, le lévétiracétam, le topiramate, le valproate.",
-      "Valproate et dérivés : chez la fille et la femme en âge de procréer, délivrance sur présentation de l'accord de soins annuel signé, avec prescription initiale annuelle d'un spécialiste ; depuis 2025, attestation d'information annuelle également pour les hommes. Boîte entière, carte patient remise.",
-      "Topiramate : mêmes principes de prévention des grossesses chez la femme en âge de procréer.",
+      "Valproate et dérivés : chez la fille et la femme en âge de procréer, délivrance sur présentation de l'attestation d'information partagée de moins d'un an (elle remplace l'accord de soins depuis 2025), avec prescription initiale annuelle d'un spécialiste ; même attestation pour les adolescents et les hommes susceptibles d'avoir des enfants, prescription initiale par un neurologue, un psychiatre ou un pédiatre, renouvellement par tout médecin. Boîte entière, carte patient remise.",
+      "Topiramate, chez la fille et la femme en âge de procréer : prescription initiale annuelle d'un neurologue ou d'un pédiatre (médecin compétent « douleur » possible pour la migraine), attestation d'information partagée annuelle à présenter.",
       "Carbamazépine, phénytoïne, phénobarbital, oxcarbazépine, topiramate à forte dose : inducteurs, la contraception hormonale n'est plus fiable.",
       "Lamotrigine : éruption cutanée des premières semaines = urgence ; les estroprogestatifs diminuent ses concentrations."
      ]
@@ -134,7 +134,7 @@
    "q": "Quelle condition pour délivrer du valproate à une femme en âge de procréer ?",
    "choix": [
     "Aucune",
-    "Accord de soins annuel signé et prescription initiale annuelle d'un spécialiste",
+    "Attestation d'information partagée de moins d'un an et prescription initiale annuelle d'un spécialiste",
     "Ordonnance sécurisée",
     "Carte Vitale à jour"
    ],

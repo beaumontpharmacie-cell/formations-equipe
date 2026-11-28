@@ -57,7 +57,7 @@
       {
        "t": "Classique",
        "n": "Vaccin de rappel diphtérie-tétanos-coqueluche-polio",
-       "q": "Femme enceinte à chaque grossesse, entre 20 et 36 semaines d'aménorrhée ; entourage d'un nourrisson si le dernier rappel date de plus de 5 à 10 ans selon l'âge ; rappels de 11-13 ans et 25 ans ; professionnels de la petite enfance et de santé.",
+       "q": "Femme enceinte à chaque grossesse, entre 20 et 36 semaines d'aménorrhée ; entourage d'un nourrisson de moins de 6 mois quand la mère n'a pas été vaccinée pendant la grossesse (ou moins d'un mois avant l'accouchement) : un rappel si le dernier vaccin coqueluche date de plus de 5 ans, quel que soit l'âge (calendrier 2026) ; rappels de 11-13 ans et 25 ans ; professionnels de la petite enfance et de santé.",
        "e": "Boostrixtetra, Repevax"
       },
       {
@@ -105,7 +105,7 @@
  "cas": [
   {
    "situation": "Un futur grand-père vient chercher son traitement. Sa fille accouche dans deux mois.",
-   "reponse": "On vérifie son dernier rappel coqueluche : s'il date de plus de 10 ans, vaccination à l'officine. On rappelle que la future mère doit être vaccinée pendant la grossesse."
+   "reponse": "On vérifie son dernier rappel coqueluche : s'il date de plus de 5 ans et que la mère n'a pas été vaccinée pendant la grossesse, vaccination à l'officine. On rappelle que la future mère doit être vaccinée pendant la grossesse."
   },
   {
    "situation": "Une mère tousse en quintes depuis 10 jours et demande un sirop. Elle a un bébé de 2 mois.",
