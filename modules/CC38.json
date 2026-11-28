@@ -1,0 +1,182 @@
+{
+ "id": "CC38",
+ "titre": "Les douleurs neuropathiques",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître une douleur neuropathique à sa description.",
+  "Comprendre l'ordonnance et accompagner les premières semaines.",
+  "Sécuriser la délivrance : somnolence, mésusage, interactions.",
+  "Proposer les produits d'accompagnement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Reconnaître",
+   "blocs": [
+    {
+     "p": "Brûlure, décharges électriques, froid douloureux, fourmillements, engourdissement, douleur au simple frottement d'un drap. Causes fréquentes : diabète, zona, sciatique, chirurgie, chimiothérapie."
+    },
+    {
+     "cle": "Paracétamol et anti-inflammatoires sont peu efficaces sur ces douleurs. Le patient qui les enchaîne sans résultat doit être orienté."
+    },
+    {
+     "alerte": "Médecin sans attendre",
+     "ul": [
+      "Perte de force, troubles urinaires ou de la sensibilité du périnée avec une sciatique : urgence.",
+      "Plaie du pied chez un patient diabétique.",
+      "Douleur qui s'aggrave rapidement, ou idées noires."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Antiépileptiques : gabapentine, prégabaline. Antidépresseurs : amitriptyline, duloxétine, venlafaxine. Le patient doit savoir que ces médicaments sont prescrits pour la douleur.",
+      "Doses augmentées par paliers ; effet en 2 à 4 semaines. L'arrêt se fait toujours progressivement.",
+      "Prégabaline : ordonnance sécurisée, durée limitée à 6 mois. Vigilance sur le mésusage et l'association aux opioïdes.",
+      "Somnolence, vertiges, prise de poids, œdèmes (gabapentinoïdes) ; bouche sèche, constipation (amitriptyline) : risque de chute chez le sujet âgé, prudence au volant.",
+      "Emplâtre de lidocaïne : sur peau saine, 12 heures de pose puis 12 heures sans, découpable.",
+      "Tramadol associé à un antidépresseur : risque de syndrome sérotoninergique et de convulsions, à signaler à un pharmacien."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Appareil de neurostimulation transcutanée",
+       "q": "Efficace sur les douleurs localisées. Prise en charge sur prescription d'une structure de la douleur ; modèles en vente libre pour un essai.",
+       "e": "Cefar, Schwa-medico, Omron"
+      },
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique, substitut salivaire",
+       "q": "À associer d'emblée à l'amitriptyline ou aux opioïdes.",
+       "e": "Macrogol ; Aequasyal, Artisial"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins des pieds chez le diabétique : crème à l'urée, chaussettes sans couture",
+       "q": "La neuropathie supprime l'alerte douleur : inspection quotidienne.",
+       "e": "Akiléïne, Xérial, Podexine"
+      },
+      {
+       "t": "Naturel",
+       "n": "Vitamines B1, B6, B12, acide alpha-lipoïque, magnésium",
+       "q": "En cure de 1 à 3 mois, en complément. Pas de forte dose de B6 au long cours.",
+       "e": "Complexes de vitamines B"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Menthe poivrée diluée à 10 % dans une huile de millepertuis ou de calophylle",
+       "q": "Effet froid antalgique sur une zone limitée, peau saine, 3 fois par jour. Pas chez la femme enceinte, l'enfant, l'épileptique. Millepertuis photosensibilisant en local.",
+       "e": "Roll-on Puressentiel, Pranarôm"
+      },
+      {
+       "t": "Matériel",
+       "n": "Vêtements amples, arceau de lit",
+       "q": "Quand le simple contact est douloureux.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Millepertuis par voie orale avec un antidépresseur ou du tramadol.",
+      "Anti-inflammatoires au long cours « faute de mieux ».",
+      "Baumes chauffants sur une peau insensible : risque de brûlure."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme diabétique de 66 ans se plaint de brûlures des pieds la nuit. Il prend de l'ibuprofène depuis 15 jours sans effet.",
+   "reponse": "Douleur neuropathique probable : arrêt de l'ibuprofène, consultation. On vérifie les pieds avec lui, on propose crème à l'urée et chaussettes adaptées, éventuellement un complexe de vitamines B en attendant."
+  },
+  {
+   "situation": "Une patiente débute la prégabaline. Elle revient après 5 jours : « ça ne marche pas et j'ai la tête qui tourne ».",
+   "reponse": "On explique le délai de 2 à 4 semaines et l'augmentation par paliers, la prudence au volant. Pas d'arrêt brutal. Si les vertiges persistent : avis du médecin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel mot évoque une douleur neuropathique ?",
+   "choix": [
+    "Raideur matinale",
+    "Brûlure et décharges électriques",
+    "Douleur à la pression",
+    "Crampe d'effort"
+   ],
+   "bon": 1,
+   "expl": "Brûlures, décharges, fourmillements, douleur au frottement."
+  },
+  {
+   "q": "Quelle règle de prescription s'applique à la prégabaline ?",
+   "choix": [
+    "Liste II renouvelable 12 mois",
+    "Ordonnance sécurisée, 6 mois au plus",
+    "Sans ordonnance",
+    "Réserve hospitalière"
+   ],
+   "bon": 1,
+   "expl": "Mesure prise pour limiter le mésusage."
+  },
+  {
+   "q": "Emplâtre de lidocaïne : quelle durée de pose ?",
+   "choix": [
+    "24 heures sur 24",
+    "12 heures de pose, 12 heures sans",
+    "1 heure",
+    "Une semaine"
+   ],
+   "bon": 1,
+   "expl": "Sur peau saine, sur la zone douloureuse."
+  },
+  {
+   "q": "Quelle association signaler à un pharmacien ?",
+   "choix": [
+    "Duloxétine et paracétamol",
+    "Amitriptyline et tramadol",
+    "Gabapentine et vitamine B",
+    "Lidocaïne emplâtre et paracétamol"
+   ],
+   "bon": 1,
+   "expl": "Risque de syndrome sérotoninergique et abaissement du seuil épileptogène."
+  },
+  {
+   "q": "Quel produit proposer à l'instauration de l'amitriptyline ?",
+   "choix": [
+    "Un anti-inflammatoire",
+    "Un laxatif osmotique et un substitut salivaire",
+    "Du millepertuis",
+    "Un baume chauffant"
+   ],
+   "bon": 1,
+   "expl": "Constipation et bouche sèche sont les effets les plus fréquents."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

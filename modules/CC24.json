@@ -1,0 +1,174 @@
+{
+ "id": "CC24",
+ "titre": "La dysfonction érectile",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Sécuriser la délivrance des inhibiteurs de la phosphodiestérase 5.",
+  "Repérer ce qui doit être orienté.",
+  "Répondre aux demandes de produits naturels et de matériel.",
+  "Parler du sujet sans gêne et sans jugement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "cle": "Une dysfonction érectile d'apparition progressive après 50 ans est souvent le premier signe d'une maladie cardiovasculaire ou d'un diabète : toute demande en conseil sans avis médical doit faire proposer une consultation."
+    },
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Aucun bilan médical pour ce motif.",
+      "Patient cardiaque, diabétique, ou douleur thoracique à l'effort.",
+      "Apparition après un nouveau médicament (bêtabloquant, diurétique thiazidique, antidépresseur, finastéride, neuroleptique).",
+      "Érection prolongée de plus de 4 heures : urgence.",
+      "Baisse brutale de la vision ou de l'audition sous traitement."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Sildénafil, vardénafil, avanafil : à la demande, avant le rapport ; efficacité retardée par un repas gras pour le sildénafil et le vardénafil. Tadalafil : à la demande (action jusqu'à 36 heures) ou en prise quotidienne.",
+      "Une stimulation sexuelle reste nécessaire. Plusieurs essais avant de conclure à un échec.",
+      "Effets fréquents : céphalées, bouffées de chaleur, nez bouché, troubles digestifs.",
+      "Alprostadil : crème urétrale ou injection intracaverneuse, conservation et apprentissage spécifiques.",
+      "Non remboursés dans la plupart des situations : annoncer le prix et proposer le générique."
+     ]
+    },
+    {
+     "alerte": "Contre-indications à vérifier à chaque délivrance",
+     "ul": [
+      "Dérivés nitrés sous toutes leurs formes, y compris la trinitrine en spray, et les poppers : association interdite.",
+      "Riociguat.",
+      "Alpha-bloquants (prostate) : risque d'hypotension, à signaler.",
+      "Inhibiteurs enzymatiques puissants et pamplemousse : effets majorés."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Pompe à vide (vacuum) et anneaux de constriction",
+       "q": "Alternative ou complément sans médicament, utile quand les traitements sont contre-indiqués. Anneau 30 minutes au plus.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Lubrifiant à base d'eau ou de silicone, préservatifs",
+       "q": "À proposer avec chaque délivrance.",
+       "e": "Durex, Manix, Monasens"
+      },
+      {
+       "t": "Naturel",
+       "n": "Ginseng, maca, L-arginine ou citrulline",
+       "q": "Effet modeste, en cure de 1 à 2 mois, à présenter comme tel. Ginseng : prudence chez l'hypertendu et sous anticoagulant. Arginine : pas après un infarctus récent.",
+       "e": "Arkogélules ginseng, Ergymâle"
+      },
+      {
+       "t": "Naturel",
+       "n": "Zinc, vitamine D, oméga-3",
+       "q": "Terrain, fatigue.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Produits « miracle » achetés en ligne : contrefaçons contenant parfois des inhibiteurs non déclarés.",
+      "Yohimbine : risque cardiovasculaire.",
+      "Tout complément « stimulant » chez un patient sous dérivé nitré.",
+      "Aromathérapie : aucun effet démontré, ne pas la vendre pour cela."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 58 ans, hypertendu et fumeur, demande à voix basse « quelque chose de naturel pour la forme masculine ».",
+   "reponse": "On répond simplement, à l'écart. Le terrain cardiovasculaire impose une consultation : c'est peut-être un signe d'alerte. Pas de ginseng (hypertension) ; on peut proposer zinc et vitamine D, et on parle du sevrage tabagique."
+  },
+  {
+   "situation": "Un patient présente une ordonnance de sildénafil. Son historique montre de la trinitrine en spray.",
+   "reponse": "Association interdite : on ne délivre pas, on prévient un pharmacien, qui contacte le prescripteur."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle association est formellement interdite avec le sildénafil ?",
+   "choix": [
+    "Paracétamol",
+    "Dérivés nitrés",
+    "Oméprazole",
+    "Vitamine D"
+   ],
+   "bon": 1,
+   "expl": "Risque d'hypotension grave. Les poppers sont concernés aussi."
+  },
+  {
+   "q": "Pourquoi orienter vers un médecin un homme de 55 ans qui n'a jamais consulté pour ce motif ?",
+   "choix": [
+    "Par principe",
+    "Ce peut être le premier signe d'une maladie cardiovasculaire ou d'un diabète",
+    "Pour le remboursement",
+    "Ce n'est pas nécessaire"
+   ],
+   "bon": 1,
+   "expl": "C'est un marqueur vasculaire précoce."
+  },
+  {
+   "q": "Quel inhibiteur a la plus longue durée d'action ?",
+   "choix": [
+    "Sildénafil",
+    "Tadalafil",
+    "Vardénafil",
+    "Avanafil"
+   ],
+   "bon": 1,
+   "expl": "Jusqu'à 36 heures."
+  },
+  {
+   "q": "Érection de plus de 4 heures : conduite ?",
+   "choix": [
+    "Attendre",
+    "Urgence",
+    "Douche froide",
+    "Antalgique"
+   ],
+   "bon": 1,
+   "expl": "Risque de lésion définitive."
+  },
+  {
+   "q": "Quel produit naturel écarter chez un hypertendu mal contrôlé ?",
+   "choix": [
+    "Zinc",
+    "Ginseng",
+    "Vitamine D",
+    "Oméga-3"
+   ],
+   "bon": 1,
+   "expl": "Il peut élever la pression artérielle."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

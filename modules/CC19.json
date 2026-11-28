@@ -1,0 +1,185 @@
+{
+ "id": "CC19",
+ "titre": "Orthopédie : haut du corps",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Choisir l'orthèse adaptée à la plainte et à l'ordonnance.",
+  "Prendre les mesures et vérifier l'essayage.",
+  "Associer le soin local et les conseils d'usage.",
+  "Repérer ce qui doit être orienté."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin ou urgences",
+     "ul": [
+      "Traumatisme avec déformation, impotence complète, gonflement rapide ou hématome important.",
+      "Douleur du cou après un accident, ou avec fourmillements, perte de force, troubles de la marche.",
+      "Douleur de l'épaule ou du bras gauche avec oppression thoracique : 15.",
+      "Fourmillements nocturnes de la main qui s'installent, perte de force du pouce.",
+      "Articulation rouge, chaude, avec fièvre."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Une orthèse se vend essayée. On mesure, on pose, on fait bouger le patient, on explique la durée de port."
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Orthèse de poignet avec baleine palmaire",
+       "q": "Entorse bénigne, tendinite, canal carpien (port nocturne). Mesure : tour de poignet. Vérifier que les doigts restent libres.",
+       "e": "Thuasne Ligaflex, Gibaud Manugib, Donjoy"
+      },
+      {
+       "t": "Matériel",
+       "n": "Orthèse de pouce (repos ou fonctionnelle)",
+       "q": "Rhizarthrose : orthèse rigide la nuit, souple le jour. Tendinite de De Quervain : poignet-pouce.",
+       "e": "Thuasne Ligaflex Rhizo, Epitact, Push"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bracelet ou coudière anti-épicondylite",
+       "q": "Tennis elbow : bracelet posé 2 doigts sous le coude, serré à l'effort, retiré au repos.",
+       "e": "Thuasne Condylex, Epitact, Gibaud"
+      },
+      {
+       "t": "Matériel",
+       "n": "Écharpe, gilet d'immobilisation, coussin d'abduction",
+       "q": "Sur ordonnance, selon le geste chirurgical ou le traumatisme. Vérifier la position du coude et l'absence de point d'appui sur le cou.",
+       "e": "Thuasne, Donjoy, Gibaud"
+      },
+      {
+       "t": "Matériel",
+       "n": "Collier cervical souple (C1)",
+       "q": "Torticolis, cervicalgie aiguë : quelques jours seulement, à retirer progressivement. Mesure : tour de cou et hauteur menton-sternum.",
+       "e": "Thuasne Ortel C1, Gibaud"
+      },
+      {
+       "t": "Classique",
+       "n": "Anti-inflammatoire en gel ou emplâtre, patch chauffant ou poche de froid",
+       "q": "Froid sur un traumatisme récent ou une tendinite aiguë, chaleur sur une contracture. Jamais de gel sous une orthèse occlusive.",
+       "e": "Voltarène Emulgel, Flector, Thermacare, Actipoche"
+      },
+      {
+       "t": "Classique",
+       "n": "Bande adhésive élastique, bande de taping",
+       "q": "Maintien léger, reprise sportive.",
+       "e": "Elastoplast, K-Tape"
+      },
+      {
+       "t": "Naturel",
+       "n": "Arnica en gel, harpagophytum, silicium, collagène",
+       "q": "Arnica sur un choc sans plaie ; cures articulaires de 1 à 3 mois pour les tendinites récidivantes.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Gaulthérie couchée, eucalyptus citronné, hélichryse italienne diluées dans une huile d'arnica",
+       "q": "Tendinite et contracture : massage 3 fois par jour, 5 jours. Hélichryse sur un hématome. Pas de gaulthérie sous anticoagulant, en cas d'allergie à l'aspirine, chez la femme enceinte et l'enfant.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Délivrance sur ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Vérifier la prescription (nature de l'orthèse, côté) et la prise en charge.",
+      "Proposer le modèle pris en charge et, si le patient le souhaite, un modèle plus confortable avec le reste à charge annoncé.",
+      "Noter la taille délivrée dans le dossier pour un renouvellement.",
+      "Entretien : lavage à la main, séchage à plat, loin d'une source de chaleur."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme de 52 ans se réveille la nuit avec des fourmillements dans les trois premiers doigts de la main droite. Elle demande une crème.",
+   "reponse": "Tableau évocateur de canal carpien : orthèse de poignet de repos à porter la nuit, et consultation pour confirmer. La crème n'apporte rien ici."
+  },
+  {
+   "situation": "Un joueur de padel de 40 ans a mal à la face externe du coude depuis 3 semaines.",
+   "reponse": "Bracelet anti-épicondylite à l'effort, froid après le jeu, gel anti-inflammatoire en dehors du port du bracelet, repos relatif. Alternative : mélange gaulthérie-eucalyptus citronné si pas de contre-indication. Avis médical si pas d'amélioration en 2 à 3 semaines."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Où poser le bracelet anti-épicondylite ?",
+   "choix": [
+    "Sur le coude",
+    "Deux doigts sous le coude",
+    "Au poignet",
+    "Au-dessus du coude"
+   ],
+   "bon": 1,
+   "expl": "Il comprime les muscles de l'avant-bras, pas l'articulation."
+  },
+  {
+   "q": "Combien de temps porter un collier cervical souple pour un torticolis ?",
+   "choix": [
+    "Plusieurs semaines en continu",
+    "Quelques jours, avec retrait progressif",
+    "Seulement la nuit pendant 3 mois",
+    "Jamais"
+   ],
+   "bon": 1,
+   "expl": "Un port prolongé affaiblit les muscles du cou."
+  },
+  {
+   "q": "Rhizarthrose douloureuse : quelle orthèse pour la nuit ?",
+   "choix": [
+    "Orthèse rigide de repos du pouce",
+    "Bracelet de coude",
+    "Collier cervical",
+    "Bande adhésive"
+   ],
+   "bon": 0,
+   "expl": "Rigide la nuit, souple le jour pour garder la fonction."
+  },
+  {
+   "q": "Traumatisme récent du poignet, gonflé : chaud ou froid ?",
+   "choix": [
+    "Chaud",
+    "Froid",
+    "Ni l'un ni l'autre",
+    "Alternance toutes les heures"
+   ],
+   "bon": 1,
+   "expl": "Le froid limite l'œdème et la douleur dans les 48 premières heures."
+  },
+  {
+   "q": "Quel geste est indispensable avant de délivrer une orthèse ?",
+   "choix": [
+    "La peser",
+    "Prendre les mesures et la faire essayer",
+    "La laver",
+    "Rien"
+   ],
+   "bon": 1,
+   "expl": "Une taille inadaptée rend l'orthèse inutile ou mal tolérée."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

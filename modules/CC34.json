@@ -1,0 +1,195 @@
+{
+ "id": "CC34",
+ "titre": "Le mésusage de l'alcool",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre les ordonnances d'aide au maintien de l'abstinence ou à la réduction.",
+  "Reconnaître un sevrage compliqué.",
+  "Écarter les produits de conseil qui contiennent de l'alcool.",
+  "Proposer les produits d'accompagnement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Repères",
+   "blocs": [
+    {
+     "ul": [
+      "Repères de consommation à moindre risque : pas plus de 2 verres par jour, pas tous les jours, pas plus de 10 par semaine.",
+      "Signes de repérage à l'officine : demandes répétées d'antalgiques, d'antiacides, de somnifères, chutes, tension mal contrôlée.",
+      "On en parle sans jugement, comme d'un facteur de santé, et on propose une orientation (médecin, centre d'addictologie)."
+     ]
+    },
+    {
+     "alerte": "Urgence",
+     "ul": [
+      "Sevrage brutal avec tremblements importants, sueurs, confusion, hallucinations, convulsions : 15.",
+      "Vomissements de sang, selles noires, jaunisse, ventre gonflé.",
+      "Idées suicidaires."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Maintien de l'abstinence : acamprosate (3 prises par jour, diarrhée fréquente au début), naltrexone (jamais avec un opioïde, y compris codéine et tramadol : à vérifier à chaque délivrance).",
+      "Réduction de la consommation : nalméfène à la demande (même contre-indication avec les opioïdes), baclofène à doses progressives (somnolence, pas d'arrêt brutal).",
+      "Disulfirame : réaction violente à la moindre prise d'alcool, y compris caché.",
+      "Sevrage : benzodiazépine en cure courte dégressive, vitamine B1 systématique.",
+      "Paracétamol : dose maximale réduite chez le patient alcoolodépendant ou dénutri."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "alerte": "D'abord : les produits qui contiennent de l'alcool",
+     "ul": [
+      "Teintures mères, élixirs, certaines ampoules buvables et sirops, solutions de phytothérapie alcooliques.",
+      "Bains de bouche alcoolisés.",
+      "Certaines gouttes buvables d'homéopathie et de vitamines.",
+      "Chez un patient abstinent ou sous disulfirame : vérifier la composition et choisir une forme sèche ou sans alcool."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Vitamines B1, B6, PP, magnésium",
+       "q": "Carences constantes ; B1 sur prescription pendant le sevrage, complexe B et magnésium en relais.",
+       "e": "Bévitine, Magné B6"
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation, compléments nutritionnels oraux",
+       "q": "Dénutrition et déshydratation fréquentes.",
+       "e": "Adiaril ; compléments sur prescription"
+      },
+      {
+       "t": "Naturel",
+       "n": "Plantes du sommeil et de l'anxiété en formes sèches : valériane, passiflore, eschscholtzia",
+       "q": "Troubles du sommeil des premières semaines d'abstinence.",
+       "e": "Euphytose, Arkorelax"
+      },
+      {
+       "t": "Naturel",
+       "n": "Chardon-marie, desmodium, artichaut en gélules",
+       "q": "Soutien hépatique en cure d'un mois, sans promettre de « réparer le foie ». Jamais en teinture.",
+       "e": "Arkogélules chardon-marie"
+      },
+      {
+       "t": "Classique",
+       "n": "Bain de bouche sans alcool, brosse souple",
+       "q": "État bucco-dentaire souvent dégradé.",
+       "e": "Eludril sans alcool, Paroex"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Lavande vraie, marjolaine, petit grain bigarade en stick inhalateur",
+       "q": "Gestion des envies et de l'anxiété, en olfaction.",
+       "e": "Sticks Puressentiel, Pranarôm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Suivi au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Valoriser chaque renouvellement honoré.",
+      "La rechute fait partie du parcours : elle se signale au médecin.",
+      "Donner les coordonnées d'Alcool info service et du centre d'addictologie local."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sous naltrexone présente une ordonnance du dentiste avec du paracétamol codéiné.",
+   "reponse": "Association contre-indiquée : la naltrexone bloque l'effet de la codéine et peut provoquer un sevrage chez un patient dépendant aux opioïdes. On ne délivre pas, on prévient un pharmacien qui contacte le prescripteur."
+  },
+  {
+   "situation": "Une femme abstinente depuis 2 mois demande une teinture mère de valériane pour dormir.",
+   "reponse": "On explique que la teinture contient de l'alcool et on propose la même plante en gélules ou comprimés, éventuellement associée à du magnésium."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel antalgique est interdit chez un patient sous naltrexone ?",
+   "choix": [
+    "Paracétamol",
+    "Codéine",
+    "Ibuprofène",
+    "Aucun"
+   ],
+   "bon": 1,
+   "expl": "Tous les opioïdes sont concernés, tramadol compris."
+  },
+  {
+   "q": "Quelle forme éviter chez un patient abstinent ?",
+   "choix": [
+    "Gélules",
+    "Comprimés",
+    "Teinture mère",
+    "Tisane"
+   ],
+   "bon": 2,
+   "expl": "Les teintures et élixirs contiennent de l'alcool."
+  },
+  {
+   "q": "Quelle vitamine est systématique pendant le sevrage ?",
+   "choix": [
+    "Vitamine C",
+    "Vitamine B1",
+    "Vitamine K",
+    "Vitamine A"
+   ],
+   "bon": 1,
+   "expl": "Elle prévient les complications neurologiques."
+  },
+  {
+   "q": "Tremblements, sueurs et confusion 48 heures après un arrêt brutal : conduite ?",
+   "choix": [
+    "Tisane calmante",
+    "15",
+    "Magnésium",
+    "Attendre"
+   ],
+   "bon": 1,
+   "expl": "Sevrage compliqué, risque de convulsions et de delirium."
+  },
+  {
+   "q": "Quel bain de bouche proposer à un patient sous disulfirame ?",
+   "choix": [
+    "Alcoolisé",
+    "Sans alcool",
+    "Peu importe",
+    "Aucun"
+   ],
+   "bon": 1,
+   "expl": "L'alcool caché suffit à déclencher la réaction."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Santé publique France",
+   "url": "https://www.santepubliquefrance.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "id": "CC47",
+ "titre": "Les antidépresseurs",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Accompagner les premières semaines de traitement.",
+  "Bloquer les associations à risque, surtout en conseil.",
+  "Reconnaître les signes qui imposent un avis rapide.",
+  "Proposer les produits d'accompagnement compatibles."
+ ],
+ "sections": [
+  {
+   "titre": "1. À dire à la première délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "L'effet sur l'humeur apparaît en 2 à 4 semaines ; les effets indésirables arrivent avant et s'atténuent le plus souvent en 2 semaines.",
+      "Le traitement dure au moins 6 mois après l'amélioration.",
+      "L'arrêt est toujours progressif, avec le médecin : un arrêt brutal donne vertiges, nausées, troubles du sommeil, sensations électriques."
+     ]
+    },
+    {
+     "alerte": "Avis médical rapide",
+     "ul": [
+      "Idées suicidaires, agitation, aggravation de l'anxiété, surtout les premières semaines et chez les moins de 25 ans.",
+      "Euphorie inhabituelle, réduction du besoin de sommeil.",
+      "Fièvre, tremblements, sueurs, diarrhée, confusion après une association : syndrome sérotoninergique, urgence.",
+      "Confusion ou chute chez le sujet âgé : penser à l'hyponatrémie."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les associations à bloquer",
+   "blocs": [
+    {
+     "alerte": "En conseil et sur ordonnance",
+     "ul": [
+      "Millepertuis sous toutes ses formes.",
+      "Compléments au 5-HTP (griffonia), au tryptophane, au safran à forte dose.",
+      "Dextrométhorphane (antitussif), tramadol, triptans : à signaler à un pharmacien.",
+      "Anti-inflammatoires et aspirine avec les inhibiteurs de la recapture de la sérotonine : risque de saignement digestif.",
+      "Alcool, et sédatifs en automédication."
+     ]
+    },
+    {
+     "p": "Tricycliques : bouche sèche, constipation, rétention urinaire, troubles visuels, et risque cardiaque en surdosage. Paroxétine et fluoxétine : nombreuses interactions, dont le tamoxifène."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Gingembre ou antinauséeux d'appoint, prise au milieu du repas",
+       "q": "Nausées des 10 premiers jours.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Substitut salivaire, laxatif osmotique",
+       "q": "Bouche sèche et constipation, surtout sous tricyclique.",
+       "e": "Aequasyal, Artisial ; macrogol"
+      },
+      {
+       "t": "Classique",
+       "n": "Mélatonine",
+       "q": "Troubles de l'endormissement en début de traitement, en cure courte.",
+       "e": "Chronobiane, Valdispert mélatonine"
+      },
+      {
+       "t": "Naturel",
+       "n": "Plantes sédatives sans effet sérotoninergique : valériane, passiflore, eschscholtzia, aubépine",
+       "q": "Anxiété et sommeil, en complément. Jamais de millepertuis.",
+       "e": "Euphytose, Spasmine, Arkorelax"
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium, vitamine D, oméga-3 riches en EPA",
+       "q": "Fatigue et terrain ; oméga-3 en adjuvant sur 3 mois.",
+       "e": "Magné B6, D-Stress, Omegabiane EPA"
+      },
+      {
+       "t": "Matériel",
+       "n": "Lampe de luminothérapie",
+       "q": "Dépression saisonnière ou fatigue hivernale, 30 minutes le matin.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Lavande vraie, petit grain bigarade, camomille romaine en olfaction ou en massage dilué",
+       "q": "Anxiété et endormissement. Capsules de lavande par voie orale seulement après avis d'un pharmacien.",
+       "e": "Sticks et roll-on Puressentiel, Pranarôm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Suivi au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "À chaque renouvellement : sommeil, appétit, effets gênants, régularité des prises.",
+      "Baisse de libido ou prise de poids : le dire au médecin plutôt qu'arrêter.",
+      "Retard de renouvellement : rappeler le risque de l'arrêt brutal."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sous sertraline depuis 3 semaines demande du millepertuis « pour aider, parce que c'est naturel ».",
+   "reponse": "Refus argumenté : risque de syndrome sérotoninergique. On rappelle que le plein effet arrive entre 2 et 4 semaines et on propose un produit compatible : magnésium, plantes sédatives, luminothérapie en hiver."
+  },
+  {
+   "situation": "Une jeune femme de 22 ans a commencé la fluoxétine il y a 10 jours. Sa mère dit qu'elle est « plus agitée et très angoissée ».",
+   "reponse": "Aggravation en début de traitement chez un sujet jeune : contact avec le prescripteur dans la journée. On ne conseille aucun arrêt ni produit, on prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "En combien de temps apparaît l'effet sur l'humeur ?",
+   "choix": [
+    "24 heures",
+    "2 à 4 semaines",
+    "3 mois",
+    "6 mois"
+   ],
+   "bon": 1,
+   "expl": "Les effets indésirables précèdent le bénéfice : c'est le moment où les patients arrêtent."
+  },
+  {
+   "q": "Quel produit de conseil est interdit avec un antidépresseur ?",
+   "choix": [
+    "Magnésium",
+    "Millepertuis",
+    "Valériane",
+    "Mélatonine"
+   ],
+   "bon": 1,
+   "expl": "Risque de syndrome sérotoninergique."
+  },
+  {
+   "q": "Quel antitussif signaler à un pharmacien chez un patient sous paroxétine ?",
+   "choix": [
+    "Miel",
+    "Dextrométhorphane",
+    "Sirop de thym",
+    "Pastilles à l'erysimum"
+   ],
+   "bon": 1,
+   "expl": "Interaction sérotoninergique et métabolique."
+  },
+  {
+   "q": "Comment arrêter un antidépresseur ?",
+   "choix": [
+    "Du jour au lendemain",
+    "Progressivement, avec le médecin",
+    "Un jour sur deux pendant une semaine",
+    "Dès l'amélioration"
+   ],
+   "bon": 1,
+   "expl": "Un syndrome d'arrêt est fréquent à l'arrêt brutal."
+  },
+  {
+   "q": "Fièvre, tremblements, sueurs et diarrhée après l'ajout de tramadol : à quoi penser ?",
+   "choix": [
+    "Une grippe",
+    "Un syndrome sérotoninergique",
+    "Une allergie",
+    "Un effet normal"
+   ],
+   "bon": 1,
+   "expl": "Urgence médicale."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

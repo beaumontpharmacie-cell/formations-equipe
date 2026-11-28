@@ -1,0 +1,200 @@
+{
+ "id": "CC42",
+ "titre": "L'obésité de l'adulte",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Comprendre et sécuriser les ordonnances d'analogues du GLP-1.",
+  "Gérer les effets digestifs et les situations d'alerte.",
+  "Proposer les produits utiles, dont la supplémentation après chirurgie.",
+  "Savoir quels produits « minceur » ne pas conseiller."
+ ],
+ "sections": [
+  {
+   "titre": "1. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Analogues du GLP-1 et apparentés en stylo injectable (sémaglutide, liraglutide, tirzépatide) : injection sous-cutanée, hebdomadaire ou quotidienne selon la molécule, dose augmentée par paliers.",
+      "Conditions de prescription et de prise en charge propres à chaque spécialité : vérifier la conformité de l'ordonnance avant de délivrer.",
+      "Conservation au réfrigérateur, jamais congelé ; aiguille neuve à chaque injection ; rotation des sites.",
+      "Oubli : la conduite dépend du délai, se reporter à la notice ; ne jamais doubler la dose.",
+      "Contraception orale et tirzépatide : efficacité possiblement réduite à l'instauration et à chaque palier, protection mécanique recommandée pendant 4 semaines.",
+      "Arrêt avant une anesthésie programmée selon les consignes de l'anesthésiste."
+     ]
+    },
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Douleur abdominale intense et continue, irradiant dans le dos, avec vomissements : pancréatite à écarter, urgence.",
+      "Vomissements ou diarrhée persistants, signes de déshydratation.",
+      "Douleur sous les côtes à droite, fièvre, jaunisse.",
+      "Hypoglycémies en cas d'association à un sulfamide ou à l'insuline.",
+      "Grossesse ou projet de grossesse."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Chaque délivrance de stylo est l'occasion d'un conseil : digestif, protéines, vitamines, peau."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Gingembre ou antinauséeux d'appoint",
+       "q": "Nausées à chaque palier de dose. Repas plus petits, arrêt dès la satiété.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique, fibres (psyllium)",
+       "q": "Constipation fréquente.",
+       "e": "Macrogol, Psylia, Transilane"
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Diarrhée ou vomissements : prévenir la déshydratation et l'atteinte rénale.",
+       "e": "Adiaril, Fanolyte"
+      },
+      {
+       "t": "Naturel",
+       "n": "Protéines en poudre ou repas hyperprotéinés",
+       "q": "Préserver la masse musculaire pendant la perte de poids, surtout après 60 ans.",
+       "e": "Protifast, Milical"
+      },
+      {
+       "t": "Classique",
+       "n": "Multivitamines et minéraux",
+       "q": "Apports réduits : cure d'entretien. Après chirurgie bariatrique : supplémentation à vie (multivitamines, B12, fer, calcium, vitamine D), à ne jamais interrompre.",
+       "e": "Azinc, Bion, Surgiline, WLS"
+      },
+      {
+       "t": "Matériel",
+       "n": "Aiguilles pour stylo et collecteur d'aiguilles",
+       "q": "Collecteur remis gratuitement, à rapporter plein.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soins de la peau : crème anti-frottements, soin des plis, crème pour vergetures",
+       "q": "Irritations des plis, relâchement cutané pendant l'amaigrissement.",
+       "e": "Cicalfate, Akiléïne Nok, Bi-Oil"
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre avec brassard grande taille",
+       "q": "Un brassard trop petit surestime la tension.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Brûle-graisses à base de caféine, guarana, synéphrine (orange amère) : risque cardiovasculaire.",
+      "Laxatifs stimulants et diurétiques à visée « minceur ».",
+      "Huiles essentielles par voie orale à visée amaigrissante.",
+      "Stylos ou comprimés achetés sur internet : contrefaçons signalées."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Posture au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Parler de santé et de traitement, jamais de volonté.",
+      "Après chirurgie : vérifier à chaque passage que les vitamines sont prises."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente passe au palier supérieur de son traitement injectable. Elle a eu des nausées au palier précédent et redoute la suite.",
+   "reponse": "On anticipe : gingembre ou antinauséeux d'appoint, repas fractionnés, soluté de réhydratation à la maison, laxatif osmotique si besoin, apport en protéines. On rappelle les signes de pancréatite qui imposent une consultation en urgence."
+  },
+  {
+   "situation": "Un homme opéré d'un by-pass il y a 3 ans ne prend plus ses vitamines « parce qu'il va bien ».",
+   "reponse": "On explique que la malabsorption est définitive : carences en B12, fer, calcium et vitamine D aux conséquences neurologiques et osseuses. On l'incite à reprendre et à refaire un bilan, on prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Comment conserver un stylo d'analogue du GLP-1 avant utilisation ?",
+   "choix": [
+    "À température ambiante",
+    "Au réfrigérateur, sans le congeler",
+    "Au congélateur",
+    "Peu importe"
+   ],
+   "bon": 1,
+   "expl": "Un produit congelé est à jeter."
+  },
+  {
+   "q": "Douleur abdominale intense irradiant dans le dos avec vomissements sous traitement : conduite ?",
+   "choix": [
+    "Antiacide",
+    "Urgence médicale",
+    "Attendre la prochaine injection",
+    "Laxatif"
+   ],
+   "bon": 1,
+   "expl": "Une pancréatite doit être écartée."
+  },
+  {
+   "q": "Quel produit proposer pour préserver la masse musculaire ?",
+   "choix": [
+    "Brûle-graisses",
+    "Apport en protéines",
+    "Diurétique",
+    "Laxatif stimulant"
+   ],
+   "bon": 1,
+   "expl": "La perte de poids rapide s'accompagne d'une fonte musculaire."
+  },
+  {
+   "q": "Après un by-pass, la supplémentation vitaminique dure…",
+   "choix": [
+    "3 mois",
+    "1 an",
+    "À vie",
+    "Jusqu'au poids cible"
+   ],
+   "bon": 2,
+   "expl": "La malabsorption est définitive."
+  },
+  {
+   "q": "Quel produit « minceur » ne pas conseiller ?",
+   "choix": [
+    "Psyllium",
+    "Synéphrine et caféine",
+    "Multivitamines",
+    "Protéines"
+   ],
+   "bon": 1,
+   "expl": "Risque cardiovasculaire."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}
