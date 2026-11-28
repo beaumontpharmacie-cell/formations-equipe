@@ -1,0 +1,206 @@
+{
+ "id": "CC40",
+ "titre": "Les troubles bipolaires",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Sécuriser la délivrance du lithium et des autres régulateurs de l'humeur.",
+  "Reconnaître un surdosage et un virage de l'humeur.",
+  "Bloquer les produits de conseil à risque.",
+  "Proposer les produits compatibles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Le lithium",
+   "blocs": [
+    {
+     "cle": "Marge thérapeutique étroite : tout ce qui déshydrate ou touche le rein peut provoquer un surdosage."
+    },
+    {
+     "ul": [
+      "Prise à heure fixe ; dosage sanguin régulier, 12 heures après la dernière prise pour la forme classique.",
+      "Apport en sel et en eau réguliers : pas de régime sans sel.",
+      "Fièvre, diarrhée, vomissements, canicule : risque de surdosage, appeler le médecin."
+     ]
+    },
+    {
+     "alerte": "Signes de surdosage : avis en urgence",
+     "ul": [
+      "Tremblements marqués, troubles de l'équilibre, de la parole.",
+      "Nausées, diarrhée, somnolence, confusion."
+     ]
+    },
+    {
+     "alerte": "Associations à risque avec le lithium",
+     "ul": [
+      "Anti-inflammatoires, y compris ibuprofène en conseil.",
+      "Diurétiques, inhibiteurs de l'enzyme de conversion, sartans.",
+      "Comprimés effervescents riches en sodium, ou à l'inverse régime désodé brutal."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les autres traitements",
+   "blocs": [
+    {
+     "ul": [
+      "Valproate et dérivés : interdits chez la femme en âge de procréer sans les conditions du programme de prévention des grossesses (accord de soins annuel) ; depuis 2025, précautions aussi pour les hommes ayant un projet de paternité.",
+      "Lamotrigine : toute éruption cutanée dans les premières semaines impose un avis en urgence ; interaction avec les estroprogestatifs.",
+      "Carbamazépine : inducteur enzymatique, rend la contraception hormonale inefficace.",
+      "Antipsychotiques : prise de poids, somnolence, surveillance métabolique.",
+      "Antidépresseur seul : risque de virage maniaque, à signaler si le patient en reçoit sans régulateur."
+     ]
+    },
+    {
+     "alerte": "Avis médical rapide",
+     "ul": [
+      "Réduction du besoin de sommeil, euphorie, dépenses, irritabilité inhabituelle.",
+      "Idées suicidaires.",
+      "Arrêt du traitement par le patient."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Seul antalgique de conseil sous lithium.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Diarrhée ou fortes chaleurs, en attendant l'avis médical.",
+       "e": "Adiaril"
+      },
+      {
+       "t": "Classique",
+       "n": "Mélatonine",
+       "q": "Régularité du sommeil, pilier de la stabilité, après avis d'un pharmacien.",
+       "e": "Chronobiane"
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium, oméga-3",
+       "q": "Terrain et fatigue, sans interaction notable.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Plantes sédatives : valériane, passiflore",
+       "q": "Anxiété et sommeil.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier",
+       "q": "Observance.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Lavande vraie en olfaction",
+       "q": "Détente ; pas de voie orale sans avis.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Millepertuis, griffonia, rhodiole, ginseng, compléments « énergie » à la caféine : risque de virage maniaque ou d'interaction.",
+      "Anti-inflammatoires sous lithium.",
+      "Tisanes ou compléments diurétiques, « détox », laxatifs stimulants sous lithium."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sous lithium demande de l'ibuprofène pour une rage de dents.",
+   "reponse": "Refus : l'ibuprofène augmente la lithiémie. Paracétamol, et consultation dentaire rapide."
+  },
+  {
+   "situation": "En pleine canicule, une patiente sous lithium tremble beaucoup et a la diarrhée depuis hier.",
+   "reponse": "Signes de surdosage favorisé par la déshydratation : avis médical en urgence, on prévient un pharmacien. Ne pas reprendre la prise suivante sans avis."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel antalgique de conseil sous lithium ?",
+   "choix": [
+    "Ibuprofène",
+    "Paracétamol",
+    "Aspirine",
+    "Kétoprofène en gel étendu"
+   ],
+   "bon": 1,
+   "expl": "Les anti-inflammatoires augmentent la lithiémie."
+  },
+  {
+   "q": "Quel signe évoque un surdosage en lithium ?",
+   "choix": [
+    "Tremblements marqués et troubles de l'équilibre",
+    "Peau sèche",
+    "Toux",
+    "Constipation isolée"
+   ],
+   "bon": 0,
+   "expl": "Avec troubles digestifs et confusion."
+  },
+  {
+   "q": "Quelle situation majore le risque de surdosage ?",
+   "choix": [
+    "Un repas copieux",
+    "Une diarrhée ou une canicule",
+    "Un rhume",
+    "La prise d'un probiotique"
+   ],
+   "bon": 1,
+   "expl": "La déshydratation réduit l'élimination du lithium."
+  },
+  {
+   "q": "Éruption cutanée trois semaines après le début de la lamotrigine : conduite ?",
+   "choix": [
+    "Crème hydratante",
+    "Avis médical en urgence",
+    "Antihistaminique et attendre",
+    "Continuer"
+   ],
+   "bon": 1,
+   "expl": "Risque de réaction cutanée grave."
+  },
+  {
+   "q": "Quel produit de conseil écarter ?",
+   "choix": [
+    "Magnésium",
+    "Millepertuis",
+    "Paracétamol",
+    "Valériane"
+   ],
+   "bon": 1,
+   "expl": "Risque de virage de l'humeur et interactions."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

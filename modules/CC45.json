@@ -1,0 +1,187 @@
+{
+ "id": "CC45",
+ "titre": "Les antiarythmiques",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Connaître les effets indésirables à repérer, surtout sous amiodarone.",
+  "Bloquer les interactions en conseil.",
+  "Proposer les produits utiles et écarter les produits à risque."
+ ],
+ "sections": [
+  {
+   "titre": "1. L'amiodarone",
+   "blocs": [
+    {
+     "ul": [
+      "Thyroïde : hypo ou hyperthyroïdie, parfois des mois après l'arrêt. Fatigue, prise ou perte de poids, palpitations : à signaler.",
+      "Peau : photosensibilisation intense et coloration gris-bleu. Protection solaire toute l'année.",
+      "Poumon : toux sèche ou essoufflement nouveaux imposent un avis rapide.",
+      "Œil : halos colorés, vision floue ; suivi ophtalmologique.",
+      "Demi-vie très longue : les interactions persistent des semaines après l'arrêt."
+     ]
+    },
+    {
+     "alerte": "Associations à signaler à un pharmacien",
+     "ul": [
+      "Anti-vitamine K et anticoagulants oraux directs : effet majoré.",
+      "Médicaments qui allongent le QT : certains antibiotiques (macrolides, fluoroquinolones), dompéridone, antihistaminiques anciens, certains antidépresseurs et neuroleptiques.",
+      "Statines à forte dose, digoxine.",
+      "Pamplemousse."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les autres antiarythmiques",
+   "blocs": [
+    {
+     "ul": [
+      "Flécaïnide, propafénone : vertiges, troubles visuels ; toute syncope ou palpitation nouvelle impose un avis.",
+      "Bêtabloquants et sotalol : ne jamais arrêter brutalement ; fatigue, extrémités froides, masquage des hypoglycémies chez le diabétique.",
+      "Digoxine : marge étroite. Nausées, troubles visuels (vision jaune), confusion chez le sujet âgé : penser au surdosage, surtout en cas de déshydratation."
+     ]
+    },
+    {
+     "alerte": "15",
+     "ul": [
+      "Malaise, perte de connaissance.",
+      "Palpitations avec douleur thoracique ou essoufflement."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+ et vêtements couvrants",
+       "q": "Systématique sous amiodarone, y compris en hiver et derrière une vitre.",
+       "e": "Anthelios, Photoderm, Avène 50+"
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre au bras avec détection des arythmies",
+       "q": "Suivi du pouls et de la tension ; relevé pour le cardiologue.",
+       "e": "Omron, Microlife AFIB"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier",
+       "q": "Observance, surtout avec un anticoagulant associé.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Larmes artificielles",
+       "q": "Sécheresse et gêne oculaire sous amiodarone.",
+       "e": "Hylo-Confort, Vismed"
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Antalgique de conseil.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium",
+       "q": "Seulement après avis d'un pharmacien : fonction rénale et traitements associés à vérifier.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Vasoconstricteurs contre le rhume, par voie orale ou nasale.",
+      "Compléments stimulants : caféine, guarana, synéphrine, ginseng.",
+      "Réglisse, laxatifs stimulants au long cours (baisse du potassium).",
+      "Millepertuis, aubépine en automédication avec la digoxine ou un bêtabloquant.",
+      "Compléments riches en iode (algues) sous amiodarone."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente sous amiodarone depuis 6 mois se plaint d'une toux sèche et d'un essoufflement dans les escaliers. Elle demande un sirop.",
+   "reponse": "Pas de sirop : atteinte pulmonaire à écarter, avis médical rapide. On prévient un pharmacien."
+  },
+  {
+   "situation": "Un homme sous flécaïnide, enrhumé, demande un décongestionnant en comprimés.",
+   "reponse": "Refus du vasoconstricteur. Lavage de nez hypertonique, paracétamol, inhalations si pas de contre-indication."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel produit proposer systématiquement sous amiodarone ?",
+   "choix": [
+    "Un laxatif",
+    "Un écran solaire indice 50+",
+    "Un antitussif",
+    "Du ginseng"
+   ],
+   "bon": 1,
+   "expl": "Photosensibilisation intense et durable."
+  },
+  {
+   "q": "Toux sèche et essoufflement sous amiodarone : conduite ?",
+   "choix": [
+    "Sirop antitussif",
+    "Avis médical rapide",
+    "Attendre un mois",
+    "Inhalations"
+   ],
+   "bon": 1,
+   "expl": "Toxicité pulmonaire possible."
+  },
+  {
+   "q": "Quel fruit éviter avec l'amiodarone ?",
+   "choix": [
+    "Orange",
+    "Pamplemousse",
+    "Pomme",
+    "Banane"
+   ],
+   "bon": 1,
+   "expl": "Il augmente les concentrations."
+  },
+  {
+   "q": "Vision jaune et nausées chez un patient âgé sous digoxine : à quoi penser ?",
+   "choix": [
+    "Cataracte",
+    "Surdosage en digoxine",
+    "Allergie",
+    "Migraine"
+   ],
+   "bon": 1,
+   "expl": "Marge thérapeutique étroite, risque majoré par la déshydratation."
+  },
+  {
+   "q": "Quel produit de conseil refuser à un patient sous antiarythmique ?",
+   "choix": [
+    "Paracétamol",
+    "Vasoconstricteur",
+    "Sérum physiologique",
+    "Larmes artificielles"
+   ],
+   "bon": 1,
+   "expl": "Effet sur le rythme et la tension."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

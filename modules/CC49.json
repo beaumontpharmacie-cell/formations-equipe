@@ -1,0 +1,192 @@
+{
+ "id": "CC49",
+ "titre": "Les antiépileptiques",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Sécuriser la délivrance : pas de rupture, pas de substitution hasardeuse.",
+  "Connaître les effets et interactions à repérer.",
+  "Appliquer les règles propres au valproate et au topiramate.",
+  "Proposer les produits compatibles et écarter les produits à risque."
+ ],
+ "sections": [
+  {
+   "titre": "1. Les règles de délivrance",
+   "blocs": [
+    {
+     "cle": "Un arrêt brutal ou une rupture de traitement peut déclencher des crises. Aucun patient ne repart sans son traitement : dépannage, commande en urgence, appel du médecin."
+    },
+    {
+     "ul": [
+      "Continuité de la marque : pour un patient équilibré, délivrer toujours la même spécialité (princeps ou même générique), surtout pour la lamotrigine, le lévétiracétam, le topiramate, le valproate.",
+      "Valproate et dérivés : chez la fille et la femme en âge de procréer, délivrance sur présentation de l'accord de soins annuel signé, avec prescription initiale annuelle d'un spécialiste ; depuis 2025, attestation d'information annuelle également pour les hommes. Boîte entière, carte patient remise.",
+      "Topiramate : mêmes principes de prévention des grossesses chez la femme en âge de procréer.",
+      "Carbamazépine, phénytoïne, phénobarbital, oxcarbazépine, topiramate à forte dose : inducteurs, la contraception hormonale n'est plus fiable.",
+      "Lamotrigine : éruption cutanée des premières semaines = urgence ; les estroprogestatifs diminuent ses concentrations."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Effets et signes d'alerte",
+   "blocs": [
+    {
+     "ul": [
+      "Somnolence, vertiges, troubles de la concentration à l'instauration : prudence au volant.",
+      "Humeur : irritabilité sous lévétiracétam, idées noires à signaler pour tous.",
+      "Au long cours avec les inducteurs : carence en vitamine D et fragilité osseuse."
+     ]
+    },
+    {
+     "alerte": "15",
+     "ul": [
+      "Crise de plus de 5 minutes, crises qui se répètent, ou première crise.",
+      "Crise avec blessure, grossesse ou diabète.",
+      "Éruption cutanée étendue avec fièvre."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier et alarme de prise",
+       "q": "L'oubli est la première cause de récidive.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vitamine D et calcium",
+       "q": "Sous inducteur enzymatique au long cours, sur avis médical.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Acide folique",
+       "q": "Femme en âge de procréer sous antiépileptique : à anticiper avec le médecin, bien avant la conception.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Préservatifs",
+       "q": "Sous inducteur enzymatique ou sous valproate et topiramate, en complément de la contraception choisie avec le médecin.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Antalgique et antipyrétique de conseil ; la fièvre abaisse le seuil épileptogène.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium",
+       "q": "Fatigue, en cure, sans interaction notable.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Diazépam rectal ou midazolam buccal",
+       "q": "Sur prescription, pour l'entourage : vérifier que la famille sait l'utiliser et que le produit n'est pas périmé.",
+       "e": "Buccolam"
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller chez un patient épileptique",
+     "ul": [
+      "Huiles essentielles riches en cétones ou en camphre : sauge officinale, hysope, romarin à camphre, menthe poivrée, eucalyptus globulus, thuya ; baumes et inhalations qui en contiennent.",
+      "Millepertuis (inducteur), ginkgo.",
+      "Antihistaminiques sédatifs, tramadol, dextrométhorphane à signaler à un pharmacien.",
+      "Compléments « énergie » à la caféine, alcool."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une jeune femme de 24 ans sous carbamazépine demande une contraception d'urgence après un oubli de pilule.",
+   "reponse": "La carbamazépine rend la pilule et la contraception d'urgence orale moins fiables : on prévient un pharmacien, on oriente vers le médecin ou la sage-femme pour une contraception adaptée, préservatifs en attendant."
+  },
+  {
+   "situation": "Un patient équilibré sous lamotrigine de marque : le grossiste ne livre que le générique.",
+   "reponse": "On ne substitue pas sans accord : commande en urgence ou dépannage de la même spécialité, appel du médecin si la rupture dure. Le patient ne repart pas sans traitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel principe guide la délivrance chez un patient épileptique équilibré ?",
+   "choix": [
+    "Changer de générique à chaque fois",
+    "Garder la même spécialité",
+    "Délivrer la moins chère",
+    "Peu importe"
+   ],
+   "bon": 1,
+   "expl": "La stabilité des concentrations évite les récidives."
+  },
+  {
+   "q": "Quelle condition pour délivrer du valproate à une femme en âge de procréer ?",
+   "choix": [
+    "Aucune",
+    "Accord de soins annuel signé et prescription initiale annuelle d'un spécialiste",
+    "Ordonnance sécurisée",
+    "Carte Vitale à jour"
+   ],
+   "bon": 1,
+   "expl": "Programme de prévention des grossesses."
+  },
+  {
+   "q": "Quelle huile essentielle est contre-indiquée chez l'épileptique ?",
+   "choix": [
+    "Lavande vraie",
+    "Sauge officinale",
+    "Citron",
+    "Mandarine"
+   ],
+   "bon": 1,
+   "expl": "Les cétones et le camphre sont convulsivants."
+  },
+  {
+   "q": "Quel antiépileptique rend la pilule inefficace ?",
+   "choix": [
+    "Lévétiracétam",
+    "Carbamazépine",
+    "Lamotrigine",
+    "Gabapentine"
+   ],
+   "bon": 1,
+   "expl": "Inducteur enzymatique."
+  },
+  {
+   "q": "Crise convulsive qui dure plus de 5 minutes : conduite ?",
+   "choix": [
+    "Attendre la fin",
+    "15",
+    "Donner à boire",
+    "Mettre un objet dans la bouche"
+   ],
+   "bon": 1,
+   "expl": "État de mal possible."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

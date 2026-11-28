@@ -1,0 +1,175 @@
+{
+ "id": "CC29",
+ "titre": "La maladie thromboembolique veineuse",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître les signes de phlébite et d'embolie pulmonaire.",
+  "Comprendre l'ordonnance d'anticoagulant et sa durée.",
+  "Délivrer et expliquer la compression médicale.",
+  "Proposer le matériel et écarter les produits à risque."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "15 ou urgences",
+     "ul": [
+      "Essoufflement brutal, douleur thoracique, malaise, crachats sanglants.",
+      "Mollet ou jambe gonflé, douloureux, chaud, d'un seul côté.",
+      "Sous anticoagulant : saignement important, chute avec choc à la tête, céphalée brutale."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Anticoagulant oral direct d'emblée : apixaban ou rivaroxaban, avec une dose de charge les premiers jours (7 jours pour l'apixaban, 21 jours pour le rivaroxaban) puis une dose d'entretien. Vérifier que le patient a compris le changement de dose.",
+      "Rivaroxaban 15 et 20 mg : pendant un repas.",
+      "Héparine de bas poids moléculaire : injection sous-cutanée, sites alternés, pas de purge de la bulle d'air ; surveillance des plaquettes selon le contexte ; cancer et grossesse : traitement prolongé.",
+      "Durée : 3 mois au moins, plus longue selon la cause. Jamais d'arrêt sans avis.",
+      "Aucun anti-inflammatoire ni aspirine en automédication."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Chaussettes ou bas de compression de classe 3 (ou 2 selon prescription)",
+       "q": "Dès le diagnostic, côté atteint au moins. Mesures le matin : cheville, mollet, hauteur. Enfilage au lever.",
+       "e": "Sigvaris, Thuasne Venoflex, Radiante, Innothera"
+      },
+      {
+       "t": "Matériel",
+       "n": "Enfile-bas, gants d'enfilage",
+       "q": "La première cause d'abandon est la difficulté d'enfilage.",
+       "e": "Sigvaris Doff N'Donner, Medi Butler"
+      },
+      {
+       "t": "Matériel",
+       "n": "Deuxième paire et lessive pour textiles délicats",
+       "q": "Lavage quotidien : deux paires sont nécessaires.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Collecteur d'aiguilles",
+       "q": "Pour les injections d'héparine, remis gratuitement.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Seul antalgique de conseil.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier, mèches hémostatiques à l'alginate",
+       "q": "Observance et petits saignements. Pas de pilulier pour le dabigatran.",
+       "e": "Coalgan"
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Massage du mollet, gel ou huile essentielle « circulation » sur une phlébite récente.",
+      "Compléments à effet anticoagulant : ginkgo, ail, curcuma, oméga-3 à forte dose, mélilot.",
+      "Millepertuis.",
+      "Veinotoniques à la place de la compression."
+     ]
+    },
+    {
+     "p": "Voyage de plus de 4 heures après un antécédent : compression, marche régulière, et avis médical avant le départ."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sort des urgences avec Eliquis 5 mg : 2 comprimés matin et soir pendant 7 jours, puis 1 matin et soir. Il n'a pas d'ordonnance de bas.",
+   "reponse": "On marque le changement de dose sur la boîte et dans son agenda. On propose d'appeler le médecin pour une prescription de compression, et on écarte tout anti-inflammatoire."
+  },
+  {
+   "situation": "Une femme de 60 ans opérée de la hanche il y a 10 jours a le mollet droit gonflé et douloureux. Elle demande une crème.",
+   "reponse": "Suspicion de phlébite : aucun massage, aucun produit. Urgences ou médecin le jour même."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle est la particularité des premiers jours sous apixaban ou rivaroxaban ?",
+   "choix": [
+    "Une dose plus faible",
+    "Une dose de charge plus élevée",
+    "Un jour sur deux",
+    "Aucune"
+   ],
+   "bon": 1,
+   "expl": "7 jours pour l'apixaban, 21 jours pour le rivaroxaban."
+  },
+  {
+   "q": "Quand enfiler les bas de compression ?",
+   "choix": [
+    "Le soir",
+    "Le matin au lever",
+    "Après la douche chaude",
+    "Pour dormir"
+   ],
+   "bon": 1,
+   "expl": "Avant l'apparition de l'œdème."
+  },
+  {
+   "q": "Quel produit écarter sous anticoagulant ?",
+   "choix": [
+    "Paracétamol",
+    "Ginkgo",
+    "Enfile-bas",
+    "Mèches à l'alginate"
+   ],
+   "bon": 1,
+   "expl": "Effet antiagrégant."
+  },
+  {
+   "q": "Mollet gonflé, chaud et douloureux d'un seul côté : conduite ?",
+   "choix": [
+    "Massage",
+    "Veinotonique",
+    "Avis médical le jour même",
+    "Bas de classe 1"
+   ],
+   "bon": 2,
+   "expl": "Phlébite à écarter sans délai."
+  },
+  {
+   "q": "Quel accessoire limite l'abandon de la compression ?",
+   "choix": [
+    "Un enfile-bas",
+    "Un talc",
+    "Une crème chauffante",
+    "Un bandage"
+   ],
+   "bon": 0,
+   "expl": "L'enfilage est la principale difficulté."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "CC25",
+ "titre": "La dégénérescence maculaire liée à l'âge",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître les signes qui imposent une consultation en urgence.",
+  "Comprendre le traitement de la forme humide.",
+  "Proposer les compléments validés et le matériel utile."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Ophtalmologiste en urgence (dans la semaine)",
+     "ul": [
+      "Lignes droites qui paraissent déformées ou ondulées.",
+      "Tache sombre au centre de la vision.",
+      "Baisse brutale de la vision d'un œil, lettres qui manquent à la lecture."
+     ]
+    },
+    {
+     "p": "Deux formes : la forme sèche (atrophique), lente, sans traitement curatif ; la forme humide (néovasculaire), rapide, traitée par injections dans l'œil d'anti-VEGF, répétées selon un calendrier strict."
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Anti-VEGF (ranibizumab, aflibercept, faricimab…) : conservation au réfrigérateur, à remettre au patient pour le jour de l'injection, sans rupture de la chaîne du froid.",
+      "Collyre antiseptique ou antibiotique parfois prescrit autour de l'injection ; larmes artificielles après.",
+      "Après l'injection : douleur importante, œil très rouge, baisse de vision ou sécrétions dans les jours qui suivent imposent un avis en urgence.",
+      "Un rendez-vous d'injection manqué fait perdre de la vision : aider le patient à tenir son calendrier."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Complément pour la macula : lutéine, zéaxanthine, vitamines C et E, zinc, oméga-3",
+       "q": "Formule de type AREDS, en continu, dans les formes intermédiaires ou quand un œil est déjà atteint. Sans bêta-carotène chez le fumeur ou l'ancien fumeur.",
+       "e": "Préservision 3, Nutrof Total, Macula-Z, Vitalux Plus"
+      },
+      {
+       "t": "Matériel",
+       "n": "Grille d'Amsler",
+       "q": "Autosurveillance œil par œil, une fois par semaine : toute déformation nouvelle impose de consulter.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Loupes éclairantes, lampe de lecture à lumière froide, grossisseurs",
+       "q": "Basse vision : garder l'autonomie pour lire les boîtes et les notices.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Larmes artificielles sans conservateur",
+       "q": "Inconfort après les injections et sécheresse associée.",
+       "e": "Hylo-Confort, Vismed, Thealose"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pilulier, étiquettes en gros caractères",
+       "q": "Sécuriser les prises chez le patient malvoyant.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Lunettes de soleil filtrantes de catégorie 3",
+       "q": "Protection contre la lumière bleue et les ultraviolets.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À savoir",
+     "ul": [
+      "Tabac : premier facteur de risque modifiable, proposer le sevrage.",
+      "Aromathérapie et plantes : aucun produit n'a d'effet démontré, ne rien promettre."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une cliente de 78 ans dit en passant que « les carreaux de la salle de bain ondulent depuis quelques jours ».",
+   "reponse": "Signe d'alerte de la forme humide : rendez-vous ophtalmologique en urgence, dans la semaine. On l'aide à appeler si besoin."
+  },
+  {
+   "situation": "Un ancien fumeur de 70 ans, suivi pour une forme sèche, demande un complément pour les yeux.",
+   "reponse": "Formule de type AREDS sans bêta-carotène, en continu, grille d'Amsler pour l'autosurveillance, lunettes de soleil filtrantes."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel signe impose une consultation en urgence ?",
+   "choix": [
+    "Yeux secs",
+    "Lignes droites déformées",
+    "Larmoiement au vent",
+    "Fatigue visuelle le soir"
+   ],
+   "bon": 1,
+   "expl": "Les déformations signent une forme humide."
+  },
+  {
+   "q": "Quel complément éviter chez un fumeur ?",
+   "choix": [
+    "Lutéine",
+    "Bêta-carotène à forte dose",
+    "Zinc",
+    "Oméga-3"
+   ],
+   "bon": 1,
+   "expl": "Il augmente le risque de cancer du poumon chez le fumeur."
+  },
+  {
+   "q": "Comment conserver un anti-VEGF avant l'injection ?",
+   "choix": [
+    "À température ambiante",
+    "Au réfrigérateur",
+    "Au congélateur",
+    "À la lumière"
+   ],
+   "bon": 1,
+   "expl": "Chaîne du froid jusqu'au cabinet."
+  },
+  {
+   "q": "À quoi sert la grille d'Amsler ?",
+   "choix": [
+    "Mesurer la tension de l'œil",
+    "Dépister une déformation de la vision centrale",
+    "Tester les couleurs",
+    "Mesurer la sécheresse"
+   ],
+   "bon": 1,
+   "expl": "Un œil après l'autre, une fois par semaine."
+  },
+  {
+   "q": "Œil très rouge et douloureux deux jours après une injection : conduite ?",
+   "choix": [
+    "Larmes artificielles",
+    "Avis ophtalmologique en urgence",
+    "Attendre le prochain rendez-vous",
+    "Collyre antiallergique"
+   ],
+   "bon": 1,
+   "expl": "Une infection intraoculaire doit être écartée."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}
