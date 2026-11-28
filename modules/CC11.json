@@ -1,0 +1,189 @@
+{
+ "id": "CC11",
+ "titre": "Les infections à méningocoques",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître les signes d'une infection invasive et la conduite à tenir.",
+  "Connaître le calendrier vaccinal 2026 : nourrissons, adolescents, jeunes adultes.",
+  "Savoir qui peut être vacciné à l'officine.",
+  "Répondre à l'entourage d'un cas."
+ ],
+ "sections": [
+  {
+   "titre": "1. L'urgence",
+   "blocs": [
+    {
+     "p": "Le méningocoque provoque des méningites et des septicémies d'évolution parfois foudroyante. Les pics d'incidence : le nourrisson, puis l'adolescent et le jeune adulte."
+    },
+    {
+     "alerte": "15 immédiatement",
+     "ul": [
+      "Fièvre avec taches rouges ou violacées qui ne s'effacent pas à la pression (test du verre) : purpura fulminans.",
+      "Fièvre avec raideur de nuque, céphalées intenses, photophobie, vomissements.",
+      "Chez le nourrisson : fièvre avec teint gris, geignement, refus de boire, fontanelle bombée."
+     ]
+    },
+    {
+     "cle": "Un purpura fébrile ne se discute pas au comptoir : 15, et on ne laisse pas repartir le patient seul."
+    }
+   ]
+  },
+  {
+   "titre": "2. Le nourrisson : vaccinations obligatoires",
+   "blocs": [
+    {
+     "p": "Les vaccinations contre les méningocoques ACWY et B sont obligatoires pour les enfants nés depuis le 1er janvier 2023 (obligation en vigueur depuis le 1er janvier 2025)."
+    },
+    {
+     "ul": [
+      "ACWY : une dose à 6 mois (Nimenrix), un rappel à 12 mois (Nimenrix ou MenQuadfi). Il remplace l'ancien vaccin contre le méningocoque C, y compris chez les enfants déjà vaccinés contre le C.",
+      "B (Bexsero) : 3 mois, 5 mois, rappel à 12 mois.",
+      "Rattrapage transitoire pour les enfants de 2 à 4 ans révolus non vaccinés."
+     ]
+    },
+    {
+     "p": "Point de délivrance : la fièvre est fréquente après Bexsero chez le nourrisson. Le paracétamol préventif est admis pour ce vaccin ; vérifier que les parents ont la présentation et la dose adaptées au poids."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol en suspension buvable pédiatrique",
+       "q": "À proposer à chaque délivrance de Bexsero : fièvre fréquente dans les 24 à 48 heures.",
+       "e": "Doliprane 2,4 %, Dolko"
+      },
+      {
+       "t": "Matériel",
+       "n": "Thermomètre",
+       "q": "Vérifier que la famille en possède un fiable.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Utile à avoir à la maison chez le nourrisson fébrile.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Adolescents et jeunes adultes",
+   "blocs": [
+    {
+     "ul": [
+      "ACWY : une dose recommandée à tous les 11-14 ans, quel que soit le passé vaccinal, et rattrapage de 15 à 24 ans.",
+      "B : peut être proposé de 15 à 24 ans révolus, schéma à deux doses.",
+      "Campagne au collège en classe de 5e, combinée à la vaccination contre les papillomavirus."
+     ]
+    },
+    {
+     "cle": "À partir de 11 ans, le pharmacien peut prescrire et administrer ces vaccins. Chaque délivrance de vaccin HPV ou de rappel dTcaP à un adolescent est l'occasion de proposer l'ACWY."
+    }
+   ]
+  },
+  {
+   "titre": "5. L'entourage d'un cas",
+   "blocs": [
+    {
+     "p": "L'agence régionale de santé identifie les contacts proches et organise l'antibioprophylaxie, le plus souvent par rifampicine pendant 2 jours, complétée si besoin par une vaccination."
+    },
+    {
+     "ul": [
+      "La rifampicine est un inducteur enzymatique puissant : elle rend la contraception hormonale inefficace (préservatifs pendant le traitement et les semaines suivantes) et interagit avec les anticoagulants oraux.",
+      "Elle colore en orange les urines, les larmes et les lentilles souples.",
+      "Une personne inquiète sans contact rapproché avec le cas n'a pas d'indication : on rassure et on renvoie vers les consignes de l'agence."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande conseil : son fils de 16 ans a 39,5 °C depuis ce matin, il est très fatigué et elle a vu « des petits boutons rouges » sur ses jambes.",
+   "reponse": "On demande si les taches s'effacent quand on appuie avec un verre. Si elles ne s'effacent pas, ou si elle ne sait pas : appel au 15 immédiat depuis l'officine, on prévient un pharmacien."
+  },
+  {
+   "situation": "Un père vient chercher le vaccin HPV de sa fille de 12 ans, prescrit par le médecin.",
+   "reponse": "On vérifie le carnet : la dose ACWY des 11-14 ans est-elle faite ? Sinon, on propose de la faire à l'officine, le même jour que le HPV, sur prescription du pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quels âges se fait la vaccination ACWY obligatoire du nourrisson ?",
+   "choix": [
+    "2 et 4 mois",
+    "3 et 5 mois",
+    "6 et 12 mois",
+    "12 et 18 mois"
+   ],
+   "bon": 2,
+   "expl": "Une dose à 6 mois, un rappel à 12 mois."
+  },
+  {
+   "q": "Quel est le schéma Bexsero du nourrisson ?",
+   "choix": [
+    "2, 4 et 11 mois",
+    "3, 5 et 12 mois",
+    "6 et 12 mois",
+    "Une dose à 12 mois"
+   ],
+   "bon": 1,
+   "expl": "3 mois, 5 mois et rappel à 12 mois."
+  },
+  {
+   "q": "Un adolescent de 13 ans a reçu le vaccin contre le méningocoque C à 12 mois. Que lui recommande le calendrier ?",
+   "choix": [
+    "Rien, il est protégé",
+    "Une dose d'ACWY",
+    "Deux doses de vaccin C",
+    "Un dosage d'anticorps"
+   ],
+   "bon": 1,
+   "expl": "Une dose d'ACWY entre 11 et 14 ans, quel que soit le statut antérieur."
+  },
+  {
+   "q": "Une jeune femme sous pilule reçoit de la rifampicine en prophylaxie. Que lui dit-on ?",
+   "choix": [
+    "Aucune précaution",
+    "Doubler la pilule",
+    "Préservatifs pendant le traitement et les semaines suivantes",
+    "Arrêter la pilule"
+   ],
+   "bon": 2,
+   "expl": "La rifampicine diminue l'efficacité des contraceptifs hormonaux, avec un effet qui persiste après l'arrêt."
+  },
+  {
+   "q": "Fièvre et taches violacées qui ne s'effacent pas à la pression. Conduite ?",
+   "choix": [
+    "Paracétamol et surveillance",
+    "Rendez-vous médical le lendemain",
+    "Appel au 15 immédiat",
+    "Antihistaminique"
+   ],
+   "bon": 2,
+   "expl": "Purpura fébrile : urgence vitale."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Ministère de la santé : calendrier des vaccinations 2026",
+   "url": "https://www.sante.fr/le-calendrier-des-vaccinations"
+  },
+  {
+   "nom": "Santé publique France : nouveautés du calendrier vaccinal 2026",
+   "url": "https://www.santepubliquefrance.fr/presse/semaine-europeenne-de-la-vaccination-2026-proteger-les-jeunes-grace-a-la-vaccination-un"
+  },
+  {
+   "nom": "ANSM : la vaccination contre les méningocoques",
+   "url": "https://ansm.sante.fr/dossiers-thematiques/la-vaccination-pilier-de-la-prevention-contre-les-meningocoques/impression/552"
+  }
+ ]
+}

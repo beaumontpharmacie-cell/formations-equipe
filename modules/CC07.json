@@ -1,0 +1,283 @@
+{
+ "id": "CC07",
+ "titre": "Antibiotiques sans ordonnance : angine et cystite",
+ "duree": "10 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Connaître le cadre : qui, pour quels patients, avec quel test.",
+  "Repérer d'emblée les patients à exclure et à adresser au médecin.",
+  "Connaître les antibiotiques autorisés et ce qui se passe si le test est négatif.",
+  "Savoir quoi tracer et quoi facturer."
+ ],
+ "sections": [
+  {
+   "titre": "1. Le cadre",
+   "blocs": [
+    {
+     "p": "Depuis juin 2024, un pharmacien formé peut délivrer un antibiotique sans ordonnance après un test positif réalisé à l'officine, dans deux situations seulement : l'angine et la cystite simple. Le texte de référence est l'arrêté du 17 juin 2024, modifié le 11 décembre 2024, avec ses logigrammes."
+    },
+    {
+     "ul": [
+      "Angine : patient de 10 ans et plus, test rapide sur prélèvement de gorge (streptocoque A).",
+      "Cystite : femme de 16 à 65 ans, bandelette urinaire.",
+      "Deux portes d'entrée : la demande directe au comptoir, ou l'ordonnance de dispensation conditionnelle (le prescripteur subordonne l'antibiotique au résultat du test)."
+     ]
+    },
+    {
+     "cle": "Le test et la décision de délivrer relèvent du pharmacien formé. Le rôle de l'équipe : repérer la demande, vérifier l'âge et les exclusions évidentes, puis passer la main."
+    }
+   ]
+  },
+  {
+   "titre": "2. Angine : qui tester, qui exclure",
+   "blocs": [
+    {
+     "p": "Chez l'adulte (15 ans et plus), le score de Mac Isaac décide du test : fièvre supérieure à 38 °C (+1), absence de toux (+1), adénopathies cervicales sensibles (+1), amygdales augmentées de volume ou avec exsudat (+1), âge de 45 ans ou plus (−1). Le test se fait à partir d'un score de 2. Entre 10 et 14 ans, le test se fait sans calcul de score."
+    },
+    {
+     "alerte": "Médecin ou 15 sans test",
+     "ul": [
+      "Difficulté à respirer, à ouvrir la bouche ou à avaler sa salive.",
+      "Gonflement d'un seul côté du cou ou de la gorge, torticolis fébrile.",
+      "Altération marquée de l'état général."
+     ]
+    },
+    {
+     "p": "Autres exclusions principales : moins de 10 ans, grossesse avérée ou non exclue, immunodépression, insuffisance rénale sévère, antibiotique en cours ou récent, symptômes qui durent. Le logigramme de l'arrêté fait foi."
+    }
+   ]
+  },
+  {
+   "titre": "3. Cystite : qui tester, qui exclure",
+   "blocs": [
+    {
+     "p": "La patiente décrit des brûlures à la miction, des envies fréquentes et pressantes, sans fièvre. La bandelette est positive si les leucocytes ou les nitrites sont positifs."
+    },
+    {
+     "alerte": "Exclusions : orienter vers le médecin",
+     "ul": [
+      "Homme, quel que soit l'âge.",
+      "Moins de 16 ans ou plus de 65 ans.",
+      "Fièvre supérieure à 38 °C, température inférieure à 36 °C, frissons.",
+      "Douleurs lombaires, vomissements, diarrhée : suspicion de pyélonéphrite.",
+      "Grossesse avérée ou non exclue.",
+      "Immunodépression, insuffisance rénale sévère, anomalie des voies urinaires, sonde.",
+      "Cystites à répétition ou épisode récent, antibiotique en cours.",
+      "Pertes vaginales ou démangeaisons : penser à une autre cause."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Ce qui est délivré",
+   "blocs": [
+    {
+     "ul": [
+      "Angine, test positif : amoxicilline en première intention, 6 jours. En cas d'allergie aux pénicillines, une céphalosporine de la liste (céfuroxime-axétil, cefpodoxime). L'azithromycine et la josamycine ne font plus partie de la liste depuis décembre 2024.",
+      "Angine, test négatif : pas d'antibiotique. Antalgique et traitement local.",
+      "Cystite, bandelette positive : fosfomycine-trométamol en dose unique en première intention ; pivmécillinam en seconde intention.",
+      "Cystite, bandelette négative : pas d'antibiotique, orientation si les symptômes persistent."
+     ]
+    },
+    {
+     "cle": "À dire à chaque fois : consulter si aucune amélioration en 3 jours, ou tout de suite si fièvre, douleurs lombaires ou aggravation."
+    }
+   ]
+  },
+  {
+   "titre": "5. Les produits à conseiller",
+   "blocs": [
+    {
+     "h": "Avec l'antibiotique"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Probiotique pendant et après l'antibiotique",
+       "q": "À distance de 2 heures de la prise, jusqu'à quelques jours après la fin. Limite les diarrhées sous amoxicilline.",
+       "e": "Ultra-levure, Lactibiane ATB, Probiolog"
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotique vaginal ou oral à visée intime",
+       "q": "Chez la femme sujette aux mycoses après antibiotique.",
+       "e": "Gynophilus, Médigyne, Féminabiane"
+      }
+     ]
+    },
+    {
+     "h": "Angine et mal de gorge"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Antalgique et antipyrétique de référence. Éviter les anti-inflammatoires par voie orale ou en pastilles tant qu'une infection bactérienne n'est pas écartée.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Pastilles ou collutoire à visée antalgique locale",
+       "q": "Anesthésique local et antiseptique. Pas avant un repas (fausse route), pas chez le jeune enfant selon la spécialité.",
+       "e": "Strepsils lidocaïne, Drill, Hexaspray, Colludol"
+      },
+      {
+       "t": "Naturel",
+       "n": "Spray ou gommes à la propolis, miel, erysimum",
+       "q": "Adoucissant, bien accepté en complément. Attention aux allergies aux produits de la ruche.",
+       "e": "Sprays propolis, pastilles Euphon"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Thym à thujanol ou tea tree",
+       "q": "Adulte : 1 à 2 gouttes sur un comprimé neutre ou du miel, 3 fois par jour, 5 jours au plus. Pas chez la femme enceinte ou allaitante ni avant 7 ans.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "h": "Cystite : en accompagnement et en prévention des récidives"
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Canneberge dosée à 36 mg de proanthocyanidines par jour",
+       "q": "En prévention des récidives, en cure de plusieurs mois. Prudence sous anti-vitamine K.",
+       "e": "Cys-control, Urell, Gyndelta"
+      },
+      {
+       "t": "Naturel",
+       "n": "D-mannose",
+       "q": "Dès les premiers signes et en prévention, seul ou associé à la canneberge.",
+       "e": "Femannose, Cystiregul"
+      },
+      {
+       "t": "Naturel",
+       "n": "Plantes à visée urinaire : busserole, bruyère, piloselle",
+       "q": "En tisane ou en gélules, en cure courte ; elles aident aussi à augmenter les apports hydriques.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Capsules d'huiles essentielles à visée urinaire (origan, sarriette, cannelle)",
+       "q": "Adulte uniquement, 5 jours au plus, au cours des repas. Pas pendant la grossesse ni l'allaitement.",
+       "e": "Oléocaps, capsules Pranarôm ou Puressentiel"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bandelettes urinaires et soin lavant intime doux",
+       "q": "Pour les patientes à récidives.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Tracer et facturer",
+   "blocs": [
+    {
+     "ul": [
+      "Traçabilité obligatoire du test et de la délivrance ; information du médecin traitant avec l'accord du patient.",
+      "Rémunération : 10 € si le test ne donne pas lieu à délivrance, ou si l'antibiotique est délivré sur ordonnance conditionnelle ; 15 € si l'antibiotique est délivré sans ordonnance."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 32 ans demande « la même chose que ma femme » pour des brûlures urinaires apparues hier.",
+   "reponse": "Exclusion immédiate : une infection urinaire chez l'homme n'est jamais une cystite simple. Pas de bandelette dans ce cadre, orientation vers le médecin dans la journée."
+  },
+  {
+   "situation": "Une femme de 28 ans : mal de gorge depuis 2 jours, 38,5 °C, pas de toux, ganglions sensibles. Elle prend une pilule et n'a aucun autre traitement.",
+   "reponse": "Score de Mac Isaac à 3 : le test est justifié. On vérifie l'absence de signe de gravité et de grossesse, puis on passe la main au pharmacien formé. Positif : amoxicilline 6 jours. Négatif : antalgique, pas d'antibiotique."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À partir de quel âge le test angine avec délivrance sans ordonnance est-il possible ?",
+   "choix": [
+    "3 ans",
+    "6 ans",
+    "10 ans",
+    "15 ans"
+   ],
+   "bon": 2,
+   "expl": "Le dispositif concerne les patients de 10 ans et plus."
+  },
+  {
+   "q": "Quelle patiente peut entrer dans le dispositif cystite ?",
+   "choix": [
+    "Femme de 70 ans sans fièvre",
+    "Femme de 30 ans avec douleurs lombaires",
+    "Femme de 24 ans, brûlures depuis hier, sans fièvre",
+    "Femme enceinte de 4 mois"
+   ],
+   "bon": 2,
+   "expl": "16 à 65 ans, sans fièvre ni signe de pyélonéphrite, hors grossesse."
+  },
+  {
+   "q": "Quel antibiotique est la première intention après une bandelette positive ?",
+   "choix": [
+    "Ciprofloxacine",
+    "Fosfomycine-trométamol en dose unique",
+    "Amoxicilline 7 jours",
+    "Nitrofurantoïne"
+   ],
+   "bon": 1,
+   "expl": "Fosfomycine-trométamol en dose unique, pivmécillinam en seconde intention."
+  },
+  {
+   "q": "Adulte de 50 ans, mal de gorge, 38,2 °C, toux, pas de ganglion, amygdales rouges sans exsudat. Score de Mac Isaac ?",
+   "choix": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "bon": 0,
+   "expl": "Fièvre +1, toux 0, pas d'adénopathie 0, pas d'exsudat 0, âge de 45 ans ou plus −1 : score 0, pas de test."
+  },
+  {
+   "q": "Test angine négatif chez un adulte gêné par la douleur. Que fait-on ?",
+   "choix": [
+    "Amoxicilline quand même",
+    "Antalgique et traitement local, pas d'antibiotique",
+    "Azithromycine 3 jours",
+    "Second test le lendemain"
+   ],
+   "bon": 1,
+   "expl": "Test négatif : angine virale, aucun antibiotique ne peut être délivré."
+  },
+  {
+   "q": "Vous délivrez de l'amoxicilline pour 6 jours après un test angine positif. Quel produit proposer systématiquement ?",
+   "choix": [
+    "Un anti-inflammatoire en pastilles",
+    "Un probiotique à distance de l'antibiotique",
+    "Un sirop antitussif",
+    "Rien"
+   ],
+   "bon": 1,
+   "expl": "Le probiotique limite les troubles digestifs. Les anti-inflammatoires sont à éviter dans une infection bactérienne."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Service public : cas où un pharmacien peut délivrer un antibiotique sans ordonnance (mise à jour du 5 février 2026)",
+   "url": "https://www.sante.fr/dans-quels-cas-un-pharmacien-peut-il-delivrer-un-antibiotique-sans-ordonnance"
+  },
+  {
+   "nom": "Ordre national des pharmaciens : publication des textes",
+   "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/delivrance-sans-ordonnance-d-antibiotiques-suite-a-un-test-positif-par-les-pharmaciens-d-officine-publication-des-textes"
+  },
+  {
+   "nom": "Légifrance : arrêté du 17 juin 2024",
+   "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000049734423"
+  }
+ ]
+}

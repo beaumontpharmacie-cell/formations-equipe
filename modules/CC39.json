@@ -1,0 +1,173 @@
+{
+ "id": "CC39",
+ "titre": "Les otites",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Distinguer otite moyenne, otite externe et bouchon de cérumen.",
+  "Savoir ce qui ne se traite pas sans examen du tympan.",
+  "Comprendre l'ordonnance et sécuriser les gouttes auriculaires.",
+  "Proposer les produits de soulagement et de prévention."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin dans la journée",
+     "ul": [
+      "Enfant de moins de 2 ans avec fièvre et douleur d'oreille.",
+      "Écoulement de l'oreille, baisse d'audition brutale, vertiges.",
+      "Douleur intense, fièvre élevée, gonflement derrière l'oreille (urgence).",
+      "Diabétique ou immunodéprimé avec otite externe.",
+      "Douleur persistant plus de 48 heures."
+     ]
+    },
+    {
+     "cle": "Aucune goutte auriculaire de conseil si le tympan n'a pas été vu : en cas de perforation, la plupart sont contre-indiquées."
+    }
+   ]
+  },
+  {
+   "titre": "2. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Otite moyenne aiguë : amoxicilline en première intention, 8 à 10 jours avant 2 ans, 5 jours après. Après 2 ans, une forme peu symptomatique peut être simplement réévaluée à 48-72 heures.",
+      "Otite externe : gouttes antibiotiques, parfois avec corticoïde, 7 jours. Tête penchée, flacon réchauffé dans la main, 5 minutes de maintien.",
+      "Tympan perforé ou aérateurs : seules les gouttes à base de quinolone sont autorisées. Les gouttes contenant un aminoside ou un anesthésique local sont contre-indiquées."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol, ou ibuprofène après 3 mois si le terrain le permet",
+       "q": "La douleur est le premier motif : antalgique à dose efficace selon le poids, en systématique 48 heures.",
+       "e": "Doliprane, Advilmed enfant"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray nasal hypertonique et mouche-bébé",
+       "q": "Chez l'enfant enrhumé, le nez dégagé prévient l'otite moyenne.",
+       "e": "Physiomer hypertonique, Stérimar nez bouché"
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotique avec l'amoxicilline",
+       "q": "Diarrhées fréquentes sous antibiotique chez l'enfant.",
+       "e": "Ultra-levure sachets, Lactibiane ATB"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray auriculaire asséchant après la baignade",
+       "q": "Prévention de l'otite externe du baigneur, sur tympan intact.",
+       "e": "Audispray Dry, Otomer"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bouchons de baignade et bandeau",
+       "q": "Enfants avec aérateurs ou otites externes à répétition.",
+       "e": "Quies, EarPro"
+      },
+      {
+       "t": "Classique",
+       "n": "Céruménolytique et spray d'hygiène auriculaire",
+       "q": "Bouchon de cérumen sur tympan intact : quelques jours, puis rinçage. Remplace le coton-tige.",
+       "e": "Cérulyse, A-Cérumen, Audispray"
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie et naturel",
+     "ul": [
+      "Aucune huile essentielle ni huile végétale dans le conduit auditif.",
+      "Bougies auriculaires : à déconseiller (brûlures, perforations)."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un père demande des gouttes « pour l'otite » de sa fille de 4 ans, qui se plaint de l'oreille depuis cette nuit, 38,5 °C, enrhumée.",
+   "reponse": "Pas de goutte sans examen. Antalgique à dose poids, lavage de nez avec un spray hypertonique, consultation dans la journée ou sous 48 heures selon l'évolution. Si amoxicilline prescrite : proposer un probiotique."
+  },
+  {
+   "situation": "Une nageuse de 30 ans fait trois otites externes par an.",
+   "reponse": "En prévention : spray asséchant après chaque baignade, bouchons adaptés, arrêt du coton-tige au profit d'un spray d'hygiène auriculaire."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Pourquoi ne pas conseiller de gouttes auriculaires sans examen ?",
+   "choix": [
+    "Elles sont inefficaces",
+    "Le tympan peut être perforé",
+    "Elles sont trop chères",
+    "Elles tachent"
+   ],
+   "bon": 1,
+   "expl": "La plupart sont contre-indiquées en cas de perforation."
+  },
+  {
+   "q": "Quelle est la durée de l'amoxicilline dans l'otite moyenne après 2 ans ?",
+   "choix": [
+    "3 jours",
+    "5 jours",
+    "10 jours",
+    "14 jours"
+   ],
+   "bon": 1,
+   "expl": "5 jours après 2 ans, 8 à 10 jours avant."
+  },
+  {
+   "q": "Quel produit prévient l'otite du baigneur ?",
+   "choix": [
+    "Céruménolytique",
+    "Spray auriculaire asséchant",
+    "Antibiotique",
+    "Coton-tige"
+   ],
+   "bon": 1,
+   "expl": "Il élimine l'eau résiduelle du conduit."
+  },
+  {
+   "q": "Enfant enrhumé sujet aux otites : quel conseil de prévention ?",
+   "choix": [
+    "Bougie auriculaire",
+    "Lavage de nez régulier avec un spray hypertonique",
+    "Huile essentielle dans l'oreille",
+    "Antibiotique préventif"
+   ],
+   "bon": 1,
+   "expl": "Un nez dégagé améliore l'aération de l'oreille moyenne."
+  },
+  {
+   "q": "Quelles gouttes sont autorisées sur un tympan perforé ?",
+   "choix": [
+    "Aminoside avec corticoïde",
+    "Anesthésique local",
+    "Quinolone",
+    "Toutes"
+   ],
+   "bon": 2,
+   "expl": "Seules les quinolones locales ne sont pas toxiques pour l'oreille interne."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

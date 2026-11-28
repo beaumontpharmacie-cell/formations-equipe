@@ -1,0 +1,170 @@
+{
+ "id": "CC41",
+ "titre": "L'herpès",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître un bouton de fièvre et les situations à risque.",
+  "Proposer le bon produit au bon stade.",
+  "Prévenir les récidives et la transmission.",
+  "Comprendre les ordonnances d'antiviral oral."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin sans attendre",
+     "ul": [
+      "Atteinte de l'œil ou de la paupière.",
+      "Nourrisson, femme enceinte en fin de grossesse avec herpès génital, personne immunodéprimée.",
+      "Lésions étendues sur un eczéma.",
+      "Premier épisode génital, ou premier épisode buccal avec fièvre chez l'enfant.",
+      "Plus de 6 récidives par an, ou lésion persistant au-delà de 10 jours."
+     ]
+    },
+    {
+     "cle": "Contagieux du picotement jusqu'à la chute de la croûte : pas de baiser, surtout à un nourrisson, pas de partage de verre ni de serviette, pas de salive sur les lentilles."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Le stade décide du produit : antiviral dès les picotements, patch ou soin cicatrisant une fois la vésicule installée."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Crème antivirale à l'aciclovir ou au docosanol",
+       "q": "Dès les premiers picotements, 5 fois par jour pendant 5 jours. Inutile au stade de croûte. À garder d'avance dans le sac.",
+       "e": "Activir, Aciclovir crème, Erazaban"
+      },
+      {
+       "t": "Matériel",
+       "n": "Patch hydrocolloïde pour bouton de fièvre",
+       "q": "À tous les stades : protège, limite la contagion, se maquille. Ne pas associer à une crème.",
+       "e": "Compeed, Urgo bouton de fièvre"
+      },
+      {
+       "t": "Classique",
+       "n": "Soin cicatrisant au stade de croûte",
+       "q": "Limite la fissure et la marque.",
+       "e": "Cicalfate lèvres, Cicaplast lèvres"
+      },
+      {
+       "t": "Classique",
+       "n": "Stick solaire indice 50+",
+       "q": "Prévention chez les patients dont les poussées suivent le soleil ou le ski : à proposer avec chaque produit solaire.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Lysine, propolis, mélisse",
+       "q": "Lysine en cure pour espacer les récidives ; baume à la propolis ou à la mélisse en local.",
+       "e": "L-lysine comprimés, sticks propolis"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Niaouli, ravintsara ou tea tree",
+       "q": "Adulte : 1 goutte pure sur un coton-tige, 5 fois par jour dès les picotements, 3 à 5 jours. Pas chez la femme enceinte ni l'enfant de moins de 7 ans.",
+       "e": "Sticks herpès Puressentiel, Pranarôm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Comprendre l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Valaciclovir par voie orale : primo-infection ou récurrence génitale, traitement court débuté dès les premiers signes.",
+      "Traitement préventif quotidien au-delà de 6 récurrences par an, réévalué tous les 6 à 12 mois.",
+      "Vérifier la fonction rénale chez le sujet âgé ; conseiller de garder une boîte d'avance pour débuter sans délai.",
+      "Herpès génital : préservatifs, et pas de rapport pendant les poussées."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme de 30 ans sent des picotements sur la lèvre depuis ce matin. Elle a un mariage samedi.",
+   "reponse": "Crème antivirale tout de suite, 5 fois par jour, ou patch hydrocolloïde si elle veut se maquiller (l'un ou l'autre). Stick cicatrisant ensuite. Pour la suite : crème d'avance dans le sac et stick solaire."
+  },
+  {
+   "situation": "Un jeune père a un bouton de fièvre au stade de vésicule. Son bébé a 3 semaines.",
+   "reponse": "Risque grave pour le nouveau-né : aucun baiser, lavage des mains avant chaque soin, patch couvrant ou masque. Au moindre signe chez le bébé (fièvre, vésicules, mauvaise prise des biberons) : urgences."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quand la crème antivirale est-elle utile ?",
+   "choix": [
+    "Au stade de croûte",
+    "Dès les picotements",
+    "Après cicatrisation",
+    "En prévention quotidienne"
+   ],
+   "bon": 1,
+   "expl": "Son intérêt est maximal aux premiers signes."
+  },
+  {
+   "q": "Quel produit proposer en prévention à un skieur sujet aux boutons de fièvre ?",
+   "choix": [
+    "Crème à la cortisone",
+    "Stick solaire indice 50+",
+    "Antibiotique local",
+    "Talc"
+   ],
+   "bon": 1,
+   "expl": "Le soleil est un facteur déclenchant classique."
+  },
+  {
+   "q": "Peut-on associer patch hydrocolloïde et crème antivirale ?",
+   "choix": [
+    "Oui, toujours",
+    "Non, l'un ou l'autre",
+    "Oui, la crème par-dessus",
+    "Seulement la nuit"
+   ],
+   "bon": 1,
+   "expl": "La crème empêche l'adhésion du patch."
+  },
+  {
+   "q": "Quelle situation impose un avis médical urgent ?",
+   "choix": [
+    "Récidive labiale habituelle",
+    "Atteinte de la paupière",
+    "Croûte au cinquième jour",
+    "Picotements"
+   ],
+   "bon": 1,
+   "expl": "L'herpès oculaire menace la cornée."
+  },
+  {
+   "q": "Quelle huile essentielle peut s'utiliser pure, en application ponctuelle, chez l'adulte ?",
+   "choix": [
+    "Niaouli",
+    "Cannelle",
+    "Origan",
+    "Gaulthérie"
+   ],
+   "bon": 0,
+   "expl": "Niaouli, ravintsara et tea tree sont bien tolérés en application très localisée. Cannelle et origan brûlent la peau."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

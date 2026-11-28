@@ -1,0 +1,214 @@
+{
+ "id": "CC16",
+ "titre": "L'ophtalmologie au comptoir",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître l'œil rouge qui ne relève pas du conseil.",
+  "Choisir le bon produit pour l'œil sec, l'allergie, la conjonctivite, l'orgelet.",
+  "Expliquer l'usage des unidoses, flacons sans conservateur et soins de paupières.",
+  "Conseiller les porteurs de lentilles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Ophtalmologiste ou urgences le jour même",
+     "ul": [
+      "Douleur oculaire vraie, baisse de la vision, gêne à la lumière.",
+      "Œil rouge chez un porteur de lentilles.",
+      "Traumatisme, corps étranger, projection chimique (rinçage immédiat 15 minutes, puis urgences).",
+      "Œil rouge d'un seul côté avec halos colorés, nausées.",
+      "Nourrisson, ou sécrétions purulentes abondantes."
+     ]
+    },
+    {
+     "p": "Relève du conseil : œil rouge sans douleur ni baisse de vision, avec démangeaisons, picotements, sensation de sable ou sécrétions modérées."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "h": "Œil sec, fatigue d'écran"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Larmes artificielles à l'acide hyaluronique, sans conservateur",
+       "q": "3 à 6 fois par jour. Flacon multidose sans conservateur pour un usage régulier, unidoses pour un usage ponctuel.",
+       "e": "Hylo-Confort, Vismed, Hyabak, Thealose"
+      },
+      {
+       "t": "Classique",
+       "n": "Gel de carbomère",
+       "q": "Sécheresse plus marquée, le soir : vision trouble quelques minutes.",
+       "e": "Lacrigel, Gel-larmes"
+      },
+      {
+       "t": "Matériel",
+       "n": "Masque chauffant pour les paupières et lingettes d'hygiène palpébrale",
+       "q": "Sécheresse avec paupières rouges ou croûtes au réveil, orgelets à répétition.",
+       "e": "Blephasteam, Blephaclean, Blephagel"
+      },
+      {
+       "t": "Naturel",
+       "n": "Oméga-3 en cure de 3 mois",
+       "q": "Sécheresse chronique.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "h": "Allergie"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Collyre antiallergique en unidoses",
+       "q": "Cromoglicate ou apparenté, 4 à 6 fois par jour, à commencer avant la saison. Antihistaminique local si besoin d'un effet rapide.",
+       "e": "Cromabak, Opticron, Naabak ; Allergiflash"
+      },
+      {
+       "t": "Classique",
+       "n": "Antihistaminique oral",
+       "q": "Si rhinite associée.",
+       "e": "Cétirizine, loratadine"
+      },
+      {
+       "t": "Classique",
+       "n": "Solution de lavage oculaire",
+       "q": "Pour éliminer les pollens avant le collyre.",
+       "e": "Dacryosérum, Dacudoses, sérum physiologique"
+      }
+     ]
+    },
+    {
+     "h": "Conjonctivite irritative ou infectieuse débutante, orgelet"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Lavage oculaire puis collyre antiseptique",
+       "q": "7 jours au plus. Avis médical sans amélioration en 48 heures.",
+       "e": "Désomédine, Biocidan, Vitabact"
+      },
+      {
+       "t": "Classique",
+       "n": "Pommade ophtalmique à la vitamine A",
+       "q": "Protectrice et cicatrisante, le soir.",
+       "e": "Vitamine A Dulcis"
+      },
+      {
+       "t": "Naturel",
+       "n": "Collyre ou eau florale de bleuet, euphraise",
+       "q": "Yeux fatigués et irrités ; compresses tièdes de camomille sur un orgelet.",
+       "e": "Homéoptic, eau de bleuet stérile en unidoses"
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie",
+     "ul": [
+      "Aucune huile essentielle dans l'œil ni sur les paupières. Seuls les hydrolats stériles conviennent."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Bon usage",
+   "blocs": [
+    {
+     "ul": [
+      "Unidoses : jetées après usage. Flacons : durée de conservation après ouverture à noter sur la boîte.",
+      "Plusieurs collyres : 5 à 10 minutes entre deux, gel ou pommade en dernier.",
+      "Lentilles : les retirer avant tout collyre, sauf larmes artificielles compatibles ; proposer solution d'entretien, étui neuf et gouttes de confort.",
+      "Jamais de collyre « blanchissant » vasoconstricteur au long cours."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 40 ans travaille 9 heures par jour sur écran : yeux qui piquent et sensation de sable en fin de journée. Pas de rougeur marquée, vision normale.",
+   "reponse": "Larmes artificielles à l'acide hyaluronique sans conservateur, en flacon multidose, 4 fois par jour ; lunettes à jour ; masque chauffant si paupières irritées. Avis ophtalmologique si persistance."
+  },
+  {
+   "situation": "Une étudiante porteuse de lentilles a l'œil droit rouge et douloureux depuis ce matin.",
+   "reponse": "Aucun collyre de conseil : retrait des lentilles et ophtalmologiste ou urgences le jour même (risque de kératite). Elle emporte lentilles et étui."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel signe exclut le conseil officinal ?",
+   "choix": [
+    "Démangeaisons",
+    "Larmoiement clair",
+    "Baisse de la vision",
+    "Sensation de sable"
+   ],
+   "bon": 2,
+   "expl": "Douleur, baisse de vision et photophobie imposent un avis spécialisé rapide."
+  },
+  {
+   "q": "Quel produit pour un œil sec chronique ?",
+   "choix": [
+    "Collyre antiseptique",
+    "Acide hyaluronique sans conservateur",
+    "Collyre vasoconstricteur",
+    "Antihistaminique oral"
+   ],
+   "bon": 1,
+   "expl": "Sans conservateur pour un usage pluriquotidien prolongé."
+  },
+  {
+   "q": "Dans quel ordre appliquer un collyre et un gel ?",
+   "choix": [
+    "Le gel d'abord",
+    "Les deux ensemble",
+    "Le collyre, puis le gel 5 à 10 minutes après",
+    "Peu importe"
+   ],
+   "bon": 2,
+   "expl": "La forme la plus visqueuse en dernier."
+  },
+  {
+   "q": "Orgelets à répétition : quel conseil de fond ?",
+   "choix": [
+    "Antibiotique oral",
+    "Hygiène des paupières : masque chauffant et lingettes",
+    "Huile essentielle de tea tree pure sur la paupière",
+    "Collyre antiallergique"
+   ],
+   "bon": 1,
+   "expl": "L'hygiène palpébrale traite le terrain. Aucune huile essentielle pure sur les paupières."
+  },
+  {
+   "q": "Œil rouge chez un porteur de lentilles : conduite ?",
+   "choix": [
+    "Larmes artificielles",
+    "Collyre antiseptique 7 jours",
+    "Avis ophtalmologique le jour même",
+    "Changer de solution d'entretien"
+   ],
+   "bon": 2,
+   "expl": "Risque de kératite infectieuse."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

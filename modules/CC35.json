@@ -1,0 +1,178 @@
+{
+ "id": "CC35",
+ "titre": "Le reflux gastro-œsophagien",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Repérer les signes d'alarme.",
+  "Choisir entre antiacide, alginate et inhibiteur de la pompe à protons.",
+  "Proposer les alternatives naturelles et connaître leurs limites.",
+  "Sécuriser la délivrance des inhibiteurs de la pompe à protons au long cours."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Difficulté ou douleur à avaler, amaigrissement, vomissements répétés.",
+      "Selles noires, vomissements sanglants, anémie.",
+      "Douleur thoracique à l'effort ou irradiant au bras ou à la mâchoire : 15.",
+      "Premiers symptômes après 50 ans.",
+      "Symptômes plus de deux fois par semaine, ou persistants après 2 semaines de traitement.",
+      "Toux chronique, enrouement, asthme associés."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Symptômes occasionnels : alginate ou antiacide. Symptômes rapprochés : cure courte d'inhibiteur de la pompe à protons, avec un alginate pour l'effet immédiat."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Alginate",
+       "q": "Après les trois repas et au coucher. Effet barrière rapide ; utilisable pendant la grossesse.",
+       "e": "Gaviscon, Gavisconell, génériques"
+      },
+      {
+       "t": "Classique",
+       "n": "Antiacide",
+       "q": "À la demande, au moment des brûlures. À 2 heures de distance des autres médicaments.",
+       "e": "Maalox, Rennie, Xolaam"
+      },
+      {
+       "t": "Classique",
+       "n": "Inhibiteur de la pompe à protons en vente libre",
+       "q": "Une prise le matin 30 minutes avant le petit-déjeuner, 14 jours au plus sans avis. Effet complet en 2 à 3 jours.",
+       "e": "Oméprazole, ésoméprazole, pantoprazole 20 mg"
+      },
+      {
+       "t": "Naturel",
+       "n": "Lithothamne, argile blanche, gel d'aloe vera à boire",
+       "q": "Effet tampon ou pansement. Argile à 2 heures des médicaments.",
+       "e": "Gélules de lithothamne, Gastro-Aid"
+      },
+      {
+       "t": "Naturel",
+       "n": "Réglisse, mélisse, guimauve en tisane ou en comprimés",
+       "q": "Digestion lente et brûlures légères. Pas de réglisse chez l'hypertendu.",
+       "e": "Tisanes digestives, Digest-Aid"
+      },
+      {
+       "t": "Matériel",
+       "n": "Réhausseurs de tête de lit ou oreiller incliné",
+       "q": "Reflux nocturne.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie",
+     "ul": [
+      "Pas de menthe poivrée : elle relâche le sphincter de l'œsophage et aggrave le reflux.",
+      "Digestion difficile sans brûlure : citron ou basilic, 1 goutte sur un support après le repas, chez l'adulte."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Délivrance des inhibiteurs de la pompe à protons",
+   "blocs": [
+    {
+     "ul": [
+      "Au long cours : baisse d'absorption de la vitamine B12, du magnésium, du fer et du calcium ; risque accru d'infections digestives. Signaler à un pharmacien un traitement prolongé sans indication claire.",
+      "Arrêt : progressif, avec un alginate pour passer l'effet rebond.",
+      "Associations fréquentes à vérifier : anti-inflammatoires, aspirine, bisphosphonates, qui entretiennent les symptômes."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme enceinte de 7 mois a des brûlures qui remontent après les repas et la nuit.",
+   "reponse": "Alginate après les repas et au coucher, utilisable pendant la grossesse ; oreiller incliné. Pas d'inhibiteur de la pompe à protons sans avis médical, pas d'huile essentielle."
+  },
+  {
+   "situation": "Un homme de 58 ans prend du Maalox « tous les jours depuis un mois » et se plaint de plus en plus souvent.",
+   "reponse": "Première apparition après 50 ans et symptômes persistants : avis médical. En attendant, alginate après les repas. On vérifie l'absence d'anti-inflammatoire ou d'aspirine en automédication."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quand prendre un alginate ?",
+   "choix": [
+    "À jeun le matin",
+    "Après les repas et au coucher",
+    "Avant le repas",
+    "Une fois par semaine"
+   ],
+   "bon": 1,
+   "expl": "Il forme une barrière au-dessus du contenu gastrique après le repas."
+  },
+  {
+   "q": "Quelle est la durée maximale d'un inhibiteur de la pompe à protons en conseil ?",
+   "choix": [
+    "3 jours",
+    "14 jours",
+    "2 mois",
+    "Sans limite"
+   ],
+   "bon": 1,
+   "expl": "Au-delà, un avis médical est nécessaire."
+  },
+  {
+   "q": "Quelle huile essentielle déconseiller en cas de reflux ?",
+   "choix": [
+    "Citron",
+    "Basilic",
+    "Menthe poivrée",
+    "Lavande"
+   ],
+   "bon": 2,
+   "expl": "Elle diminue le tonus du sphincter inférieur de l'œsophage."
+  },
+  {
+   "q": "Quel signe impose un avis médical ?",
+   "choix": [
+    "Brûlures après un repas copieux",
+    "Difficulté à avaler",
+    "Renvois acides occasionnels",
+    "Gêne en position penchée"
+   ],
+   "bon": 1,
+   "expl": "La dysphagie est un signe d'alarme."
+  },
+  {
+   "q": "Un patient arrête son oméprazole pris depuis un an. Que proposer ?",
+   "choix": [
+    "Arrêt brutal sans rien",
+    "Arrêt progressif avec un alginate",
+    "Doubler la dose avant l'arrêt",
+    "Du charbon"
+   ],
+   "bon": 1,
+   "expl": "Un rebond acide est fréquent pendant quelques semaines."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "ANSM",
+   "url": "https://ansm.sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

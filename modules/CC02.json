@@ -1,0 +1,305 @@
+{
+ "id": "CC02",
+ "titre": "La bronchiolite du nourrisson",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître au comptoir une demande qui évoque une bronchiolite.",
+  "Poser les bonnes questions et savoir quand envoyer chez le médecin ou appeler le 15.",
+  "Expliquer le lavage de nez et les conseils du quotidien.",
+  "Savoir ce qu'on ne délivre pas à un nourrisson qui tousse.",
+  "Répondre aux questions sur la prévention (campagne 2026-2027)."
+ ],
+ "sections": [
+  {
+   "titre": "1. De quoi parle-t-on ?",
+   "blocs": [
+    {
+     "p": "La bronchiolite est une infection virale des petites bronches du nourrisson. Le virus le plus souvent en cause est le VRS (virus respiratoire syncytial). Elle est très contagieuse et revient chaque année, avec un pic de novembre à la fin de l'hiver."
+    },
+    {
+     "ul": [
+      "Environ 30 % des enfants de moins de 2 ans sont touchés chaque hiver.",
+      "Elle est le plus souvent bénigne : 2 à 3 % des nourrissons de moins d'un an sont hospitalisés.",
+      "Elle commence comme un rhume (nez qui coule, petite toux), puis en 2 à 3 jours la toux augmente et la respiration devient rapide et sifflante.",
+      "La phase aiguë dure en moyenne 10 jours. Les 2 premiers jours demandent la surveillance la plus attentive."
+     ]
+    },
+    {
+     "cle": "Il n'existe pas de médicament qui guérit la bronchiolite. Le traitement, c'est le lavage de nez, l'alimentation fractionnée et la surveillance."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les questions à poser au comptoir",
+   "blocs": [
+    {
+     "p": "Un parent demande « quelque chose pour la toux de mon bébé » ou du sérum physiologique « parce qu'il est encombré ». Avant de conseiller, on pose cinq questions."
+    },
+    {
+     "ol": [
+      "Quel âge a-t-il exactement ? A-t-il été prématuré, a-t-il une maladie du cœur ou des poumons ?",
+      "Comment respire-t-il ? Plus vite que d'habitude, avec un sifflement, le ventre ou les côtes qui se creusent ?",
+      "Boit-il normalement ? Combien de biberons ou de tétées a-t-il pris, et en quelle quantité ?",
+      "Comment se comporte-t-il ? Fatigué, mou, grognon, difficile à réveiller ?",
+      "A-t-il de la fièvre ? A-t-il déjà vu un médecin pour cet épisode ?"
+     ]
+    },
+    {
+     "cle": "Un nourrisson qui a une gêne pour respirer doit être examiné par un médecin. L'officine ne pose pas le diagnostic : elle repère, conseille et oriente."
+    },
+    {
+     "p": "Les bébés les plus fragiles : moins de 2 mois, anciens prématurés, maladie cardiaque ou pulmonaire, déficit immunitaire, tabac à la maison. Pour eux, on oriente sans attendre et on prévient un pharmacien."
+    }
+   ]
+  },
+  {
+   "titre": "3. Quand orienter",
+   "blocs": [
+    {
+     "alerte": "Appeler le 15 tout de suite",
+     "ul": [
+      "Lèvres ou tour de la bouche bleutés.",
+      "Pauses dans la respiration.",
+      "Malaise.",
+      "Bébé qui dort tout le temps, très difficile à réveiller."
+     ]
+    },
+    {
+     "alerte": "Médecin dans la journée",
+     "ul": [
+      "Bébé de moins de 6 semaines, quel que soit son état apparent.",
+      "Respiration de plus en plus rapide, ou creusement du thorax à chaque inspiration.",
+      "Il boit moins de la moitié de ses biberons ou tétées sur trois repas de suite.",
+      "Changement de comportement : fatigué, mou, geignard.",
+      "Fièvre chez un bébé de moins de 3 mois, ou fièvre élevée mal supportée."
+     ]
+    },
+    {
+     "p": "Si le bébé a déjà été vu par un médecin et que l'état s'aggrave ou ne s'améliore pas, il doit être revu. Dans le doute, on appelle un pharmacien avant de laisser repartir le parent."
+    }
+   ]
+  },
+  {
+   "titre": "4. Les conseils à donner",
+   "blocs": [
+    {
+     "p": "Un nourrisson respire presque uniquement par le nez. Un nez bouché l'empêche de respirer, de boire et de dormir. Le lavage de nez est donc le geste central."
+    },
+    {
+     "h": "Le lavage de nez, pas à pas"
+    },
+    {
+     "ol": [
+      "Préparer les dosettes de sérum physiologique.",
+      "Allonger le bébé sur le dos ou sur le côté, la tête tournée sur le côté et bien maintenue.",
+      "Placer l'embout à l'entrée de la narine du haut et vider doucement la dosette, sans à-coup.",
+      "Le sérum ressort par l'autre narine avec les sécrétions. Essuyer.",
+      "Tourner la tête de l'autre côté et recommencer avec une nouvelle dosette."
+     ]
+    },
+    {
+     "p": "Quand ? Avant chaque repas, avant le coucher, et dès que le nez est encombré. Le geste n'est pas douloureux, même si le bébé pleure. Proposer de le montrer si le parent hésite."
+    },
+    {
+     "h": "Les autres conseils"
+    },
+    {
+     "ul": [
+      "Fractionner les repas : des quantités plus petites, plus souvent.",
+      "Couchage sur le dos, à plat. Aucun tabac dans le logement ni dans la voiture."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Les produits à conseiller",
+   "blocs": [
+    {
+     "p": "Un parent qui repart avec une seule boîte de dosettes est mal équipé pour dix jours de lavages. On propose le nécessaire complet."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Sérum physiologique en dosettes de 5 mL, en grand conditionnement",
+       "q": "Compter 6 à 10 dosettes par jour pendant 10 jours : proposer d'emblée deux ou trois boîtes.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Spray nasal isotonique pour nourrisson",
+       "q": "Embout souple adapté au nourrisson. Pratique à l'extérieur et pour l'entretien une fois l'épisode passé.",
+       "e": "Physiomer bébé, Stérimar bébé"
+      },
+      {
+       "t": "Matériel",
+       "n": "Mouche-bébé",
+       "q": "En complément du lavage, pour les sécrétions à l'entrée du nez. Penser aux embouts ou filtres de rechange.",
+       "e": "Prorhinel, Nosefrida, modèles électriques"
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol en suspension buvable pédiatrique",
+       "q": "Si fièvre mal tolérée. Dose selon le poids avec la pipette du flacon. Vérifier que les parents en ont un flacon non périmé.",
+       "e": "Doliprane 2,4 %, Dolko"
+      },
+      {
+       "t": "Matériel",
+       "n": "Thermomètre rectal souple ou sans contact",
+       "q": "Indispensable pour suivre un nourrisson malade.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale",
+       "q": "Si le bébé boit moins ou en cas de diarrhée associée, en petites quantités répétées, en attendant l'avis médical.",
+       "e": "Adiaril, Fanolyte"
+      }
+     ]
+    },
+    {
+     "alerte": "Aromathérapie et naturel : rien chez le nourrisson",
+     "ul": [
+      "Aucune huile essentielle par voie cutanée, orale ou en diffusion dans la chambre.",
+      "Pas de baume pectoral, pas de sirop à base de plantes."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Ce qu'on ne délivre pas",
+   "blocs": [
+    {
+     "ul": [
+      "Sirops contre la toux et fluidifiants bronchiques : contre-indiqués chez le nourrisson.",
+      "Baumes, suppositoires et inhalations contenant du camphre, de l'eucalyptol ou du menthol : contre-indiqués chez le jeune enfant.",
+      "Huiles essentielles : pas chez le nourrisson.",
+      "Antibiotiques, bronchodilatateurs, corticoïdes : ils n'ont pas leur place dans la bronchiolite, sauf décision du médecin dans un cas particulier."
+     ]
+    },
+    {
+     "p": "La kinésithérapie respiratoire n'est plus recommandée de façon systématique. Si le médecin en a prescrit, on ne remet pas l'ordonnance en cause devant le parent ; en cas de question, voir un pharmacien."
+    },
+    {
+     "cle": "La phrase utile : « La toux aide votre bébé à dégager ses bronches. On ne la bloque pas, on l'aide en lui lavant le nez. »"
+    }
+   ]
+  },
+  {
+   "titre": "7. La prévention : campagne 2026-2027",
+   "blocs": [
+    {
+     "p": "Campagne du 14 septembre 2026 au 28 février 2027."
+    },
+    {
+     "ul": [
+      "Pendant la grossesse : le vaccin Abrysvo, une injection entre 32 et 36 semaines d'aménorrhée (8e mois). Il peut être fait à la pharmacie. Il est pris en charge à 100 %. Le bébé est protégé dès la naissance.",
+      "Après la naissance : un anticorps, Beyfortus ou Enflonsia, en une injection, à la maternité ou en ville. Il est prescrit par un médecin ou une sage-femme, délivré à la pharmacie en ville (remboursé à 65 %) et injecté par un médecin, une sage-femme ou un infirmier.",
+      "Rattrapage : les bébés nés entre le 21 février et le 13 septembre 2026 peuvent aussi recevoir l'anticorps en ville.",
+      "C'est l'un ou l'autre : si la maman a été vaccinée au moins 14 jours avant la naissance, le bébé n'a en principe pas besoin de l'anticorps."
+     ]
+    },
+    {
+     "p": "Au comptoir : une femme enceinte au 3e trimestre entre septembre et janvier ? On lui parle de la vaccination et on lui propose un rendez-vous avec un pharmacien. Ces produits se conservent au réfrigérateur : on le rappelle à la délivrance."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une maman demande un sirop pour la toux pour son bébé de 4 mois. Il tousse depuis hier soir, « ça siffle un peu », et il n'a bu que la moitié de ses deux derniers biberons.",
+   "reponse": "Pas de sirop : ils sont contre-indiqués à cet âge. Respiration sifflante et baisse des biberons : le bébé doit voir un médecin aujourd'hui. En attendant, on montre le lavage de nez, on conseille de fractionner les repas et on donne les signes qui imposent d'appeler le 15. On prévient un pharmacien."
+  },
+  {
+   "situation": "Un papa achète du sérum physiologique. Son bébé de 5 semaines a le nez pris depuis ce matin, sans fièvre, et « respire un peu vite ».",
+   "reponse": "L'âge suffit à décider : avant 6 semaines, un bébé qui a une gêne respiratoire doit être vu en urgence, même s'il semble aller bien. On appelle un pharmacien tout de suite et on oriente vers le médecin ou les urgences pédiatriques sans attendre."
+  },
+  {
+   "situation": "Une cliente enceinte de 7 mois et demi vient chercher ses vitamines début décembre. Elle n'a jamais entendu parler de la prévention de la bronchiolite.",
+   "reponse": "On lui explique qu'un vaccin fait au 8e mois protège son bébé dès la naissance, qu'il est pris en charge à 100 % et qu'il peut être fait à la pharmacie. On lui propose d'en parler avec un pharmacien et de prendre rendez-vous. Si elle préfère, son bébé pourra recevoir un anticorps à la maternité."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le geste central dans la prise en charge d'une bronchiolite à la maison ?",
+   "choix": [
+    "Un sirop fluidifiant matin et soir",
+    "Le lavage de nez au sérum physiologique",
+    "Des séances de kinésithérapie respiratoire",
+    "Un antibiotique pendant 6 jours"
+   ],
+   "bon": 1,
+   "expl": "Le nourrisson respire par le nez. Le lavage de nez, les repas fractionnés et la surveillance sont le traitement. Aucun médicament ne guérit la bronchiolite."
+  },
+  {
+   "q": "Un parent demande un sirop antitussif pour son bébé de 6 mois qui tousse. Que faites-vous ?",
+   "choix": [
+    "Je délivre un sirop pour toux sèche",
+    "Je délivre un fluidifiant",
+    "Je ne délivre pas de sirop, je questionne et j'oriente si besoin",
+    "Je conseille un baume à l'eucalyptus"
+   ],
+   "bon": 2,
+   "expl": "Antitussifs et fluidifiants sont contre-indiqués chez le nourrisson, tout comme les baumes au camphre, à l'eucalyptol ou au menthol."
+  },
+  {
+   "q": "Lequel de ces signes impose d'appeler le 15 immédiatement ?",
+   "choix": [
+    "Le nez qui coule clair",
+    "Une toux qui dure depuis 4 jours",
+    "Des pauses dans la respiration",
+    "Un bébé qui pleure pendant le lavage de nez"
+   ],
+   "bon": 2,
+   "expl": "Pauses respiratoires, lèvres bleutées, malaise ou bébé très difficile à réveiller : c'est le 15, tout de suite."
+  },
+  {
+   "q": "Un bébé de 5 semaines a le nez pris et respire un peu vite, sans fièvre. Que dites-vous ?",
+   "choix": [
+    "Lavez-lui le nez et revenez dans 3 jours si ça continue",
+    "Il doit être vu par un médecin sans attendre",
+    "Donnez-lui du paracétamol",
+    "Ce n'est rien sans fièvre"
+   ],
+   "bon": 1,
+   "expl": "Avant 6 semaines, la surveillance se fait à l'hôpital : on oriente tout de suite, même si le bébé paraît bien."
+  },
+  {
+   "q": "Une femme enceinte de 33 semaines d'aménorrhée vous interroge en novembre sur la prévention de la bronchiolite. Quelle réponse est juste ?",
+   "choix": [
+    "Rien n'existe avant la naissance",
+    "Elle peut être vaccinée à la pharmacie, entre 32 et 36 semaines",
+    "Le vaccin se fait seulement à l'hôpital",
+    "Il faut attendre que le bébé ait 2 mois"
+   ],
+   "bon": 1,
+   "expl": "Le vaccin Abrysvo se fait entre 32 et 36 semaines d'aménorrhée, à la pharmacie ou en établissement de santé, pendant la campagne. Sinon, le bébé peut recevoir un anticorps après la naissance."
+  },
+  {
+   "q": "Un parent achète une boîte de 10 dosettes de sérum physiologique pour une bronchiolite débutante. Que proposez-vous ?",
+   "choix": [
+    "Rien de plus",
+    "Un grand conditionnement de dosettes, un mouche-bébé et la vérification du paracétamol et du thermomètre",
+    "Un sirop à base de plantes",
+    "Un baume pectoral pour bébé"
+   ],
+   "bon": 1,
+   "expl": "Dix jours de lavages demandent plusieurs dizaines de dosettes. Le conseil complet évite un retour en urgence."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé : prise en charge du premier épisode de bronchiolite aiguë du nourrisson (2019)",
+   "url": "https://www.has-sante.fr/jcms/p_3118113/fr/prise-en-charge-du-1er-episode-de-bronchiolite-aigue-chez-le-nourrisson-de-moins-de-12-mois"
+  },
+  {
+   "nom": "Haute Autorité de santé : lavage de nez et surveillance par les parents",
+   "url": "https://www.has-sante.fr/jcms/p_3118107/fr/"
+  },
+  {
+   "nom": "Agence régionale de santé : campagne de prévention 2026-2027",
+   "url": "https://www.iledefrance.ars.sante.fr/bronchiolite-des-nourrissons-la-campagne-de-prevention-2026-2027"
+  }
+ ]
+}

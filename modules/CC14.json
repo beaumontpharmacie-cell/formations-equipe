@@ -1,0 +1,177 @@
+{
+ "id": "CC14",
+ "titre": "L'arthrose",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Distinguer une poussée d'arthrose de ce qui doit être orienté.",
+  "Choisir l'antalgique de conseil selon le terrain.",
+  "Proposer un traitement de fond, un soin local et du matériel adaptés.",
+  "Connaître les limites des produits naturels et de l'aromathérapie."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Articulation rouge, chaude, très gonflée, ou fièvre : arthrite à écarter.",
+      "Douleur nocturne qui réveille, raideur matinale de plus de 30 minutes.",
+      "Douleur après une chute, blocage ou dérobement du genou.",
+      "Douleur non soulagée après 5 jours d'antalgique bien conduit."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Trois niveaux à proposer ensemble : un antalgique pour la poussée, un soin local, un traitement de fond en cure."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Première intention. Rappeler la dose maximale et les associations cachées.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Anti-inflammatoire en gel ou en emplâtre (diclofénac)",
+       "q": "Genou, main : efficacité proche de la voie orale avec moins de risques. Pas sur peau lésée, pas d'exposition solaire.",
+       "e": "Voltarène Emulgel, Flector, génériques"
+      },
+      {
+       "t": "Classique",
+       "n": "Ibuprofène par voie orale en cure courte",
+       "q": "Seulement si le terrain le permet : pas après 65 ans sans avis, ni en cas d'insuffisance rénale ou cardiaque, d'ulcère, d'anticoagulant, d'antihypertenseur de type IEC ou sartan avec diurétique.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Patchs et ceintures chauffants",
+       "q": "Douleur mécanique et raideur. Pas sur une articulation inflammatoire.",
+       "e": "Thermacare, Syntholkiné"
+      },
+      {
+       "t": "Matériel",
+       "n": "Genouillère, orthèse de pouce, canne, semelles",
+       "q": "Soulagent en déchargeant l'articulation. Essayage au comptoir.",
+       "e": "Thuasne, Gibaud, Donjoy"
+      },
+      {
+       "t": "Classique",
+       "n": "Chondroïtine ou glucosamine",
+       "q": "Traitement de fond en cure de 3 à 6 mois, effet retardé de plusieurs semaines : l'annoncer pour éviter l'abandon.",
+       "e": "Chondrosulf, Structum, Dolenio"
+      },
+      {
+       "t": "Naturel",
+       "n": "Harpagophytum, curcuma, cassis, collagène",
+       "q": "Cures de 1 à 3 mois. Curcuma : pas sous anticoagulant ni en cas de pathologie biliaire ou hépatique. Harpagophytum : pas en cas d'ulcère.",
+       "e": "Arkogélules, Cartimotil, Chondro-Aid"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Gaulthérie couchée et eucalyptus citronné dilués dans une huile d'arnica",
+       "q": "Massage 3 fois par jour sur l'articulation. Gaulthérie interdite sous anticoagulant, en cas d'allergie à l'aspirine, chez la femme enceinte et l'enfant.",
+       "e": "Roll-on articulations Puressentiel, Pranarôm Aromalgic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Points de vigilance",
+   "blocs": [
+    {
+     "ul": [
+      "Vérifier le traitement habituel avant tout anti-inflammatoire, y compris en gel sur de grandes surfaces.",
+      "Tramadol ou codéine sur ordonnance : somnolence, constipation (proposer un laxatif osmotique), risque de chute.",
+      "Injection d'acide hyaluronique prescrite : délivrance et conservation selon la spécialité."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme de 68 ans, hypertendue sous sartan et diurétique, souffre du genou à la marche depuis 2 semaines. Elle demande de l'ibuprofène.",
+   "reponse": "Pas d'ibuprofène oral sur ce terrain. Paracétamol, gel de diclofénac sur le genou, genouillère, et proposition d'une cure de chondroïtine en expliquant le délai d'action. Avis médical si pas d'amélioration."
+  },
+  {
+   "situation": "Un homme de 55 ans sous Xarelto veut « quelque chose de naturel » pour ses mains.",
+   "reponse": "On écarte curcuma, gaulthérie et harpagophytum à forte dose. On propose le collagène ou la chondroïtine en cure, la chaleur locale, une orthèse de repos pour le pouce."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est l'anti-inflammatoire de conseil à privilégier pour une arthrose du genou ?",
+   "choix": [
+    "Ibuprofène oral 10 jours",
+    "Diclofénac en gel",
+    "Aspirine",
+    "Kétoprofène oral"
+   ],
+   "bon": 1,
+   "expl": "La voie locale offre un bon rapport efficacité-risque sur le genou et la main."
+  },
+  {
+   "q": "Quelle information accompagne la délivrance de chondroïtine ?",
+   "choix": [
+    "Effet en 48 heures",
+    "Effet retardé, cure de plusieurs mois",
+    "À prendre seulement en cas de douleur",
+    "Incompatible avec le paracétamol"
+   ],
+   "bon": 1,
+   "expl": "Sans cette information, le patient arrête au bout de quinze jours."
+  },
+  {
+   "q": "Chez quel patient écarter l'huile essentielle de gaulthérie ?",
+   "choix": [
+    "Sportif de 30 ans",
+    "Patient sous anticoagulant",
+    "Patient diabétique",
+    "Patient sous paracétamol"
+   ],
+   "bon": 1,
+   "expl": "Elle contient du salicylate de méthyle, absorbé par la peau."
+  },
+  {
+   "q": "Genou rouge, chaud et gonflé avec 38,5 °C. Conduite ?",
+   "choix": [
+    "Patch chauffant",
+    "Gel anti-inflammatoire",
+    "Médecin le jour même",
+    "Cure de curcuma"
+   ],
+   "bon": 2,
+   "expl": "Une arthrite, notamment septique, doit être écartée."
+  },
+  {
+   "q": "Quel complément écarter chez un patient sous anti-vitamine K ?",
+   "choix": [
+    "Collagène",
+    "Curcuma",
+    "Chondroïtine",
+    "Vitamine D"
+   ],
+   "bon": 1,
+   "expl": "Le curcuma peut majorer le risque hémorragique."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

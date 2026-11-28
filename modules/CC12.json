@@ -1,0 +1,171 @@
+{
+ "id": "CC12",
+ "titre": "Les jambes lourdes",
+ "duree": "8 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Écarter une phlébite et les autres urgences.",
+  "Construire un conseil complet : veinotonique, compression, soin local.",
+  "Savoir proposer une alternative naturelle ou en aromathérapie.",
+  "Adapter le conseil à la grossesse."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin le jour même ou 15",
+     "ul": [
+      "Un seul mollet gonflé, douloureux, chaud ou rouge : phlébite jusqu'à preuve du contraire.",
+      "Essoufflement ou douleur thoracique associés.",
+      "Cordon dur et rouge sur le trajet d'une veine.",
+      "Plaie de jambe qui ne cicatrise pas, œdème des deux jambes d'apparition récente chez un patient cardiaque ou rénal."
+     ]
+    },
+    {
+     "p": "En dehors de ces cas : lourdeurs en fin de journée, aggravées par la chaleur et la station debout, soulagées par la marche et la surélévation. C'est le terrain du conseil."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "cle": "Le conseil complet associe trois produits : un veinotonique par voie orale, une compression, un soin local frais."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Veinotonique oral à base de flavonoïdes (diosmine, hespéridine, troxérutine)",
+       "q": "En cure de 1 à 3 mois, à renouveler aux périodes chaudes. Non remboursé : annoncer le prix et la durée de cure.",
+       "e": "Daflon 1000, Ginkor Fort, génériques de diosmine"
+      },
+      {
+       "t": "Matériel",
+       "n": "Chaussettes, bas ou collants de compression de classe 2",
+       "q": "Le traitement le plus efficace. À enfiler le matin au lever. Prise de mesures le matin ; remboursés sur ordonnance : inciter à en demander une.",
+       "e": "Sigvaris, Thuasne, Radiante, Innothera"
+      },
+      {
+       "t": "Classique",
+       "n": "Gel ou spray effet froid",
+       "q": "Massage de bas en haut le soir, à conserver au réfrigérateur. Complément immédiat du veinotonique.",
+       "e": "Gel Jouvence, Rap Phyto, Akiléïne jambes lourdes"
+      },
+      {
+       "t": "Naturel",
+       "n": "Vigne rouge, marron d'Inde, hamamélis, mélilot",
+       "q": "En gélules, ampoules ou tisane, en cure d'un mois. Mélilot : prudence sous anticoagulant.",
+       "e": "Antistax, Arkogélules vigne rouge, Veinoflux"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Cyprès, lentisque pistachier et menthe poivrée dilués dans une huile de calophylle",
+       "q": "Massage ascendant le soir, 3 semaines. Pas de cyprès en cas d'antécédent de cancer hormonodépendant ; pas chez la femme enceinte ni l'enfant.",
+       "e": "Roll-on circulation Puressentiel, Pranarôm"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bas de contention de voyage",
+       "q": "Trajet de plus de 4 heures en avion, car ou voiture : à proposer à tout patient avec insuffisance veineuse.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Femme enceinte : compression de classe 2 en première intention, gel frais sans huile essentielle. Veinotonique oral seulement sur avis médical."
+    }
+   ]
+  },
+  {
+   "titre": "3. Faire vivre le conseil",
+   "blocs": [
+    {
+     "ul": [
+      "Devant une demande de crème seule : proposer la cure orale et la compression, en expliquant que le gel soulage mais ne traite pas.",
+      "Devant une ordonnance de bas : proposer le gel frais, l'enfile-bas, une deuxième paire pour le lavage, le produit de lavage adapté.",
+      "En été et avant un voyage : remettre en avant les veinotoniques et les sprays frais."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une vendeuse de 45 ans, debout toute la journée, demande « une crème pour les jambes lourdes ». Pas de douleur localisée, les deux jambes sont concernées.",
+   "reponse": "Conseil en trois temps : cure de veinotonique oral d'un mois, chaussettes de compression de classe 2 portées au travail (suggérer une ordonnance pour le remboursement), gel frais le soir. Alternative naturelle possible : vigne rouge."
+  },
+  {
+   "situation": "Un homme de 60 ans, de retour d'un vol long-courrier, a le mollet gauche gonflé et douloureux depuis hier. Il demande un gel.",
+   "reponse": "Aucun produit : suspicion de phlébite. Médecin ou urgences le jour même, sans massage du mollet. On prévient un pharmacien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le traitement le plus efficace de l'insuffisance veineuse ?",
+   "choix": [
+    "Le gel frais",
+    "La compression de classe 2",
+    "La tisane de vigne rouge",
+    "Les douches froides"
+   ],
+   "bon": 1,
+   "expl": "La compression est le traitement de référence ; les autres produits la complètent."
+  },
+  {
+   "q": "Quand prendre les mesures pour des bas de compression ?",
+   "choix": [
+    "Le soir",
+    "Le matin",
+    "Après la marche",
+    "Peu importe"
+   ],
+   "bon": 1,
+   "expl": "Le matin, avant l'apparition de l'œdème."
+  },
+  {
+   "q": "Quelle huile essentielle circulatoire est déconseillée après un cancer du sein ?",
+   "choix": [
+    "Lentisque pistachier",
+    "Menthe poivrée",
+    "Cyprès",
+    "Hélichryse"
+   ],
+   "bon": 2,
+   "expl": "Le cyprès est écarté en cas d'antécédent de cancer hormonodépendant."
+  },
+  {
+   "q": "Un mollet unique gonflé, chaud et douloureux : que conseillez-vous ?",
+   "choix": [
+    "Veinotonique et gel",
+    "Bas de classe 2",
+    "Médecin le jour même",
+    "Massage à l'arnica"
+   ],
+   "bon": 2,
+   "expl": "Phlébite à écarter en urgence, sans massage."
+  },
+  {
+   "q": "Une cliente achète un gel jambes lourdes. Quelle proposition complète le mieux le conseil ?",
+   "choix": [
+    "Rien",
+    "Une cure de veinotonique oral et une compression",
+    "Un antalgique",
+    "Un diurétique"
+   ],
+   "bon": 1,
+   "expl": "Le gel soulage ; la voie orale et la compression traitent."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

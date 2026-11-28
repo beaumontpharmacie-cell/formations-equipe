@@ -1,0 +1,221 @@
+{
+ "id": "CC37",
+ "titre": "Le zona",
+ "duree": "7 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Reconnaître un zona et les localisations qui sont des urgences.",
+  "Comprendre l'ordonnance : antiviral, antalgiques, soins locaux.",
+  "Connaître la vaccination Shingrix et la proposer aux bons patients."
+ ],
+ "sections": [
+  {
+   "titre": "1. Reconnaître et orienter",
+   "blocs": [
+    {
+     "p": "Réactivation du virus de la varicelle : douleur à type de brûlure, puis éruption de vésicules en bande, d'un seul côté du corps. Le délai compte : l'antiviral doit être débuté dans les 72 heures qui suivent le début de l'éruption."
+    },
+    {
+     "alerte": "Médecin le jour même",
+     "ul": [
+      "Zona du visage, surtout front, paupière ou aile du nez : risque oculaire, avis ophtalmologique.",
+      "Zona de l'oreille, avec ou sans paralysie faciale.",
+      "Patient immunodéprimé : traitement hospitalier possible.",
+      "Patient de 50 ans et plus dans les 72 premières heures : il relève d'un antiviral."
+     ]
+    },
+    {
+     "cle": "Une éruption unilatérale douloureuse chez un patient de plus de 50 ans : on ne conseille pas une crème, on fait voir un médecin dans la journée."
+    }
+   ]
+  },
+  {
+   "titre": "2. L'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Antiviral oral (valaciclovir ou famciclovir) pendant 7 jours. Objectif : limiter les douleurs post-zostériennes et les complications oculaires. Dose à adapter à la fonction rénale ; bonne hydratation chez le sujet âgé.",
+      "Antalgiques par paliers : paracétamol, puis paracétamol-codéine ou tramadol.",
+      "Douleurs post-zostériennes (au-delà de la cicatrisation) : amitriptyline, gabapentine, prégabaline, emplâtre de lidocaïne sur peau cicatrisée.",
+      "Soins locaux : douche à l'eau tiède et savon doux, antiseptique aqueux type chlorhexidine si besoin."
+     ]
+    },
+    {
+     "alerte": "À ne pas délivrer sur les lésions",
+     "ul": [
+      "Talc, crèmes, pommades, gels : ils favorisent la macération et la surinfection.",
+      "Antiviraux ou antibiotiques locaux, dermocorticoïdes."
+     ]
+    },
+    {
+     "p": "Vérifier à la délivrance : fonction rénale connue chez le sujet âgé, association tramadol et antidépresseur, somnolence et risque de chute avec gabapentine ou prégabaline."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "p": "L'antiviral et les antalgiques viennent de l'ordonnance. Le conseil associé porte sur les soins locaux, la cicatrisation et la douleur résiduelle."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Antiseptique aqueux à la chlorhexidine en unidoses",
+       "q": "Une à deux applications par jour sur les lésions, sans frotter.",
+       "e": "Chlorhexidine aqueuse unidoses, Diaseptyl"
+      },
+      {
+       "t": "Matériel",
+       "n": "Compresses stériles non tissées et pansements non adhérents",
+       "q": "Pour protéger les zones de frottement sans coller aux vésicules.",
+       "e": "Interfaces type Urgotul, Mepitel"
+      },
+      {
+       "t": "Classique",
+       "n": "Crème réparatrice au cuivre et au zinc",
+       "q": "Uniquement une fois les croûtes tombées, pour limiter les marques.",
+       "e": "Cicalfate, Cicaplast, Cicabio"
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire indice 50+",
+       "q": "Sur la zone cicatrisée pendant plusieurs mois : risque de taches pigmentées.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Vitamines du groupe B et magnésium",
+       "q": "En accompagnement des douleurs nerveuses qui se prolongent, en cure d'un mois.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Menthe poivrée et ravintsara diluées à 10 % dans une huile de millepertuis ou de calophylle",
+       "q": "Sur peau cicatrisée et zone limitée, pour les douleurs résiduelles, 3 fois par jour. Adulte uniquement ; pas chez la femme enceinte ni l'épileptique. Le millepertuis est photosensibilisant.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Contagion",
+   "blocs": [
+    {
+     "p": "Le liquide des vésicules peut transmettre la varicelle à une personne non immunisée, pas un zona. Tant que les lésions ne sont pas croûteuses : pas de contact avec une femme enceinte non immunisée, un nouveau-né ou une personne immunodéprimée."
+    }
+   ]
+  },
+  {
+   "titre": "5. La vaccination",
+   "blocs": [
+    {
+     "ul": [
+      "Shingrix, vaccin recombinant avec adjuvant, non vivant.",
+      "Recommandé chez tous les adultes de 65 ans et plus, et chez les immunodéprimés dès 18 ans.",
+      "Deux doses intramusculaires à 2 mois d'intervalle (jusqu'à 6 mois si besoin, 1 mois si l'immunisation est urgente).",
+      "Après un zona ou un vaccin Zostavax : attendre au moins un an, puis schéma complet à deux doses.",
+      "Remboursé à 65 % dans ces indications. Prescription et injection possibles par le pharmacien.",
+      "Peut être fait le même jour que la grippe, le Covid ou le rappel dTP, sur un autre site."
+     ]
+    },
+    {
+     "p": "Prévenir le patient : réactions locales et générales fréquentes pendant 2 à 3 jours (douleur au bras, fatigue, fièvre, courbatures). Elles ne doivent pas faire renoncer à la seconde dose."
+    },
+    {
+     "cle": "Le bon moment pour en parler : les 65 ans, la campagne grippe, et toute délivrance d'un traitement immunosuppresseur."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 71 ans montre une plaque rouge avec des vésicules sur le front et la paupière droite, apparue hier, très douloureuse. Il demande une crème.",
+   "reponse": "Zona ophtalmique probable : aucune crème. Médecin le jour même, avec avis ophtalmologique. On est dans les 72 heures : l'antiviral est indiqué. On prévient un pharmacien."
+  },
+  {
+   "situation": "Une femme de 67 ans vient pour son vaccin grippe. Elle a eu un zona il y a 3 ans.",
+   "reponse": "Elle relève de Shingrix : plus de 65 ans, zona datant de plus d'un an. On propose la première dose, possible le même jour que la grippe, et on fixe la seconde dans 2 mois."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Dans quel délai après le début de l'éruption l'antiviral doit-il être débuté ?",
+   "choix": [
+    "24 heures",
+    "72 heures",
+    "7 jours",
+    "Pas de délai"
+   ],
+   "bon": 1,
+   "expl": "Dans les 72 heures suivant l'apparition des vésicules."
+  },
+  {
+   "q": "Quelle localisation impose un avis médical le jour même, quel que soit l'âge ?",
+   "choix": [
+    "Thorax",
+    "Lombaire",
+    "Front et aile du nez",
+    "Cuisse"
+   ],
+   "bon": 2,
+   "expl": "Le zona ophtalmique expose à des complications oculaires graves."
+  },
+  {
+   "q": "Que peut-on appliquer sur les vésicules ?",
+   "choix": [
+    "Talc",
+    "Crème à l'aciclovir",
+    "Dermocorticoïde",
+    "Rien d'autre qu'une toilette et un antiseptique aqueux"
+   ],
+   "bon": 3,
+   "expl": "Talc, crèmes et topiques favorisent macération et surinfection."
+  },
+  {
+   "q": "Quel est le schéma Shingrix chez un adulte de 68 ans ?",
+   "choix": [
+    "Une dose unique",
+    "Deux doses à 2 mois d'intervalle",
+    "Trois doses sur 6 mois",
+    "Une dose tous les ans"
+   ],
+   "bon": 1,
+   "expl": "Deux doses espacées de 2 mois, jusqu'à 6 mois si besoin."
+  },
+  {
+   "q": "Un patient de 70 ans a eu un zona il y a 4 mois. Quand le vacciner ?",
+   "choix": [
+    "Tout de suite",
+    "Au moins un an après le zona",
+    "Jamais, il est immunisé",
+    "Dans 5 ans"
+   ],
+   "bon": 1,
+   "expl": "Un délai d'au moins un an est requis, puis schéma complet à deux doses."
+  },
+  {
+   "q": "Les croûtes d'un zona thoracique viennent de tomber, la patiente garde des douleurs. Que proposez-vous ?",
+   "choix": [
+    "Du talc",
+    "Une crème réparatrice, un écran solaire et un mélange menthe poivrée-ravintsara dilué",
+    "Un dermocorticoïde",
+    "Rien, cela passera"
+   ],
+   "bon": 1,
+   "expl": "Après cicatrisation : réparation, protection solaire, et aromathérapie diluée sur peau saine pour la douleur. Douleur persistante : avis médical."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé : recommandations vaccinales contre le zona, place de Shingrix (2024)",
+   "url": "https://has-sante.fr/jcms/p_3498915/fr/recommandations-vaccinales-contre-le-zona-place-du-vaccin-shingrix"
+  },
+  {
+   "nom": "Ministère de la santé : zona, vaccination",
+   "url": "https://sante.fr/zona-1"
+  }
+ ]
+}

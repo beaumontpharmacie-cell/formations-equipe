@@ -1,0 +1,250 @@
+{
+ "id": "CC03",
+ "titre": "La contraception hormonale régulière",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Identifier le type de pilule pour appliquer le bon délai d'oubli.",
+  "Gérer un oubli au comptoir, contraception d'urgence comprise.",
+  "Repérer les interactions qui font perdre l'efficacité.",
+  "Connaître les règles de renouvellement et de prise en charge."
+ ],
+ "sections": [
+  {
+   "titre": "1. Identifier la contraception",
+   "blocs": [
+    {
+     "ul": [
+      "Estroprogestatifs : pilules combinées (lévonorgestrel en première intention), patch, anneau vaginal.",
+      "Progestatifs seuls : désogestrel 75 µg, lévonorgestrel 30 µg (Microval), drospirénone 4 mg (Slinda, 24 actifs + 4 placebos), implant, dispositif intra-utérin hormonal."
+     ]
+    },
+    {
+     "cle": "Avant de répondre à une question d'oubli : quel est le nom exact de la pilule, depuis combien d'heures, et à quel endroit de la plaquette ?"
+    }
+   ]
+  },
+  {
+   "titre": "2. L'oubli de pilule",
+   "blocs": [
+    {
+     "h": "Délai toléré"
+    },
+    {
+     "ul": [
+      "Pilule combinée : 12 heures.",
+      "Désogestrel 75 µg : 12 heures.",
+      "Microval : 3 heures.",
+      "Slinda : 24 heures."
+     ]
+    },
+    {
+     "h": "Au-delà du délai"
+    },
+    {
+     "ol": [
+      "Prendre tout de suite le comprimé oublié, même si cela fait deux comprimés le même jour, puis continuer la plaquette à l'heure habituelle.",
+      "Préservatifs pendant 7 jours.",
+      "Rapport dans les 5 jours précédents : contraception d'urgence.",
+      "Pilule combinée, oubli dans la dernière semaine de comprimés actifs : enchaîner la plaquette suivante sans arrêt et sans prendre les placebos."
+     ]
+    },
+    {
+     "p": "Vomissements ou diarrhée sévère dans les 3 à 4 heures qui suivent la prise : même conduite qu'un oubli."
+    },
+    {
+     "h": "Contraception d'urgence"
+    },
+    {
+     "ul": [
+      "Lévonorgestrel 1,5 mg : jusqu'à 72 heures. Ulipristal 30 mg : jusqu'à 120 heures.",
+      "Après un oubli de pilule, préférer le lévonorgestrel : l'ulipristal et les progestatifs se gênent mutuellement. Après ulipristal, la contraception hormonale est reprise 5 jours plus tard, avec préservatifs dans l'intervalle.",
+      "Délivrance sans ordonnance, gratuite, quel que soit l'âge."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les interactions",
+   "blocs": [
+    {
+     "alerte": "Perte d'efficacité contraceptive",
+     "ul": [
+      "Inducteurs enzymatiques : rifampicine, rifabutine, carbamazépine, phénytoïne, phénobarbital, topiramate à forte dose, certains antirétroviraux, modafinil.",
+      "Millepertuis, y compris en tisane ou complément.",
+      "Effet persistant environ 4 semaines après l'arrêt de l'inducteur."
+     ]
+    },
+    {
+     "p": "Lamotrigine : les estroprogestatifs diminuent ses concentrations, avec un risque de crises. Toute association est à signaler à un pharmacien."
+    }
+   ]
+  },
+  {
+   "titre": "4. Sécurité des estroprogestatifs",
+   "blocs": [
+    {
+     "ul": [
+      "Situations qui doivent faire vérifier la prescription : tabac après 35 ans, migraine avec aura, antécédent de phlébite ou d'embolie, hypertension non contrôlée, post-partum et allaitement récents.",
+      "Le risque thromboembolique est maximal la première année et à chaque reprise après une pause."
+     ]
+    },
+    {
+     "alerte": "Urgences",
+     "ul": [
+      "Douleur et gonflement d'un mollet.",
+      "Essoufflement brutal, douleur thoracique.",
+      "Céphalée brutale et inhabituelle, trouble visuel, faiblesse d'un côté."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Contraception d'urgence au lévonorgestrel",
+       "q": "À proposer dès qu'un oubli dépasse le délai avec un rapport dans les 5 jours. Suggérer d'en garder une d'avance.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Préservatifs",
+       "q": "Systématiques pendant 7 jours après un oubli et sous inducteur enzymatique. Pris en charge avant 26 ans pour certaines marques.",
+       "e": "Eden, Sortez couverts"
+      },
+      {
+       "t": "Matériel",
+       "n": "Test de grossesse",
+       "q": "Trois semaines après le rapport à risque, ou en l'absence de règles.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotiques vaginaux et soin lavant intime doux",
+       "q": "Sécheresse, mycoses à répétition ou inconfort sous pilule.",
+       "e": "Gynophilus, Médigyne ; Saforelle, Hydralin"
+      },
+      {
+       "t": "Classique",
+       "n": "Lubrifiant à base d'eau ou hydratant vaginal",
+       "q": "Sécheresse sous progestatif. Compatible avec les préservatifs.",
+       "e": "Monasens, Mucogyne"
+      },
+      {
+       "t": "Classique",
+       "n": "Soins dermocosmétiques pour peau à imperfections",
+       "q": "Acné sous progestatif ou à l'arrêt d'une pilule : nettoyant doux, soin kératolytique, écran solaire.",
+       "e": "Effaclar, Cleanance, Sébium"
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium et vitamine B6",
+       "q": "Syndrome prémenstruel, irritabilité, tension mammaire, en cure de 1 à 3 mois.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Millepertuis sous toutes ses formes, y compris en tisane « moral » ou « sommeil ».",
+      "Charbon actif à moins de 3 heures de la pilule."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Renouvellement et prise en charge",
+   "blocs": [
+    {
+     "ul": [
+      "Ordonnance de contraceptif oral datant de moins d'un an et arrivée à son terme : le pharmacien peut dispenser pour 6 mois supplémentaires au maximum.",
+      "Moins de 26 ans : contraception remboursable prise en charge à 100 % sans avance de frais, de même que la consultation et les examens liés.",
+      "Préservatifs pris en charge à 100 % sans ordonnance pour les moins de 26 ans (marques concernées)."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme de 23 ans sous désogestrel 75 µg a oublié sa pilule hier soir : cela fait 16 heures. Elle a eu un rapport avant-hier.",
+   "reponse": "Délai de 12 heures dépassé. Elle prend le comprimé oublié maintenant et continue. Préservatifs 7 jours. Rapport dans les 5 jours : contraception d'urgence, lévonorgestrel de préférence. Gratuit, sans ordonnance."
+  },
+  {
+   "situation": "Une patiente sous pilule combinée vient avec une ordonnance de carbamazépine nouvellement instaurée.",
+   "reponse": "Inducteur enzymatique : la pilule n'est plus fiable pendant le traitement et 4 semaines après. On appelle un pharmacien : préservatifs dès maintenant et contact avec le prescripteur pour une contraception non concernée."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le délai d'oubli toléré pour Microval ?",
+   "choix": [
+    "3 heures",
+    "12 heures",
+    "24 heures",
+    "36 heures"
+   ],
+   "bon": 0,
+   "expl": "3 heures pour le lévonorgestrel microdosé, contre 12 heures pour le désogestrel."
+  },
+  {
+   "q": "Oubli de plus de 12 heures d'une pilule combinée, rapport il y a 2 jours. Quelle réponse est complète ?",
+   "choix": [
+    "Reprendre la pilule suffit",
+    "Comprimé oublié, préservatifs 7 jours, contraception d'urgence",
+    "Arrêter la plaquette",
+    "Attendre les règles"
+   ],
+   "bon": 1,
+   "expl": "Les trois mesures s'additionnent dès que le délai est dépassé avec un rapport dans les 5 jours."
+  },
+  {
+   "q": "Quelle contraception d'urgence privilégier après un oubli de pilule ?",
+   "choix": [
+    "Ulipristal",
+    "Lévonorgestrel",
+    "Deux comprimés de sa pilule",
+    "Aucune"
+   ],
+   "bon": 1,
+   "expl": "L'ulipristal et les progestatifs se gênent mutuellement."
+  },
+  {
+   "q": "Quel produit de conseil rend la pilule inefficace ?",
+   "choix": [
+    "Magnésium",
+    "Millepertuis",
+    "Vitamine D",
+    "Probiotiques"
+   ],
+   "bon": 1,
+   "expl": "Inducteur enzymatique, y compris sous forme de tisane ou de complément."
+  },
+  {
+   "q": "Ordonnance de pilule datant de 10 mois, arrivée à son terme. Que peut faire le pharmacien ?",
+   "choix": [
+    "Rien sans nouvelle ordonnance",
+    "Dispenser jusqu'à 6 mois supplémentaires",
+    "Dispenser un mois seulement",
+    "Renouveler un an"
+   ],
+   "bon": 1,
+   "expl": "Ordonnance de moins d'un an : dispensation supplémentaire possible pour 6 mois au maximum."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Haute Autorité de santé : contraception",
+   "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "id": "CC46",
+ "titre": "Les anticoagulants oraux",
+ "duree": "9 min",
+ "maj": "28/11/2026",
+ "objectifs": [
+  "Distinguer les anti-vitamine K et les anticoagulants oraux directs à la délivrance.",
+  "Connaître les règles de prise et la conduite en cas d'oubli.",
+  "Bloquer les associations dangereuses, y compris en conseil.",
+  "Repérer les signes de saignement et de surdosage."
+ ],
+ "sections": [
+  {
+   "titre": "1. Deux familles",
+   "blocs": [
+    {
+     "ul": [
+      "Anti-vitamine K : warfarine (Coumadine), acénocoumarol (Sintrom, Minisintrom), fluindione (Previscan, plus d'initiation depuis 2018). Suivi par l'INR, cible 2 à 3 dans la plupart des indications.",
+      "Anticoagulants oraux directs : apixaban (Eliquis), rivaroxaban (Xarelto), dabigatran (Pradaxa). Pas de suivi de l'INR, mais une surveillance de la fonction rénale, au moins annuelle et plus rapprochée chez le sujet âgé ou fragile."
+     ]
+    },
+    {
+     "cle": "Demi-vie courte des anticoagulants directs : un oubli, c'est une protection qui tombe en quelques heures. L'observance est le premier sujet à aborder."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les règles de prise",
+   "blocs": [
+    {
+     "ul": [
+      "Anti-vitamine K : une prise par jour, le soir, à heure fixe. INR au moins une fois par mois une fois le traitement équilibré, et contrôle après tout changement de traitement.",
+      "Rivaroxaban 15 et 20 mg : au cours d'un repas, sinon l'absorption chute.",
+      "Dabigatran : gélule avalée entière, jamais ouverte, conservée dans son conditionnement d'origine. Pas de pilulier ouvert.",
+      "Apixaban et dabigatran : deux prises par jour. Rivaroxaban : une prise par jour en traitement au long cours."
+     ]
+    },
+    {
+     "h": "En cas d'oubli"
+    },
+    {
+     "ul": [
+      "Anti-vitamine K : rattrapage possible dans les 8 heures ; au-delà, on saute la prise et on le note.",
+      "Deux prises par jour (apixaban, dabigatran) : rattrapage jusqu'à 6 heures avant la prise suivante.",
+      "Une prise par jour (rivaroxaban) : rattrapage jusqu'à 12 heures après l'heure habituelle.",
+      "Jamais de dose double."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les associations à bloquer",
+   "blocs": [
+    {
+     "alerte": "À ne jamais laisser passer",
+     "ul": [
+      "Anti-inflammatoires et aspirine, y compris en conseil et en gel à forte surface : risque hémorragique avec les deux familles.",
+      "Miconazole, même en gel buccal ou par voie vaginale, avec un anti-vitamine K : contre-indiqué.",
+      "Millepertuis : contre-indiqué (perte d'efficacité).",
+      "Avec les anticoagulants directs : antifongiques azolés par voie générale, rifampicine, carbamazépine, phénytoïne, certains antirétroviraux."
+     ]
+    },
+    {
+     "ul": [
+      "Sous anti-vitamine K, toute introduction ou arrêt d'antibiotique, d'amiodarone, de fibrate ou d'antiépileptique justifie un INR de contrôle dans la semaine.",
+      "Paracétamol : antalgique de référence, mais à dose maximale plusieurs jours de suite il peut augmenter l'INR.",
+      "Alimentation : aucun aliment interdit sous anti-vitamine K, mais des apports réguliers en légumes verts.",
+      "Compléments alimentaires et phytothérapie : rien sans vérification par un pharmacien."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Pilulier semainier",
+       "q": "Pour sécuriser l'observance. Jamais pour le dabigatran, qui reste dans son blister.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Mèches et compresses hémostatiques à l'alginate",
+       "q": "Saignement de nez ou petite plaie : à avoir à la maison.",
+       "e": "Coalgan"
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Seul antalgique de conseil chez ces patients.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Gel ou crème à l'arnica",
+       "q": "Sur les hématomes, en application locale : pas d'interaction par cette voie.",
+       "e": "Arnigel, Arnican"
+      },
+      {
+       "t": "Matériel",
+       "n": "Brosse à dents souple, brossettes, rasoir électrique",
+       "q": "Limitent les petits saignements du quotidien.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Autotensiomètre au bras",
+       "q": "L'hypertension mal contrôlée majore le risque hémorragique.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Produits à ne pas conseiller",
+     "ul": [
+      "Compléments à effet antiagrégant ou anticoagulant : ginkgo, ail, ginseng, curcuma, oméga-3 à forte dose, vitamine E.",
+      "Canneberge et pamplemousse avec les anti-vitamine K ; compléments riches en vitamine K.",
+      "Huile essentielle de gaulthérie (salicylate de méthyle) et baumes qui en contiennent.",
+      "Millepertuis sous toutes ses formes."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Les signes d'alerte",
+   "blocs": [
+    {
+     "alerte": "15 ou urgences",
+     "ul": [
+      "Chute avec choc à la tête, même sans plaie.",
+      "Sang dans les selles, selles noires, vomissements sanglants, urines rouges.",
+      "Céphalée brutale et inhabituelle, trouble de la parole ou de la vision.",
+      "Saignement qui ne s'arrête pas après 10 minutes de compression."
+     ]
+    },
+    {
+     "p": "Médecin dans la journée : saignements de nez ou de gencives répétés, hématomes spontanés, règles très abondantes, fatigue et pâleur inhabituelles."
+    },
+    {
+     "p": "Avant tout geste (dentiste, infiltration, endoscopie, chirurgie) : le patient prévient le professionnel. Il n'arrête jamais son traitement de sa propre initiative."
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sous Coumadine demande du gel au miconazole pour une mycose buccale « qui revient ».",
+   "reponse": "Refus : association contre-indiquée, même en gel buccal, avec un risque d'hémorragie grave. On appelle un pharmacien, qui contacte le médecin pour une autre solution."
+  },
+  {
+   "situation": "Une patiente de 82 ans sous Eliquis matin et soir : il est 13 heures, elle a oublié sa prise de 8 heures.",
+   "reponse": "Prises à 8 h et 20 h : le rattrapage est possible jusqu'à 14 heures. Elle prend son comprimé maintenant, puis celui du soir à l'heure habituelle. Jamais deux comprimés en même temps. On en profite pour parler de son organisation."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel anticoagulant doit être pris au cours d'un repas ?",
+   "choix": [
+    "Apixaban",
+    "Dabigatran",
+    "Rivaroxaban 20 mg",
+    "Warfarine"
+   ],
+   "bon": 2,
+   "expl": "Rivaroxaban 15 et 20 mg : l'absorption dépend de la prise alimentaire."
+  },
+  {
+   "q": "Un patient sous Previscan demande de l'ibuprofène pour une lombalgie. Que faites-vous ?",
+   "choix": [
+    "Délivrance pour 3 jours",
+    "Ibuprofène en gel seulement",
+    "Refus, paracétamol et avis du pharmacien",
+    "Aspirine à la place"
+   ],
+   "bon": 2,
+   "expl": "Anti-inflammatoires et aspirine majorent le risque hémorragique."
+  },
+  {
+   "q": "Oubli d'un anti-vitamine K : dans quel délai peut-on rattraper la prise ?",
+   "choix": [
+    "2 heures",
+    "8 heures",
+    "12 heures",
+    "24 heures"
+   ],
+   "bon": 1,
+   "expl": "Jusqu'à 8 heures après l'heure habituelle ; au-delà, on saute la prise."
+  },
+  {
+   "q": "Quel conseil est propre au dabigatran ?",
+   "choix": [
+    "Le prendre à jeun",
+    "Ouvrir la gélule si elle est difficile à avaler",
+    "Le garder dans son conditionnement d'origine",
+    "Contrôler l'INR chaque mois"
+   ],
+   "bon": 2,
+   "expl": "Gélule sensible à l'humidité, à ne jamais ouvrir ni déconditionner à l'avance."
+  },
+  {
+   "q": "Un patient sous anticoagulant est tombé ce matin et s'est cogné la tête. Il se sent bien. Que dites-vous ?",
+   "choix": [
+    "Surveillance à la maison",
+    "Arrêter l'anticoagulant 2 jours",
+    "Urgences ou 15 sans attendre",
+    "Arnica"
+   ],
+   "bon": 2,
+   "expl": "Risque d'hémorragie intracrânienne retardée : avis médical urgent même sans symptôme."
+  },
+  {
+   "q": "Un patient sous Eliquis souffre du genou et demande un produit naturel. Lequel écarter ?",
+   "choix": [
+    "Gel à l'arnica",
+    "Patch chauffant",
+    "Huile de massage à la gaulthérie",
+    "Genouillère"
+   ],
+   "bon": 2,
+   "expl": "La gaulthérie contient du salicylate de méthyle, absorbé par la peau : à éviter sous anticoagulant."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "ANSM : anticoagulants",
+   "url": "https://ansm.sante.fr"
+  }
+ ]
+}
