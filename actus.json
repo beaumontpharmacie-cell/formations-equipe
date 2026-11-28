@@ -3,6 +3,56 @@
  "maj": "2026-11-28",
  "actus": [
   {
+   "id": "AC43",
+   "categorie": "Délivrance et remboursement",
+   "date": "15/06/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-06-15",
+   "titre": "Wegovy et Mounjaro remboursés dans l'obésité : le formulaire à chaque délivrance",
+   "a_retenir": "Remboursés à 65 % chez l'adulte, sous conditions. Sans le formulaire joint à l'ordonnance, pas de prise en charge : le demander à chaque délivrance.",
+   "detail": "Conditions : indice de masse corporelle de 40 ou plus, ou de 35 ou plus avec au moins une maladie associée. | La première prescription doit venir d'un médecin habilité dans le parcours obésité ; une première ordonnance du généraliste sans ce formulaire n'ouvre pas le remboursement. | En dessous de ces seuils, le traitement peut être prescrit mais reste à la charge du patient."
+  },
+  {
+   "id": "AC44",
+   "categorie": "Vaccination",
+   "date": "12/06/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-06-12",
+   "titre": "Méningocoques : les 11-24 ans peuvent être vaccinés à l'officine",
+   "a_retenir": "Une dose ACWY entre 11 et 14 ans, rattrapage jusqu'à 24 ans. Vaccin B remboursé de 15 à 24 ans. Le pharmacien prescrit et administre.",
+   "detail": "ACWY (Nimenrix, MenQuadfi, Menveo) : une seule dose, même si l'adolescent a déjà reçu un vaccin contre le méningocoque C. | B (Bexsero, Trumenba) : 2 doses avec Bexsero, 2 ou 3 avec Trumenba. | Nourrissons : B et ACWY obligatoires depuis le 01/01/2025 ; rattrapage possible jusqu'à 4 ans révolus, chez le médecin. | Occasion d'en parler : rappel de 11-13 ans, vaccin papillomavirus, départ en internat ou en études."
+  },
+  {
+   "id": "AC45",
+   "categorie": "Génériques et biosimilaires",
+   "date": "14/04/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-04-14",
+   "titre": "Stelara (ustékinumab) substituable : vérifier l'indication",
+   "a_retenir": "Substitution possible par un biosimilaire, mais tous n'ont pas les mêmes indications ni les mêmes dispositifs d'injection. Vérifier avant de substituer et l'expliquer au patient.",
+   "detail": "Biosimilaires : Imuldosa, Otulfi, Pyzchiva, Steqeyma, Usrenty, Uzpruvo, Wezenla, Yesintek. | Retour au médicament délivré auparavant possible si le patient le tolère mal ou ne s'y fait pas."
+  },
+  {
+   "id": "AC46",
+   "categorie": "Délivrance et remboursement",
+   "date": "27/06/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-06-27",
+   "titre": "Les infirmiers peuvent prescrire davantage",
+   "a_retenir": "Depuis le 30/06/2026 : antalgiques de palier 1, substituts nicotiniques, pansements et produits pour les plaies, antiseptiques, sérum physiologique, contraception d'urgence, préservatifs, vaccins.",
+   "detail": "Ils peuvent aussi renouveler une pilule contraceptive, pour 6 mois au plus, si l'ordonnance date de moins d'un an. | Pansements : prescription initiale de 7 jours. | Ces ordonnances se délivrent comme celles d'un médecin, dans la limite de cette liste. En cas de doute sur un produit, demander à un pharmacien."
+  },
+  {
+   "id": "AC47",
+   "categorie": "Conseil au comptoir",
+   "date": "17/04/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-04-18",
+   "titre": "Garcinia cambogia : toujours interdit à la vente",
+   "a_retenir": "Les compléments alimentaires qui en contiennent restent suspendus jusqu'au 18/04/2027 (risque d'hépatite aiguë). Vérifier la composition des produits minceur achetés ailleurs que le patient nous montre.",
+   "detail": "Des hépatites sont survenues chez des personnes sans antécédent. | Patient qui en prend encore (achat sur internet) : conseiller l'arrêt ; fatigue inhabituelle, nausées, urines foncées ou jaunisse : médecin."
+  },
+  {
    "id": "AC42",
    "categorie": "Délivrance et remboursement",
    "date": "22/10/2026",
@@ -294,7 +344,8 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-05-17",
    "titre": "Marchandises autorisées en officine : délai jusqu'au 16/05/2027",
-   "a_retenir": "Les produits de l'ancienne liste restent vendables jusqu'à cette date. À partir du 17/05/2027, seule la nouvelle liste s'applique."
+   "a_retenir": "Les produits de l'ancienne liste restent vendables jusqu'à cette date. À partir du 17/05/2027, seule la nouvelle liste s'applique.",
+   "detail": "La nouvelle liste s'applique depuis le 16/11/2026 ; elle remplace celle de 2002. | Ne sont plus autorisés : la confiserie et les pastilles sans visée thérapeutique, les produits d'œnologie. | Font leur entrée : trousses de premiers secours sans médicament, équipements de protection individuelle, prothèses mammaires externes et prothèses capillaires avec leurs accessoires."
   },
   {
    "id": "AC28",
