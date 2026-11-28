@@ -1,7 +1,45 @@
 {
- "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 35 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
+ "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 50 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
  "maj": "2026-11-28",
  "actus": [
+  {
+   "id": "AC42",
+   "categorie": "Délivrance et remboursement",
+   "date": "22/10/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-04-22",
+   "titre": "Xeljanz, Olumiant, Rinvoq, Jyseleca, Cibinqo : prescription possible en ville",
+   "a_retenir": "Ces traitements peuvent être initiés et renouvelés en ville par les spécialistes : l'ordonnance hospitalière annuelle n'est plus exigée."
+  },
+  {
+   "id": "AC41",
+   "categorie": "Génériques et biosimilaires",
+   "date": "18/11/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-05-18",
+   "titre": "Trevicta et Resolor inscrits au répertoire des génériques",
+   "a_retenir": "Palipéridone 175 à 525 mg (Trevicta) et prucalopride 1 et 2 mg (Resolor) : la substitution devient possible dès l'arrivée des génériques.",
+   "detail": "Décision de l'ANSM du 12/11/2026."
+  },
+  {
+   "id": "AC40",
+   "categorie": "Génériques et biosimilaires",
+   "date": "27/10/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-04-27",
+   "titre": "Xolair (omalizumab) substituable par son biosimilaire",
+   "a_retenir": "Substitution possible par Omlyclo. Montrer le dispositif au patient et lui signaler que la couleur des bouchons est différente.",
+   "detail": "C'est le 14e groupe de médicaments biologiques substituables à l'officine."
+  },
+  {
+   "id": "AC39",
+   "categorie": "Génériques et biosimilaires",
+   "date": "17/09/2026",
+   "ajoute_le": "2026-11-28",
+   "retirer_le": "2027-03-17",
+   "titre": "Prolia et Xgeva (dénosumab) substituables par leurs biosimilaires",
+   "a_retenir": "Substitution possible à l'officine. Prendre le temps de montrer le nouveau dispositif d'injection au patient."
+  },
   {
    "id": "AC35",
    "categorie": "Ruptures et remplacements",
