@@ -103,7 +103,32 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Arrêt du tabac et médicaments : ce qui change selon le profil",
+   "blocs": [
+    {
+     "ul": [
+      "Mécanisme : la fumée induit le CYP1A2. À l'arrêt, l'induction disparaît en 2 à 3 semaines et les concentrations de certains médicaments remontent. La nicotine du substitut n'est pas inductrice : elle ne compense pas cet effet.",
+      "À surveiller dans les semaines qui suivent l'arrêt : clozapine (somnolence, confusion, tachycardie), olanzapine, théophylline, fluvoxamine, flécaïnide, propranolol, AVK (INR en hausse). Sous insuline, l'absorption augmente et une baisse de dose peut s'imposer.",
+      "Caféine : sa concentration monte aussi à l'arrêt. Réduire café, thé, colas et boissons énergisantes pour éviter tremblements, insomnie et palpitations.",
+      "Bupropion (prescription, 2e intention) : inhibiteur du CYP2D6, contre-indiqué avec les IMAO, avant 18 ans, pendant la grossesse et en cas de tumeur du système nerveux central ; à éviter avec le tamoxifène.",
+      "Les substituts sont prescrits par un médecin, un dentiste, une sage-femme, un infirmier ou un kinésithérapeute, remboursés à 65 %. Le pharmacien n'est pas prescripteur : il conseille, ajuste et oriente.",
+      "Poids : une prise moyenne de 4 à 5 kg est fréquente et transitoire. Pas de régime strict pendant le sevrage ; une forme orale 20 minutes avant les repas ou lors des fringales aide."
+     ]
+    },
+    {
+     "alerte": "Femme enceinte et adolescent : pièges de dosage",
+     "ul": [
+      "Femme enceinte : se baser sur la consommation d'avant la grossesse, car le test de Fagerström sous-estime la dépendance (réduction par culpabilité ou nausées). L'hémodilution peut exiger des doses plus fortes : le « petit dosage par prudence » expose à l'échec.",
+      "Femme enceinte : spray buccal à l'alcool, avis médical. Patch 16 heures ôté au coucher en première intention si les formes orales passent mal.",
+      "Allaitement : forme orale à distance de la tétée ; le substitut reste préférable à la cigarette.",
+      "Adolescent : le test de Fagerström convient mal à un usage irrégulier. Le test de Honc le remplace : 7 points ou plus sur 10 signent une forte dépendance.",
+      "Rechute après l'accouchement : jusqu'à 80 % dans l'année. Rester vigilant au moment de la naissance."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une envie de fumer dure 3 à 5 minutes : la gomme ou le spray sert à tenir ces minutes-là. »"
@@ -200,6 +225,28 @@
    ],
    "bon": 1,
    "expl": "Le patch 24 heures couvre l'envie matinale."
+  },
+  {
+   "q": "Un patient sous clozapine arrête de fumer. Que redouter dans les 2 à 3 semaines qui suivent ?",
+   "choix": [
+    "Une perte d'efficacité du traitement",
+    "Une accumulation de clozapine avec somnolence et confusion",
+    "Aucun changement, la nicotine compense",
+    "Une interaction directe avec le patch"
+   ],
+   "bon": 1,
+   "expl": "L'induction du CYP1A2 par la fumée disparaît, la clozapine est moins vite éliminée. Prévenir le médecin pour adapter la dose."
+  },
+  {
+   "q": "Une femme enceinte fumait 20 cigarettes avant la grossesse et n'en fume plus que 5 à cause des nausées. Sur quoi baser le dosage du substitut ?",
+   "choix": [
+    "Sa consommation actuelle de 5 cigarettes",
+    "Sa consommation d'avant la grossesse",
+    "Le dosage minimum par prudence",
+    "Aucun substitut avant l'accouchement"
+   ],
+   "bon": 1,
+   "expl": "Le test de Fagerström sous-estime la dépendance pendant la grossesse. L'hémodilution peut même exiger des doses plus fortes ; un petit dosage expose à l'échec."
   }
  ],
  "sources": [

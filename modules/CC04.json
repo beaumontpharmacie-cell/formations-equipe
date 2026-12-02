@@ -102,7 +102,24 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Antibioprophylaxie des contacts : qui, quand",
+   "blocs": [
+    {
+     "ul": [
+      "Contact à risque de transmission : même domicile, plus d'une heure sans masque hors domicile, ou exposition aux sécrétions respiratoires sans masque.",
+      "Haut risque de forme grave : nourrisson de moins de 6 mois, quel que soit son statut vaccinal, et nourrisson de 6 à 11 mois avec moins de 2 doses ou une dernière dose de moins de 2 semaines. Leurs contacts sont traités si le dernier contact avec le cas date de moins de 21 jours.",
+      "Risque de forme grave : maladie respiratoire chronique, obésité, immunodépression, plus de 80 ans, et femme enceinte au 3e trimestre. Traitement si le dernier contact date de moins de 14 jours et si le dernier vaccin remonte à plus de 5 ans ou à moins d'une semaine.",
+      "Même règle de 14 jours pour la personne qui côtoie un nourrisson à haut risque sans pouvoir porter de masque à chaque contact.",
+      "Molécules : azithromycine, clarithromycine, érythromycine ou cotrimoxazole, selon le schéma du traitement curatif. À débuter au plus tôt : l'effet préventif chute nettement après 14 jours.",
+      "Rappel dTcaP pour toute personne en contact rapproché avec un nourrisson de moins de 6 mois, si la dernière injection date de plus de 5 ans.",
+      "Sous cotrimoxazole : boire environ 2 litres par jour (cristallurie). Sous cotrimoxazole ou azithromycine : photoprotection.",
+      "Confort de la toux : chambre à 19 °C au plus, air humidifié, aucune fumée de tabac."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « La toux peut durer des semaines, mais après 3 jours d'azithromycine vous n'êtes plus contagieux. »"
@@ -185,6 +202,28 @@
    ],
    "bon": 2,
    "expl": "Prescription et administration à partir de 11 ans."
+  },
+  {
+   "q": "Quel nourrisson est classé à haut risque de forme grave de coqueluche ?",
+   "choix": [
+    "Tout nourrisson de moins de 6 mois, quel que soit son statut vaccinal",
+    "Un nourrisson de 12 mois ayant 3 doses",
+    "Un enfant de 3 ans vacciné",
+    "Un nourrisson de 9 mois ayant reçu 3 doses"
+   ],
+   "bon": 0,
+   "expl": "Haut risque : moins de 6 mois quel que soit le statut vaccinal, ou 6 à 11 mois avec moins de 2 doses ou une dernière dose de moins de 2 semaines."
+  },
+  {
+   "q": "Une femme enceinte au 3e trimestre a côtoyé un cas il y a 10 jours ; son dernier vaccin coqueluche date de 8 ans. Que faire ?",
+   "choix": [
+    "Rien, elle est enceinte donc protégée",
+    "Consultation rapide pour une antibioprophylaxie",
+    "Attendre l'apparition d'une toux",
+    "Antitussif par précaution"
+   ],
+   "bon": 1,
+   "expl": "Contact de moins de 14 jours, dernier vaccin de plus de 5 ans, 3e trimestre : antibioprophylaxie à débuter au plus tôt."
   }
  ],
  "sources": [

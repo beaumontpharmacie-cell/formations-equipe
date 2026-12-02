@@ -9,9 +9,9 @@ CC07 | Antibiotiques sans ordonnance | 52c0de44-8ac0 | fait 02/12
 CC13 | Patient hypertendu | 945109bd-ea7b | fait 02/12
 CC11 | Infections à méningocoques | 8f6bec87-7b0e | fait 02/12
 CC21 | VIH : dépistage et prévention | 94ed3958-f074 | fait 02/12
-CC05 | Sevrage tabagique, populations particulières | 16da4a06-ceee | à faire
-CC04 | Coqueluche | 0e3cc402-58ba | à faire
-CC09 | Bilans de prévention | 621c6555-9ee5 | à faire
+CC05 | Sevrage tabagique, populations particulières | 16da4a06-ceee | fait 02/12
+CC04 | Coqueluche | 0e3cc402-58ba | fait 02/12
+CC09 | Bilans de prévention | 621c6555-9ee5 | fait 02/12
 CC10 | Biosimilaires | 2b27be09-479f | à faire
 CC06 | Voyageur diabétique | 96ecf53e-81f9 | à faire
 CC08 | Communication interpersonnelle | 75bb0e28-f4ed | à faire
@@ -47,3 +47,5 @@ CC36 | Ordonnance : vitiligo | 21936454-e518 | à faire
 02/12 : CC13 fait (pseudoéphédrine vérifiée ANSM 11/12/2024). Écarté : cibles tensionnelles européennes 2024 et chiffres d'études du cahier (non vérifiés, peu utiles au comptoir).
 
 Journal 02/12 (2e passage) : CC07, CC11, CC21 enrichis. Corrigé dans CC21 : durée du TPE 28 → 30 jours, suivi PrEP (1 mois puis 3 à 6 mois). Écartés : posologies céfuroxime/cefpodoxime/clarithromycine (non vérifiées), schéma Bexsero et paracétamol, contraception sous rifampicine, vaccination des contacts d'un cas B, vaccination des voyageurs à l'officine (non vérifiés) ; statut des nourrissons déjà vaccinés C (Vidal 2024 et calendrier 2026 divergent) laissé en l'état dans CC11.
+
+Journal 02/12 (3e passage) : CC05, CC04, CC09 enrichis, aucune correction. Écartés (non vérifiés) : disponibilité de la varénicline, règles de vapotage de la HAS, pictogramme sur les boîtes de substituts, posologies des antibiotiques de la coqueluche (image dans le cahier), bilan refait non payé, obligation de formation pour le bilan de prévention.

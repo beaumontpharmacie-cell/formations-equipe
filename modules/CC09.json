@@ -105,7 +105,24 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Déroulé, outils et règles pratiques du bilan",
+   "blocs": [
+    {
+     "ul": [
+      "Rémunération : 30 € (31,50 € dans les DROM). En plus, le pharmacien ne facture que la prescription ou l'administration d'un vaccin et la remise du kit de dépistage colorectal. Un bilan pris en charge par tranche d'âge.",
+      "Les préparateurs ne le réalisent pas : médecin, sage-femme, infirmier et pharmacien seulement. Le pharmacien volontaire se déclare sur sante.fr avec sa carte CPS pour figurer dans l'annuaire public.",
+      "Déroulé : auto-questionnaire facultatif (une quarantaine de questions, sur Mon espace santé ou papier), fiche de repérage, choix commun d'un ou deux thèmes, puis plan personnalisé de prévention à quatre colonnes (priorités, freins, modalités pratiques, ressources), envoyé au médecin traitant avec l'accord de la personne.",
+      "Outils de repérage : FACE pour l'alcool (extrait du repérage précoce et intervention brève de la HAS), PHQ-4 pour l'anxiété et la dépression. Dès 70 ans, repérage de la fragilité sur 6 capacités : audition, vision, dénutrition, cognition, mobilité, santé mentale.",
+      "Méthode DPD pour aborder un sujet qui bloque : demander ce que la personne sait, partager l'information avec son accord, redemander ce qu'elle en retient.",
+      "Vaccins à ouvrir à 18-25 ans : papillomavirus (rattrapage jusqu'à 26 ans révolus, garçons comme filles) et méningocoques ACWY. Beaucoup de garçons pensent le HPV réservé aux filles.",
+      "Kit colorectal : frein fréquent, croire qu'il faut rapporter un échantillon au laboratoire. Le test se fait à domicile ; l'expliquer et le remettre le jour même.",
+      "Une pathologie suspectée, inconnue ou non suivie impose l'orientation vers un médecin."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Un seul objectif en sortant d'ici, et c'est vous qui le choisissez. »"
@@ -188,6 +205,28 @@
    ],
    "bon": 1,
    "expl": "Le bilan n'est pas une consultation."
+  },
+  {
+   "q": "En plus des 30 € du bilan de prévention, que peut facturer le pharmacien ?",
+   "choix": [
+    "Rien d'autre",
+    "La prescription ou l'administration d'un vaccin et la remise du kit de dépistage colorectal",
+    "Les produits conseillés pendant l'entretien",
+    "Un second entretien de suivi"
+   ],
+   "bon": 1,
+   "expl": "Seuls la vaccination (prescription ou administration) et la remise du kit de dépistage du cancer colorectal sont facturables en plus."
+  },
+  {
+   "q": "Quel outil sert à repérer une consommation d'alcool à risque pendant le bilan ?",
+   "choix": [
+    "Test de Fagerström",
+    "Questionnaire FACE",
+    "PHQ-4",
+    "Test de Honc"
+   ],
+   "bon": 1,
+   "expl": "FACE est issu du repérage précoce et de l'intervention brève de la HAS. PHQ-4 explore anxiété et dépression ; Fagerström et Honc concernent le tabac."
   }
  ],
  "sources": [
