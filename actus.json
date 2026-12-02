@@ -1,7 +1,17 @@
 {
  "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 50 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
- "maj": "2026-11-28",
+ "maj": "2026-12-02",
  "actus": [
+  {
+   "id": "AC48",
+   "categorie": "Vaccination",
+   "date": "14/04/2026",
+   "ajoute_le": "2026-12-02",
+   "retirer_le": "2027-06-30",
+   "titre": "Chikungunya : Vimkunya en priorité, Ixchiq très encadré",
+   "a_retenir": "Vimkunya est recommandé dès 65 ans et de 12 à 64 ans avec comorbidités. Ixchiq n'est pas à proposer à partir de 65 ans et reste contre-indiqué en cas d'immunodépression.",
+   "detail": "Depuis le 11/06/2026, l'indication d'Ixchiq est restreinte aux personnes à risque élevé d'infection (agence européenne). | Ni l'un ni l'autre n'est recommandé chez la femme enceinte ou allaitante sans évaluation du rapport bénéfice-risque. | Dose unique pour les deux vaccins. Voyageur ou départ outre-mer : orienter vers le médecin ou le pharmacien formé à la vaccination."
+  },
   {
    "id": "AC43",
    "categorie": "Délivrance et remboursement",
