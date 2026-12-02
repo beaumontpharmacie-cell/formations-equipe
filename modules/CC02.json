@@ -204,6 +204,91 @@
      "p": "Au comptoir : une femme enceinte au 3e trimestre entre septembre et janvier ? On lui parle de la vaccination et on lui propose un rendez-vous avec un pharmacien. Ces produits se conservent au réfrigérateur : on le rappelle à la délivrance."
     }
    ]
+  },
+  {
+   "titre": "8. Seuils, interdits et choix de l'immunisation",
+   "blocs": [
+    {
+     "ul": [
+      "Terpènes (camphre, menthol, eucalyptol) : contre-indiqués avant 30 mois, pas seulement chez le nourrisson. Antitussifs et fluidifiants : déconseillés avant 2 ans.",
+      "Lavage de nez : au moins 6 fois par jour, toujours avant les repas et le coucher. L'état du bébé s'évalue après le lavage, pas avant.",
+      "Seuil alimentaire : apports en baisse de 50 % ou plus sur 3 repas de suite, c'est une hospitalisation et non un simple avis.",
+      "Période critique : les 48 premières heures après le début de la toux ou des signes de lutte. Toux possible 2 à 4 semaines ; au-delà de 4 semaines, nouvelle consultation.",
+      "Bébé à risque : prématuré né avant 36 semaines, moins de 2 mois en âge corrigé, cardiopathie, maladie pulmonaire chronique, déficit immunitaire. Tabagisme passif et accès difficile aux soins pèsent aussi.",
+      "Kinésithérapie respiratoire : pas en ambulatoire avant 1 an, sauf maladie associée décidée par le médecin."
+     ]
+    },
+    {
+     "alerte": "Quand le nirsévimab est préféré à Abrysvo",
+     "ul": [
+      "Naissance prématurée.",
+      "Moins de 14 jours entre la vaccination de la mère et la naissance.",
+      "Mère immunodéprimée.",
+      "Mère déjà vaccinée lors d'une grossesse précédente."
+     ]
+    },
+    {
+     "ul": [
+      "Beyfortus : une seule injection IM dans la cuisse, 50 mg sous 5 kg, 100 mg à partir de 5 kg. Après l'injection, gonflement du visage, gêne respiratoire, démangeaisons ou rougeur : urgence (anaphylaxie).",
+      "Abrysvo : 32 à 36 semaines d'aménorrhée, au moins 2 semaines d'écart avec le dTcaP, coadministration possible avec la grippe et le Covid-19.",
+      "Environnement : chambre aérée, 19 °C, pas d'humidificateur d'air (moisissures), jouets lavés, peluches en machine à 60 °C. Pas de contact avec de jeunes enfants avant 3 mois ; collectivité si possible après 3 mois."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Turbulette",
+       "q": "Pour coucher le bébé sur le dos, sans couverture, peluche, attache-tétine ni doudou : prévention de la mort inattendue du nourrisson.",
+       "e": "Gigoteuse, turbulette"
+      },
+      {
+       "t": "Classique",
+       "n": "Gel hydroalcoolique et mouchoirs à usage unique",
+       "q": "Pour l'entourage : friction d'au moins 30 secondes avant et après chaque contact avec le bébé ; mouchoir jeté dans une poubelle fermée ; masque si adulte enrhumé.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Thermomètre d'ambiance",
+       "q": "Vérifier une chambre à 19 °C, sans surchauffer ni trop couvrir.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "9. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « On lave le nez avant chaque biberon, pas après : un bébé qui respire est un bébé qui boit. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Faire le geste devant les parents avec une dosette : tête sur le côté, narine du haut, dosette vidée d'un trait. Un geste montré est fait ; un geste expliqué est oublié.",
+      "Donner un repère chiffré : moins de la moitié des biberons habituels sur trois repas de suite, c'est une consultation le jour même.",
+      "Annoncer la durée : la gêne est maximale vers le 2e ou 3e jour, la toux peut durer deux à trois semaines. Les parents prévenus ne paniquent pas au 3e jour.",
+      "Prévoir la quantité : six à huit lavages par jour, soit une boîte de dosettes en deux ou trois jours."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Pèse-bébé en location",
+       "q": "Quand le médecin demande de surveiller le poids ou les prises alimentaires.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -286,6 +371,28 @@
    ],
    "bon": 1,
    "expl": "Dix jours de lavages demandent plusieurs dizaines de dosettes. Le conseil complet évite un retour en urgence."
+  },
+  {
+   "q": "Jusqu'à quel âge les dérivés terpéniques (camphre, menthol, eucalyptol) sont-ils contre-indiqués ?",
+   "choix": [
+    "6 mois",
+    "1 an",
+    "30 mois",
+    "6 ans"
+   ],
+   "bon": 2,
+   "expl": "Les terpènes sont contre-indiqués avant 30 mois."
+  },
+  {
+   "q": "Dans quel cas préfère-t-on le nirsévimab à la vaccination de la mère par Abrysvo ?",
+   "choix": [
+    "Mère de 25 ans en bonne santé, vaccinée à 34 SA",
+    "Mère vaccinée 10 jours avant la naissance",
+    "Mère qui préfère une seule piqûre",
+    "Premier enfant à terme"
+   ],
+   "bon": 1,
+   "expl": "Moins de 14 jours entre vaccination et naissance : la protection du bébé est jugée insuffisante, on préfère l'anticorps."
   }
  ],
  "sources": [
