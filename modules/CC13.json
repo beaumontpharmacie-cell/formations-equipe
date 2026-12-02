@@ -92,6 +92,90 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Les pièges des médicaments associés et les seuils à connaître",
+   "blocs": [
+    {
+     "ul": [
+      "Pseudoéphédrine par voie orale (Humex, Actifed, Dolirhume et apparentés) : sur ordonnance obligatoire depuis le 11 décembre 2024. Si un patient en a encore dans son armoire, le lui rappeler : elle est à éviter chez l'hypertendu.",
+      "AINS avec un IEC, un sartan ou un diurétique : risque d'insuffisance rénale aiguë, surtout chez le sujet âgé ; l'association AINS et IEC en est la cause la plus fréquente.",
+      "Hyperkaliémie : IEC, sartans et diurétiques épargneurs de potassium s'additionnent entre eux et avec tout ce qui élève la kaliémie (sels de régime au potassium, certains macrogols contenant du potassium comme Transipeg ou Movicol). Hypokaliémie : laxatifs stimulants et corticoïdes au long cours ajoutés à un diurétique, avec risque de torsades chez un patient sous bêtabloquant, vérapamil ou diltiazem.",
+      "Antihistaminiques de première génération (phéniramine, chlorphénamine, présents dans des antirhumes et des antiallergiques) : hypotension, notamment orthostatique, chez le patient âgé sous antihypertenseur.",
+      "Pamplemousse : à déconseiller sous dihydropyridine ou vérapamil.",
+      "Hypotension orthostatique : baisse d'au moins 20 mmHg de systolique ou 10 de diastolique dans les 3 minutes après le lever. Se lever en deux temps, bien boire, éviter douches longues et alcool."
+     ]
+    },
+    {
+     "ul": [
+      "Sel : 5 g par jour au plus, soit 2 g de sodium. Sodium de l'étiquette × 2,5 = sel. Environ 80 % du sel est caché dans les aliments (plats préparés, soupes, cubes de bouillon, charcuterie, pain, eaux très minéralisées comme Saint-Yorre).",
+      "Caféine : 400 mg par jour au plus. Les boissons énergisantes (jusqu'à 160 mg par canette) sont à éviter, de même que la caféine des compléments « minceur ».",
+      "Alcool : 2 verres par jour et 10 par semaine au plus.",
+      "Brassard standard : bras de 22 à 32 cm ; trop petit, il surestime la tension ; non interchangeable d'un appareil à l'autre. Le rythme européen (2 mesures matin et soir pendant 7 jours) est équivalent à la règle des 3 française.",
+      "Tension élevée au comptoir : une seule mesure ne fait pas le diagnostic. Un hypertendu connu qui achète un antalgique pour des maux de tête, ou qui saigne du nez, doit d'abord faire contrôler sa tension."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Tensiomètre huméral adapté à la situation",
+       "q": "Arythmie ou fibrillation : Veroval Duo Control, Microlife BP B3 AFIB. Grossesse : Microlife 3AC1. Gros bras : brassard 22-42 cm ou XL (Omron, Spengler, Biosynex). Éviter poignet, smartphone et montres sans brassard.",
+       "e": "Microlife, Omron, Veroval"
+      },
+      {
+       "t": "Classique",
+       "n": "Substituts nicotiniques",
+       "q": "Aucune contre-indication cardiovasculaire ; l'association de deux formes est plus efficace. Le bupropion, lui, peut faire monter la tension et inhibe le CYP2D6 (métoprolol, propafénone).",
+       "e": "Nicopatch, Nicorette, Niquitin"
+      },
+      {
+       "t": "Classique",
+       "n": "Laxatif osmotique",
+       "q": "Constipation du sevrage tabagique ou du vérapamil, à la place d'un stimulant.",
+       "e": "Macrogol, Duphalac"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La règle des 3 : trois mesures le matin, trois le soir, trois jours de suite, assis au calme. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "À la maison, le seuil est 135/85, pas 140/90 : le dire, sinon le patient se croit équilibré à tort.",
+      "Mesurer le tour de bras avant de vendre l'appareil : un brassard trop petit surestime la tension.",
+      "Les faux amis de l'hypertendu : anti-inflammatoires, décongestionnants du nez, réglisse, comprimés effervescents (environ 1 g de sel par comprimé de paracétamol effervescent).",
+      "Toux sèche traînante après un nouveau traitement : penser à l'inhibiteur de l'enzyme de conversion et le signaler au médecin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol non effervescent",
+       "q": "À la place de la forme effervescente chez tout hypertendu.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Feuille de relevé d'automesure",
+       "q": "À remettre avec l'appareil, à rapporter au médecin.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -159,6 +243,28 @@
    ],
    "bon": 1,
    "expl": "La mesure au bras est la plus fiable."
+  },
+  {
+   "q": "Quel est le statut des antirhumes oraux à base de pseudoéphédrine depuis le 11 décembre 2024 ?",
+   "choix": [
+    "Libre accès",
+    "Derrière le comptoir, conseil possible",
+    "Sur ordonnance obligatoire",
+    "Interdits à la vente"
+   ],
+   "bon": 2,
+   "expl": "Depuis le 11 décembre 2024, ils ne sont délivrés que sur ordonnance (ANSM)."
+  },
+  {
+   "q": "Un patient sous IEC demande de l'ibuprofène pour un lumbago. Quel risque principal ?",
+   "choix": [
+    "Hypoglycémie",
+    "Insuffisance rénale aiguë",
+    "Toux sèche",
+    "Bradycardie"
+   ],
+   "bon": 1,
+   "expl": "L'association AINS et IEC est la cause la plus fréquente d'insuffisance rénale aiguë ; sous IEC, pas d'AINS en conseil."
   }
  ],
  "sources": [
