@@ -96,6 +96,38 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Après une prise de risque, vous avez 48 heures pour un traitement d'urgence : c'est aux urgences, maintenant. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Autotest négatif : fiable seulement si le dernier risque date de plus de 3 mois.",
+      "Dépistage au laboratoire : sans ordonnance, sans rendez-vous et sans avance de frais.",
+      "La prévention par comprimés peut être prescrite par tout médecin, plus seulement à l'hôpital.",
+      "Traitement bien pris et charge virale indétectable : pas de transmission. C'est l'information qui change la vie du patient."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Préservatifs sans latex et digues dentaires",
+       "q": "Allergie au latex, rapports oraux.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

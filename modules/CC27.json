@@ -96,6 +96,37 @@
      "p": "Naturel et aromathérapie : curcuma, psyllium ou menthe poivrée gastro-résistante sont parfois évoqués ; rien sans validation par un pharmacien, à cause des immunosuppresseurs et du risque de sténose."
     }
    ]
+  },
+  {
+   "titre": "3. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Pas d'anti-inflammatoire, même pour un mal de tête : il peut réveiller la maladie. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Le tabac aggrave la maladie de Crohn : arrêter de fumer est un traitement à part entière.",
+      "Pas de ralentisseur du transit pendant une poussée avec fièvre ou sang dans les selles.",
+      "Sous immunosuppresseur ou biothérapie : pas de vaccin vivant, et toute fièvre se signale au médecin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Substituts nicotiniques",
+       "q": "Fumeur atteint de maladie de Crohn : l'arrêt diminue les poussées.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

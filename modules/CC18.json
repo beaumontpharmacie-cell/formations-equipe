@@ -1,7 +1,7 @@
 {
  "id": "CC18",
  "titre": "Oncologie : soins de la peau, des ongles et des muqueuses",
- "duree": "9 min",
+ "duree": "15 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Anticiper les effets cutanés et muqueux des traitements.",
@@ -38,7 +38,7 @@
       {
        "t": "Classique",
        "n": "Émollient relipidant sans parfum, grand format",
-       "q": "Dès le début du traitement, matin et soir. Radiothérapie : jamais dans les heures qui précèdent la séance.",
+       "q": "Dès le début du traitement, matin et soir. Radiothérapie : rien sur la zone dans les 4 heures qui précèdent la séance, et pas d'huile lavante pendant toute la durée des rayons.",
        "e": "Lipikar, Atoderm, XeraCalm, Dexeryl"
       },
       {
@@ -131,6 +131,251 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Cheveux, cils et sourcils",
+   "blocs": [
+    {
+     "ul": [
+      "Repères à donner : la repousse des cheveux commence 1 à 3 mois après la fin du traitement, souvent avec une texture ou une couleur différente au début. Cils et sourcils tombent après les cheveux et mettent 3 à 6 mois à revenir.",
+      "Toutes les chimiothérapies ne font pas tomber les cheveux : c'est très fréquent avec les taxanes et les anthracyclines, inhabituel avec la capécitabine.",
+      "Choisir la prothèse capillaire avant la chute, proche de la coupe actuelle. Couper court par étapes ; pour raser, passer par un coiffeur.",
+      "Pendant le traitement : shampooing doux la veille de la cure puis pas de lavage pendant 3 jours, séchage en tamponnant, ni sèche-cheveux ni coloration.",
+      "Cuir chevelu douloureux ou qui picote : c'est connu, un soin apaisant en massage doux soulage.",
+      "Coloration : pas avant 6 mois après la fin du traitement, avec l'accord du médecin, de préférence végétale.",
+      "Rasage : tondeuse ou rasoir électrique, pas d'après-rasage alcoolisé. Pas de crème dépilatoire, pas d'épilation sur une zone irradiée."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Shampooing doux et soin apaisant du cuir chevelu",
+       "q": "Dès l'annonce du traitement, puis sur cuir chevelu nu (lavant sans savon, soin hydratant).",
+       "e": "Ducray Sensinol, Même"
+      },
+      {
+       "t": "Matériel",
+       "n": "Turbans, bonnets de nuit, foulards",
+       "q": "Le cuir chevelu nu se protège du froid la nuit et du soleil le jour.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Maquillage des sourcils et démaquillant pour yeux sensibles",
+       "q": "Gestes doux dans le sens du poil ; éviter le mascara résistant à l'eau et les faux cils.",
+       "e": "Même, La Roche-Posay Toleriane"
+      },
+      {
+       "t": "Classique",
+       "n": "Larmes artificielles sans conservateur",
+       "q": "Yeux secs ou irrités par la chute des cils. Tout autre symptôme de l'œil : ophtalmologue.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Ongles : avant, pendant, après",
+   "blocs": [
+    {
+     "cle": "Le premier signe sur un ongle, même discret, se signale tout de suite à l'équipe soignante ou au pédicure-podologue : on n'attend pas que l'ongle se décolle."
+    },
+    {
+     "h": "Avant la première cure"
+    },
+    {
+     "ul": [
+      "Retirer faux ongles et vernis semi-permanent. Couper court, au carré, sans raser.",
+      "Proposer une visite chez le pédicure-podologue : l'oncologue peut prescrire deux consultations par an, prises en charge à 100 %."
+     ]
+    },
+    {
+     "h": "Pendant"
+    },
+    {
+     "ul": [
+      "Chaque jour : crème hydratante ou huile fortifiante sur l'ongle, la cuticule et les bords, puis protection par une solution au silicium (incolore, mieux acceptée par les hommes) ou un vernis au silicium.",
+      "Vernis écaillé : on le retire et on recommence, on ne rajoute pas une couche. On le retire aussi avant chaque consultation, pour que l'ongle soit examiné.",
+      "À éviter : vernis gel, vernis nacrés ou pailletés, durcisseurs, faux ongles, repousser les cuticules.",
+      "Ménage, vaisselle, jardinage : deux paires de gants, coton dessous, vinyle dessus, une taille au-dessus.",
+      "Chaussures larges, pas de talons hauts. Bas de compression : modèle à pied ouvert, pour éviter la couture sur les orteils."
+     ]
+    },
+    {
+     "h": "Après"
+    },
+    {
+     "ul": [
+      "Continuer les soins 3 mois après la fin du traitement : l'atteinte peut être retardée.",
+      "Un ongle met environ 6 mois à se refaire aux mains, jusqu'à 18 mois aux pieds.",
+      "Pas de faux ongles ni de vernis permanent avant un an."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Huile fortifiante pour ongles au ricin ou à la vitamine E",
+       "q": "Chaque jour, avant la protection.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Solution ou vernis protecteur au silicium et à l'urée",
+       "q": "Dès la première cure, à renouveler dès qu'il s'écaille.",
+       "e": "Evonail, La Roche-Posay Silicium, Même"
+      },
+      {
+       "t": "Classique",
+       "n": "Dissolvant doux sans acétone",
+       "q": "Indispensable avec le vernis : à vendre ensemble.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Gants de coton et gants de vinyle",
+       "q": "Pour toutes les tâches ménagères.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Bouche, nez, yeux, zone intime",
+   "blocs": [
+    {
+     "ul": [
+      "Brossage trois fois par jour, prothèses comprises, brosse très souple mouillée, dentifrice fluoré sans menthol, non blanchissant.",
+      "Bain de bouche au bicarbonate à 1,4 % : après les repas, au coucher et après chaque vomissement. Jamais de bain de bouche antiseptique ou alcoolisé, jamais d'antifongique en prévention.",
+      "Pendant certaines perfusions, sucer de la glace ou boire très froid limite l'atteinte de la bouche : en parler avec l'équipe.",
+      "Aliments à écarter quand la bouche est fragile : croûte de pain, noix, chips, tomate, agrumes, ananas, vinaigre, épices. Préférer le moelleux, tiède ou froid.",
+      "Savoir situer la gravité : rougeur sans gêne, on renforce les soins ; douleur qui oblige à changer d'alimentation, on appelle l'équipe ; impossibilité de manger ou de boire, c'est une urgence.",
+      "Nez sec avec croûtes ou saignements : lavage au sérum physiologique et baume gras à l'entrée des narines.",
+      "Zone intime : toilette douce, sous-vêtements en coton, hydratant ou lubrifiant à l'acide hyaluronique. Oser poser la question : les patients n'en parlent pas d'eux-mêmes."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Bain de bouche au bicarbonate de sodium à 1,4 %",
+       "q": "Sur prescription pour la prise en charge ; à utiliser dès le début.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Substitut salivaire, spray hydratant, baume à lèvres",
+       "q": "Bouche sèche : dès les premiers signes. Bonbons ou gommes sans sucre en complément.",
+       "e": "Aequasyal, Artisial"
+      },
+      {
+       "t": "Classique",
+       "n": "Soin nasal gras ou pommade pour le nez",
+       "q": "Sécheresse, croûtes, petits saignements.",
+       "e": "HEC pommade"
+      },
+      {
+       "t": "Classique",
+       "n": "Hydratant ou lubrifiant intime à l'acide hyaluronique",
+       "q": "Sécheresse sous hormonothérapie ou après radiothérapie du bassin.",
+       "e": "Mucogyne, Cicatridine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Peau : les repères qui changent le conseil",
+   "blocs": [
+    {
+     "ul": [
+      "Jamais de savon, même de Marseille : lavant sans savon, appliqué à la main, douche courte et tiède, séchage en tamponnant.",
+      "Urée à 5 ou 10 % pour hydrater. À 30 % et plus, elle décape : seulement sur les zones épaissies (talons, paumes), après un essai sur une petite surface, jamais sur une peau rouge et douloureuse.",
+      "Mains et pieds : la gêne apparaît 2 à 3 semaines après le début du traitement. Bains d'eau froide si ça brûle ou fourmille ; crème en couche épaisse sous gants ou chaussettes le soir.",
+      "Boutons du visage sous thérapie ciblée : ce n'est pas de l'acné. Aucun produit antiacnéique, aucun gommage ; signaler à l'équipe.",
+      "Déodorant : sans alcool ni sels d'aluminium ; avis médical en cas de radiothérapie ou de curage de l'aisselle.",
+      "Soleil : protection jusqu'à un an après la fin du traitement, même derrière une vitre.",
+      "Aucune huile essentielle sur la peau, aucun gommage, aucun cosmétique fait maison."
+     ]
+    },
+    {
+     "alerte": "Appeler l'équipe soignante sans attendre",
+     "ul": [
+      "Rougeur douloureuse, cloque, fissure, pustule ou lésion qui suinte.",
+      "Gêne pour marcher, saisir un objet ou s'habiller.",
+      "Zone irradiée qui suinte ou saigne."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Gants et chaussettes à gel ou en silicone",
+       "q": "Mains et pieds douloureux : répartissent les pressions et gardent la crème en place.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Crème isolante contre les frottements",
+       "q": "Avant la marche, aux points d'appui.",
+       "e": "Akiléïne Nok"
+      },
+      {
+       "t": "Classique",
+       "n": "Huile sèche ou baume réparateur à la vitamine E",
+       "q": "Fissures et zones très sèches.",
+       "e": "Bariéderm, Cicaplast"
+      },
+      {
+       "t": "Matériel",
+       "n": "Serviette douce, vêtements en coton amples",
+       "q": "Zones de frottement et plis, surtout pendant la radiothérapie.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "8. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La crème commence le premier jour de la chimiothérapie, pas à la première fissure. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Mains et pieds : crème à l'urée matin et soir, eau tiède, pas de frottement, pas de marche prolongée ni de chaussures serrées les jours qui suivent la cure.",
+      "Aucune huile essentielle ni complément antioxydant sans l'accord de l'oncologue : risque d'interaction avec le traitement.",
+      "Bains de bouche : sans alcool, après chaque repas, dès le début.",
+      "Demander à voir : une photo des mains ou des ongles d'une cure à l'autre aide l'équipe hospitalière."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Gants et chaussettes en coton",
+       "q": "La nuit, par-dessus une couche épaisse de crème : la peau récupère en quelques jours.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Maquillage correcteur médical",
+       "q": "Sourcils, teint, ongles : à proposer sans attendre que la patiente le demande.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -198,6 +443,28 @@
    ],
    "bon": 1,
    "expl": "Peau propre et sans produit au moment de la séance."
+  },
+  {
+   "q": "Une patiente sous thérapie ciblée a des boutons sur le visage. Que conseiller ?",
+   "choix": [
+    "Un gel antiacnéique",
+    "Un gommage doux",
+    "Aucun produit antiacnéique, soins doux et signalement à l'équipe",
+    "Une huile essentielle de tea tree"
+   ],
+   "bon": 2,
+   "expl": "Ce n'est pas de l'acné : les antiacnéiques et les gommages aggravent."
+  },
+  {
+   "q": "Jusqu'à quand protéger la peau du soleil ?",
+   "choix": [
+    "Pendant les cures seulement",
+    "Un mois après la fin",
+    "Jusqu'à un an après la fin du traitement",
+    "Seulement l'été"
+   ],
+   "bon": 2,
+   "expl": "Jusqu'à un an après, même derrière une vitre, quel que soit le traitement."
   }
  ],
  "sources": [

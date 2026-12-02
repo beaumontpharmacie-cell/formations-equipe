@@ -101,6 +101,38 @@
      "p": "Aromathérapie : pas d'huile essentielle en aérosol ni en inhalation ; elles irritent les bronches et encrassent le matériel."
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Les enzymes se prennent au début du repas, et de toute collation qui contient du gras. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Ordre des aérosols : bronchodilatateur, puis fluidifiant, puis kinésithérapie, et l'antibiotique inhalé en dernier.",
+      "Nébuliseur : nettoyé après chaque séance, désinfecté chaque jour, séché à l'air.",
+      "Forte chaleur ou sport : apport de sel supplémentaire, à prévoir avec l'équipe du centre.",
+      "Nouveaux traitements modulateurs : à prendre avec un repas contenant du gras ; pas de pamplemousse."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Sel en gélules ou en sachets",
+       "q": "Été, sport, fièvre : selon le plan donné par le centre.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

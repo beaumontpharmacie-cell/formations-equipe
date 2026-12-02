@@ -1,7 +1,7 @@
 {
  "id": "CC15",
  "titre": "L'entretien court opioïdes",
- "duree": "7 min",
+ "duree": "11 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Connaître les règles de prescription des opioïdes de palier II.",
@@ -17,7 +17,7 @@
      "ul": [
       "Tramadol, codéine, dihydrocodéine : ordonnance sécurisée depuis le 1er mars 2025, dose et durée en toutes lettres, 12 semaines au plus.",
       "Entretien pharmaceutique : adulte sous opioïde de palier II, à partir de la deuxième délivrance, une fois par an. Il évalue la douleur, le bon usage et le risque de dépendance.",
-      "Outil de repérage : questionnaire POMI en 6 questions ; deux réponses positives ou plus évoquent un mésusage.",
+      "Outil de repérage : questionnaire POMI de la fiche de l'Assurance maladie, 5 questions, un point par réponse positive ; un score de 2 ou plus évoque un mésusage.",
       "Facturation et déroulé dans Winpharma : voir la formation « Entretien antalgiques de palier II »."
      ]
     },
@@ -103,6 +103,131 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Mener l'entretien en cinq minutes",
+   "blocs": [
+    {
+     "h": "Le cadre"
+    },
+    {
+     "ul": [
+      "Qui : un pharmacien, dans l'espace de confidentialité. Pour qui : adulte sous tramadol, codéine, dihydrocodéine ou poudre d'opium.",
+      "Quand : au premier renouvellement, c'est-à-dire à la deuxième délivrance dans les 12 mois. Un seul entretien rémunéré par patient et par an.",
+      "Rémunération : 5 € TTC, code acte EPA facturé seul, pris en charge à 70 % (100 % en cas d'exonération).",
+      "Supports obligatoires, sur ameli.fr et dans le logiciel : le mémo et la fiche d'entretien. La fiche est conservée à l'officine et versée dans Mon espace santé avec l'accord du patient."
+     ]
+    },
+    {
+     "h": "Les messages à faire passer"
+    },
+    {
+     "ol": [
+      "Le risque de dépendance existe, même à dose normale, même après un traitement assez court. Il peut n'apparaître qu'au 3e ou au 6e mois.",
+      "La dose prescrite, la durée prescrite : pas d'augmentation ni de prolongation sans le médecin.",
+      "L'arrêt se fait par paliers. Sueurs, douleurs musculaires, anxiété, insomnie à la diminution : on ralentit la décroissance.",
+      "La surdose : somnolence profonde, respiration lente. L'entourage doit connaître ces signes.",
+      "Ce traitement ne se prête pas, ne se donne pas ; les restes se rapportent à la pharmacie."
+     ]
+    },
+    {
+     "cle": "Dès la première délivrance, toute l'équipe peut dire la phrase utile : « Ce médicament soulage bien, mais on peut s'y habituer : si vous avez besoin d'en prendre plus ou plus longtemps que prévu, parlez-en au médecin ou venez nous voir. »"
+    },
+    {
+     "h": "Si un risque de mésusage apparaît"
+    },
+    {
+     "ul": [
+      "Le noter sur la fiche, prévenir le prescripteur ou le médecin traitant par messagerie sécurisée, avec l'accord du patient.",
+      "Donner un contact (structure d'addictologie, association) et renforcer l'attention aux renouvellements suivants.",
+      "Penser à la naloxone."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Bon usage : les repères à connaître",
+   "blocs": [
+    {
+     "ul": [
+      "Les opioïdes ne sont jamais indiqués dans la migraine et les maux de tête, quelle que soit l'intensité. C'est pourtant le premier motif de prise de codéine : question à poser devant toute demande.",
+      "Ils ne sont pas le premier choix pour un mal de dos, une douleur dentaire, une entorse.",
+      "« Ça ne me fait rien » : ne pas augmenter, revoir le médecin. Certains patients ne transforment pas la codéine ou le tramadol en forme active, d'autres les transforment trop vite (surdosage aux doses usuelles). Fluoxétine, paroxétine, duloxétine et terbinafine diminuent leur effet.",
+      "Tramadol : risque de convulsions à forte dose ou avec certains antidépresseurs et neuroleptiques ; hypoglycémies possibles chez le diabétique sous insuline ou sulfamide.",
+      "Délivrer le plus petit conditionnement qui correspond à la posologie."
+     ]
+    },
+    {
+     "alerte": "Automédication à verrouiller",
+     "ul": [
+      "Paracétamol caché dans l'association et dans les médicaments du rhume : 4 g par jour au plus chez l'adulte en bonne santé, 3 g chez le patient polymédiqué, 2 g chez la personne âgée fragile.",
+      "Ibuprofène : 1,2 g par jour au plus, hors contre-indication.",
+      "Aucun sirop contre la toux à base d'opioïde.",
+      "Somnifères, antihistaminiques sédatifs et alcool augmentent la somnolence et le risque respiratoire."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Surdose et naloxone : les gestes",
+   "blocs": [
+    {
+     "p": "Signes : personne qu'on ne réveille pas, moins de 10 respirations par minute, pupilles très serrées."
+    },
+    {
+     "ol": [
+      "Allonger sur le dos, dégager les voies aériennes. Ne pas faire marcher, ne pas doucher.",
+      "Appeler le 15 ou le 112.",
+      "Naloxone : une pulvérisation dans une narine (le spray entier), ou une dose en injection dans la face externe de la cuisse, même à travers le vêtement.",
+      "Si la respiration reprend : position latérale de sécurité en attendant les secours. Sans amélioration après 2 minutes : deuxième dose.",
+      "Arrêt respiratoire et cardiaque : massage cardiaque."
+     ]
+    },
+    {
+     "cle": "Donner de la naloxone à tort est sans danger : elle n'agit qu'en présence d'opioïde. Pour la proposer sans inquiéter : « C'est comme une roue de secours : l'avoir ne veut pas dire qu'on aura un accident. »"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Naloxone en spray nasal sans ordonnance",
+       "q": "Patient à risque : association à des sédatifs, fragilité psychique, antécédent d'addiction, forte consommation. Montrer le geste à l'entourage.",
+       "e": "Ventizolve"
+      },
+      {
+       "t": "Classique",
+       "n": "Naloxone injectable sans ordonnance",
+       "q": "Même indication ; kit de 5 doses.",
+       "e": "Prenoxad"
+      },
+      {
+       "t": "Classique",
+       "n": "Naloxone en spray nasal sur prescription",
+       "q": "À demander au médecin si le patient ne peut pas l'acheter.",
+       "e": "Nyxoïd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le laxatif commence le même jour que l'antidouleur, pas quand le problème arrive. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "La question qui ouvre : « Les mauvais jours, vous en prenez combien ? ».",
+      "Somnolence inhabituelle, pupilles serrées, respiration lente : surdosage, on appelle le 15.",
+      "Jamais couper, écraser ni mâcher une forme à libération prolongée : toute la dose passe d'un coup.",
+      "Les boîtes non terminées se rapportent à la pharmacie : c'est la première source d'accidents chez les enfants et les adolescents."
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -170,6 +295,28 @@
    ],
    "bon": 1,
    "expl": "Surdosage."
+  },
+  {
+   "q": "Dans quelle douleur un opioïde n'est-il jamais indiqué ?",
+   "choix": [
+    "Douleur après une opération",
+    "Migraine et maux de tête",
+    "Fracture",
+    "Douleur cancéreuse"
+   ],
+   "bon": 1,
+   "expl": "Jamais dans la migraine et les céphalées, quelle que soit l'intensité."
+  },
+  {
+   "q": "Après une dose de naloxone, la personne ne respire pas mieux au bout de 2 minutes. Que faire ?",
+   "choix": [
+    "Attendre encore 10 minutes",
+    "Donner une deuxième dose",
+    "La faire marcher",
+    "La doucher à l'eau froide"
+   ],
+   "bon": 1,
+   "expl": "Deuxième dose après 2 minutes sans amélioration, les secours étant déjà appelés."
   }
  ],
  "sources": [

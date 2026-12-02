@@ -106,6 +106,25 @@
      "p": "Naturel et aromathérapie : aucun complément, plante ou huile essentielle par voie orale sans validation par un pharmacien et le centre."
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Vos antirejets, c'est à heure fixe, à 12 heures d'intervalle : on règle les deux alarmes ensemble. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Trois interdits à faire répéter : pamplemousse, millepertuis, anti-inflammatoires.",
+      "Tout nouveau produit, même une plante ou une vitamine, passe par nous ou par le centre de greffe avant d'être pris.",
+      "Oubli ou vomissement après la prise : appeler le centre, ne jamais doubler de soi-même.",
+      "Fièvre, diarrhée qui dure, baisse des urines : appel au centre le jour même."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

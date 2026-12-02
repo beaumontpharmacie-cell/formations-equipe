@@ -89,6 +89,37 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une ligne droite qui ondule sur la grille : on appelle l'ophtalmologue dans la semaine, pas au prochain rendez-vous. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "La grille se regarde un œil après l'autre, avec les lunettes de lecture, une fois par semaine, collée sur le réfrigérateur.",
+      "Complément pour la macula : lutéine, zéaxanthine, zinc, vitamines C et E. Pas de bêta-carotène chez le fumeur ou l'ancien fumeur.",
+      "Le tabac est le premier facteur sur lequel on peut agir : proposer l'aide au sevrage."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Substituts nicotiniques",
+       "q": "Fumeur atteint ou à risque de dégénérescence maculaire.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

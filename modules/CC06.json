@@ -107,6 +107,38 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Tout le traitement en cabine, en double, réparti dans deux sacs. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "L'insuline gèle en soute et ne se voit pas abîmée : jamais dans la valise enregistrée.",
+      "Décalage de plus de 3 heures : demander au diabétologue un plan écrit avant le départ, et garder la montre à l'heure de départ pendant le vol.",
+      "Chaleur ou froid : les bandelettes et le lecteur donnent des résultats faux. Les garder contre soi, pas dans la voiture.",
+      "Ordonnance en dénomination commune et certificat médical pour la douane, à garder avec le passeport."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Glucagon d'urgence (sur prescription)",
+       "q": "À faire prescrire avant le départ ; vérifier la date de péremption et que l'accompagnant sait s'en servir.",
+       "e": "Baqsimi nasal"
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

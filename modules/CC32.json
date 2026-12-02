@@ -107,6 +107,38 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le méthotrexate, c'est un jour par semaine, toujours le même : on l'écrit sur la boîte. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "L'acide folique se prend un autre jour que le méthotrexate.",
+      "Toux sèche, essoufflement, fièvre ou aphtes sous méthotrexate : médecin sans attendre.",
+      "Jamais de triméthoprime (certains antibiotiques urinaires) avec le méthotrexate : le signaler à chaque nouvelle ordonnance.",
+      "Sous biothérapie : pas de vaccin vivant, et toute infection se signale avant l'injection suivante."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Pilulier hebdomadaire avec le jour entouré",
+       "q": "Pour ne jamais confondre prise hebdomadaire et prise quotidienne.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

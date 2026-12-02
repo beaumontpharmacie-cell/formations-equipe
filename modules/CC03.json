@@ -1,7 +1,7 @@
 {
  "id": "CC03",
  "titre": "La contraception hormonale régulière",
- "duree": "9 min",
+ "duree": "13 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Identifier le type de pilule pour appliquer le bon délai d'oubli.",
@@ -50,7 +50,7 @@
      ]
     },
     {
-     "p": "Vomissements ou diarrhée sévère dans les 3 à 4 heures qui suivent la prise : même conduite qu'un oubli."
+     "p": "Vomissements ou diarrhée sévère dans les 4 heures qui suivent la prise : reprendre un comprimé, sinon même conduite qu'un oubli. Au-delà de 4 heures : aucun effet."
     },
     {
      "h": "Contraception d'urgence"
@@ -58,7 +58,7 @@
     {
      "ul": [
       "Lévonorgestrel 1,5 mg : jusqu'à 72 heures. Ulipristal 30 mg : jusqu'à 120 heures.",
-      "Après un oubli de pilule, préférer le lévonorgestrel : l'ulipristal et les progestatifs se gênent mutuellement. Après ulipristal, la contraception hormonale est reprise 5 jours plus tard, avec préservatifs dans l'intervalle.",
+      "Après un oubli de pilule, préférer le lévonorgestrel : l'ulipristal et les progestatifs se gênent mutuellement. Si l'ulipristal est tout de même choisi : préservatifs pendant 14 jours (7 jours après le lévonorgestrel).",
       "Délivrance sans ordonnance, gratuite, quel que soit l'âge."
      ]
     }
@@ -162,9 +162,136 @@
    "blocs": [
     {
      "ul": [
-      "Ordonnance de contraceptif oral datant de moins d'un an et arrivée à son terme : le pharmacien peut dispenser pour 6 mois supplémentaires au maximum.",
+      "Ordonnance de contraceptif oral datant de moins d'un an et arrivée à son terme : le pharmacien peut dispenser pour 6 mois supplémentaires au maximum, par délivrances de 3 mois au plus, en portant sur l'ordonnance la mention « Dispensation supplémentaire de contraceptifs oraux » et la quantité délivrée.",
       "Moins de 26 ans : contraception remboursable prise en charge à 100 % sans avance de frais, de même que la consultation et les examens liés.",
       "Préservatifs pris en charge à 100 % sans ordonnance pour les moins de 26 ans (marques concernées)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Patch, anneau, implant, stérilet hormonal : les repères",
+   "blocs": [
+    {
+     "h": "Délais tolérés"
+    },
+    {
+     "ul": [
+      "Patch décollé : 24 heures. Retard de changement du 2e ou du 3e patch : 48 heures.",
+      "Anneau sorti : 3 heures. Le rincer à l'eau froide ou tiède et le remettre.",
+      "Au-delà : nouveau patch ou nouvel anneau, le jour de la pose devient le premier jour d'un nouveau cycle, préservatifs 7 jours, contraception d'urgence s'il y a eu un rapport dans les 5 jours."
+     ]
+    },
+    {
+     "h": "Patch"
+    },
+    {
+     "ul": [
+      "Un par semaine pendant 3 semaines, le même jour, puis 7 jours sans patch.",
+      "Peau sèche, saine, sans poils ni crème : ventre, fesse, haut du bras ou de la cuisse, jamais sur les seins. Changer d'endroit à chaque fois.",
+      "Il tient à la douche, au sport, à la piscine. S'il se décolle, on ne le recolle pas : on en pose un neuf."
+     ]
+    },
+    {
+     "h": "Anneau"
+    },
+    {
+     "ul": [
+      "Trois semaines en place, 7 jours sans, nouvel anneau le même jour de la semaine.",
+      "Nuvaring se garde au réfrigérateur à l'officine : noter la date de délivrance sur la boîte, à utiliser dans les 4 mois. Les génériques n'ont pas cette contrainte.",
+      "Compatible avec le préservatif masculin, les tampons et la coupe menstruelle ; peut être retiré pour un rapport s'il est remis dans les 3 heures."
+     ]
+    },
+    {
+     "h": "Implant et stérilet hormonal"
+    },
+    {
+     "ul": [
+      "Implant : 3 ans, moins en cas de surpoids. La patiente le palpe une à deux fois par mois et consulte si elle ne le sent plus.",
+      "Stérilet hormonal : 5 ou 8 ans selon le modèle. Douleur qui dure plus de 2 à 3 jours après la pose, fièvre, pertes anormales, fils qu'on ne sent plus ou plus longs : consultation, et préservatifs en attendant.",
+      "Avec les progestatifs seuls, prévenir dès le départ : saignements irréguliers les premiers mois, puis règles souvent réduites ou absentes. C'est ce qui évite l'arrêt."
+     ]
+    },
+    {
+     "cle": "Démarrage : le premier jour des règles, la méthode est efficace tout de suite. À tout autre moment du cycle, une fois la grossesse exclue : préservatifs pendant 7 jours."
+    }
+   ]
+  },
+  {
+   "titre": "8. Les questions des patientes",
+   "blocs": [
+    {
+     "ul": [
+      "« Je peux enchaîner deux plaquettes pour décaler mes règles ? » Oui avec une pilule combinée, un patch ou un anneau, sans pause ni comprimés placebo. Seul inconvénient : de petits saignements possibles.",
+      "« Je veux changer d'heure de prise. » Attendre une nouvelle plaquette et avancer l'heure, jamais la retarder. En voyage, garder l'heure française si possible.",
+      "« La pilule fait grossir ? » Pas de prise de poids prouvée avec les pilules combinées faiblement dosées ; moins de 2 kg en moyenne avec un progestatif seul.",
+      "« Et ma fertilité ? » Pas d'effet à long terme, quelle que soit la durée : retour à la normale en 2 à 4 cycles, plus long après le progestatif injectable.",
+      "« J'ai lu que ma pilule au désogestrel donnait des tumeurs. » Le risque de méningiome est très faible et concerne surtout les plus de 45 ans ou plus de 5 ans de prise. Ne pas arrêter d'elle-même, en parler au prescripteur sans urgence. Maux de tête persistants, troubles de la vue ou de la parole : consultation rapide.",
+      "« Un stérilet sans avoir eu d'enfant ? » Possible, y compris chez l'adolescente."
+     ]
+    },
+    {
+     "h": "À la première délivrance"
+    },
+    {
+     "ul": [
+      "Ouvrir la plaquette avec la patiente : comprimés actifs, placebos, sens de prise.",
+      "Remettre la carte « Que faire en cas d'oubli de pilule ? » (gratuite sur cespharm.fr).",
+      "Éviter la prise au coucher : un oubli n'est découvert que le lendemain."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Plaquette de secours",
+       "q": "À garder dans le sac : sert en cas de vomissement ou de plaquette oubliée en déplacement.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Test de grossesse",
+       "q": "Après une contraception d'urgence, si les règles ont plus de 7 jours de retard ou si les saignements sont inhabituels.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Application ou alarme de rappel",
+       "q": "À installer au comptoir avec la patiente.",
+       "e": "Pill'oops, Lady Pill Reminder"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "9. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un oubli, ça se règle dans l'heure : appelez-nous avant de chercher sur internet. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Écrire le délai d'oubli sur la boîte : 12 heures pour une pilule combinée ou le désogestrel, 3 heures pour le lévonorgestrel microdosé.",
+      "Vomissements ou diarrhée importante dans les 4 heures après la prise : reprendre un comprimé, sinon c'est un oubli.",
+      "Faire régler l'alarme du téléphone au comptoir, sur une heure liée à un geste quotidien.",
+      "Poser la question des plantes : le millepertuis rend la pilule inefficace, y compris en tisane ou en complément « moral »."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Acide folique 0,4 mg",
+       "q": "À l'arrêt de la pilule pour un projet de grossesse : à commencer au moins 4 semaines avant la conception.",
+       "e": ""
+      }
      ]
     }
    ]
@@ -235,6 +362,28 @@
    ],
    "bon": 1,
    "expl": "Ordonnance de moins d'un an : dispensation supplémentaire possible pour 6 mois au maximum."
+  },
+  {
+   "q": "Un anneau vaginal est sorti. Dans quel délai le remettre pour rester protégée ?",
+   "choix": [
+    "3 heures",
+    "12 heures",
+    "24 heures",
+    "48 heures"
+   ],
+   "bon": 0,
+   "expl": "3 heures pour l'anneau, 24 heures pour un patch décollé."
+  },
+  {
+   "q": "Vomissement 2 heures après la prise de la pilule. Que conseiller ?",
+   "choix": [
+    "Rien, la pilule est absorbée",
+    "Reprendre un comprimé",
+    "Arrêter la plaquette",
+    "Contraception d'urgence d'emblée"
+   ],
+   "bon": 1,
+   "expl": "Dans les 4 heures, on reprend un comprimé. Au-delà de 4 heures, aucun effet."
   }
  ],
  "sources": [

@@ -186,6 +186,38 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Test négatif, c'est un virus : l'antibiotique ne vous ferait pas gagner un jour, l'antidouleur si. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Test angine : frotter les amygdales sans toucher la langue ni les joues, sinon le résultat est faussement négatif.",
+      "Fosfomycine : le soir, vessie vide, à distance du repas. Prévenir que la gêne peut durer deux à trois jours après la prise ; au-delà, médecin.",
+      "Chercher ce qui sort du cadre : fièvre, douleur lombaire, grossesse, homme, récidive récente. Dans ces cas, pas de délivrance directe.",
+      "Angine : un antalgique pris à heures fixes pendant 48 heures soulage mieux qu'une prise « quand ça fait mal »."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Bouillotte ou patch chauffant",
+       "q": "Sur le bas-ventre, pour la gêne de la cystite en attendant l'effet du traitement.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

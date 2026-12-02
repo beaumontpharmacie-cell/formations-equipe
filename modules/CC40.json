@@ -120,6 +120,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Avec le lithium, trois ennemis : les anti-inflammatoires, la déshydratation et le régime sans sel. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Tremblements marqués, diarrhée, vomissements, confusion sous lithium : urgence.",
+      "Le sommeil est le premier signal : deux ou trois nuits courtes sans fatigue, on prévient le psychiatre.",
+      "Lamotrigine : toute éruption dans les huit premières semaines impose un avis médical le jour même.",
+      "Aucun arrêt sans le psychiatre, même quand tout va bien."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

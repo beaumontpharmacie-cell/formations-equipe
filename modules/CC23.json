@@ -96,6 +96,24 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "3. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Fièvre à 38,5 chez une personne drépanocytaire : c'est les urgences, même si elle va bien. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Jamais de glace sur une douleur : le froid déclenche les crises. De la chaleur.",
+      "Vérifier que le traitement de fond est pris tous les jours : antibiotique préventif chez l'enfant, acide folique, hydroxycarbamide.",
+      "Douleur qui ne cède pas au traitement habituel de la maison : hôpital, sans attendre le lendemain."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

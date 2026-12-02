@@ -103,6 +103,24 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une tache qui ne s'efface pas quand on appuie un verre dessus, avec de la fièvre : c'est le 15, tout de suite. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Fièvre mal supportée et taches sur la peau : on ne vend rien, on appelle le 15 depuis l'officine.",
+      "Entourage d'un cas : le traitement préventif est organisé par les autorités sanitaires et le médecin. Aucune automédication.",
+      "Vérifier les carnets des nourrissons : méningocoques ACWY et B sont obligatoires depuis 2025."
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -183,7 +201,7 @@
   },
   {
    "nom": "ANSM : la vaccination contre les méningocoques",
-   "url": "https://ansm.sante.fr/dossiers-thematiques/la-vaccination-pilier-de-la-prevention-contre-les-meningocoques/impression/552"
+   "url": "https://ansm.sante.fr/dossiers-thematiques/la-vaccination-pilier-de-la-prevention-contre-les-meningocoques"
   }
  ]
 }

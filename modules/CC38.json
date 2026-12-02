@@ -96,6 +96,24 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Ce médicament met 2 à 4 semaines à agir : on ne le juge pas avant, et on ne l'arrête pas d'un coup. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Dire clairement que le paracétamol et les anti-inflammatoires ne marchent pas sur ce type de douleur : le patient arrête d'en prendre pour rien.",
+      "Somnolence et vertiges au début : prise le soir, augmentation par paliers, pas de conduite les premiers jours.",
+      "Emplâtre de lidocaïne : 12 heures posé, 12 heures sans, sur peau saine ; il se découpe à la forme de la zone."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -109,6 +109,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Arrêter d'un coup quand on boit tous les jours peut être dangereux : ça se prépare avec un médecin. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Le repère à donner : pas plus de 2 verres par jour, pas tous les jours, pas plus de 10 par semaine.",
+      "Parler de quantité, pas de la personne : « Combien de verres, un jour ordinaire ? ».",
+      "Consommateur régulier : paracétamol à dose réduite, et attention aux somnifères et anxiolytiques.",
+      "Tremblements, sueurs, agitation dans les heures qui suivent l'arrêt : urgence."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

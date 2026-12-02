@@ -1,7 +1,7 @@
 {
  "id": "CC14",
  "titre": "L'arthrose",
- "duree": "9 min",
+ "duree": "14 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Distinguer une poussée d'arthrose de ce qui doit être orienté.",
@@ -35,7 +35,7 @@
       {
        "t": "Classique",
        "n": "Paracétamol",
-       "q": "Première intention. Rappeler la dose maximale et les associations cachées.",
+       "q": "Première intention : 1 g par prise, 4 heures entre deux prises, 3 g par jour sans avis médical. Rappeler les associations cachées. Efficacité modeste : s'il ne suffit pas, passer au gel anti-inflammatoire plutôt que d'augmenter.",
        "e": ""
       },
       {
@@ -71,7 +71,7 @@
       {
        "t": "Naturel",
        "n": "Harpagophytum, curcuma, cassis, collagène",
-       "q": "Cures de 1 à 3 mois. Curcuma : pas sous anticoagulant ni en cas de pathologie biliaire ou hépatique. Harpagophytum : pas en cas d'ulcère.",
+       "q": "Cures de 1 à 3 mois. Curcuma : pas sous anticoagulant ni en cas de pathologie biliaire ou hépatique. Harpagophytum : pas en cas d'ulcère, déconseillé sous antivitamine K.",
        "e": "Arkogélules, Cartimotil, Chondro-Aid"
       },
       {
@@ -92,6 +92,185 @@
       "Vérifier le traitement habituel avant tout anti-inflammatoire, y compris en gel sur de grandes surfaces.",
       "Tramadol ou codéine sur ordonnance : somnolence, constipation (proposer un laxatif osmotique), risque de chute.",
       "Injection d'acide hyaluronique prescrite : délivrance et conservation selon la spécialité."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Sécuriser l'anti-inflammatoire",
+   "blocs": [
+    {
+     "cle": "Le conseil sans ordonnance ne vaut que pour une arthrose déjà diagnostiquée sur l'articulation qui fait mal. Une articulation douloureuse sans diagnostic : médecin."
+    },
+    {
+     "h": "Par voie orale"
+    },
+    {
+     "ul": [
+      "Ibuprofène : 200 à 400 mg par prise, toutes les 6 heures si besoin, 1 200 mg par jour au plus. Kétoprofène : 25 mg, 3 prises par jour au plus. Au cours du repas, sur la durée la plus courte.",
+      "Jamais à partir du 6e mois de grossesse, même une seule prise.",
+      "À ne pas associer : anticoagulant, lithium, méthotrexate à forte dose. Sous diurétique, inhibiteur de l'enzyme de conversion ou sartan : risque pour le rein.",
+      "Chercher les doublons : médicaments du rhume, de la migraine ou des règles qui contiennent déjà de l'ibuprofène ou de l'aspirine."
+     ]
+    },
+    {
+     "h": "En gel ou en emplâtre"
+    },
+    {
+     "ul": [
+      "Diclofénac gel à 1 % : jusqu'à 4 applications par jour ; gel à 2 % : 2 par jour ; emplâtre : 2 par jour. Quatorze jours au plus.",
+      "En poussée, l'effet demande la dose maximale et quelques jours d'application régulière : le dire, sinon le patient abandonne au deuxième jour.",
+      "Se laver les mains après, sauf arthrose des doigts. Pas de soleil ni d'UV sur la zone.",
+      "Kétoprofène en gel (sur ordonnance) : pas de soleil jusqu'à 2 semaines après l'arrêt."
+     ]
+    },
+    {
+     "h": "Après une infiltration"
+    },
+    {
+     "ul": [
+      "Corticoïde : 48 heures de repos relatif, effet en 48 heures. Patient diabétique : surveiller la glycémie de plus près.",
+      "Acide hyaluronique : ménager l'articulation 24 heures. Non remboursé."
+     ]
+    },
+    {
+     "alerte": "Médecin en urgence après une infiltration",
+     "ul": [
+      "Douleur qui apparaît 48 heures après le geste.",
+      "Gonflement ou fièvre."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Traitements de fond, compléments et plantes : ce qui est prouvé",
+   "blocs": [
+    {
+     "ul": [
+      "Chondroïtine (hanche, genou, mains) : 800 à 1 200 mg par jour. Glucosamine (genou) : 1 500 mg par jour en sulfate. Effet modeste sur la douleur, aucun effet protecteur du cartilage. Préférer le médicament : les compléments n'atteignent pas toujours ces doses.",
+      "Essai de 2 à 3 mois, au repas. Si le patient est soulagé, il continue, avec des pauses possibles de 1 à 2 mois.",
+      "Glucosamine : pas en cas d'allergie aux crustacés ; prudence chez l'asthmatique, le prédiabétique et sous antivitamine K.",
+      "Collagène hydrolysé : 5 à 10 g par jour pendant 3 mois. Preuves faibles : le présenter comme un essai, pas comme une promesse.",
+      "Harpagophytum : la plante la mieux documentée ; viser 50 mg d'harpagoside par jour, effet vers 4 semaines.",
+      "Curcuma : le plus étudié dans l'arthrose du genou. Compléments limités à environ 150 mg de curcumine par jour pour un adulte de 60 kg ; des hépatites ont été signalées.",
+      "Cassis (feuilles) : aucun dérivé de l'aspirine, aucune précaution particulière. Le bon choix chez le patient polymédiqué."
+     ]
+    },
+    {
+     "alerte": "Saule et reine-des-prés contiennent des dérivés de l'aspirine",
+     "ul": [
+      "Pas en cas d'allergie à l'aspirine.",
+      "Pas avec de l'aspirine ou un anti-inflammatoire en automédication.",
+      "Saule : pas sous anticoagulant ni en cas d'ulcère. Quatre semaines au plus."
+     ]
+    },
+    {
+     "cle": "Le réflexe : retourner la boîte du complément « articulations » et lire la formule. Curcuma, harpagophytum, saule ou reine-des-prés imposent de vérifier les traitements du patient, et un complément s'ajoute souvent à une chondroïtine déjà prescrite."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Chondroïtine ou glucosamine en médicament",
+       "q": "Douleur chronique entre les poussées, essai de 2 à 3 mois.",
+       "e": "Chondrosulf, Structum ; Dolenio, Flexea"
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément de plantes pour les articulations",
+       "q": "Après lecture de la formule et vérification des traitements.",
+       "e": "Flexofytol, Phytalgic, Ergyphytum, Chondrostéo+"
+      },
+      {
+       "t": "Naturel",
+       "n": "Collagène",
+       "q": "En cure d'essai de 3 mois.",
+       "e": "Arkopharma Collagène Articulations, Forté Flex Max, Vital Proteins"
+      },
+      {
+       "t": "Naturel",
+       "n": "Gel de plantes ou baume chauffant",
+       "q": "Raideur du matin. Capsaïcine : sensation très variable, brûlures possibles, se laver les mains.",
+       "e": "Cartimotil gel, Ostéophytum ; Dolpic"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Gel aux huiles essentielles prêt à l'emploi",
+       "q": "Test au pli du coude avant le premier usage. Gaulthérie : pas sous anticoagulant ni en cas d'allergie à l'aspirine.",
+       "e": "Aromalgic, Puressentiel Pure Heat, VoltaNatura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Cannes et orthèses : bien les régler",
+   "blocs": [
+    {
+     "ul": [
+      "Hauteur de la canne : la poignée arrive en haut de la cuisse, à la saillie de la hanche, coude légèrement plié.",
+      "La canne se tient du côté opposé à la douleur et avance en même temps que la jambe douloureuse.",
+      "Mains douloureuses : poignée large et ergonomique. Difficulté à se baisser : canne tripode ou quadripode, qui tient debout seule.",
+      "Atteinte des deux côtés : cadre de marche ou déambulateur plutôt que deux cannes.",
+      "Changer l'embout dès qu'il est lisse ou usé d'un côté.",
+      "Arthrose du pouce : orthèse de repos portée la nuit, tous les jours. Le bénéfice ne se voit qu'après 3 mois : le dire à la délivrance.",
+      "Genouillère souple : confort et sensation de maintien, sans plus. Les genouillères de décharge se choisissent et se posent avec le médecin.",
+      "Pas de crème grasse ni d'huile avant d'enfiler une orthèse élastique.",
+      "Chaud ou froid : au choix du patient, selon ce qui le soulage. Poche de froid toujours dans un linge ; prudence si la sensibilité est diminuée (diabète)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Canne à poignée ergonomique, tripode ou quadripode",
+       "q": "Arthrose de la hanche ou du genou en période douloureuse. Prise en charge sur prescription d'un médecin ou d'un kinésithérapeute.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Orthèse de pouce de repos",
+       "q": "Arthrose de la base du pouce.",
+       "e": "Thuasne, Gibaud"
+      },
+      {
+       "t": "Matériel",
+       "n": "Poche de gel chaud et froid, patch chauffant longue durée",
+       "q": "Avant ou après l'exercice, au dérouillage du matin.",
+       "e": "Thermacare"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un genou qui bouge s'abîme moins vite : la marche fait partie du traitement. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Gel anti-inflammatoire : trois à quatre applications par jour pendant une à deux semaines, en massant jusqu'à pénétration. Une application le soir ne sert à rien.",
+      "La canne se tient du côté opposé à la douleur : la plupart des patients font l'inverse.",
+      "Chaleur sur la raideur du matin, froid sur l'articulation gonflée et chaude.",
+      "Chondroïtine ou glucosamine : trois mois avant de juger, puis on arrête si rien n'a changé."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Canne réglable et semelles amortissantes",
+       "q": "Arthrose de la hanche ou du genou : soulagent à chaque pas.",
+       "e": ""
+      }
      ]
     }
    ]
@@ -162,6 +341,28 @@
    ],
    "bon": 1,
    "expl": "Le curcuma peut majorer le risque hémorragique."
+  },
+  {
+   "q": "De quel côté tient-on la canne ?",
+   "choix": [
+    "Du côté douloureux",
+    "Du côté opposé à la douleur",
+    "Peu importe",
+    "Alternativement"
+   ],
+   "bon": 1,
+   "expl": "Du côté opposé, et elle avance en même temps que la jambe douloureuse."
+  },
+  {
+   "q": "Quel complément « articulations » contient des dérivés de l'aspirine ?",
+   "choix": [
+    "Le cassis",
+    "Le collagène",
+    "Le saule",
+    "La chondroïtine"
+   ],
+   "bon": 2,
+   "expl": "Le saule et la reine-des-prés : pas en cas d'allergie à l'aspirine, pas avec un anti-inflammatoire, pas sous anticoagulant pour le saule."
   }
  ],
  "sources": [

@@ -1,7 +1,7 @@
 {
  "id": "CC12",
  "titre": "Les jambes lourdes",
- "duree": "8 min",
+ "duree": "12 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Écarter une phlébite et les autres urgences.",
@@ -74,7 +74,7 @@
      ]
     },
     {
-     "p": "Femme enceinte : compression de classe 2 en première intention, gel frais sans huile essentielle. Veinotonique oral seulement sur avis médical."
+     "p": "Femme enceinte : compression de classe 2 en première intention (classe 3 ou plus si une maladie veineuse est déjà connue), gel frais sans huile essentielle. Si un veinotonique est nécessaire : diosmine, hespéridine, troxérutine ou rutoside, retenus par le Crat ; pas de complément alimentaire."
     }
    ]
   },
@@ -86,6 +86,169 @@
       "Devant une demande de crème seule : proposer la cure orale et la compression, en expliquant que le gel soulage mais ne traite pas.",
       "Devant une ordonnance de bas : proposer le gel frais, l'enfile-bas, une deuxième paire pour le lavage, le produit de lavage adapté.",
       "En été et avant un voyage : remettre en avant les veinotoniques et les sprays frais."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. La compression en détail",
+   "blocs": [
+    {
+     "h": "Choisir la classe"
+    },
+    {
+     "ul": [
+      "Pression à la cheville : classe 1, 10 à 15 mmHg ; classe 2, 15,1 à 20 ; classe 3, 20,1 à 36 ; classe 4, plus de 36. À classe égale, toutes les marques ont la même efficacité.",
+      "Jamais moins que la classe 2, en conseil comme en prévention de la thrombose. Entre deux classes possibles, la plus forte que le patient supporte.",
+      "Chaussettes, bas ou collants : au choix du patient. Exception : pas de chaussettes si des varices siègent au creux du genou.",
+      "Une ordonnance en nom de marque ne se substitue pas."
+     ]
+    },
+    {
+     "alerte": "Ne pas délivrer sans avis médical",
+     "ul": [
+      "Artérite des jambes connue (contre-indication formelle si l'indice de pression systolique est inférieur à 0,6, relative entre 0,6 et 0,9).",
+      "Diabète avec atteinte évoluée des petits vaisseaux, neuropathie périphérique.",
+      "Peau suintante ou eczéma en poussée, allergie à un composant."
+     ]
+    },
+    {
+     "h": "Mesurer et essayer"
+    },
+    {
+     "ol": [
+      "Jambes nues, debout, le matin ou après 20 minutes jambes surélevées.",
+      "Les deux jambes : cheville au plus fin (environ 3 cm au-dessus de la malléole), mollet au plus large, hauteur du sol au genou ; cuisse et entrejambe pour les bas.",
+      "Essayage systématique : retourner le bas jusqu'au talon, enfiler le pied assis, placer le talon, dérouler sans tirer. Ni garrot, ni zone lâche.",
+      "Reprendre les mesures à chaque renouvellement."
+     ]
+    },
+    {
+     "h": "Ce qu'il faut dire au patient"
+    },
+    {
+     "ul": [
+      "Prise en charge dès la classe 2, sur prescription d'un médecin, d'une sage-femme ou d'un kinésithérapeute ; l'infirmier peut renouveler à l'identique. Deux paires au départ, renouvellement à 6 mois : un bas perd son efficacité en 6 mois environ.",
+      "Crèmes et huiles le soir après le retrait, jamais avant l'enfilage : elles abîment les fibres.",
+      "Voyage ou alitement : pendant toute la durée. Grossesse : jusqu'à 6 semaines au moins après la naissance, 6 mois après une césarienne.",
+      "L'erreur de l'été : les enfiler le soir sur des jambes déjà gonflées, avec un risque de garrot. Les mettre le matin, quitte à les retirer l'après-midi : un port partiel vaut mieux que rien.",
+      "Rougeur sous la bande antiglisse : vérifier la taille, puis proposer une jarretière hypoallergénique ou une bande sans silicone."
+     ]
+    },
+    {
+     "cle": "Un œdème qui ne garde pas l'empreinte du doigt et qui est encore là le matin n'est pas veineux mais lymphatique : médecin, kinésithérapeute et classe 3."
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Enfile-bas rigide ou souple, gants antidérapants",
+       "q": "Dès que l'enfilage est difficile : personne âgée, arthrose des mains, classe 3.",
+       "e": "Samba Mediven, Venoflex Thuasne ; Doff N'donner Sigvaris ; gants Juzo, Jobst"
+      },
+      {
+       "t": "Matériel",
+       "n": "Semelles antidérapantes pour bas",
+       "q": "Patient qui garde ses bas sans chaussures à la maison.",
+       "e": "Mediven Anti-slip"
+      },
+      {
+       "t": "Matériel",
+       "n": "Options de confort",
+       "q": "Pied ouvert l'été ou en cas d'hallux valgus ; collant à ceinture évolutive pendant la grossesse ; fibres naturelles (coton, bambou) pour les peaux sensibles.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Veinotoniques, plantes et huiles essentielles : les repères",
+   "blocs": [
+    {
+     "cle": "Ce qu'on peut promettre : moins de lourdeurs, de crampes et d'œdème du soir, après 2 à 4 semaines, en cure de 3 mois. Ce qu'on ne promet pas : un effet sur les varices ou sur les complications."
+    },
+    {
+     "ul": [
+      "Voie orale pour le fond, voie locale pour soulager vite et brièvement : les associer est pertinent.",
+      "Pas d'amélioration après un mois : changer de produit ou orienter vers le médecin.",
+      "Application locale : une à deux fois par jour, en petits cercles des chevilles vers le haut des cuisses. Crème plutôt que gel si la peau est sèche.",
+      "Huiles essentielles : romarin à cinéole et cyprès en base, une troisième selon le symptôme (menthe poivrée pour la chaleur, hélichryse pour l'œdème, lemongrass pour la douleur). En attaque, voie orale et massage 4 fois par jour pendant 7 à 10 jours, puis massage seul 1 à 2 fois par jour."
+     ]
+    },
+    {
+     "alerte": "Les précautions à connaître",
+     "ul": [
+      "Ginkgo (Ginkor Fort) : à éviter sous anticoagulant, antiagrégant ou anti-inflammatoire. L'heptaminol qu'il contient est contre-indiqué en cas d'hyperthyroïdie.",
+      "Marron d'Inde : déconseillé sous anticoagulant ou antiagrégant. Mélilot : prudence sous anticoagulant.",
+      "Vigne rouge, marron d'Inde, petit houx, mélilot : pas pendant la grossesse ni l'allaitement, pas avant 18 ans.",
+      "Romarin à cinéole : pas chez la femme enceinte ou allaitante, l'épileptique, l'enfant de moins de 30 mois ; prudence chez l'asthmatique."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Veinotonique médicament",
+       "q": "Cure de 3 mois chez l'adulte. Choisir selon les traitements du patient (voir les précautions).",
+       "e": "Daflon, Cyclo 3 Fort, Veliten, Esberiven Fort, Antistax 360, Endotelon, Veinamitol"
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément veinotonique associant plusieurs plantes",
+       "q": "Adulte, hors grossesse, en cure d'été ou en relais.",
+       "e": "Arkofluides Jambes légères, Ergyveine, Veinoflux, Veinomix"
+      },
+      {
+       "t": "Classique",
+       "n": "Soin local jambes lourdes",
+       "q": "Le soir après le retrait des bas, jamais sur les bas.",
+       "e": "Reparil Gel ; Akiléïne Gel Phyto Relaxant, Jouvence Gelée Ultra Fresh, Rap Phyto"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Prêts à l'emploi circulation",
+       "q": "Pour qui ne veut pas faire de mélange.",
+       "e": "Pranarôm Jambes légères (capsules, spray), Puressentiel Gel Ultra frais Circulation"
+      },
+      {
+       "t": "Naturel",
+       "n": "Support de massage",
+       "q": "Gel d'aloe vera gardé au réfrigérateur, huile de macadamia l'été, huile de calophylle si la peau est inflammatoire.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Les bas se mettent au lever, avant de poser le pied par terre. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Prendre les mesures le matin, jambe non gonflée : cheville, mollet, hauteur. Des mesures prises le soir donnent des bas trop grands.",
+      "Lavage après chaque port, à la main ou en machine à 40 °C au plus dans un filet, sans assouplissant : c'est ce qui rend son élasticité au bas. Pas de sèche-linge ni de radiateur.",
+      "Douche fraîche de la cheville vers la cuisse en fin de toilette : effet immédiat, que le patient ressent.",
+      "Un bas qui roule ou qui serre au genou est un bas mal mesuré : le reprendre, ne pas le laisser dans le tiroir."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Enfile-bas et gants d'enfilage",
+       "q": "Dès la première paire chez la personne âgée ou arthrosique : c'est ce qui fait que les bas seront portés.",
+       "e": ""
+      }
      ]
     }
    ]
@@ -156,6 +319,28 @@
    ],
    "bon": 1,
    "expl": "Le gel soulage ; la voie orale et la compression traitent."
+  },
+  {
+   "q": "Quelle est la classe minimale de compression à conseiller ?",
+   "choix": [
+    "Classe 1",
+    "Classe 2",
+    "Classe 3",
+    "Peu importe la classe"
+   ],
+   "bon": 1,
+   "expl": "Jamais moins que la classe 2, en conseil comme en prévention de la thrombose."
+  },
+  {
+   "q": "Un patient sous anticoagulant demande un veinotonique. Lequel éviter ?",
+   "choix": [
+    "La diosmine",
+    "Le ginkgo",
+    "La troxérutine",
+    "L'hespéridine"
+   ],
+   "bon": 1,
+   "expl": "Le ginkgo allonge le temps de saignement : à éviter sous anticoagulant, antiagrégant ou anti-inflammatoire."
   }
  ],
  "sources": [

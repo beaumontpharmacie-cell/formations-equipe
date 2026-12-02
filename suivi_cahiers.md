@@ -1,0 +1,47 @@
+# Suivi : intégration des cahiers du Moniteur dans les modules Conseils comptoir
+Base : Claude Docs « Base de connaissances — Le Moniteur des pharmacies » (doc 6c5f9db1-3474-483b-adef-d82396cb4f66), un sous-onglet par cahier. Chaque ligne : module | cahier | id du sous-onglet | statut.
+Statut « à faire » = le cahier n'a pas encore été lu pour enrichir le module. « fait JJ/MM » = lu et intégré.
+Les modules CC01, CC03, CC12, CC14, CC15, CC16, CC17, CC18, CC19, CC20 sont faits depuis le 28/11.
+CC10, CC33, CC42, CC43, CC47 ont reçu le 02/12 une section issue de l'onglet « Comptoir — équipe » ; leur cahier reste à lire (statut « à faire », ne pas répéter ce qui est déjà dans le module).
+
+CC02 | La bronchiolite | 83243858-5e1c | fait 02/12
+CC07 | Antibiotiques sans ordonnance | 52c0de44-8ac0 | à faire
+CC13 | Patient hypertendu | 945109bd-ea7b | fait 02/12
+CC11 | Infections à méningocoques | 8f6bec87-7b0e | à faire
+CC21 | VIH : dépistage et prévention | 94ed3958-f074 | à faire
+CC05 | Sevrage tabagique, populations particulières | 16da4a06-ceee | à faire
+CC04 | Coqueluche | 0e3cc402-58ba | à faire
+CC09 | Bilans de prévention | 621c6555-9ee5 | à faire
+CC10 | Biosimilaires | 2b27be09-479f | à faire
+CC06 | Voyageur diabétique | 96ecf53e-81f9 | à faire
+CC08 | Communication interpersonnelle | 75bb0e28-f4ed | à faire
+CC46 | Iatrogénie : anticoagulants oraux | a0323f9e-ef2d | à faire
+CC47 | Iatrogénie : antidépresseurs | cc93e93f-05fe | à faire
+CC48 | Iatrogénie : antipsychotiques | 7337de5b-626c | à faire
+CC49 | Iatrogénie : antiépileptiques | e001d56e-91f0 | à faire
+CC45 | Iatrogénie : antiarythmiques | cc2c0e59-19ed | à faire
+CC39 | Ordonnance : otites | 1a47859d-21bf | à faire
+CC37 | Ordonnance : zona | 4946e346-b056 | à faire
+CC41 | Ordonnance : herpès | fe52802a-f68b | à faire
+CC42 | Ordonnance : obésité de l'adulte | 97b96338-e994 | à faire
+CC33 | Ordonnance : diabète de type 1 | 55d6b952-fe38 | à faire
+CC29 | Ordonnance : maladie thromboembolique veineuse | 9668ff16-ea0c | à faire
+CC35 | Ordonnance : reflux gastro-œsophagien | baaa1f5a-fade | à faire
+CC38 | Ordonnance : douleurs neuropathiques | f7b7e8d3-6167 | à faire
+CC22 | Ordonnance : dermatite atopique | a8d8f259-c00b | à faire
+CC34 | Ordonnance : mésusage de l'alcool | 74b52096-97f5 | à faire
+CC40 | Ordonnance : troubles bipolaires | b6dc9d15-d2ef | à faire
+CC43 | Ordonnance : épilepsie de l'enfant | a89e06eb-ed0f | à faire
+CC44 | Ordonnance : nausées et vomissements des anticancéreux | f336bcf2-e056 | à faire
+CC28 | Ordonnance : maladie rénale chronique | 98d5644d-8925 | à faire
+CC32 | Ordonnance : polyarthrite rhumatoïde | 37015563-5775 | à faire
+CC27 | Ordonnance : maladie de Crohn | e583652f-9522 | à faire
+CC24 | Ordonnance : dysfonction érectile | d3f78c60-3ab8 | à faire
+CC25 | Ordonnance : DMLA | 2d819d01-3834 | à faire
+CC26 | Ordonnance : greffe rénale | a36e71ba-f7a5 | à faire
+CC23 | Ordonnance : drépanocytose | ff4147cc-bd18 | à faire
+CC30 | Ordonnance : mucoviscidose | 015ac10b-e783 | à faire
+CC31 | Ordonnance : narcolepsie | 14fb7a18-ddb9 | à faire
+CC36 | Ordonnance : vitiligo | 21936454-e518 | à faire
+
+02/12 : CC13 fait (pseudoéphédrine vérifiée ANSM 11/12/2024). Écarté : cibles tensionnelles européennes 2024 et chiffres d'études du cahier (non vérifiés, peu utiles au comptoir).

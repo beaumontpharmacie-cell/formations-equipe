@@ -98,6 +98,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Qu'avez-vous déjà essayé ? » : la question qui évite de proposer ce qui a déjà échoué."
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Trois produits au maximum : le traitement, le complément qui évite l'échec, le geste. Au-delà, le patient ne retient rien.",
+      "Dire le bénéfice avant le prix, et le prix avant d'encaisser.",
+      "Faire reformuler : « Comment allez-vous le prendre ? ». C'est là qu'on découvre les erreurs.",
+      "Finir par un rendez-vous : « Si dans trois jours ce n'est pas mieux, revenez me voir. » Le patient se souvient de qui l'a suivi."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

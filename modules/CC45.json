@@ -105,6 +105,24 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Sous amiodarone, l'écran solaire c'est toute l'année, et encore plusieurs mois après l'arrêt. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Vérifier toute demande spontanée : macrolides, certains antinauséeux et antihistaminiques allongent le rythme cardiaque avec ces traitements.",
+      "Amiodarone : toux ou essoufflement inhabituel, vue qui change, grande fatigue ou palpitations nouvelles, on prévient le médecin.",
+      "Malaise, palpitations prolongées, perte de connaissance : le 15."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

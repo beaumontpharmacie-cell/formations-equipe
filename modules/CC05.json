@@ -101,6 +101,38 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une envie de fumer dure 3 à 5 minutes : la gomme ou le spray sert à tenir ces minutes-là. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Première cause d'échec : le sous-dosage. Repère de départ, une cigarette pour un milligramme de nicotine, patch et forme orale associés dès le premier jour.",
+      "Savoir lire les signes : irritabilité, fringales, envies fortes, c'est trop peu ; nausées, palpitations, bouche pâteuse, c'est trop.",
+      "Gomme : mâcher lentement jusqu'au goût piquant, puis la garer contre la joue. Pas de café ni de boisson acide dans les 15 minutes qui précèdent.",
+      "Rêves agités avec le patch de 24 heures : le retirer au coucher plutôt que d'abandonner."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Testeur de monoxyde de carbone",
+       "q": "Si l'officine en dispose : voir son chiffre baisser en 48 heures motive plus que tous les discours.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

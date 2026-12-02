@@ -114,6 +114,40 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Remboursement : ce qui fait refuser la prise en charge",
+   "blocs": [
+    {
+     "ul": [
+      "Wegovy et Mounjaro sont remboursés à 65 % chez l'adulte, sous conditions : indice de masse corporelle de 40 ou plus, ou de 35 ou plus avec au moins une maladie associée.",
+      "Le formulaire joint à l'ordonnance est à demander à chaque délivrance : sans lui, pas de prise en charge. Une première ordonnance du généraliste sans ce formulaire n'ouvre pas le remboursement.",
+      "Wegovy en comprimés : disponible, non remboursé. À prendre à jeun, puis attendre 30 minutes sans rien avaler ; à expliquer à chaque première délivrance."
+     ]
+    },
+    {
+     "cle": "Avant de facturer : ordonnance conforme et formulaire présent. Le patient doit savoir à l'avance ce qui sera à sa charge."
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Mangez lentement et arrêtez-vous dès que vous n'avez plus faim : avec ce traitement, la portion d'avant rend malade. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Les nausées sont maximales à chaque palier d'augmentation, puis s'estompent : le dire évite l'abandon.",
+      "Des protéines à chaque repas et du renforcement musculaire : sinon c'est du muscle qui part.",
+      "Douleur forte au ventre qui irradie dans le dos, avec vomissements : urgence.",
+      "Tirzépatide et pilule : ajouter un préservatif pendant 4 semaines au début et après chaque augmentation de dose."
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -181,6 +215,28 @@
    ],
    "bon": 1,
    "expl": "Risque cardiovasculaire."
+  },
+  {
+   "q": "Que faut-il à chaque délivrance de Wegovy ou Mounjaro remboursé ?",
+   "choix": [
+    "Rien de plus que l'ordonnance",
+    "Le formulaire joint à l'ordonnance",
+    "Une carte d'identité",
+    "Un accord téléphonique du médecin"
+   ],
+   "bon": 1,
+   "expl": "Sans le formulaire, pas de prise en charge."
+  },
+  {
+   "q": "Wegovy en comprimés est-il remboursé ?",
+   "choix": [
+    "Oui à 65 %",
+    "Oui à 100 %",
+    "Non",
+    "Seulement en ALD"
+   ],
+   "bon": 2,
+   "expl": "Wegovy comprimé est disponible mais non remboursé ; il se prend à jeun avec 30 minutes d'attente."
   }
  ],
  "sources": [

@@ -91,6 +91,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Jamais de gouttes dans une oreille qui coule ou qui porte un drain sans avis : le tympan est peut-être ouvert. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Douleur quand on tire sur le pavillon ou qu'on appuie devant l'oreille : c'est le conduit, pas le tympan.",
+      "Gouttes : tiédir le flacon dans la main, tirer le pavillon vers le haut et l'arrière, rester couché cinq minutes.",
+      "Enfant de plus de 2 ans peu gêné : le médecin peut proposer 48 heures d'antidouleur avant tout antibiotique. L'expliquer évite l'incompréhension.",
+      "Coton-tige : il tasse le bouchon et blesse le conduit."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -105,6 +105,37 @@
      "p": "Naturel et aromathérapie : aucun complément ni plante par voie orale sans validation par un pharmacien ; les huiles essentielles par voie orale sont à écarter."
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Avant tout nouveau médicament, même sans ordonnance, une phrase : j'ai les reins fragiles. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "À ne pas délivrer : anti-inflammatoires, formes effervescentes, laxatifs et antiacides à base de magnésium, d'aluminium ou de phosphate, sels de régime au potassium.",
+      "Compléments protéinés, créatine, plantes « drainantes » : non, sans avis du néphrologue.",
+      "Diarrhée ou vomissements importants : demander au médecin s'il faut suspendre certains traitements (diurétique, antihypertenseur, metformine)."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol non effervescent",
+       "q": "Antalgique de référence, en comprimé ou gélule.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

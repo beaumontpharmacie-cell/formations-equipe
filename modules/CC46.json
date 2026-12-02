@@ -143,6 +143,25 @@
      "p": "Avant tout geste (dentiste, infiltration, endoscopie, chirurgie) : le patient prévient le professionnel. Il n'arrête jamais son traitement de sa propre initiative."
     }
    ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Avant tout soin, chez le dentiste, le pédicure ou l'infirmier : je suis sous anticoagulant. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Oubli : deux prises par jour, on rattrape jusqu'à 6 heures de retard ; une prise par jour, jusqu'à 12 heures. Au-delà, on saute, sans doubler.",
+      "Antivitamine K : le miconazole est interdit, même en gel buccal.",
+      "Chute avec choc sur la tête : avis médical même sans aucun signe.",
+      "Ni aspirine ni anti-inflammatoire en automédication."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -103,6 +103,24 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un seul objectif en sortant d'ici, et c'est vous qui le choisissez. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Demander la permission avant d'aborder le tabac, l'alcool ou le poids : « Est-ce que je peux vous poser une question sur… ? ».",
+      "Faire noter de 0 à 10 l'importance du changement, puis demander « pourquoi pas moins ? » : le patient donne lui-même ses raisons.",
+      "Avoir sous la main la liste des adresses locales (diététicien, tabacologue, activité physique adaptée, centre de dépistage) : un conseil sans adresse reste lettre morte."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

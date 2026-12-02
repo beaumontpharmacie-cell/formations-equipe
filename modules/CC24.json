@@ -92,6 +92,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Ce comprimé ne déclenche rien tout seul : il faut une stimulation, et plusieurs essais avant de conclure. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Sildénafil : à jeun, un repas gras retarde et diminue l'effet. Tadalafil : repas indifférent.",
+      "Interdit absolu avec les dérivés nitrés et les poppers : poser la question clairement.",
+      "Un trouble de l'érection est souvent le premier signe d'un problème cardiovasculaire ou d'un diabète : encourager le bilan.",
+      "Jamais d'achat sur internet : contrefaçons fréquentes."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

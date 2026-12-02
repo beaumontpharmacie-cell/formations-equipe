@@ -107,6 +107,25 @@
      "p": "Formes injectables à libération prolongée : conservation selon la spécialité (certaines au réfrigérateur), remise au patient ou à l'infirmier pour la date prévue ; un retard d'injection se signale."
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Trois jours sans selles sous clozapine, c'est un appel au médecin, pas une simple gêne. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Clozapine : fièvre ou angine, prise de sang en urgence.",
+      "Arrêt du tabac sous clozapine ou olanzapine : le taux du médicament monte. Prévenir le psychiatre avant de commencer les substituts.",
+      "Peser dès le premier mois : c'est au début que la prise de poids se joue.",
+      "Forme injectable retard : noter la date de la prochaine injection et appeler si elle est dépassée."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -91,6 +91,38 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La règle de la phalangette : ce qui tient sur la dernière phalange de l'index traite une surface grande comme deux mains. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Peur de la cortisone : une application par jour sur les plaques jusqu'à disparition complète. Arrêter trop tôt, c'est la rechute assurée.",
+      "Émollient dans les trois minutes après la douche, sur peau encore humide.",
+      "Annoncer la quantité : 150 à 200 g par semaine chez l'enfant, jusqu'à 500 g chez l'adulte. Proposer le grand format.",
+      "Garder l'eau thermale ou la brume au réfrigérateur : le froid coupe l'envie de se gratter."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Gants et pyjama en coton pour la nuit",
+       "q": "Enfant qui se gratte en dormant.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

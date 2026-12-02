@@ -100,6 +100,24 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La toux peut durer des semaines, mais après 3 jours d'azithromycine vous n'êtes plus contagieux. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "La question qui change tout : « Y a-t-il un nourrisson ou une femme enceinte autour de vous ? ». Si oui, médecin sans attendre.",
+      "Dire d'emblée que les antitussifs ne marchent pas sur cette toux : le patient ne reviendra pas déçu, et on évite l'escalade de sirops.",
+      "Profiter de la délivrance pour vérifier le rappel de tout le foyer, pas seulement du malade."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -110,6 +110,53 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Capteurs et matériel : ce qui bloque une délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "FreeStyle Libre 2 n'est plus commercialisé depuis le 30 juin 2025 : l'ordonnance doit porter le nom entier « FreeStyle Libre 2 Plus », avec le Plus, sinon la délivrance et le remboursement sont refusés.",
+      "Remettre un collecteur d'aiguilles (DASRI) avec chaque capteur, pompe patch ou stylo injecteur délivré.",
+      "Dexcom G7 avec la boucle CamAPS FX : remboursé pour le diabète de type 1 à partir du 10 décembre 2026, avec accord préalable ; capteurs et applicateurs usagés dans la filière Dastri."
+     ]
+    },
+    {
+     "cle": "Avant de facturer un capteur : nom complet du produit sur l'ordonnance, puis collecteur remis."
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La règle du 15 : 15 grammes de sucre, 15 minutes d'attente, puis on recontrôle. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "15 grammes, c'est trois morceaux de sucre ou un petit verre de jus de fruit ou de soda non allégé. Le chocolat est trop lent.",
+      "Glycémie haute avec nausées : chercher les cétones, et ne jamais arrêter l'insuline, même sans manger.",
+      "Changer l'aiguille à chaque injection et tourner les sites : les bosses sous la peau faussent l'absorption.",
+      "Capteur de glucose : en cas de doute sur un chiffre, contrôler au bout du doigt."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Glucagon d'urgence (sur prescription)",
+       "q": "Vérifier qu'il y en a un à la maison, non périmé, et que l'entourage sait s'en servir.",
+       "e": "Baqsimi nasal"
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -177,6 +224,28 @@
    ],
    "bon": 1,
    "expl": "Panne, décollement ou valeur douteuse."
+  },
+  {
+   "q": "Que doit porter l'ordonnance pour délivrer et rembourser le capteur Libre actuel ?",
+   "choix": [
+    "Libre 2 seulement",
+    "Le nom entier « FreeStyle Libre 2 Plus »",
+    "Aucune mention",
+    "Le nom du lecteur uniquement"
+   ],
+   "bon": 1,
+   "expl": "Libre 2 est arrêté depuis 2025 : la prescription doit mentionner le nom entier avec le Plus."
+  },
+  {
+   "q": "Avec chaque capteur, pompe patch ou stylo injecteur, que remet-on ?",
+   "choix": [
+    "Rien",
+    "Un collecteur d'aiguilles (DASRI)",
+    "Un thermomètre",
+    "Une pochette isotherme payante"
+   ],
+   "bon": 1,
+   "expl": "Un collecteur DASRI est remis avec chaque dispositif."
   }
  ],
  "sources": [

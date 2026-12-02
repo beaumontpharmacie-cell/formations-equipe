@@ -108,6 +108,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « L'antinauséeux se prend à l'heure prescrite, avant d'avoir la nausée, même si tout va bien. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Les sétrons constipent : laxatif dès le premier jour.",
+      "Aprépitant : la contraception hormonale est moins fiable pendant le traitement et les deux mois qui suivent la dernière prise.",
+      "Repas froids ou tièdes, en petites quantités : moins d'odeurs, mieux tolérés.",
+      "Impossible de boire ou vomissements plus de 24 heures : appel au service, sans attendre le rendez-vous."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

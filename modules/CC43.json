@@ -108,6 +108,54 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Seringues et pipettes : le piège des doses",
+   "blocs": [
+    {
+     "ul": [
+      "Plusieurs alertes récentes portent sur la seringue ou la pipette, pas sur la molécule (Keppra, Ferrostrane, Doliprane 2,4 %). À chaque délivrance, montrer au parent le trait de dose et écrire la dose en millilitres sur la boîte.",
+      "Une seringue par médicament : ne jamais utiliser celle d'un autre sirop, même de la même marque.",
+      "Pas de mélatonine en conseil chez l'enfant. Le CBD (huiles, gouttes) interagit avec les antiépileptiques : à ne pas laisser passer, et le CBD alimentaire est à retirer des rayons.",
+      "Produit importé en dépannage : remettre la notice française et revérifier la concentration (mg par ml)."
+     ]
+    },
+    {
+     "cle": "La question à poser à chaque délivrance : « Jusqu'à quel trait remplissez-vous la seringue ? »"
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Pendant une crise : on chronomètre, on protège la tête, on ne met rien dans la bouche. Au-delà de 5 minutes, traitement d'urgence et le 15. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Chaque sirop a sa seringue : ne jamais échanger les seringues entre deux médicaments.",
+      "Toujours la même marque, pour le sirop comme pour les comprimés.",
+      "Vomissement peu après la prise : appeler, ne pas redonner au hasard.",
+      "Demander si l'école a le protocole d'accueil et le traitement d'urgence."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Traitement d'urgence de la crise prolongée (sur prescription)",
+       "q": "Vérifier qu'il y en a un à la maison et un à l'école, non périmés.",
+       "e": "Midazolam buccal"
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -175,6 +223,28 @@
    ],
    "bon": 1,
    "expl": "Le sucre rompt la cétose."
+  },
+  {
+   "q": "Alertes récentes sur des sirops pédiatriques (Keppra, Ferrostrane, Doliprane 2,4 %) : quel est le point commun ?",
+   "choix": [
+    "Une molécule dangereuse",
+    "Des erreurs de dose liées à la seringue ou à la pipette",
+    "Un défaut de fabrication",
+    "Un prix trop élevé"
+   ],
+   "bon": 1,
+   "expl": "Les erreurs viennent du dispositif doseur : montrer le trait de dose au parent."
+  },
+  {
+   "q": "Un parent demande du CBD pour son enfant épileptique. Que répondez-vous ?",
+   "choix": [
+    "Oui, c'est naturel",
+    "Non : il interagit avec les antiépileptiques, avis du médecin",
+    "Oui, à demi-dose",
+    "Seulement le soir"
+   ],
+   "bon": 1,
+   "expl": "Le CBD interagit avec plusieurs antiépileptiques et n'a pas sa place en conseil."
   }
  ],
  "sources": [

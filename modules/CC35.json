@@ -92,6 +92,26 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « L'alginate se prend après le repas, jamais avant : il doit flotter au-dessus du contenu de l'estomac. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Inhibiteur de la pompe à protons : 30 minutes avant le repas, sinon il agit beaucoup moins.",
+      "En vente libre : 14 jours au maximum, puis médecin si les symptômes reviennent.",
+      "Antiacides : à 2 heures de tout autre médicament.",
+      "Arrêt d'un traitement long : par paliers, avec un alginate en relais, pour éviter le rebond d'acidité.",
+      "Orienter : début après 50 ans, difficulté à avaler, amaigrissement, anémie."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

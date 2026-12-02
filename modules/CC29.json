@@ -93,6 +93,38 @@
      "p": "Voyage de plus de 4 heures après un antécédent : compression, marche régulière, et avis médical avant le départ."
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une prise oubliée se rattrape selon une règle précise : appelez-nous plutôt que de doubler. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Rivaroxaban 15 et 20 mg : toujours au milieu d'un repas, sinon il est mal absorbé.",
+      "Écrire sur la boîte la date du changement de dose (après 7 jours pour l'apixaban, 21 jours pour le rivaroxaban) : c'est là que se font les erreurs.",
+      "Essoufflement brutal, douleur dans la poitrine, crachat de sang : le 15.",
+      "Ni aspirine ni anti-inflammatoire en automédication."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Carte « je suis sous anticoagulant »",
+       "q": "À glisser dans le portefeuille, avec le nom du médicament et la dose.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [

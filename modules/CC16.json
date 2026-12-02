@@ -1,7 +1,7 @@
 {
  "id": "CC16",
  "titre": "L'ophtalmologie au comptoir",
- "duree": "9 min",
+ "duree": "14 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Reconnaître l'œil rouge qui ne relève pas du conseil.",
@@ -82,7 +82,7 @@
       {
        "t": "Classique",
        "n": "Solution de lavage oculaire",
-       "q": "Pour éliminer les pollens avant le collyre.",
+       "q": "Pour éliminer les pollens, quelques minutes avant le collyre. Dans l'allergie, sérum physiologique seulement : les solutions antiseptiques à l'acide borique agressent un œil allergique.",
        "e": "Dacryosérum, Dacudoses, sérum physiologique"
       }
      ]
@@ -129,6 +129,206 @@
       "Plusieurs collyres : 5 à 10 minutes entre deux, gel ou pommade en dernier.",
       "Lentilles : les retirer avant tout collyre, sauf larmes artificielles compatibles ; proposer solution d'entretien, étui neuf et gouttes de confort.",
       "Jamais de collyre « blanchissant » vasoconstricteur au long cours."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Reconnaître en trois questions",
+   "blocs": [
+    {
+     "ul": [
+      "Qu'est-ce qui coule ? Sécrétions qui collent les cils au réveil : infection. Larmoiement clair avec démangeaisons des deux yeux : allergie. Larmoiement léger et sensation de sable après vent, piscine ou fumée : irritation.",
+      "À quel moment ? Gêne qui s'aggrave en fin de journée, devant l'écran, avec la climatisation : œil sec, même quand l'œil pleure.",
+      "Où est la boule ? Sur le bord de la paupière, à la racine d'un cil, avec un point blanc : orgelet, infectieux, transmissible. Dans l'épaisseur de la paupière, à distance des cils : chalazion, non infectieux."
+     ]
+    },
+    {
+     "cle": "Nappe rouge vif sur le blanc de l'œil, sans douleur ni baisse de vision : petite hémorragie sous la conjonctive, impressionnante mais bénigne, qui disparaît seule en 1 à 3 semaines. Médecin s'il y a eu un choc, ou chez un patient sous anticoagulant, hypertendu ou diabétique."
+    },
+    {
+     "alerte": "Conjonctivite : avis médical d'emblée",
+     "ul": [
+      "Jeune enfant, fièvre ou otite associée.",
+      "Diabète, immunodépression, chirurgie récente de l'œil, collyre à la cortisone en cours.",
+      "Atteinte d'un seul œil avec petites vésicules sur la paupière : herpès possible."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Conjonctivites : les repères",
+   "blocs": [
+    {
+     "h": "Infectieuse"
+    },
+    {
+     "ul": [
+      "Presque toujours virale, très contagieuse, guérison spontanée en 1 à 2 semaines. La bactérienne guérit en une semaine environ, même sans antibiotique : c'est ce qu'on répond à qui réclame « un collyre antibiotique ».",
+      "Lavages jusqu'à 4 fois par jour, collyre antiseptique au moins 5 minutes après. Jamais deux antiseptiques ensemble.",
+      "Ne jamais reprendre un vieux collyre de l'armoire à pharmacie : un collyre à la cortisone aggrave une conjonctivite infectieuse.",
+      "Pas d'amélioration après 3 à 4 jours : médecin.",
+      "À dire pour la maison : mains lavées, linge de toilette personnel, maquillage des yeux jeté."
+     ]
+    },
+    {
+     "h": "Allergique"
+    },
+    {
+     "ul": [
+      "Antihistaminique en collyre pour la crise, antidégranulant (cromoglicate) en prévention ou en relais. Tous les collyres antiallergiques de conseil sont utilisables pendant la grossesse et l'allaitement.",
+      "Collyre « barrière » à l'ectoïne : après le collyre traitant, à distance de lui.",
+      "Rhinite associée : un corticoïde nasal soulage aussi les yeux.",
+      "Ne pas frotter : compresse humide et froide, lavage au sérum physiologique.",
+      "Avant des tests allergologiques : arrêter les antihistaminiques 2 à 3 jours avant."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Antihistaminique oral",
+       "q": "Rhinite associée. Cétirizine dès 6 ans, loratadine au-delà de 30 kg, fexofénadine dès 12 ans.",
+       "e": "Cétirizine, loratadine, fexofénadine (Allervi)"
+      },
+      {
+       "t": "Classique",
+       "n": "Corticoïde nasal de conseil",
+       "q": "Rhinite allergique marquée de l'adulte : agit aussi sur les yeux.",
+       "e": "Humex Rhume des foins"
+      },
+      {
+       "t": "Classique",
+       "n": "Collyre à l'ectoïne et à l'acide hyaluronique",
+       "q": "Allergie avec sécheresse, en complément du collyre traitant.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Lunettes de soleil enveloppantes",
+       "q": "Saison des pollens, mer, neige : catégorie 3.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Œil sec, paupières, lentilles : aller plus loin",
+   "blocs": [
+    {
+     "h": "Œil sec"
+    },
+    {
+     "ul": [
+      "Associer deux textures : une fluide pour la journée, une plus épaisse (gel de carbomère ou acide hyaluronique concentré) au coucher et au réveil, car l'œil s'assèche la nuit.",
+      "Anticiper : une goutte 5 minutes avant de lire, de conduire ou de travailler sur écran.",
+      "Il faut parfois essayer deux ou trois produits avant de trouver le bon : le dire évite l'abandon.",
+      "Écran : toutes les 20 minutes, regarder au loin pendant 20 secondes ; haut de l'écran à hauteur des yeux.",
+      "Patient qui ne sent pas tomber la goutte : garder le collyre au réfrigérateur. Gouttes impossibles à instiller : spray à vaporiser paupières fermées."
+     ]
+    },
+    {
+     "h": "Orgelet, chalazion, blépharite"
+    },
+    {
+     "ol": [
+      "Chaleur : au moins 5 minutes, plusieurs fois par jour, masque chauffant dans sa housse ou compresse d'eau chaude.",
+      "Massage de la paupière vers le bord des cils.",
+      "Nettoyage au sérum physiologique ou avec une lingette pour paupières."
+     ]
+    },
+    {
+     "ul": [
+      "Ne jamais percer le point blanc.",
+      "Pas de régression en 5 jours, ou récidive : médecin. Orgelets à répétition : faire rechercher un diabète.",
+      "En entretien après une blépharite ou un chalazion : massage et nettoyage 2 à 3 fois par semaine."
+     ]
+    },
+    {
+     "h": "Lentilles"
+    },
+    {
+     "ul": [
+      "Jamais d'eau du robinet, d'eau minérale ni de salive : risque d'infection grave de la cornée.",
+      "Huit heures par jour au plus, un jour de pause par semaine, pas de baignade avec les lentilles.",
+      "Aucune lentille tant que l'œil est rouge ou irrité."
+     ]
+    },
+    {
+     "alerte": "Choc, corps étranger, projection",
+     "ul": [
+      "Aucun collyre pour soulager : il gêne l'examen et masque une complication.",
+      "Ne jamais appuyer sur l'œil ; pansement non compressif et urgences ophtalmologiques.",
+      "Projection : rinçage immédiat et prolongé sous un filet d'eau tiède, paupières écartées, sans faire couler vers l'autre œil. Les produits basiques (déboucheur, soude, ciment) sont plus graves que les acides : relever le nom du produit.",
+      "Vérifier la vaccination contre le tétanos en cas de plaie."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Masque chauffant réutilisable pour les paupières",
+       "q": "Orgelet, chalazion, blépharite, œil sec par atteinte des paupières.",
+       "e": "Blepha Eyebag, Meibopatch, Therapearl"
+      },
+      {
+       "t": "Classique",
+       "n": "Lingettes, gel ou mousse pour paupières",
+       "q": "Après le massage, 1 à 3 fois par jour en poussée.",
+       "e": "Blephaclean, Blephagel, Naviblef, Steriblef"
+      },
+      {
+       "t": "Classique",
+       "n": "Soin réparateur du bord des paupières",
+       "q": "Quelques jours sur un orgelet, un chalazion ou une blépharite.",
+       "e": "Désosept, Cicathénol"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray oculaire sans conservateur",
+       "q": "Personne âgée ou maladroite avec les gouttes.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Solution d'entretien et étui neuf pour lentilles",
+       "q": "À chaque flacon de solution, proposer l'étui : il se remplace régulièrement.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Douleur, vue qui baisse ou lumière insupportable : ce n'est pas pour nous, c'est l'ophtalmologue aujourd'hui. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Œil rouge chez un porteur de lentilles : on retire les lentilles et on oriente, sans collyre.",
+      "Une seule goutte suffit, l'œil n'en contient pas plus. Cinq minutes entre deux collyres, la pommade en dernier.",
+      "Appuyer une minute sur le coin interne de l'œil après la goutte : plus d'effet local, moins de passage dans le sang (important avec les bêtabloquants).",
+      "Plus de quatre instillations par jour ou traitement au long cours : passer au sans conservateur.",
+      "Écrire la date d'ouverture sur le flacon."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Lingettes ou gel de soin des paupières",
+       "q": "Blépharite, orgelets à répétition, sécheresse : après le masque chauffant, massage puis nettoyage du bord des paupières.",
+       "e": "Blephaclean, Blephagel"
+      }
      ]
     }
    ]
@@ -199,6 +399,28 @@
    ],
    "bon": 2,
    "expl": "Risque de kératite infectieuse."
+  },
+  {
+   "q": "Une boule dans l'épaisseur de la paupière, à distance des cils, sans point blanc au bord : de quoi s'agit-il ?",
+   "choix": [
+    "Un orgelet",
+    "Un chalazion",
+    "Une conjonctivite",
+    "Un herpès"
+   ],
+   "bon": 1,
+   "expl": "Le chalazion n'est pas infectieux. L'orgelet siège au bord de la paupière, à la racine d'un cil."
+  },
+  {
+   "q": "Projection de déboucheur de canalisation dans l'œil. Que faire en premier ?",
+   "choix": [
+    "Un collyre antiseptique",
+    "Un pansement sur l'œil",
+    "Rincer tout de suite longuement à l'eau, puis urgences",
+    "Attendre de voir si la douleur passe"
+   ],
+   "bon": 2,
+   "expl": "Rinçage immédiat et prolongé, puis urgences : les produits basiques sont les plus graves."
   }
  ],
  "sources": [

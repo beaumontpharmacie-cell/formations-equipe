@@ -1,7 +1,7 @@
 {
  "id": "CC19",
  "titre": "Orthopédie : haut du corps",
- "duree": "8 min",
+ "duree": "13 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Choisir l'orthèse adaptée à la plainte et à l'ordonnance.",
@@ -60,7 +60,7 @@
       {
        "t": "Matériel",
        "n": "Collier cervical souple (C1)",
-       "q": "Torticolis, cervicalgie aiguë : quelques jours seulement, à retirer progressivement. Mesure : tour de cou et hauteur menton-sternum.",
+       "q": "Torticolis : c'est le seul mal de cou qui relève du conseil, toute autre douleur cervicale passe par le médecin. Quelques jours seulement, à retirer progressivement. Mesure : tour de cou et hauteur menton-sternum.",
        "e": "Thuasne Ortel C1, Gibaud"
       },
       {
@@ -99,7 +99,158 @@
       "Vérifier la prescription (nature de l'orthèse, côté) et la prise en charge.",
       "Proposer le modèle pris en charge et, si le patient le souhaite, un modèle plus confortable avec le reste à charge annoncé.",
       "Noter la taille délivrée dans le dossier pour un renouvellement.",
-      "Entretien : lavage à la main, séchage à plat, loin d'une source de chaleur."
+      "Entretien : lavage à la main ou en machine à 30 °C si la notice le permet, bandes autoagrippantes fermées, séchage à plat, loin d'une source de chaleur."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Cou et dos : colliers et ceintures",
+   "blocs": [
+    {
+     "h": "Collier cervical"
+    },
+    {
+     "ul": [
+      "Quatre niveaux, de C1 (mousse souple, soutien léger) à C4 (mini-minerve rigide, posée par le prescripteur). C2 et C3 ont un renfort rigide ; le C3 se règle en hauteur.",
+      "Mesures : tour de cou sans serrer, et hauteur du menton au haut du sternum, en ligne droite.",
+      "Essayage : tête droite, découpe du menton à l'avant, bords qui se rejoignent dans la nuque sans se chevaucher. Bon repère : le patient ne doit pas pouvoir voir ses pieds.",
+      "Au-delà de 10 jours de port, on diminue par étapes. Pas de conduite avec un collier."
+     ]
+    },
+    {
+     "h": "Ceinture lombaire"
+    },
+    {
+     "ul": [
+      "Hauteur dans le dos : 21 cm pour un patient de moins de 1,70 m, 26 cm au-delà. La zone douloureuse doit être couverte.",
+      "Mesure debout, sans rentrer le ventre. Tour de plus de 100 cm, ou plus de 20 cm d'écart entre taille et hanches : ceinture sur mesure.",
+      "Essayage debout puis assis : les baleines de part et d'autre de la colonne, le bas de la ceinture sur le sacrum, rien ne remonte quand le patient s'assoit. Vérifier qu'il la met seul.",
+      "Port : en continu le jour pendant la phase douloureuse, puis seulement pour les activités qui font mal (port de charges, long trajet). Pas la nuit sauf avis médical. La fonte musculaire redoutée par les patients n'est pas démontrée.",
+      "Un sous-vêtement fin en coton dessous ; ni crème ni huile, qui abîment l'élastique."
+     ]
+    },
+    {
+     "h": "Grossesse, ventre, côtes"
+    },
+    {
+     "ul": [
+      "Grossesse : la petite ceinture pelvienne soulage peu. Préférer une ceinture lombaire de maternité avec bandeau sous le ventre, posé au-dessus du pubis.",
+      "Ceinture abdominale : après une opération ou sur une paroi distendue ; modèle à découper en cas de stomie.",
+      "Côte fêlée ou contusion : bande thoracique à enrouler (prise en charge) ou ceinture préformée, plus simple à mettre mais non remboursée."
+     ]
+    },
+    {
+     "cle": "La ceinture aide, elle ne remplace pas le bon geste : pour soulever, plier les genoux, garder le dos droit, tenir la charge contre soi."
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Ceinture de soutien lombaire",
+       "q": "Lumbago, lombalgie, reprise d'un travail de force. Sur prescription d'un médecin ou d'un kinésithérapeute pour la prise en charge.",
+       "e": "Thuasne Lombacross, Gibaud Lombogib, Donjoy"
+      },
+      {
+       "t": "Matériel",
+       "n": "Ceinture lombaire de maternité",
+       "q": "Douleurs du dos ou du bassin pendant la grossesse et après l'accouchement.",
+       "e": "Thuasne LombaMum"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bande ou ceinture thoracique",
+       "q": "Côte fêlée non déplacée, contusion.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pack chaud et froid à glisser dans la ceinture",
+       "q": "Certaines ceintures ont une poche prévue pour.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Épaule, coude, main, doigts : les réglages",
+   "blocs": [
+    {
+     "ul": [
+      "Écharpe et gilet d'épaule : la main un peu plus haute que le coude, coude à angle droit contre le corps, aucune sangle qui scie le cou. Faire bouger poignet et doigts plusieurs fois par jour ; dormir sur le dos.",
+      "Coussin d'abduction et anneaux pour la clavicule : posés par le praticien, on ne modifie pas le réglage.",
+      "Bracelet de coude : la pelote sur le muscle douloureux, environ 2 cm sous le pli du coude. Il ne soulage pas forcément au repos, l'effet se sent pendant le geste. Serrer plus fort n'apporte rien.",
+      "Poignet : mesure au pli de flexion, sur la peau. Essayage main à plat, pouce dans son logement, baleine sous la paume dans l'axe du poignet. Pansement, œdème ou difficulté à serrer : modèle à ouverture complète.",
+      "Pouce : rigide en phase douloureuse, souple pour les activités. Canal carpien et arthrose du pouce : port la nuit, sur la durée, avant de juger.",
+      "Doigt : attelle tubulaire pour le bout du doigt qui ne se redresse plus (doigt en maillet), attelle en aluminium et mousse pour immobiliser en urgence, anneau double pour solidariser le doigt à son voisin après une entorse légère.",
+      "Fourmillements, engourdissement, gonflement, doigt qui change de couleur : desserrer, puis revoir la taille."
+     ]
+    },
+    {
+     "h": "Ce qui est remboursé"
+    },
+    {
+     "ul": [
+      "Prescription par un médecin ; un kinésithérapeute peut prescrire les modèles souples et les ceintures lombaires de série.",
+      "Remboursés sur une base fixe, prix de vente libre : colliers, ceintures lombaires, gilets d'épaule, orthèses de poignet et de pouce. Annoncer le reste à charge.",
+      "Non remboursés : orthèses du coude seul, bracelets et coudières de tennis elbow, attelles de doigt, ceintures thoraciques préformées.",
+      "Une orthèse prescrite en nom de marque ne se remplace pas par une autre."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Attelles de doigt",
+       "q": "Doigt en maillet, entorse d'un doigt, reprise du sport.",
+       "e": "Attelle de Stack, attelle alu-mousse, anneaux de syndactylie"
+      },
+      {
+       "t": "Matériel",
+       "n": "Orthèse de poignet à ouverture complète",
+       "q": "Main gonflée, pansement, patient âgé qui a du mal à enfiler.",
+       "e": "Thuasne Ligaflex Manu, Donjoy"
+      },
+      {
+       "t": "Classique",
+       "n": "Sparadrap ou bande cohésive",
+       "q": "Pour tenir une attelle de doigt ; à vendre avec.",
+       "e": "Coheban, Elastoplast"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une orthèse bien réglée, on l'oublie ; si elle gêne, revenez, on la règle. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Mesurer le membre atteint avec le mètre et le guide du fabricant, puis essayer en cabine : jamais « à l'œil ».",
+      "Canal carpien : l'orthèse se porte surtout la nuit.",
+      "Épicondylite : le bracelet se place à deux doigts sous le coude et se porte pendant l'effort seulement.",
+      "Collier cervical souple : quelques jours, pas plus, sinon les muscles s'affaiblissent.",
+      "Vérifier avant le départ : pas de fourmillements, pas de doigt qui change de couleur."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Poche de froid et de chaud réutilisable",
+       "q": "Froid les 48 premières heures après un traumatisme, chaud ensuite sur les contractures.",
+       "e": ""
+      }
      ]
     }
    ]
@@ -170,6 +321,28 @@
    ],
    "bon": 1,
    "expl": "Une taille inadaptée rend l'orthèse inutile ou mal tolérée."
+  },
+  {
+   "q": "Quelle hauteur de ceinture lombaire pour un patient de 1,82 m ?",
+   "choix": [
+    "14 cm",
+    "21 cm",
+    "26 cm",
+    "Peu importe"
+   ],
+   "bon": 2,
+   "expl": "21 cm sous 1,70 m, 26 cm au-delà, en couvrant la zone douloureuse."
+  },
+  {
+   "q": "Parmi ces orthèses, laquelle n'est pas remboursée ?",
+   "choix": [
+    "Le collier cervical",
+    "La ceinture lombaire",
+    "Le bracelet de tennis elbow",
+    "L'orthèse de poignet"
+   ],
+   "bon": 2,
+   "expl": "Les orthèses du coude seul, les attelles de doigt et les ceintures thoraciques préformées ne sont pas prises en charge."
   }
  ],
  "sources": [

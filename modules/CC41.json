@@ -88,6 +88,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La crème, c'est au premier picotement ; une fois le bouton sorti, c'est le patch qui sert. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Bouton de fièvre : pas de bisous aux nourrissons, pas de contact avec une personne qui a de l'eczéma ou des défenses affaiblies.",
+      "Ne pas toucher puis se frotter l'œil ; ne jamais humecter une lentille avec la salive.",
+      "Plus de six poussées par an : médecin, un traitement préventif existe.",
+      "Jamais de crème à la cortisone sur un herpès."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -79,6 +79,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "3. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le frottement fait apparaître de nouvelles taches : on tamponne, on ne frotte pas. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Vêtements, ceinture, bretelles, gommages : tout ce qui frotte entretient la maladie.",
+      "Maquillage correcteur : tapoter en couches fines, fixer avec la poudre. Le montrer sur le dos de la main.",
+      "Autobronzant : la couleur tient trois à cinq jours et ne protège pas du soleil.",
+      "Pommade au tacrolimus : sensation de chaleur les premiers jours, rougeur possible après un verre d'alcool. Prévenir évite l'arrêt."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

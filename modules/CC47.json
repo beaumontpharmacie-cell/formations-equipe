@@ -111,6 +111,43 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "5. Antidépresseurs et rythme cardiaque",
+   "blocs": [
+    {
+     "ul": [
+      "Citalopram, escitalopram et miansérine allongent l'intervalle QT. Les associer entre eux ou avec un autre médicament qui allonge le QT expose aux torsades de pointes.",
+      "Laxatifs stimulants (bisacodyl, séné) : ils font baisser le potassium, ce qui aggrave le risque. Préférer un laxatif osmotique en conseil.",
+      "Patient âgé, femme, cardiaque ou prenant un diurétique : encore plus de prudence."
+     ]
+    },
+    {
+     "alerte": "Médecin sans attendre",
+     "ul": [
+      "Palpitations, malaise ou syncope après le début ou l'augmentation d'un antidépresseur."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Les effets gênants arrivent la première semaine, les effets utiles après 2 à 4 semaines : c'est le passage difficile, pas le signe que ça ne marche pas. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Associations à risque à repérer : millepertuis, tramadol, triptans, sirops au dextrométhorphane.",
+      "Anti-inflammatoire avec un antidépresseur de la famille de la sérotonine : risque de saignement digestif, préférer le paracétamol.",
+      "Début de traitement chez un jeune : prévenir l'entourage de signaler toute aggravation ou idée noire.",
+      "Jamais d'arrêt brutal : vertiges, décharges, anxiété. L'arrêt se décide et s'étale avec le médecin."
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -178,6 +215,28 @@
    ],
    "bon": 1,
    "expl": "Urgence médicale."
+  },
+  {
+   "q": "Quel laxatif privilégier chez un patient sous citalopram ?",
+   "choix": [
+    "Un stimulant (bisacodyl)",
+    "Un osmotique (macrogol)",
+    "Le séné à forte dose",
+    "Aucun conseil possible"
+   ],
+   "bon": 1,
+   "expl": "Les stimulants font baisser le potassium et majorent le risque de troubles du rythme."
+  },
+  {
+   "q": "Citalopram et escitalopram partagent quel risque ?",
+   "choix": [
+    "Allongement du QT",
+    "Hypoglycémie",
+    "Toxicité rénale",
+    "Photosensibilité"
+   ],
+   "bon": 0,
+   "expl": "Ils allongent le QT : éviter les associations avec d'autres médicaments à risque."
   }
  ],
  "sources": [

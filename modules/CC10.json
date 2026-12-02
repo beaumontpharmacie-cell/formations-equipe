@@ -105,6 +105,53 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Ce qui a changé en 2026",
+   "blocs": [
+    {
+     "ul": [
+      "Ustékinumab (Stelara) : substituable depuis l'avis de l'ANSM du 4 février 2026. Dénosumab (Prolia, Xgeva) : substituable depuis septembre 2026. Vérifier l'indication et le dispositif d'injection avant de substituer.",
+      "Les médicaments hybrides se substituent aussi, comme les biosimilaires. Depuis le 1er septembre 2026, la règle « tiers payant contre générique » s'étend aux biosimilaires et aux hybrides : un patient qui refuse la substitution n'est plus assuré de garder le tiers payant.",
+      "Pour tout médicament biologique : inscrire le nom commercial et le numéro de lot dans le dossier. C'est ce qui permet de remonter en cas d'alerte."
+     ]
+    },
+    {
+     "cle": "Le jour du changement : informer le patient, montrer le dispositif, noter le nom et le lot, puis garder le même produit aux délivrances suivantes."
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Même molécule, même efficacité : seul le stylo change, et on le manipule ensemble avant de partir. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Ne jamais dire « c'est le générique » : un patient inquiet ressent plus d'effets indésirables. Dire « c'est le même traitement, validé par les mêmes autorités ».",
+      "Montrer le nouveau stylo avec un stylo de démonstration : c'est le dispositif qui inquiète, pas la molécule.",
+      "Sortir le stylo du réfrigérateur 30 minutes avant, sans le réchauffer : l'injection fait moins mal.",
+      "Noter la marque délivrée dans le dossier pour ne pas alterner sans le dire."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Stylo de démonstration",
+       "q": "À demander au laboratoire : indispensable le jour du changement de marque.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -172,6 +219,28 @@
    ],
    "bon": 1,
    "expl": "Risque infectieux."
+  },
+  {
+   "q": "Quel médicament biologique est substituable depuis septembre 2026 ?",
+   "choix": [
+    "Le dénosumab (Prolia, Xgeva)",
+    "L'insuline glargine seulement",
+    "Aucun nouveau",
+    "Le tériparatide seulement"
+   ],
+   "bon": 0,
+   "expl": "Le dénosumab est substituable depuis septembre 2026, comme l'ustékinumab depuis février 2026."
+  },
+  {
+   "q": "Que faut-il noter dans le dossier pour un médicament biologique délivré ?",
+   "choix": [
+    "Rien de particulier",
+    "Le nom commercial et le numéro de lot",
+    "Seulement la date",
+    "Seulement le prix"
+   ],
+   "bon": 1,
+   "expl": "La traçabilité du nom et du lot permet de remonter en cas d'alerte."
   }
  ],
  "sources": [

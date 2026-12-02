@@ -90,6 +90,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "3. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Vos siestes sont un traitement : 15 minutes programmées valent mieux qu'un endormissement subi. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Stimulants de l'éveil : le matin, jamais après le début d'après-midi.",
+      "Modafinil : la contraception hormonale devient moins fiable, pendant le traitement et deux mois après l'arrêt.",
+      "Oxybate de sodium : aucune goutte d'alcool, et la dose se prend une fois couché.",
+      "Conduite : à voir avec le médecin, c'est une obligation et pas un conseil."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

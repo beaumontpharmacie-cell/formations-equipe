@@ -1,7 +1,7 @@
 {
  "id": "CC01",
  "titre": "L'intervention pharmaceutique",
- "duree": "7 min",
+ "duree": "11 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Savoir ce qu'est une intervention pharmaceutique et qui la fait.",
@@ -97,6 +97,110 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Passer l'ordonnance au crible : sept questions",
+   "blocs": [
+    {
+     "p": "Chaque étape de la délivrance peut révéler un problème. Les mêmes sept questions, dans le même ordre, évitent d'en oublier."
+    },
+    {
+     "ol": [
+      "L'ordonnance est-elle conforme ? Support, prescripteur autorisé, mentions. Exemple : zolpidem sur ordonnance simple, ou sans la dose en toutes lettres.",
+      "Le médicament convient-il à ce patient ? Âge, grossesse, contre-indication. Exemple : spray nasal avec vasoconstricteur avant 15 ans ; benzodiazépine à action longue chez une personne âgée.",
+      "La dose et la durée sont-elles les bonnes ? Exemple : décontracturant au thiocolchicoside au-delà de 7 jours ou de 16 mg par jour ; antibiotique prescrit plus longtemps que la durée recommandée ; somnifère à deux comprimés le soir.",
+      "Y a-t-il une interaction ou un doublon ? Regarder l'historique et le dossier pharmaceutique. Exemple : deux héparines injectables de deux prescripteurs à trois jours d'écart.",
+      "Manque-t-il quelque chose ? Médicament oublié lors d'un changement de traitement, prise de sang de suivi non prévue (rein et potassium sous IEC, rein sous metformine).",
+      "Le patient pourra-t-il prendre son traitement ? Rupture de stock, forme impossible à ouvrir ou à avaler, oublis répétés.",
+      "Un effet indésirable est-il déjà là ? Toux sèche sous IEC, douleurs musculaires sous statine, chutes sous somnifère."
+     ]
+    },
+    {
+     "cle": "Une rupture est aussi une intervention : on ne dit pas « il n'y en a plus », on appelle avec l'alternative prête, choisie pour ce patient. Un blister plutôt qu'un flacon pour des doigts arthrosiques, par exemple."
+    },
+    {
+     "alerte": "Psychotropes : la famille qui génère le plus d'interventions",
+     "ul": [
+      "Benzodiazépines et somnifères : doublon, durée trop longue, molécule à action longue chez la personne âgée, deux prises trop rapprochées.",
+      "Lithium : anti-inflammatoire associé, déshydratation, fonction rénale non suivie.",
+      "Neuroleptiques : effets atropiniques chez la personne âgée, association qui allonge le QT.",
+      "Traitement chronique non renouvelé depuis longtemps : en parler, c'est aussi une intervention."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Appeler le médecin, puis garder une trace",
+   "blocs": [
+    {
+     "h": "L'appel"
+    },
+    {
+     "ul": [
+      "Neuf propositions sur dix sont acceptées quand elles sont argumentées.",
+      "Préparer avant de décrocher : le problème en une phrase, la source (résumé des caractéristiques du produit, recommandation), une ou deux solutions.",
+      "Choisir le canal selon l'urgence : téléphone si la délivrance est bloquée, messagerie sécurisée sinon.",
+      "Après un accord oral, confirmer par écrit au médecin et noter la modification sur l'ordonnance.",
+      "Expliquer au patient pourquoi on appelle et ce qui a été décidé."
+     ]
+    },
+    {
+     "h": "La trace"
+    },
+    {
+     "ul": [
+      "Dans le dossier du patient ou sur l'ordonnance, à chaque fois.",
+      "Sur Act-IP officine, plateforme gratuite de la Société française de pharmacie clinique : chaque intervention se code en deux choix, le problème (contre-indication, dose, interaction, effet indésirable, oubli, médicament non reçu, traitement non justifié, doublon, ordonnance non conforme, suivi à prévoir) et la réponse apportée (adaptation de dose, changement, arrêt, conseil d'administration…). Quelques minutes avec l'habitude.",
+      "Qui fait quoi : le préparateur repère et peut saisir ; le pharmacien choisit la solution et appelle."
+     ]
+    },
+    {
+     "h": "Ce que l'équipe y gagne"
+    },
+    {
+     "ul": [
+      "Savoir sur quelles familles on intervient le plus, donc sur quoi se former.",
+      "Repérer les fausses alertes du logiciel et arrêter de déranger le médecin pour elles. Exemple : corticoïde à faible dose sur quelques jours et vaccin vivant programmé à distance.",
+      "Fabriquer ses propres aide-mémoire : un tableau des doses d'héparine affiché près des injectables, quand ces ordonnances reviennent souvent.",
+      "Montrer, chiffres à l'appui, un travail qui ne se voit pas."
+     ]
+    },
+    {
+     "cle": "Refuser de délivrer ou proposer d'arrêter un médicament inutile n'est pas un échec de vente : c'est l'intervention qui évite le plus d'accidents."
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Je préfère appeler votre médecin deux minutes maintenant que vous revoir avec un problème dans trois jours. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Appeler le prescripteur en trois temps : le problème, le risque pour ce patient, la solution déjà prête. Un médecin accepte bien plus vite une proposition qu'une question.",
+      "Regarder l'historique avant d'appeler : une posologie inhabituelle est parfois une adaptation voulue et déjà délivrée.",
+      "Chercher l'interaction là où personne ne regarde : l'automédication et les compléments (millepertuis, anti-inflammatoire, pamplemousse, levure de riz rouge).",
+      "Tracer l'intervention dans le dossier : la prochaine personne au comptoir en aura besoin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Coupe-comprimés ou broyeur",
+       "q": "Seulement après avoir vérifié que la forme se coupe ou s'écrase : jamais une forme à libération prolongée ni gastrorésistante.",
+       "e": ""
+      }
+     ]
+    }
+   ]
   }
  ],
  "cas": [
@@ -164,6 +268,28 @@
    ],
    "bon": 0,
    "expl": "Photosensibilisation intense."
+  },
+  {
+   "q": "Un médicament est en rupture pour plusieurs semaines. Que fait l'équipe ?",
+   "choix": [
+    "Elle dit au patient de revenir",
+    "Elle appelle le médecin avec une alternative adaptée au patient",
+    "Elle délivre un autre dosage sans prévenir",
+    "Rien"
+   ],
+   "bon": 1,
+   "expl": "La rupture se traite comme une intervention : alternative prête, accord du prescripteur, trace."
+  },
+  {
+   "q": "Quelle part des propositions argumentées les médecins acceptent-ils ?",
+   "choix": [
+    "1 sur 10",
+    "La moitié",
+    "9 sur 10",
+    "Aucune"
+   ],
+   "bon": 2,
+   "expl": "Environ neuf sur dix : la préparation de l'appel fait la différence."
   }
  ],
  "sources": [

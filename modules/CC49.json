@@ -106,6 +106,25 @@
      ]
     }
    ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « On ne change jamais de marque sans vous le dire : si la boîte est différente, signalez-le-moi avant de la commencer. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Oubli : prendre dès qu'on s'en aperçoit si la prise suivante est loin, sinon sauter. Jamais de double dose.",
+      "Les trois déclencheurs de crise à citer : manque de sommeil, alcool, oubli de traitement.",
+      "Lamotrigine, carbamazépine : toute éruption dans les premières semaines impose un avis médical le jour même.",
+      "Projet de grossesse : rendez-vous avec le neurologue avant d'arrêter la contraception, jamais d'arrêt du traitement de sa propre initiative."
+     ]
+    }
+   ]
   }
  ],
  "cas": [

@@ -1,7 +1,7 @@
 {
  "id": "CC20",
  "titre": "Rougeole, oreillons et rubéole",
- "duree": "7 min",
+ "duree": "11 min",
  "maj": "28/11/2026",
  "objectifs": [
   "Reconnaître une rougeole et les situations à risque.",
@@ -33,7 +33,7 @@
      "ul": [
       "Deux doses : 12 mois, puis 16-18 mois. Obligatoire pour les enfants nés depuis 2018.",
       "Rattrapage : toute personne née depuis 1980 doit avoir reçu deux doses.",
-      "Autour d'un cas : vaccination dans les 72 heures suivant le contact.",
+      "Autour d'un cas de rougeole : vaccination dans les 72 heures suivant le contact ; après l'âge d'un an, elle reste indiquée même au-delà de ce délai.",
       "Vaccin vivant atténué : contre-indiqué pendant la grossesse et chez l'immunodéprimé ; éviter une grossesse dans le mois qui suit.",
       "Le pharmacien peut prescrire et administrer à partir de 11 ans, hors personnes immunodéprimées."
      ]
@@ -98,6 +98,117 @@
       "Anti-inflammatoires et aspirine chez un enfant fébrile avec éruption.",
       "Huiles essentielles chez l'enfant fébrile.",
       "Oreillons : pas d'anti-inflammatoire sans avis ; douleur testiculaire chez l'adolescent ou l'adulte = médecin."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Reconnaître les trois maladies",
+   "blocs": [
+    {
+     "h": "Rougeole"
+    },
+    {
+     "ul": [
+      "Un malade contamine 15 à 20 personnes ; le virus reste dans l'air d'une pièce fermée jusqu'à 2 heures après son départ.",
+      "Incubation 10 à 12 jours. D'abord 4 jours de fièvre à 39-40 °C avec toux, nez qui coule, yeux rouges et grande fatigue ; ensuite l'éruption, qui part de derrière les oreilles.",
+      "Complications dans près d'un cas sur trois (otite, pneumonie, plus rarement atteinte du cerveau), surtout avant un an, chez l'adolescent, l'adulte et la femme enceinte.",
+      "La maladie circule de nouveau : plusieurs centaines de cas déclarés par an, surtout chez des adolescents et jeunes adultes non vaccinés ou vaccinés une seule fois.",
+      "Éviction de la collectivité jusqu'à 5 jours après le début de l'éruption."
+     ]
+    },
+    {
+     "h": "Oreillons"
+    },
+    {
+     "ul": [
+      "Gonflement douloureux sous l'oreille, d'un côté puis souvent des deux, gêne pour mâcher, fièvre. Près d'un cas sur trois passe inaperçu.",
+      "Contagieux de 2 jours avant à 4 jours après le début des signes ; incubation de 15 à 24 jours.",
+      "Surviennent aujourd'hui chez de jeunes adultes vaccinés dont la protection a baissé (internat, club de sport, caserne). En cas de cas groupés, une troisième dose est proposée si la deuxième date de plus de 10 ans.",
+      "À surveiller : testicule gonflé et douloureux, douleurs du ventre, maux de tête inhabituels."
+     ]
+    },
+    {
+     "h": "Rubéole"
+    },
+    {
+     "ul": [
+      "Passe inaperçue une fois sur deux : fièvre modérée, ganglions derrière les oreilles et dans le cou, éruption rose pâle de 3 jours.",
+      "Contagieuse de 7 jours avant à 14 jours après l'éruption.",
+      "Bénigne, sauf pendant la grossesse : risque majeur de malformations au premier trimestre. Presque disparue en France grâce au vaccin."
+     ]
+    },
+    {
+     "alerte": "Femme enceinte en contact avec l'une de ces maladies",
+     "ul": [
+      "Médecin ou sage-femme sans attendre, même sans symptôme.",
+      "Le vaccin est contre-indiqué pendant la grossesse : il se fait juste après l'accouchement, allaitement compris."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Vacciner à l'officine : les réponses aux questions",
+   "blocs": [
+    {
+     "ul": [
+      "Qui : toute personne née depuis 1980 doit avoir deux doses, à un mois d'écart au moins. Trois doses si la première a été faite avant l'âge de 12 mois.",
+      "« J'ai déjà eu la rougeole » ou « je ne sais plus » : on vaccine quand même. Aucun danger à vacciner quelqu'un de déjà protégé, pas de prise de sang avant.",
+      "« Pourquoi deux doses ? » : la seconde n'est pas un rappel. Elle rattrape les 5 à 10 % de personnes qui n'ont pas répondu à la première.",
+      "Né avant 1980 : en général protégé par la maladie. Une dose pour les professionnels de santé et de la petite enfance non vaccinés et sans antécédent.",
+      "Voyage en zone de forte circulation : vaccination possible dès 6 mois, sur prescription médicale.",
+      "Les deux vaccins sont interchangeables ; ils peuvent être faits le même jour qu'un autre vaccin, à un autre endroit.",
+      "Conservation entre 2 et 8 °C ; injection juste après la préparation.",
+      "On reporte en cas de fièvre au-dessus de 38,5 °C. Pas de vaccin chez la femme enceinte ni chez la personne immunodéprimée ou sous traitement immunosuppresseur, corticoïdes à forte dose compris.",
+      "À dire après l'injection : pas de grossesse dans le mois, pas de don de sang avant 4 semaines ; fièvre ou petite éruption possibles dans les jours qui suivent.",
+      "Prise en charge : 100 % de 1 à 17 ans, 65 % ensuite."
+     ]
+    },
+    {
+     "cle": "« Le vaccin et l'autisme » : l'étude de 1998 à l'origine de cette crainte a été reconnue fausse et retirée ; les grandes études menées depuis ne trouvent aucun lien."
+    },
+    {
+     "h": "À la maison autour d'un malade"
+    },
+    {
+     "ul": [
+      "Chambre à part, masque, mains lavées, poignées et lavabo désinfectés, pièce aérée souvent.",
+      "Aucun contact avec un nourrisson ou une femme enceinte pendant la période contagieuse.",
+      "Fièvre : paracétamol seulement si elle est mal supportée, ne pas trop couvrir, faire boire, chambre à 19 °C."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Masques chirurgicaux et gel hydroalcoolique",
+       "q": "Pour le malade et pour l'entourage, pendant toute la période contagieuse.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Désinfectant de surfaces",
+       "q": "Poignées, robinets, jouets.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La rougeole se transmet 5 jours avant les boutons : quand on la voit, elle a déjà circulé. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Personne non vaccinée en contact avec un cas : un vaccin dans les 72 heures peut éviter la maladie.",
+      "Femme enceinte, nourrisson ou immunodéprimé en contact : médecin en urgence, il existe un traitement préventif.",
+      "Deux doses suffisent pour la vie ; pas besoin de prise de sang pour vérifier."
      ]
     }
    ]
@@ -168,6 +279,28 @@
    ],
    "bon": 1,
    "expl": "Pour éviter de contaminer d'autres patients."
+  },
+  {
+   "q": "Un jeune de 20 ans dit avoir eu la rougeole petit, sans preuve, et n'a reçu qu'une dose. Que faire ?",
+   "choix": [
+    "Rien, il est protégé",
+    "Demander une prise de sang",
+    "Faire la deuxième dose",
+    "Faire trois doses"
+   ],
+   "bon": 2,
+   "expl": "Deux doses pour toute personne née depuis 1980, quels que soient les antécédents, sans sérologie préalable."
+  },
+  {
+   "q": "Jusqu'à quand un enfant atteint de rougeole reste-t-il à la maison ?",
+   "choix": [
+    "Jusqu'à la fin de la fièvre",
+    "5 jours après le début de l'éruption",
+    "24 heures",
+    "3 semaines"
+   ],
+   "bon": 1,
+   "expl": "La contagion dure de 5 jours avant à 5 jours après le début de l'éruption."
   }
  ],
  "sources": [
