@@ -188,7 +188,31 @@
    ]
   },
   {
-   "titre": "7. Le conseil d'expert",
+   "titre": "7. Pièges de délivrance et suivi",
+   "blocs": [
+    {
+     "ul": [
+      "Clarithromycine : troisième recours, seulement si toutes les bêta-lactamines sont contre-indiquées. Elle figure toujours dans la liste de l'arrêté du 11 décembre 2024, chez l'adulte comme chez l'enfant dès 10 ans.",
+      "Céfuroxime : réservé à l'adulte. Chez l'enfant allergique aux pénicillines, l'alternative de la liste est le cefpodoxime.",
+      "Avant la clarithromycine, passer en revue les traitements : simvastatine, ticagrélor et dompéridone contre-indiqués, colchicine déconseillée ; vigilance avec les médicaments qui allongent le QT et les anticoagulants oraux directs.",
+      "Allergie déclarée : faire décrire les signes et le délai. Troubles digestifs ou mycose ne sont pas des allergies, et moins de 10 % des personnes se disant allergiques aux pénicillines le sont réellement. Soupçon jamais exploré : ne pas délivrer la molécule concernée.",
+      "Patient sous AVK : demander le dernier INR. Dans la cible, délivrance possible avec automesure renforcée pendant et après le traitement ; hors cible, orienter vers le médecin.",
+      "Pivmécillinam (cystite, 2e intention) : 400 mg deux fois par jour pendant 3 jours, au milieu d'un repas avec un grand verre d'eau, sans s'allonger dans la demi-heure (risque d'ulcération de l'œsophage). Éviter avec l'acide valproïque ou une maladie de l'œsophage.",
+      "Fosfomycine : le métoclopramide diminue son absorption."
+     ]
+    },
+    {
+     "alerte": "Rappeler le médecin après la délivrance",
+     "ul": [
+      "Angine : fièvre qui persiste au-delà du 4e jour d'antibiotique. On arrête et on consulte, car une mononucléose est à rechercher.",
+      "Éruption sous antibiotique : arrêt et consultation ; urgences si fièvre, atteinte des muqueuses, décollement de la peau ou gêne respiratoire.",
+      "Diarrhée verdâtre ou glairo-sanglante, pendant le traitement ou jusqu'à 2 mois après : arrêt et urgences (Clostridioides difficile). Ni lopéramide ni racécadotril, qui favorisent la stase."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "8. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Test négatif, c'est un virus : l'antibiotique ne vous ferait pas gagner un jour, l'antidouleur si. »"
@@ -296,6 +320,28 @@
    ],
    "bon": 1,
    "expl": "Le probiotique limite les troubles digestifs. Les anti-inflammatoires sont à éviter dans une infection bactérienne."
+  },
+  {
+   "q": "Adulte allergique à toutes les bêta-lactamines, angine à streptocoque A confirmée par le test. Quel antibiotique de la liste peut être délivré ?",
+   "choix": [
+    "Azithromycine",
+    "Clarithromycine",
+    "Josamycine",
+    "Fosfomycine"
+   ],
+   "bon": 1,
+   "expl": "La clarithromycine reste dans la liste de l'arrêté du 11 décembre 2024, en dernier recours. Azithromycine et josamycine ont été retirées ; la fosfomycine concerne la cystite."
+  },
+  {
+   "q": "Une patiente sous antibiotique décrit une diarrhée verdâtre avec traces de sang, quatre semaines après la fin du traitement. Que faire ?",
+   "choix": [
+    "Lopéramide pour calmer le transit",
+    "Racécadotril",
+    "Arrêt de l'antibiotique s'il est en cours et consultation en urgence",
+    "Probiotique seul et surveillance"
+   ],
+   "bon": 2,
+   "expl": "Suspicion de colite à Clostridioides difficile, possible jusqu'à 2 mois après. Les ralentisseurs du transit sont à proscrire."
   }
  ],
  "sources": [

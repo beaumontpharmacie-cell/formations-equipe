@@ -105,7 +105,28 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Choix du vaccin, rattrapages et cas contacts",
+   "blocs": [
+    {
+     "ul": [
+      "Selon l'âge : Nimenrix dès 6 semaines (seul ACWY utilisable avant 12 mois), MenQuadfi dès 12 mois, Menveo dès 2 ans.",
+      "Rattrapage ACWY remboursé : enfant de 12 mois et plus non vacciné, même s'il n'a reçu que le vaccin C, puis de 11 à 24 ans révolus.",
+      "Rattrapage B remboursé : enfants nés de 2020 à 2024, et jeunes de 15 à 24 ans révolus. Avant 24 mois, 2 doses espacées de 2 mois puis un rappel ; après 24 mois, 2 doses espacées d'au moins 1 mois."
+     ]
+    },
+    {
+     "alerte": "Qui est un cas contact ?",
+     "ul": [
+      "Personne exposée aux sécrétions du nez et de la gorge du malade dans les 10 jours avant son hospitalisation : même toit, bouche-à-bouche, face-à-face rapproché (moins d'un mètre) et prolongé, toux ou éternuements du malade.",
+      "L'antibiotique préventif se donne dans les 24 à 48 heures après le diagnostic et n'a plus d'intérêt au-delà de 10 jours après le dernier contact. Tous les contacts sont concernés, vaccinés ou non.",
+      "Référence : rifampicine. Si elle est contre-indiquée ou si la souche est résistante : ciprofloxacine orale ou ceftriaxone injectable, en dose unique.",
+      "Hors du foyer, un contact banal ne suffit pas : l'agence régionale de santé décide de l'élargissement."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une tache qui ne s'efface pas quand on appuie un verre dessus, avec de la fièvre : c'est le 15, tout de suite. »"
@@ -188,6 +209,28 @@
    ],
    "bon": 2,
    "expl": "Purpura fébrile : urgence vitale."
+  },
+  {
+   "q": "Quel vaccin ACWY est le seul utilisable chez un nourrisson avant 12 mois ?",
+   "choix": [
+    "Nimenrix",
+    "MenQuadfi",
+    "Menveo",
+    "Trumenba"
+   ],
+   "bon": 0,
+   "expl": "Nimenrix s'utilise dès 6 semaines ; MenQuadfi dès 12 mois et Menveo dès 2 ans. Trumenba est un vaccin contre le méningocoque B."
+  },
+  {
+   "q": "Jusqu'à quand l'antibioprophylaxie d'un contact garde-t-elle un intérêt après son dernier contact avec le malade ?",
+   "choix": [
+    "48 heures",
+    "5 jours",
+    "10 jours",
+    "1 mois"
+   ],
+   "bon": 2,
+   "expl": "Elle est à donner dans les 24 à 48 heures après le diagnostic et n'a plus d'intérêt au-delà de 10 jours après le dernier contact."
   }
  ],
  "sources": [

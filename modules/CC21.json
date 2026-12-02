@@ -33,12 +33,12 @@
      "alerte": "Urgences sans attendre",
      "ul": [
       "Rapport non protégé à risque, rupture de préservatif, piqûre accidentelle : le traitement d'urgence doit commencer dans les 4 heures si possible, au plus tard 48 heures.",
-      "Il se délivre aux urgences ou en centre spécialisé, pour 28 jours.",
+      "Il se délivre aux urgences ou en centre spécialisé, pour 30 jours.",
       "Penser à la contraception d'urgence et au dépistage des autres infections."
      ]
     },
     {
-     "p": "Traitement préventif (PrEP) : un comprimé quotidien ou à la demande, prescrit par tout médecin, pris en charge à 100 %. Suivi tous les 3 mois (rein, dépistages). Il ne protège pas des autres infections."
+     "p": "Traitement préventif (PrEP) : un comprimé quotidien ou à la demande, prescrit par tout médecin, pris en charge à 100 %. Suivi à 1 mois puis tous les 3 à 6 mois (rein, dépistages). Il ne protège pas des autres infections."
     }
    ]
   },
@@ -98,7 +98,43 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Dépistage, PrEP et traitement postexposition : les seuils",
+   "blocs": [
+    {
+     "ul": [
+      "Délais de fiabilité : sérologie de laboratoire à 6 semaines après la prise de risque ; Trod et autotest à 3 mois. Un résultat négatif trop précoce se refait.",
+      "Autotest inutilisable sous antirétroviraux (PrEP, traitement postexposition) : faux négatif possible. Lecture dans le délai de la notice, un résultat lu trop tard est faussé. Test salivaire : ni boire ni manger 15 minutes avant, ni dentifrice ni bain de bouche 30 minutes avant.",
+      "« Mon test IST » : laboratoire, sans ordonnance ni rendez-vous, pour le VIH, la chlamydiose, la gonococcie, la syphilis et l'hépatite B. Moins de 26 ans : 100 % pris en charge ; dès 26 ans : VIH sans frais, autres tests remboursés à 60 %.",
+      "PrEP orale : contre-indiquée si DFG inférieur à 50 ml/min/1,73 m². Entre 50 et 60, le schéma à la demande est préférable.",
+      "Schéma continu : 2 comprimés la première fois, puis 1 par jour ; obligatoire pour les femmes, les rapports vaginaux, la grossesse, l'allaitement et l'hépatite B chronique.",
+      "Schéma à la demande : seulement pour les hommes cisgenres ou les personnes trans à rapports exclusivement anaux, sans hépatite B. 2 comprimés au moins 2 heures avant, puis 1 par jour jusqu'à 48 heures après le dernier rapport.",
+      "Arrêt : poursuivre 2 jours après le dernier rapport (hommes cisgenres, rapports anaux), 7 jours dans les autres cas. Porteur du VHB : avis spécialisé avant d'arrêter.",
+      "Sous PrEP, éviter les anti-inflammatoires en automédication (reins)."
+     ]
+    },
+    {
+     "alerte": "Traitement postexposition : repères",
+     "ul": [
+      "Débuter au plus tôt, idéalement dans les 4 heures ; inefficace au-delà de 48 heures. Durée : 30 jours.",
+      "Première intention de l'adulte : Delstrigo (un comprimé) ou Truvada associé à Pifeltro. Sur prescription uniquement.",
+      "Non recommandé si le partenaire source est traité depuis plus de 6 mois avec une charge virale inférieure à 50 copies/ml.",
+      "Équipe, après piqûre ou coupure : eau et savon sans faire saigner, puis antiseptique au moins 5 minutes. Projection sur muqueuse : rinçage d'au moins 5 minutes. Ensuite urgences ou service référent, et médecine du travail."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Dakin ou Bétadine dermique",
+       "q": "Après piqûre ou coupure et lavage à l'eau et au savon : contact d'au moins 5 minutes ; à défaut, alcool à 70°.",
+       "e": "Dakin Cooper stabilisé, Bétadine dermique"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Après une prise de risque, vous avez 48 heures pour un traitement d'urgence : c'est aux urgences, maintenant. »"
@@ -195,6 +231,28 @@
    ],
    "bon": 2,
    "expl": "Les corps gras fragilisent le latex."
+  },
+  {
+   "q": "Quelle est la durée du traitement postexposition au VIH ?",
+   "choix": [
+    "14 jours",
+    "28 jours",
+    "30 jours",
+    "3 mois"
+   ],
+   "bon": 2,
+   "expl": "Le traitement dure 30 jours, à débuter idéalement dans les 4 heures et au plus tard 48 heures après l'exposition."
+  },
+  {
+   "q": "À partir de quel DFG le ténofovir/emtricitabine en PrEP est-il contre-indiqué ?",
+   "choix": [
+    "Inférieur à 30 ml/min/1,73 m²",
+    "Inférieur à 50 ml/min/1,73 m²",
+    "Inférieur à 70 ml/min/1,73 m²",
+    "Inférieur à 90 ml/min/1,73 m²"
+   ],
+   "bon": 1,
+   "expl": "Contre-indication sous 50 ml/min/1,73 m² ; entre 50 et 60, le schéma à la demande est préférable."
   }
  ],
  "sources": [
