@@ -131,7 +131,30 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Pièges de délivrance : rattrapage, titration et prescripteurs remboursés",
+   "blocs": [
+    {
+     "ul": [
+      "Dose oubliée : tirzépatide (Mounjaro) rattrapable jusqu'à 4 jours après la date prévue ; sémaglutide (Wegovy) jusqu'à 5 jours. Au-delà, on saute et on reprend le jour habituel. Plusieurs doses de Wegovy oubliées : le médecin peut proposer de reprendre à une dose plus basse.",
+      "Titration du sémaglutide : 0,25 mg, 0,5 mg, 1 mg, 1,7 mg puis 2,4 mg, par paliers de 4 semaines. Tirzépatide : 2,5 mg puis augmentation de 2,5 mg au plus toutes les 4 semaines. Effets digestifs importants : retarder le palier ou revenir au précédent, décision du prescripteur.",
+      "Wegovy : conservation possible hors réfrigérateur jusqu'à 28 jours à 30 °C au plus ; jamais congelé.",
+      "Vision : perte brutale ou baisse de vision sous sémaglutide = neuropathie optique ischémique, très rare, à adresser sans attendre à l'ophtalmologue ; arrêt si elle est confirmée.",
+      "Pancréatite suspectée : arrêt du traitement. Confirmée, le sémaglutide ne se reprend pas.",
+      "Désir de grossesse : arrêt d'au moins 1 mois avant avec le tirzépatide, d'au moins 2 mois avec le sémaglutide, en raison de leur longue demi-vie."
+     ]
+    },
+    {
+     "alerte": "Remboursement de Wegovy et Mounjaro (depuis le 15/06/2026) : qui peut initier",
+     "ul": [
+      "Prescripteurs initiaux : endocrinologue-diabétologue-nutritionniste, médecin compétent en nutrition ou chirurgien bariatrique exerçant en centre spécialisé de l'obésité, en SMR spécialisé ou en CHU ; médecin coordinateur du parcours « Obésité complexe » ; endocrinologue lié à un centre spécialisé par une charte.",
+      "Généraliste ou autre spécialiste : la prescription initiale reste permise mais n'est pas remboursée. Le suivi et les renouvellements peuvent être faits par d'autres médecins : vérifier les conditions avant de facturer.",
+      "Seuils : IMC de 40 ou plus sans comorbidité, ou de 35 ou plus avec au moins une comorbidité liée au poids, comme pour la chirurgie bariatrique (arrêtés publiés au Journal officiel le 12/06/2026)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Mangez lentement et arrêtez-vous dès que vous n'avez plus faim : avec ce traitement, la portion d'avant rend malade. »"
@@ -237,6 +260,28 @@
    ],
    "bon": 2,
    "expl": "Wegovy comprimé est disponible mais non remboursé ; il se prend à jeun avec 30 minutes d'attente."
+  },
+  {
+   "q": "Un patient sous Mounjaro a oublié son injection du lundi ; on est jeudi. Que lui dire ?",
+   "choix": [
+    "Injecter maintenant puis reprendre le lundi suivant",
+    "Attendre le lundi suivant sans rien injecter",
+    "Injecter deux doses pour rattraper",
+    "Arrêter le traitement"
+   ],
+   "bon": 0,
+   "expl": "Le tirzépatide se rattrape jusqu'à 4 jours après la date prévue. Passé ce délai, on saute la dose. On ne double jamais."
+  },
+  {
+   "q": "Un généraliste prescrit pour la première fois Wegovy à un patient d'IMC 38 avec hypertension. Qu'en est-il du remboursement ?",
+   "choix": [
+    "Remboursé à 65 %, la comorbidité suffit",
+    "Prescription initiale hors remboursement : elle est réservée aux spécialistes en centre spécialisé, CHU ou SMR, ou liés à un centre",
+    "Remboursé seulement si le patient prend aussi un antidiabétique",
+    "Remboursé à 100 %"
+   ],
+   "bon": 1,
+   "expl": "Les seuils d'IMC sont remplis, mais l'initiation remboursée est réservée à des prescripteurs définis ; le généraliste peut prescrire hors remboursement."
   }
  ],
  "sources": [

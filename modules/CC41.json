@@ -90,7 +90,32 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : schémas HAS 2024 et comprimé buccogingival",
+   "blocs": [
+    {
+     "ul": [
+      "Herpès génital, primo-infection (HAS, décembre 2024) : valaciclovir 500 mg deux fois par jour pendant 5 jours ; aciclovir 200 mg cinq fois par jour en 2e intention ; famciclovir non recommandé. Une ordonnance à 10 jours reflète l'ancien schéma : joindre le prescripteur.",
+      "Récurrence génitale : valaciclovir 2 000 mg deux fois par jour sur un seul jour (hors AMM) en 1re intention, à débuter aux prodromes, efficacité non démontrée au-delà de 48 heures. En 2e intention : valaciclovir 500 mg deux fois par jour 3 jours, aciclovir 800 mg trois fois par jour 2 jours ou famciclovir 1 000 mg deux fois par jour 1 jour.",
+      "Traitement suppressif : valaciclovir 500 mg par jour pendant 6 à 12 mois, réévaluation annuelle ; indiqué dès 4 à 6 récurrences par an (seuil indicatif), poussées sévères, retentissement important ou risque de transmission. Si les poussées persistent à 6 mois : 500 mg deux fois par jour.",
+      "Aciclovir topique : non recommandé par la HAS dans l'herpès génital, primo-infection comme récurrence. Il ne se propose pas pour des lésions génitales.",
+      "Femme enceinte : en récurrence, valaciclovir 500 mg deux fois par jour 3 jours ou aciclovir 200 mg cinq fois par jour 5 jours. Éviter le valaciclovir 2 g deux fois par jour sur 1 jour, faute de données. Après un épisode pendant la grossesse : prophylaxie à partir de 36 semaines (32 si risque de prématurité ou jumeaux) jusqu'à l'accouchement.",
+      "Valaciclovir chez le sujet âgé ou l'insuffisant rénal : confusion, agitation, hallucinations = avis médical urgent ; bonne hydratation, produits néphrotoxiques à vérifier (aminosides, ciclosporine, tacrolimus, méthotrexate, produits de contraste iodés)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Aciclovir 50 mg en comprimé buccogingival muco-adhésif",
+       "q": "Adulte immunocompétent aux poussées labiales fréquentes. Un seul comprimé sur la gencive supérieure, dans la fosse canine, dans l'heure suivant les prodromes ; pas de données une fois les vésicules sorties. Ni croquer, ni sucer, ni avaler ; boire avant si la bouche est sèche. Manger et boire restent possibles ; éviter de le toucher, le chewing-gum et le brossage ce jour-là. Tombé ou avalé : se reporter à la notice ; après 6 heures, on ne le remplace pas. Sans ordonnance, non remboursé.",
+       "e": "Virpax"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « La crème, c'est au premier picotement ; une fois le bouton sorti, c'est le patch qui sert. »"
@@ -174,6 +199,28 @@
    ],
    "bon": 0,
    "expl": "Niaouli, ravintsara et tea tree sont bien tolérés en application très localisée. Cannelle et origan brûlent la peau."
+  },
+  {
+   "q": "Une jeune femme présente un premier épisode d'herpès génital. L'ordonnance indique valaciclovir 500 mg deux fois par jour pendant 10 jours. Que faire ?",
+   "choix": [
+    "Délivrer sans rien dire",
+    "Joindre le prescripteur : la HAS 2024 recommande 5 jours en primo-infection",
+    "Réduire à 3 jours de soi-même",
+    "Remplacer par de l'aciclovir crème"
+   ],
+   "bon": 1,
+   "expl": "Depuis décembre 2024, la primo-infection génitale se traite 5 jours par valaciclovir 500 mg deux fois par jour."
+  },
+  {
+   "q": "Comment s'utilise le comprimé buccogingival d'aciclovir 50 mg ?",
+   "choix": [
+    "Un comprimé à avaler dès les vésicules",
+    "Un seul comprimé dans la fosse canine supérieure, dans l'heure suivant les prodromes, sans croquer",
+    "Trois comprimés par jour pendant 5 jours",
+    "Une application sur la lèvre toutes les 4 heures"
+   ],
+   "bon": 1,
+   "expl": "Application unique sur la gencive supérieure, au stade des prodromes ; il ne se croque ni ne s'avale."
   }
  ],
  "sources": [

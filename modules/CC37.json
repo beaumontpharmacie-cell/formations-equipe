@@ -130,7 +130,35 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Pièges de délivrance : antiviral, antalgiques, douleurs post-zostériennes",
+   "blocs": [
+    {
+     "ul": [
+      "Valaciclovir 1 g trois fois par jour pendant 7 jours à clairance de la créatinine de 50 ml/min ou plus. Entre 30 et 49 : 1 g deux fois par jour ; entre 10 et 29 : 1 g une fois par jour ; sous 10 : 500 mg une fois par jour (RCP). Une posologie standard chez un sujet âgé insuffisant rénal justifie un appel au prescripteur.",
+      "Surdosage en antiviral : confusion, hallucinations, agitation, somnolence, parfois coma, surtout chez l'insuffisant rénal et le sujet âgé. Réversible à l'arrêt, mais avis médical le jour même ; bien boire pendant le traitement.",
+      "Interactions de l'antiviral : néphrotoxiques (aminosides, ciclosporine, tacrolimus, méthotrexate, produits de contraste iodés) = fonction rénale à surveiller ; cimétidine, probénécide et mycophénolate augmentent l'exposition à l'aciclovir.",
+      "Codéine, dihydrocodéine et tramadol : ordonnance sécurisée obligatoire depuis le 01/03/2025, posologie et durée écrites en toutes lettres, validité limitée à 12 semaines, renouvellement = nouvelle ordonnance. Une ordonnance non sécurisée pour une première prescription ne se délivre pas.",
+      "Codéine et métaboliseur ultrarapide (CYP2D6) : somnolence, confusion, respiration lente et superficielle, pupilles très petites après les premières prises = arrêt et avis urgent.",
+      "Douleurs post-zostériennes : tricyclique (amitriptyline 25 à 75 mg/j, effet en 2 à 4 semaines, arrêt progressif), gabapentine (900 à 3 600 mg/j) ou, en 2e intention, prégabaline (150 à 600 mg/j) avec montée progressive. Un antihistaminique sédatif ajouté contre le prurit (hydroxyzine, dexchlorphéniramine) majore les effets atropiniques du tricyclique : confusion, rétention urinaire, constipation chez le sujet âgé.",
+      "Tricycliques : clomipramine et imipramine contre-indiquées en cas de glaucome par fermeture de l'angle ou de rétention urinaire d'origine prostatique ; amitriptyline en cas d'infarctus récent ou de trouble du rythme. Gabapentinoïdes avec opioïdes : somnolence et dépression respiratoire, d'où conduite déconseillée.",
+      "Emplâtre de lidocaïne 5 % : 12 heures au maximum par jour, 3 emplâtres au maximum, 12 heures d'intervalle ; on peut le découper, on coupe les poils sans les raser. Jamais sur lésion active, dermatite ou plaie ; efficacité jugée à 2 à 4 semaines.",
+      "Surinfection peu étendue (impétigo de moins de 2 % de la surface) : mupirocine 2 % (Mupiderm) 2 à 3 fois par jour pendant 5 jours, sans antiseptique associé. Pas d'antibiotique local préventif.",
+      "Femme enceinte : antiviral non systématique, aciclovir ou valaciclovir possibles si besoin, famciclovir insuffisamment documenté. Allaitement : aciclovir et valaciclovir possibles, famciclovir à éviter."
+     ]
+    },
+    {
+     "alerte": "Vaccination Shingrix : les exceptions à connaître",
+     "ul": [
+      "Zonas à répétition ou immunosuppresseur prévu : la dose peut être faite dès la guérison, sans attendre un an.",
+      "Avant un immunosuppresseur : vacciner si possible au moins 14 jours avant, avec un intervalle de 1 mois entre les deux doses.",
+      "Intervalle dépassé (au-delà de 6 mois) : on ne recommence pas le schéma. Aucun rappel n'est établi à ce jour.",
+      "Coadministration possible avec grippe inactivée sans adjuvant, pneumocoque, dTP ou dTcaP et Covid à ARN, sur des sites différents."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Vous avez 72 heures après les premières vésicules pour que l'antiviral soit utile. »"
@@ -225,6 +253,28 @@
    ],
    "bon": 1,
    "expl": "Après cicatrisation : réparation, protection solaire, et aromathérapie diluée sur peau saine pour la douleur. Douleur persistante : avis médical."
+  },
+  {
+   "q": "Une patiente de 80 ans, clairance de la créatinine 40 ml/min, a du valaciclovir 1 g trois fois par jour pour un zona. Que faites-vous ?",
+   "choix": [
+    "Délivrer, c'est la posologie du zona",
+    "Appeler le médecin : à cette clairance, 1 g deux fois par jour est attendu",
+    "Délivrer en doublant l'intervalle de 12 heures",
+    "Remplacer par de l'aciclovir crème"
+   ],
+   "bon": 1,
+   "expl": "Entre 30 et 49 ml/min, le RCP prévoit 1 g deux fois par jour. Le risque est neurologique : confusion, hallucinations."
+  },
+  {
+   "q": "Un patient a des douleurs post-zostériennes sur la cuisse, cicatrisée. Quelle règle s'applique à l'emplâtre de lidocaïne ?",
+   "choix": [
+    "24 heures de port, un seul emplâtre",
+    "12 heures au maximum par jour, 3 emplâtres au plus, jamais sur lésion active",
+    "À appliquer dès les premières vésicules",
+    "À renouveler toutes les 4 heures"
+   ],
+   "bon": 1,
+   "expl": "Application sur peau cicatrisée uniquement, 12 heures par jour au maximum, efficacité évaluée à 2 à 4 semaines."
   }
  ],
  "sources": [
