@@ -108,7 +108,37 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance, contraception et urgences",
+   "blocs": [
+    {
+     "ul": [
+      "Patient équilibré : le pharmacien peut exclure la substitution en écrivant à la main « non substituable (MTE-PH) » sur l'ordonnance, puis en prévenant le prescripteur (arrêté du 30/01/2020). La liste comprend notamment lamotrigine, lévétiracétam, prégabaline, topiramate, valproate de sodium et zonisamide.",
+      "Valproate : contraception efficace sans interruption pendant le traitement et au moins 1 mois après l'arrêt, tests de grossesse réguliers. Grossesse possible ou suspectée : consultation en urgence, sans arrêt brutal. Chez l'homme, l'étude ANSM–Epi-Phare associe l'exposition paternelle à plus de troubles neurodéveloppementaux chez l'enfant.",
+      "Contraception d'urgence chez une patiente ayant pris un inducteur dans les 4 dernières semaines (carbamazépine, phénytoïne, phénobarbital) : DIU au cuivre jusqu'à 5 jours en première intention ; à défaut, lévonorgestrel à dose doublée (3 mg). Appeler le prescripteur ou le gynécologue.",
+      "Lamotrigine : risque cutané surtout dans les 2 premiers mois, d'où une montée de dose sur 4 semaines. Avec le valproate, la demi-vie de la lamotrigine double : 12,5 mg un jour sur deux pendant 2 semaines, puis 25 mg par jour pendant 2 semaines. Toute éruption : avis immédiat ; cloques, décollement, atteinte de la bouche ou des yeux, fièvre, ganglions, visage gonflé : urgences.",
+      "Crises qui reviennent après le début d'une pilule œstroprogestative sous lamotrigine : les hormones font baisser ses concentrations. Neurologue pour réajuster, sans arrêter ni la pilule ni le traitement de sa propre initiative.",
+      "Carbamazépine ou oxcarbazépine avec thiazidique ou sartan, chez un senior fatigué, confus ou tenant des propos incohérents : hyponatrémie (sodium sous 135 mmol/l), consultation urgente.",
+      "Carbamazépine : fièvre persistante, mal de gorge ou frissons imposent une numération sanguine le jour même (leucopénie, agranulocytose rare). Pas d'ibuprofène pour faire baisser la fièvre.",
+      "Topiramate : douleur lombaire brutale intense = lithiase (inhibition de l'anhydrase carbonique), urgences. Prévention : environ 2 litres d'eau par jour, sans restriction systématique du calcium. Chez l'enfant, la perte de poids est fréquente : repas fractionnés et enrichis, à signaler au neuropédiatre.",
+      "Valproate : nausées, douleurs abdominales, selles décolorées ou ictère, surtout les 6 premiers mois et en polythérapie : bilan hépatique le jour même.",
+      "Inducteurs puissants (carbamazépine, phénobarbital, phénytoïne) : interactions avec anticoagulants oraux directs, ticagrélor, oxycodone, fentanyl, sertraline et antirétroviraux. Médicaments qui abaissent le seuil convulsif : tramadol, tricycliques, théophylline, néfopam. Jus de pamplemousse déconseillé.",
+      "Contraception : avec un inducteur, éviter les hormones sauf DIU, ou associer une méthode mécanique. Topiramate à partir de 200 mg par jour, oxcarbazépine, eslicarbazépine, felbamate, rufinamide ou pérampanel à forte dose réduisent aussi l'efficacité des contraceptifs hormonaux.",
+      "Arrêt d'un antiépileptique : jamais seul. Il ne se discute qu'après une longue période sans crise (au moins 2 ans en général), progressivement et avec un avis spécialisé."
+     ]
+    },
+    {
+     "alerte": "Midazolam buccal (Buccolam) : repères pour l'entourage",
+     "ul": [
+      "Une seule dose donnée par l'entourage ; jamais de deuxième dose sans avis médical, même si les crises reprennent.",
+      "Appeler le 15 si la dose n'a pas pu être donnée en totalité, si la respiration ralentit ou si la crise dure encore 10 minutes après.",
+      "Couleur de l'étiquette = dose : jaune 2,5 mg, bleue 5 mg, mauve 7,5 mg, orange 10 mg. Chez le nourrisson de 3 à 6 mois, administration à l'hôpital seulement.",
+      "Pendant la crise : ne rien mettre dans la bouche, pas même de l'eau, ne pas retenir la personne, protéger la tête, noter l'heure de début. Seringue gardée dans son tube, jamais au réfrigérateur ; seringue vide montrée au soignant."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « On ne change jamais de marque sans vous le dire : si la boîte est différente, signalez-le-moi avant de la commencer. »"
@@ -192,6 +222,28 @@
    ],
    "bon": 1,
    "expl": "État de mal possible."
+  },
+  {
+   "q": "Un patient équilibré sous lamotrigine présente une ordonnance en DCI, et le générique disponible diffère de sa boîte habituelle. Que peut faire le pharmacien ?",
+   "choix": [
+    "Refuser la délivrance jusqu'à nouvelle ordonnance",
+    "Écrire à la main « non substituable (MTE-PH) » sur l'ordonnance et prévenir le prescripteur",
+    "Demander au patient de signer un refus de substitution",
+    "Délivrer n'importe quel générique sans le signaler"
+   ],
+   "bon": 1,
+   "expl": "La lamotrigine fait partie des médicaments à marge thérapeutique étroite : l'arrêté du 30/01/2020 permet d'exclure la substitution chez un patient stabilisé."
+  },
+  {
+   "q": "Une jeune femme sous carbamazépine, avec un préservatif rompu, demande la pilule du lendemain. Que proposer en priorité ?",
+   "choix": [
+    "Lévonorgestrel 1,5 mg, la dose habituelle suffit",
+    "DIU au cuivre jusqu'à 5 jours ; à défaut lévonorgestrel à dose doublée (3 mg), avec avis du prescripteur",
+    "Rien : sa contraception habituelle la protège",
+    "Doubler sa dose de carbamazépine"
+   ],
+   "bon": 1,
+   "expl": "La carbamazépine est un inducteur enzymatique : elle réduit les concentrations du lévonorgestrel. Le DIU au cuivre n'est pas concerné."
   }
  ],
  "sources": [

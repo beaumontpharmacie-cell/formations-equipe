@@ -107,7 +107,43 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : thyroïde, interactions et effets méconnus",
+   "blocs": [
+    {
+     "ul": [
+      "Amiodarone : un comprimé de 200 mg contient 75 mg d'iode. Une TSH modérément élevée est possible pendant les 3 premiers mois ; au-delà, elle signe une hypothyroïdie (surtout les 10 premiers mois), souvent traitée par lévothyroxine sans arrêter l'amiodarone. Hyperthyroïdie : amaigrissement inexpliqué, palpitations souvent absentes, possible des mois après l'arrêt.",
+      "Peau sous amiodarone : photosensibilité chez 25 à 75 % des patients au long cours, teinte bleu-gris chez environ 9 %, lente à régresser. UV artificiels aussi à éviter, indice 50 sur le visage en toute saison.",
+      "Amiodarone avec citalopram ou escitalopram : association contre-indiquée (QT, torsades). Appeler le prescripteur pour un autre antidépresseur et tracer l'intervention. Même logique pour hydroxyzine et mizolastine avec ces deux antidépresseurs.",
+      "Vérapamil avec colchicine : association déconseillée, risque de surdosage grave en colchicine. Un vérapamil délivré ailleurs apparaît parfois seulement dans le dossier pharmaceutique : appeler le médecin avant de délivrer la colchicine.",
+      "Vérapamil ou diltiazem : bradycardie avec les bêtabloquants, même en collyre ; millepertuis contre-indiqué avec le vérapamil ; risque musculaire avec simvastatine ou atorvastatine. Céphalées et visage rouge en début de traitement : paracétamol, jamais d'ibuprofène (décompensation cardiaque).",
+      "Gencives qui saignent ou gonflent sous inhibiteur calcique (diltiazem, vérapamil, amlodipine, nifédipine) : hypertrophie non liée à la dose, réversible à l'arrêt. Chez un patient sous clopidogrel, écarter d'abord un saignement d'une autre origine.",
+      "Flécaïnide : troubles visuels chez plus d'un patient sur 10, pictogramme de conduite de niveau 1. Chercher une automédication anticholinergique (antihistaminique, antiémétique, sédatif), déconseiller de conduire, prévenir le cardiologue. Propafénone : nausées et goût amer au début, comprimé avalé après le repas sans le croquer ; pas de dompéridone.",
+      "Bêtabloquants et asthme : les non cardiosélectifs sont contre-indiqués, les cardiosélectifs seulement dans les formes sévères et leur sélectivité baisse quand la dose monte. Une consommation croissante de bronchodilatateur se signale au cardiologue.",
+      "Bêtabloquant plus répaglinide ou sulfamide : tremblements et tachycardie de l'hypoglycémie sont masqués, il reste les sueurs et l'irritabilité. Glycémie capillaire, 3 morceaux de sucre, repas non sautés, récidives signalées au médecin.",
+      "Bêtabloquants non cardiosélectifs ou liposolubles : extrémités froides, troubles de l'érection, cauchemars (propranolol, mieux pris le matin), rarement éruption de type psoriasis. Alternatives à discuter avec le cardiologue, jamais d'arrêt seul.",
+      "Torsades de pointes : plus fréquentes chez la femme et la personne âgée, favorisées par bradycardie, hypokaliémie et hypomagnésémie. Refuser les laxatifs stimulants (bisacodyl) chez un patient sous diurétique hypokaliémiant ou bradycardisant : osmotique ou lest, hydratation, fibres. Kaliémie normale : 3,5 à 5 mmol/l."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Gel Eroxon",
+       "q": "Troubles érectiles sous bêtabloquant non cardiosélectif (dispositif médical sans ordonnance), en plus de l'avis du cardiologue et sans arrêter le traitement.",
+       "e": "Eroxon"
+      },
+      {
+       "t": "Matériel",
+       "n": "Brosse à dents chirurgicale souple et dentifrice gencives sensibles",
+       "q": "Gencives irritées sous inhibiteur calcique, en attendant l'avis du cardiologue.",
+       "e": "Inava, Elgydium"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Sous amiodarone, l'écran solaire c'est toute l'année, et encore plusieurs mois après l'arrêt. »"
@@ -190,6 +226,28 @@
    ],
    "bon": 1,
    "expl": "Effet sur le rythme et la tension."
+  },
+  {
+   "q": "Un homme sous amiodarone 100 mg par jour se voit prescrire du citalopram. Que faites-vous ?",
+   "choix": [
+    "Délivrer, avec une surveillance de la tension",
+    "Appeler le médecin : association contre-indiquée (allongement du QT), un autre antidépresseur est à proposer",
+    "Délivrer en espaçant les prises de 4 heures",
+    "Délivrer à demi-dose"
+   ],
+   "bon": 1,
+   "expl": "Citalopram et escitalopram sont contre-indiqués avec les antiarythmiques de classe III dont l'amiodarone. Tracer l'intervention."
+  },
+  {
+   "q": "Un homme de 60 ans, en crise de goutte, demande de la colchicine. Son dossier pharmaceutique montre du vérapamil délivré ailleurs. Quelle est la bonne conduite ?",
+   "choix": [
+    "Délivrer, la colchicine est sans interaction",
+    "Appeler le médecin : association déconseillée avec risque de surdosage grave en colchicine",
+    "Conseiller de doubler l'intervalle entre les prises de vérapamil",
+    "Remplacer par de l'ibuprofène en automédication"
+   ],
+   "bon": 1,
+   "expl": "Le vérapamil inhibe la P-gp et le CYP3A4, d'où une accumulation de colchicine, médicament à marge étroite. L'ibuprofène est mal toléré chez le cardiaque."
   }
  ],
  "sources": [

@@ -47,9 +47,9 @@
      "produits": [
       {
        "t": "Classique",
-       "n": "Paracétamol, ou ibuprofène après 3 mois si le terrain le permet",
+       "n": "Paracétamol ; ibuprofène seulement sur avis médical (ANSM)",
        "q": "La douleur est le premier motif : antalgique à dose efficace selon le poids, en systématique 48 heures.",
-       "e": "Doliprane, Advilmed enfant"
+       "e": "Doliprane, Dafalgan"
       },
       {
        "t": "Classique",
@@ -93,7 +93,44 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges d'ordonnance et situations particulières",
+   "blocs": [
+    {
+     "ul": [
+      "OMA congestive (tympan rosé ou rouge, non bombé) : le plus souvent virale, sans antibiotique. OMA purulente (tympan bombé, ou perforé avec écoulement) : présumée bactérienne. Les gouttes antibiotiques ne diffusent pas à tympan fermé : inutiles dans l'OMA.",
+      "Antibiotique systématique de 3 mois à 2 ans. Après 2 ans, d'emblée seulement si douleur forte ou fièvre élevée ; sinon différé de 48 à 72 h. Otite avec conjonctivite purulente (Haemophilus influenzae) : amoxicilline avec acide clavulanique. Allergie aux pénicillines sans contre-indication aux céphalosporines : cefpodoxime ; si bêtalactamines impossibles : cotrimoxazole.",
+      "Cefpodoxime chez l'enfant : 8 mg/kg par jour en 2 prises espacées de 12 h, plafond de 400 mg par jour dans l'otite, atteint à 50 kg. Un adolescent de 60 kg ne doit donc pas recevoir 480 mg : 200 mg matin et soir. Prise au repas.",
+      "Éruption, visage gonflé ou gêne respiratoire sous céphalosporine, même si elles ont été tolérées auparavant : arrêt et consultation. Cloques ou desquamation : urgences.",
+      "Otalgie qui persiste après un antibiotique oral terminé : penser à l'otite externe, car l'antibiotique oral diffuse mal dans le conduit. Signes : douleur à la pression du tragus ou à la traction du pavillon, prurit, peu ou pas de fièvre, tympan normal.",
+      "Otite externe : gouttes pendant 7 jours même si la douleur cède en 2 à 3 jours (par exemple Ciloxadex, ciprofloxacine avec dexaméthasone ; Auricularum si mycose). Flacon agité et réchauffé dans la main, oreille tournée vers le haut, tête maintenue 5 minutes, puis l'autre oreille sans toucher le conduit avec l'embout. Gouttes à corticoïde contre-indiquées en cas d'infection virale du conduit (herpès, varicelle).",
+      "Antibiotique oral dans l'otite externe : réservé au diabétique et à l'immunodéprimé, chez qui existe le risque d'otite externe nécrosante. Conduit très rétréci : tampon expansible posé par le médecin.",
+      "Aérateur transtympanique : une otorrhée se traite avec des gouttes à fluoroquinolone ou rifamycine, non ototoxiques ; un écoulement peut aussi signer un bon drainage. Posé en cas de perte auditive d'au moins 30 dB ou de terrain à risque ; expulsé en général dans l'année, et au-delà de 3 ans le risque de perforation résiduelle augmente.",
+      "Otite séromuqueuse : épanchement sans infection depuis plus de 3 mois, baisse d'audition fluctuante et indolore. Antibiotique, corticoïde, antihistaminique, mucolytique et décongestionnant n'ont pas prouvé leur efficacité : ne pas en proposer. Chez l'adulte, une atteinte unilatérale persistante justifie un avis ORL.",
+      "Avion avec un rhume : risque de barotraumatisme à la descente. Déglutir ou mâcher, manœuvre de Valsalva douce, tétée ou biberon chez le nourrisson. Consulter en cas de douleur vive, forte baisse d'audition ou vertige.",
+      "Nageur régulier : gouttes hydrophobes et séchage soigneux ; les bouchons sont controversés (macération). Jamais de coton-tige ni de curette.",
+      "Fièvre ou douleur d'une infection ORL : l'ANSM privilégie le paracétamol ; les AINS ne viennent qu'en deuxième intention, après avis médical, car ils peuvent masquer une complication bactérienne."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Gouttes hydrophobes",
+       "q": "Prévention de l'otite externe du nageur régulier, tympan intact.",
+       "e": "Ceruprotect, huile d'amande douce"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bouchons d'oreille à filtre de pression",
+       "q": "Voyage en avion avec un rhume ou antécédent de barotraumatisme.",
+       "e": "EarPlanes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Jamais de gouttes dans une oreille qui coule ou qui porte un drain sans avis : le tympan est peut-être ouvert. »"
@@ -177,6 +214,28 @@
    ],
    "bon": 2,
    "expl": "Seules les quinolones locales ne sont pas toxiques pour l'oreille interne."
+  },
+  {
+   "q": "Hugo, 14 ans et 60 kg, a une ordonnance de cefpodoxime en suspension à 480 mg par jour pour une otite. Quel est le problème ?",
+   "choix": [
+    "Aucun, 8 mg/kg par jour donne bien 480 mg",
+    "La dose dépasse le plafond de 400 mg par jour : appeler le prescripteur et délivrer 200 mg matin et soir",
+    "La dose est trop faible, il faut 800 mg",
+    "Le cefpodoxime est interdit après 12 ans"
+   ],
+   "bon": 1,
+   "expl": "Le plafond de 400 mg par jour est atteint à 50 kg. La seringue graduée s'arrête à 25 kg : deux graduations par prise."
+  },
+  {
+   "q": "Une semaine après un antibiotique oral terminé pour une otite, la douleur persiste. Le médecin conclut à une otite externe. Pourquoi l'antibiotique oral a-t-il échoué ?",
+   "choix": [
+    "Il diffuse mal dans le conduit auditif externe",
+    "La durée de 5 jours était trop longue",
+    "Le patient avait pris du paracétamol",
+    "L'otite externe est toujours virale"
+   ],
+   "bon": 0,
+   "expl": "Le traitement de l'otite externe repose sur des gouttes locales, par exemple ciprofloxacine avec dexaméthasone pendant 7 jours."
   }
  ],
  "sources": [
