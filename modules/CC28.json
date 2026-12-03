@@ -107,7 +107,21 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : seuils de DFG, gliflozines et darbépoétine",
+   "blocs": [
+    {
+     "ul": [
+      "Metformine : contre-indiquée sous 30 ml/min de DFG. Dose maximale 3 000 mg/j entre 60 et 89, 2 000 mg/j entre 45 et 59, 1 000 mg/j entre 30 et 44 (dose de départ au plus la moitié du maximum). DFG contrôlé au moins une fois par an, tous les 3 à 6 mois en cas de risque ou chez le sujet âgé. Une ordonnance à 3 g/j chez un patient dont le DFG vient de passer sous 45 mérite un appel au prescripteur.",
+      "Metformine et examens : arrêt avant ou au moment d'un produit de contraste iodé, reprise au plus tôt 48 heures après et si la fonction rénale est stable ; même arrêt pour une chirurgie sous anesthésie. Déshydratation (diarrhée, vomissements, fièvre) : arrêt temporaire. Acidose lactique : dyspnée, douleurs abdominales, crampes, asthénie, hypothermie, médecin immédiatement.",
+      "Dapagliflozine : 10 mg par jour, sans adaptation à la fonction rénale ; pas d'initiation sous un DFG de 25, mais le traitement se poursuit si le DFG baisse ensuite. L'effet sur la glycémie s'affaiblit sous 45 ml/min. Elle majore l'effet des diurétiques thiazidiques et de l'anse (déshydratation, hypotension) et abaisse la lithiémie.",
+      "Gliflozine, arrêt temporaire à demander : déplétion volémique, pyélonéphrite ou sepsis urinaire, chirurgie lourde (reprise quand les corps cétoniques sont normaux). Acidocétose euglycémique possible avec une glycémie inférieure à 14 mmol/l : nausées, vomissements, douleurs abdominales, soif, dyspnée doivent alerter même si la glycémie paraît correcte. Douleur ou gonflement du périnée avec fièvre : arrêt et urgence (gangrène de Fournier).",
+      "Darbépoétine (Aranesp) : hémoglobine cible 10 à 12 g/dl, ne pas dépasser 12, hausse de 2 g/dl au plus en 4 semaines. Réfrigérateur à 2-8 °C ; une seule sortie possible, 7 jours au maximum jusqu'à 25 °C, puis utiliser ou jeter. Tension surveillée chez tous les patients ; hypertension non contrôlée = contre-indication. Une érythroblastopénie (anticorps neutralisants) est rare et impose l'arrêt."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Avant tout nouveau médicament, même sans ordonnance, une phrase : j'ai les reins fragiles. »"
@@ -203,6 +217,28 @@
    ],
    "bon": 1,
    "expl": "Il capte le phosphore des aliments."
+  },
+  {
+   "q": "Un patient a un DFG à 38 ml/min et une ordonnance de metformine à 3 000 mg par jour. Que faire ?",
+   "choix": [
+    "Délivrer, la dose est habituelle",
+    "Appeler le prescripteur : entre 30 et 44 ml/min, la dose maximale est de 1 000 mg par jour",
+    "Doubler la durée entre les prises",
+    "Conseiller de prendre la metformine à jeun"
+   ],
+   "bon": 1,
+   "expl": "Metformine : maximum 1 000 mg/j entre 30 et 44 ml/min, 2 000 mg/j entre 45 et 59 ; contre-indication sous 30."
+  },
+  {
+   "q": "Un stylo d'Aranesp est sorti du réfrigérateur depuis 5 jours à 22 °C. Que dire ?",
+   "choix": [
+    "Le jeter immédiatement",
+    "Il peut être utilisé : une seule sortie de 7 jours au maximum jusqu'à 25 °C est permise, sans le remettre au froid",
+    "Le remettre au réfrigérateur et le ressortir plus tard",
+    "Le congeler pour le conserver"
+   ],
+   "bon": 1,
+   "expl": "Le RCP autorise une sortie unique de 7 jours maximum jusqu'à 25 °C ; au-delà, utiliser ou jeter."
   }
  ],
  "sources": [

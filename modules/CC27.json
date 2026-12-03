@@ -98,7 +98,22 @@
    ]
   },
   {
-   "titre": "3. Le conseil d'expert",
+   "titre": "3. Pièges de délivrance : substitution biosimilaire, budésonide et azathioprine",
+   "blocs": [
+    {
+     "ul": [
+      "Substitution biosimilaire (arrêté du 10/04/2026, JO du 14/04/2026) : l'adalimumab (Humira), l'étanercept (Enbrel) et l'ustékinumab (Stelara) figurent désormais parmi les groupes substituables en officine ; l'infliximab n'y figurait pas à cette date. La liste s'allonge : la vérifier à chaque délivrance.",
+      "Conditions de la substitution : patient informé (et rappel des règles de conservation), nom du médicament effectivement délivré noté sur l'ordonnance, prescripteur informé, nom et numéro de lot enregistrés, même médicament ensuite pour la continuité ; le prescripteur peut exclure la substitution par une mention expresse. Pour l'ustékinumab, substitution possible seulement dans le périmètre de l'AMM de la spécialité délivrée (indications parfois différentes, Crohn pédiatrique ou rectocolite).",
+      "Budésonide gélules (Entocort 3 mg, adulte) : 9 mg (3 gélules) en une seule prise le matin pendant 8 semaines ; entretien 6 mg le matin, 9 mois au plus, avec décroissance. Arrêt progressif ; gélules avalées entières, ni croquées ni mâchées.",
+      "Budésonide, interactions : jus de pamplemousse à éviter (une ingestion massive double l'exposition) ; kétoconazole, itraconazole, ritonavir et cobicistat à éviter (syndrome cushingoïde). Contre-indications : état infectieux, viroses évolutives (herpès, varicelle, zona), vaccins vivants.",
+      "Azathioprine, suivi : hémogramme chaque semaine les 8 premières semaines, puis au moins tous les 3 mois ; posologie 1 à 3 mg/kg/j sans dépasser 150 mg/j. À prendre au cours des repas pour limiter les nausées.",
+      "Azathioprine, interactions : allopurinol contre-indiqué (aplasie), aminosalicylés (mésalazine, sulfasalazine) à prendre en compte (myélosuppression majorée), antivitamines K (effet diminué, INR plus fréquent), vaccins vivants à éviter, fièvre jaune contre-indiquée. Exposition solaire à limiter, crème d'indice élevé."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Pas d'anti-inflammatoire, même pour un mal de tête : il peut réveiller la maladie. »"
@@ -194,6 +209,28 @@
    ],
    "bon": 1,
    "expl": "Le sevrage améliore l'évolution."
+  },
+  {
+   "q": "Une ordonnance d'Humira (adalimumab) est présentée. Le médecin n'a rien précisé sur la substitution. Que peut faire le pharmacien ?",
+   "choix": [
+    "Rien : les anti-TNFα ne sont jamais substituables",
+    "Délivrer un biosimilaire de l'adalimumab depuis l'arrêté d'avril 2026, en informant le patient, en notant le médicament délivré sur l'ordonnance et en enregistrant le lot",
+    "Délivrer n'importe quel anti-TNFα",
+    "Refuser la délivrance"
+   ],
+   "bon": 1,
+   "expl": "L'adalimumab fait partie des groupes substituables depuis l'arrêté du 10/04/2026, avec information du patient, mention sur l'ordonnance, traçabilité du lot et continuité."
+  },
+  {
+   "q": "Un patient sous budésonide (Entocort) boit chaque matin un grand verre de jus de pamplemousse. Que lui dire ?",
+   "choix": [
+    "C'est sans importance",
+    "L'éviter : le pamplemousse peut doubler l'exposition au budésonide",
+    "Prendre les gélules à jeun pour compenser",
+    "Croquer les gélules"
+   ],
+   "bon": 1,
+   "expl": "Le RCP indique qu'une ingestion massive de pamplemousse double environ l'exposition systémique au budésonide."
   }
  ],
  "sources": [

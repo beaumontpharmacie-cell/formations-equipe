@@ -33,9 +33,9 @@ CC34 | Ordonnance : mésusage de l'alcool | 74b52096-97f5 | fait 03/12
 CC40 | Ordonnance : troubles bipolaires | b6dc9d15-d2ef | fait 03/12
 CC43 | Ordonnance : épilepsie de l'enfant | a89e06eb-ed0f | fait 03/12
 CC44 | Ordonnance : nausées et vomissements des anticancéreux | f336bcf2-e056 | fait 03/12
-CC28 | Ordonnance : maladie rénale chronique | 98d5644d-8925 | à faire
-CC32 | Ordonnance : polyarthrite rhumatoïde | 37015563-5775 | à faire
-CC27 | Ordonnance : maladie de Crohn | e583652f-9522 | à faire
+CC28 | Ordonnance : maladie rénale chronique | 98d5644d-8925 | fait 03/12
+CC32 | Ordonnance : polyarthrite rhumatoïde | 37015563-5775 | fait 03/12
+CC27 | Ordonnance : maladie de Crohn | e583652f-9522 | fait 03/12
 CC24 | Ordonnance : dysfonction érectile | d3f78c60-3ab8 | à faire
 CC25 | Ordonnance : DMLA | 2d819d01-3834 | à faire
 CC26 | Ordonnance : greffe rénale | a36e71ba-f7a5 | à faire
@@ -63,3 +63,5 @@ Journal 03/12 (5e passage) : CC33 (glucagon nasal Baqsimi, interactions, pompe e
 Journal 03/12 (6e passage) : CC38 (attestation carbamazépine depuis 06/01/2025 et 30/06/2025, prégabaline malformations x1,5, cadre compassionnel Versatis du 24/01/2025, Fervex sous tricyclique, doses en bithérapie), CC22 (dupilumab oubli 7 jours, anti-JAK ANSM, delgocitinib remboursé le 08/02/2026, dermocorticoïdes et herpès), CC34 (nalméfène, acamprosate par poids, baclofène, naltrexone, disulfirame, Gayet-Wernicke). Écartés : durée du craving (10 min vs 15-20 min, contradiction du cahier), conservation hors frigo du Dupixent (non retrouvée), délais de contraception après arrêt des anti-JAK (non vérifiés), location du neurostimulateur 6 mois et lot d'électrodes (non vérifiés), seuils du questionnaire Audit, dose maximale de paracétamol chez l'alcoolodépendant, alitrétinoïne (conditions de prescription non vérifiées), AMM d'entretien de la fluticasone.
 
 Journal 03/12 (7e passage) : CC40, CC43, CC44 enrichis (lithium/caféine/ISRS/métronidazole, quétiapine et macrolides ; Buccolam doses et conduite, valproate chez le garçon, DIU/lévonorgestrel 3 mg, lamotrigine et pilule ; Emend, ondansétron 1er trimestre ANSM, métoclopramide). Écartés : tableaux d'interactions en images (CC40), lithiémie « tous les 2 à 6 mois » (RCP : mensuelle puis tous les 2 mois), valproate « grossesse possible 1 mois après l'arrêt chez la mère » (non vérifié), Buccolam « assimilé stupéfiant » et « seconde dose possible » (non confirmés/contraires au RCP : avis médical), ulipristal sous carbamazépine (non retrouvé), reprise d'une gélule d'aprépitant si vomissement dans les 30 min (RCP muet), quiz du cahier CC44 partie 3/5 incohérent.
+
+Journal 03/12 (8e passage) : CC28, CC32, CC27 enrichis (metformine par tranche de DFG, gliflozines, darbépoétine ; méthotrexate contraception/interactions chiffrées, léflunomide, anti-JAK ANSM ; substitution biosimilaire adalimumab/étanercept/ustékinumab depuis l'arrêté du 10/04/2026, budésonide, azathioprine). Écartés : tableau d'interactions en images (CC28), seuil d'initiation de l'empagliflozine à 20 (non vérifié), éligibilité au TROD angine au stade 4 (non vérifiée), médicament d'exception et prescription initiale hospitalière de la darbépoétine (non vérifiés), surveillance du méthotrexate « bimensuelle 6 mois » (RCP : NFS tous les 15 jours 3 mois puis mensuelle), contraception du partenaire masculin 3 mois sous méthotrexate (RCP Novatrex : 6 mois), azathioprine « 1 h avant ou 3 h après les laitages » (RCP : au cours des repas, rien sur le lait), cahier Crohn « anti-TNFα non substituables par le pharmacien » (dépassé depuis l'arrêté du 10/04/2026 : adalimumab substituable ; infliximab absent de la liste).

@@ -109,7 +109,24 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : méthotrexate, léflunomide et anti-JAK",
+   "blocs": [
+    {
+     "ul": [
+      "Méthotrexate, contraception (RCP Novatrex) : efficace pendant le traitement et au moins 6 mois après l'arrêt, chez la femme comme chez l'homme (ou sa partenaire) ; pas de don de sperme pendant le traitement et 6 mois après.",
+      "Méthotrexate et acide folique : supplémentation recommandée à partir de 5 mg par semaine, jamais le jour de la prise du méthotrexate. La vitamine B12 est dosée avant le traitement, surtout après 50 ans, car l'acide folique peut masquer une carence.",
+      "Interactions contre-indiquées avec le méthotrexate : triméthoprime (seul ou avec le sulfaméthoxazole), probénécide, acitrétine, vaccins vivants (jusqu'à 6 mois après l'arrêt), et aspirine à dose antalgique ou anti-inflammatoire quand le méthotrexate dépasse 20 mg par semaine.",
+      "Déconseillées : pénicillines, ciprofloxacine, phénytoïne ; AINS (kétoprofène à au moins 12 heures d'intervalle) et inhibiteurs de la pompe à protons quand le méthotrexate dépasse 20 mg par semaine, à prendre en compte en dessous. Précautions : sulfamides antibactériens, ciclosporine, antivitamines K (INR), aspirine antiagrégante.",
+      "Signes de toxicité à faire signaler : ulcérations buccales (souvent les premières), toux sèche, dyspnée, fièvre, hémorragies, pâleur. Vomissements ou diarrhée avec déshydratation : appeler avant la prochaine prise.",
+      "Léflunomide : contraception pendant le traitement et 2 ans après l'arrêt, ou 11 jours après une élimination accélérée (colestyramine 8 g trois fois par jour, ou charbon activé 50 g quatre fois par jour, environ 11 jours). Ces deux produits réduisent l'efficacité d'une pilule : autre méthode pendant l'élimination. Pour un homme qui prépare une conception, attente d'au moins 3 mois avec taux plasmatique contrôlé.",
+      "Léflunomide, suivi : ALAT et hémogramme toutes les 2 semaines pendant 6 mois puis toutes les 8 semaines ; tension artérielle contrôlée (hausse fréquente). Association au méthotrexate non recommandée (toxicités hépatique et sanguine qui s'ajoutent) ; rifampicine augmente son taux ; warfarine : surveiller l'INR ; vaccins vivants non recommandés.",
+      "Anti-JAK (ANSM, 17/04/2023) : à n'utiliser qu'en l'absence d'alternative chez les 65 ans et plus, les fumeurs ou anciens fumeurs de longue date et les patients à risque cardiovasculaire ou de cancer ; prudence en cas de facteur de thrombose veineuse."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Le méthotrexate, c'est un jour par semaine, toujours le même : on l'écrit sur la boîte. »"
@@ -206,6 +223,28 @@
    ],
    "bon": 1,
    "expl": "Stimulation immunitaire non souhaitée."
+  },
+  {
+   "q": "Un patient sous méthotrexate 25 mg par semaine demande de l'aspirine 1 g pour une douleur. Que répondre ?",
+   "choix": [
+    "Délivrer, c'est un simple antalgique",
+    "Refuser : au-delà de 20 mg par semaine de méthotrexate, l'aspirine à dose antalgique ou anti-inflammatoire est contre-indiquée ; proposer du paracétamol",
+    "Délivrer 3 jours après le méthotrexate",
+    "Remplacer par de l'ibuprofène"
+   ],
+   "bon": 1,
+   "expl": "Le RCP contre-indique l'aspirine à dose antalgique ou anti-inflammatoire au-delà de 20 mg de méthotrexate par semaine ; les AINS sont déconseillés."
+  },
+  {
+   "q": "Une femme de 35 ans arrête le léflunomide pour un projet de grossesse. Quelle information juste ?",
+   "choix": [
+    "La grossesse est possible dès le lendemain",
+    "Attendre environ 2 ans, ou 11 jours après une élimination accélérée par colestyramine ou charbon, avec taux contrôlés",
+    "Attendre 1 semaine",
+    "Aucune précaution n'est nécessaire"
+   ],
+   "bon": 1,
+   "expl": "Le léflunomide a une très longue demi-vie : l'élimination accélérée (colestyramine 8 g x 3/j ou charbon 50 g x 4/j environ 11 jours) permet de réduire le délai."
   }
  ],
  "sources": [
