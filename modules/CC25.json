@@ -91,7 +91,23 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : substitution des anti-VEGF, chaîne du froid et compléments",
+   "blocs": [
+    {
+     "ul": [
+      "Substitution biosimilaire (arrêté du 10/04/2026, liste du 14/04/2026) : le ranibizumab (Lucentis) et l'aflibercept 40 mg/ml (Eylea) figurent parmi les groupes substituables en officine. Conditions : patient informé, nom du médicament délivré noté sur l'ordonnance, nom et lot enregistrés, même produit ensuite à chaque injection ; le prescripteur peut exclure la substitution.",
+      "Ranivisio (biosimilaire du Lucentis) : existe en flacon et, depuis fin 2025, en seringue préremplie. Avec le flacon, vérifier que le matériel de prélèvement (aiguille et seringue) accompagne la boîte avant de la remettre au patient.",
+      "Ranibizumab (RCP Lucentis) : 0,5 mg (0,05 ml) en injection intravitréenne, une par mois au début, au moins 3 injections mensuelles pouvant être nécessaires, au moins 4 semaines entre deux injections dans le même œil ; en schéma « treat and extend », l'intervalle s'allonge de 2 semaines au plus à la fois.",
+      "Chaîne du froid : 2 à 8 °C, ne pas congeler, à l'abri de la lumière ; un flacon non ouvert peut rester à température ambiante (25 °C) 24 heures au plus. Au-delà, ne pas l'utiliser.",
+      "Après l'injection : la pression intraoculaire monte transitoirement dans l'heure ; les signes d'endophtalmie (douleur, rougeur croissante, baisse de vision, photophobie) sont à signaler sans délai pendant la semaine suivante. L'injection est contre-indiquée en cas d'infection oculaire ou périoculaire active ou d'inflammation intraoculaire sévère : un œil rouge ou douloureux avant le rendez-vous se signale à l'ophtalmologue.",
+      "Jour de l'injection (conseils du cahier) : pas de maquillage des yeux ni du visage, lentilles déconseillées ce jour-là, anticoagulants et antiagrégants poursuivis ; anesthésique local instillé avant l'acte.",
+      "Compléments : la formule des études AREDS associe vitamine C 500 mg, vitamine E 400 UI, zinc 80 mg (oxyde) et cuivre 2 mg ; dans AREDS2, lutéine 10 mg et zéaxanthine 2 mg remplacent le bêta-carotène. Beaucoup de produits du commerce contiennent des doses plus faibles de zinc et de vitamines C et E : lire la composition avant de promettre une équivalence."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une ligne droite qui ondule sur la grille : on appelle l'ophtalmologue dans la semaine, pas au prochain rendez-vous. »"
@@ -187,6 +203,28 @@
    ],
    "bon": 1,
    "expl": "Une infection intraoculaire doit être écartée."
+  },
+  {
+   "q": "Une ordonnance indique Lucentis, sans mention particulière. Que peut faire le pharmacien ?",
+   "choix": [
+    "Rien, le Lucentis n'est pas substituable",
+    "Délivrer un biosimilaire du ranibizumab si le prescripteur n'a pas exclu la substitution, en informant le patient et en notant le médicament délivré et le lot",
+    "Délivrer de l'aflibercept à la place",
+    "Délivrer un flacon sans matériel de prélèvement"
+   ],
+   "bon": 1,
+   "expl": "Le ranibizumab fait partie des groupes substituables (liste du 14/04/2026) ; information du patient, mention sur l'ordonnance, traçabilité du lot et même produit ensuite."
+  },
+  {
+   "q": "Un flacon de ranibizumab est resté 30 heures à 22 °C avant l'injection. Que dire ?",
+   "choix": [
+    "Il est utilisable",
+    "Il ne doit pas être utilisé : la limite hors réfrigérateur est de 24 heures à 25 °C au maximum",
+    "Le congeler pour le sauver",
+    "Le conserver au réfrigérateur une semaine"
+   ],
+   "bon": 1,
+   "expl": "Le RCP autorise 24 heures au plus à température ambiante pour un flacon non ouvert ; il faut ensuite éviter de l'utiliser."
   }
  ],
  "sources": [

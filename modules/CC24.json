@@ -94,7 +94,25 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : doses, alpha-bloquants, nicorandil et gel Eroxon",
+   "blocs": [
+    {
+     "ul": [
+      "Sildénafil : 50 mg environ 1 heure avant le rapport, 25 ou 100 mg sur avis médical, une seule prise par jour. 25 mg à envisager en cas d'insuffisance rénale sévère (clairance sous 30 ml/min) ou d'insuffisance hépatique. Forme orodispersible : à jeun ou en dehors des repas.",
+      "Tadalafil : 10 mg au moins 30 minutes avant (action dès la 16e minute, jusqu'à 36 heures), 20 mg si l'effet est insuffisant, une prise par jour au maximum ; ces doses ne sont pas faites pour un usage quotidien prolongé. Prise quotidienne de 5 mg (2,5 mg si besoin) pour des rapports au moins deux fois par semaine. Insuffisance rénale sévère : 10 mg au maximum à la demande, prise quotidienne non recommandée.",
+      "Contre-indications chiffrées : tension sous 90/50 mmHg ; pour le tadalafil, infarctus de moins de 90 jours, AVC de moins de 6 mois, hypertension non contrôlée ; perte de vision d'un œil par neuropathie optique ischémique (NOIAN) ; rétinopathie pigmentaire héréditaire (sildénafil). Dérivés nitrés, donneurs de NO et riociguat : interdits.",
+      "Nicorandil : il contient une composante nitrée et peut provoquer une interaction grave avec le sildénafil ; à repérer sur les ordonnances de cardiologie, comme la trinitrine. Dérivé nitré indispensable en urgence : au moins 48 heures après la dernière prise de tadalafil.",
+      "Alpha-bloquants : avec le sildénafil, traitement alpha-bloquant stabilisé avant de commencer, sildénafil à 25 mg au départ, hypotension surtout dans les 4 heures. Avec le tadalafil, la doxazosine est non recommandée (hypotension, parfois syncope, pendant 12 heures au moins) ; tamsulosine et alfuzosine : prudence, dose initiale minimale, surtout chez le sujet âgé.",
+      "Inhibiteurs du CYP3A4 : sildénafil avec ritonavir non conseillé, 25 mg au plus en 48 heures ; avec kétoconazole ou érythromycine, départ à 25 mg. Tadalafil : kétoconazole et ritonavir doublent l'exposition, la rifampicine la réduit de près de 90 %.",
+      "À faire arrêter et consulter sans délai : baisse brutale de la vision ou distorsion visuelle, perte soudaine de l'audition, érection de 4 heures ou plus. Maladie de La Peyronie, drépanocytose, myélome : prudence avec les IPDE5.",
+      "Gel Eroxon (dispositif médical, sans ordonnance) : un tube à usage unique, soit environ une noisette, appliqué sur le gland juste avant le rapport, massé une quinzaine de secondes ; stimulation sexuelle toujours nécessaire ; le fabricant annonce une érection dans les 10 minutes chez environ 6 hommes sur 10. Préservatifs en latex (selon la notice du fabricant). À éviter en cas de maladie de La Peyronie ou de peau lésée ; avis médical d'abord en cas de problème cardiaque ; consultation dans les 6 premiers mois d'utilisation pour chercher une cause. Il n'est ni contraceptif ni protecteur contre les IST.",
+      "Recommandations AFU/SFMS 2024 : ginseng, maca, Tribulus et L-arginine, la littérature est discordante et le groupe de travail ne les recommande pas ; yohimbine seule non recommandée. L'association de deux IPDE5 peut être proposée dans les formes sévères, sur prescription."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Ce comprimé ne déclenche rien tout seul : il faut une stimulation, et plusieurs essais avant de conclure. »"
@@ -178,6 +196,28 @@
    ],
    "bon": 1,
    "expl": "Il peut élever la pression artérielle."
+  },
+  {
+   "q": "Un patient de 64 ans, sous nicorandil pour un angor, présente une ordonnance de sildénafil 50 mg. Que faire ?",
+   "choix": [
+    "Délivrer, ce n'est pas un dérivé nitré",
+    "Ne pas délivrer et contacter le prescripteur : le nicorandil contient une composante nitrée, interaction grave avec le sildénafil",
+    "Délivrer 25 mg à la place",
+    "Conseiller de prendre le nicorandil 12 heures avant"
+   ],
+   "bon": 1,
+   "expl": "Le RCP du sildénafil signale la composante nitrée du nicorandil et une interaction grave : à traiter comme les dérivés nitrés."
+  },
+  {
+   "q": "Un patient sous doxazosine pour son adénome de prostate reçoit une ordonnance de tadalafil. Quelle réponse ?",
+   "choix": [
+    "Sans problème",
+    "Association non recommandée : risque d'hypotension symptomatique, parfois syncope, pendant 12 heures au moins ; appeler le prescripteur",
+    "Prendre les deux médicaments en même temps",
+    "Doubler la dose de tadalafil"
+   ],
+   "bon": 1,
+   "expl": "Pour le tadalafil, la doxazosine est non recommandée ; tamsulosine et alfuzosine demandent de la prudence avec une dose initiale minimale."
   }
  ],
  "sources": [

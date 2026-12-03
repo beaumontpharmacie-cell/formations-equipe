@@ -108,7 +108,23 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : non-substitution MTE-PH, tacrolimus et mycophénolate",
+   "blocs": [
+    {
+     "ul": [
+      "Non-substitution : la liste des médicaments à marge thérapeutique étroite (arrêté du 12/11/2019, complétée par celui du 20/07/2022) comprend la ciclosporine, l'évérolimus, le mycophénolate mofétil et sodique et l'azathioprine. Chez un patient stabilisé, le pharmacien peut exclure la substitution même sans mention du prescripteur, en écrivant « non substituable (MTE-PH) » ; la phase d'adaptation du traitement est exclue. Le prescripteur écrit « non substituable MTE ».",
+      "Tacrolimus : prise à jeun, ou au moins 1 heure avant ou 2 à 3 heures après un repas (un repas gras réduit l'absorption). Libération immédiate (Prograf) et libération prolongée (Advagraf, Envarsus) ne sont pas interchangeables : une substitution involontaire expose au rejet ou à la toxicité ; même spécialité et même schéma, tout changement sous surveillance de l'équipe de greffe avec dosages.",
+      "Tacrolimus, interactions : taux augmentés par kétoconazole, fluconazole, itraconazole, voriconazole, érythromycine et ritonavir (réduction de dose souvent nécessaire), plus modestement par clarithromycine et nifédipine ; taux diminués par rifampicine, phénytoïne, millepertuis (aussi carbamazépine, phénobarbital, isoniazide). Pamplemousse à éviter.",
+      "Tacrolimus et potassium : hyperkaliémie possible ; éviter amiloride, triamtérène, spironolactone et les apports potassiques élevés. Diarrhée : dosages à renforcer. Vaccins vivants atténués à éviter.",
+      "Mycophénolate (RCP CellCept), femme : au moins une méthode de contraception très efficace avant, pendant et 6 semaines après le traitement, deux méthodes complémentaires étant préférées ; deux tests de grossesse négatifs à 8-10 jours d'intervalle avant de commencer.",
+      "Mycophénolate, homme : contraception pour lui et sa partenaire pendant le traitement et au moins 90 jours après l'arrêt, sans don de sperme pendant cette période. Gélules ni ouvertes ni écrasées ; en cas de contact avec la poudre, laver à l'eau et au savon, rincer les yeux à l'eau courante.",
+      "Mycophénolate, interactions : les antiacides au magnésium ou à l'aluminium peuvent réduire l'exposition (les espacer) ; la rifampicine la réduit ; association à l'azathioprine non recommandée (non étudiée) ; vaccins vivants à éviter. Les aliments abaissent le pic (de 40 %) sans changer l'exposition globale."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Vos antirejets, c'est à heure fixe, à 12 heures d'intervalle : on règle les deux alarmes ensemble. »"
@@ -192,6 +208,28 @@
    ],
    "bon": 1,
    "expl": "Les concentrations de tacrolimus varient."
+  },
+  {
+   "q": "Un patient greffé rénal, stabilisé sous mycophénolate depuis des années, se voit proposer un autre générique en rupture. Que peut faire le pharmacien ?",
+   "choix": [
+    "Substituer, car c'est un générique",
+    "Exclure la substitution en écrivant « non substituable (MTE-PH) », car le mycophénolate est sur la liste des médicaments à marge thérapeutique étroite et le patient est stabilisé",
+    "Demander au patient de choisir",
+    "Couper la dose en deux"
+   ],
+   "bon": 1,
+   "expl": "Pour les médicaments de la liste MTE, le pharmacien peut exclure la substitution d'un patient stabilisé, même sans mention du prescripteur, avec la mention MTE-PH."
+  },
+  {
+   "q": "Un patient sous tacrolimus reçoit une ordonnance de fluconazole pour une candidose. Que faire ?",
+   "choix": [
+    "Délivrer, aucun risque",
+    "Prévenir le prescripteur ou le centre de greffe : le fluconazole augmente les taux de tacrolimus, la dose est souvent à réduire et les dosages à renforcer",
+    "Doubler le tacrolimus",
+    "Conseiller du pamplemousse"
+   ],
+   "bon": 1,
+   "expl": "Le RCP cite le fluconazole parmi les inhibiteurs du CYP3A4 qui augmentent le tacrolimus ; une réduction de dose est souvent nécessaire."
   }
  ],
  "sources": [
