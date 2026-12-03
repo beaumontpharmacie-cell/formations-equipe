@@ -98,7 +98,25 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : tératogènes, sérotonine et effets atropiniques",
+   "blocs": [
+    {
+     "ul": [
+      "Objectif annoncé dès le départ : soulager de 30 à 50 %, pas supprimer la douleur. Un traitement n'est jugé inefficace qu'après au moins 6 semaines à la dose maximale tolérée, avec moins de 30 % de gain. En association de deux molécules, les doses maximales baissent : gabapentine 1 200 à 1 800 mg/j, prégabaline 150 à 300 mg/j, duloxétine 60 mg/j, tricycliques 25 à 75 mg/j (SFETD 2020).",
+      "Carbamazépine chez une femme en âge de procréer : délivrance avec une ordonnance valide et une attestation d'information partagée de moins d'un an, cosignée par le médecin et la patiente (nouveaux traitements depuis le 06/01/2025, traitements en cours depuis le 30/06/2025). Contraception efficace sans interruption pendant le traitement et 2 semaines après l'arrêt. Grossesse suspectée : ne pas arrêter seule, médecin en urgence. La carbamazépine étant inductrice, la contraception hormonale orale devient moins fiable.",
+      "Prégabaline : risque de malformations majeures environ 1,5 fois plus élevé (ANSM, 2022). Contraception efficace pendant tout le traitement ; en cas de grossesse ou de projet, avis médical rapide et pas d'arrêt de sa propre initiative.",
+      "Amitriptyline en solution buvable : 1 mg = 1 goutte, flacon tenu à la verticale, tête en bas. Une ordonnance en mg se traduit en gouttes (5 mg = 5 gouttes). Paliers de 1 mg tous les 3 jours au minimum, prise le soir.",
+      "Rhume sous tricyclique : pas d'antihistaminique anticholinergique comme la phéniramine (Fervex, par exemple), qui s'ajoute aux effets atropiniques et à la sédation ; le tricyclique peut lui-même aggraver la congestion nasale. Privilégier le lavage de nez au sérum physiologique.",
+      "Tramadol resté à la maison avec un antidépresseur (amitriptyline, duloxétine) : risque de syndrome sérotoninergique (agitation, confusion, tremblements, sueurs, diarrhée, tachycardie). Il se prescrit sur ordonnance sécurisée depuis le 01/03/2025. Même vigilance avec triptans, lithium, millepertuis, sélégiline, rasagiline et safinamide.",
+      "Duloxétine : contre-indiquée en cas d'hypertension non contrôlée, d'insuffisance hépatique ou d'insuffisance rénale sévère. Arrêt toujours progressif (rechute douloureuse, insomnie, nausées).",
+      "Gabapentinoïdes : avec un opioïde, risque de dépression respiratoire, surtout chez le sujet âgé. Dose à adapter à la clairance de la créatinine ; à réévaluer en cas de canicule ou de déshydratation. Fièvre, éruption ou gonflement de la langue ou du visage = consultation rapide.",
+      "Emplâtre de lidocaïne : l'AMM porte sur les douleurs post-zostériennes. Depuis le 24/01/2025, un cadre de prescription compassionnelle de l'ANSM couvre les douleurs neuropathiques périphériques localisées : une ordonnance pour une sciatique ou une douleur post-opératoire peut donc être légitime."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Ce médicament met 2 à 4 semaines à agir : on ne le juge pas avant, et on ne l'arrête pas d'un coup. »"
@@ -181,6 +199,28 @@
    ],
    "bon": 1,
    "expl": "Constipation et bouche sèche sont les effets les plus fréquents."
+  },
+  {
+   "q": "Une femme de 32 ans reçoit son renouvellement de carbamazépine pour une névralgie. Que vérifier avant de délivrer ?",
+   "choix": [
+    "Rien de particulier",
+    "L'ordonnance valide et l'attestation d'information partagée datée de moins d'un an ; rappeler la contraception efficace pendant le traitement et 2 semaines après",
+    "Uniquement sa carte vitale",
+    "Qu'elle prend le comprimé à jeun"
+   ],
+   "bon": 1,
+   "expl": "Depuis 2025, la délivrance aux femmes en âge de procréer s'appuie sur l'attestation d'information partagée ; la contraception doit être continue, y compris 2 semaines après l'arrêt."
+  },
+  {
+   "q": "Une patiente sous amitriptyline pour des douleurs neuropathiques a un rhume et demande Fervex (contenant de la phéniramine). Quelle réponse ?",
+   "choix": [
+    "Délivrer, c'est un simple rhume",
+    "Déconseiller : les effets atropiniques et la sédation s'additionnent ; proposer un lavage de nez au sérum physiologique",
+    "Doubler la dose d'amitriptyline",
+    "Associer un autre antihistaminique"
+   ],
+   "bon": 1,
+   "expl": "La phéniramine est un anti-H1 anticholinergique : bouche sèche, constipation, rétention urinaire, somnolence s'ajoutent à ceux du tricyclique."
   }
  ],
  "sources": [

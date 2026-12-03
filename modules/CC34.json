@@ -111,7 +111,24 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Pièges de délivrance : nalméfène, acamprosate, baclofène",
+   "blocs": [
+    {
+     "ul": [
+      "Nalméfène (Selincro 18 mg) : un comprimé au maximum par jour, seulement les jours à risque, 1 à 2 heures avant l'alcool prévu ; si la consommation a déjà commencé, le plus tôt possible. Avalé entier, ni coupé ni écrasé (réaction cutanée au contact). Bénéfice surtout dans les 4 premières semaines, bilan régulier, prudence au-delà d'un an.",
+      "Nalméfène contre-indiqué avec les agonistes opioïdes : méthadone, buprénorphine, antalgiques opioïdes ; les antitussifs et antidiarrhéiques à base d'opioïde voient leur effet réduit. Autres contre-indications : dépendance aux opioïdes, prise récente, sevrage alcoolique aigu récent, insuffisance hépatique sévère, DFG sous 30 ml/min. Chirurgie programmée : arrêt la semaine précédente. L'effet des opioïdes est atténué : en urgence, des doses plus fortes peuvent être nécessaires, sous surveillance respiratoire.",
+      "Interactions du nalméfène : diclofénac, fluconazole et médroxyprogestérone peuvent augmenter son exposition ; dexaméthasone, phénobarbital, rifampicine et oméprazole peuvent la diminuer.",
+      "Acamprosate (Aotal 333 mg) : plus de 60 kg, 2 comprimés trois fois par jour ; moins de 60 kg, 2 le matin, 1 à midi, 1 le soir. De préférence à distance des repas si le patient le tolère (la nourriture réduit l'absorption). Durée d'un an, dès l'arrêt de l'alcool ; une rechute occasionnelle n'impose pas l'arrêt.",
+      "Acamprosate contre-indiqué en cas de créatininémie supérieure à 120 µmol/l et pendant l'allaitement ; non recommandé avant 18 ans, après 65 ans et en cas d'insuffisance hépatique sévère. Diarrhée très fréquente ; éruption avec cloques = consultation.",
+      "Naltrexone et disulfirame : naltrexone contre-indiquée en cas de dépendance aux opioïdes ou de prise récente, car elle peut déclencher un sevrage grave ; bilan hépatique avant et pendant. Disulfirame : réaction environ 10 minutes après la moindre prise d'alcool (chaleur, rougeur, nausées, tachycardie, hypotension, syncope), début après au moins 24 heures sans alcool, aucun médicament contenant de l'alcool.",
+      "Baclofène : montée progressive ; sans bénéfice à 80 mg par jour, avis d'addictologie ; ne pas dépasser 300 mg par jour. Arrêt sur 2 à 4 semaines (sevrage grave si brutal). Somnolence, chutes, confusion, convulsions, idées suicidaires ; sédatifs, antihypertenseurs, alpha-bloquants et inhibiteurs de la phosphodiestérase de type 5 aggravent l'hypotension.",
+      "Sevrage : benzodiazépine à longue durée d'action (diazépam) 5 à 10 jours au plus, vitamine B1 systématique environ 2 semaines. Confusion, troubles de l'équilibre ou mouvements anormaux des yeux = encéphalopathie de Gayet-Wernicke, urgence avec vitamine B1 injectable."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Arrêter d'un coup quand on boit tous les jours peut être dangereux : ça se prépare avec un médecin. »"
@@ -195,6 +212,28 @@
    ],
    "bon": 1,
    "expl": "L'alcool caché suffit à déclencher la réaction."
+  },
+  {
+   "q": "Un patient sous nalméfène se voit prescrire Lamaline (opium, caféine, paracétamol) pour une lombalgie. Que faire ?",
+   "choix": [
+    "Délivrer, l'association est sans risque",
+    "Alerter le médecin : le nalméfène bloque les opioïdes (association contre-indiquée, antalgique inefficace) ; proposer du paracétamol",
+    "Doubler la dose de nalméfène",
+    "Délivrer en espaçant de 2 heures"
+   ],
+   "bon": 1,
+   "expl": "Le nalméfène est contre-indiqué avec les agonistes opioïdes ; un palier 2 contenant de l'opium sera peu efficace et expose à des surdoses si on force les doses."
+  },
+  {
+   "q": "Quelle posologie d'acamprosate (Aotal 333 mg) pour un patient de 55 kg ?",
+   "choix": [
+    "2 comprimés trois fois par jour",
+    "2 le matin, 1 à midi, 1 le soir",
+    "1 comprimé par jour",
+    "1 comprimé uniquement les jours à risque"
+   ],
+   "bon": 1,
+   "expl": "Sous 60 kg : 4 comprimés par jour répartis 2-1-1 ; au-dessus : 6 par jour, 2 trois fois par jour. Prise quotidienne, pas à la demande."
   }
  ],
  "sources": [

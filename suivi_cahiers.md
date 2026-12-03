@@ -27,9 +27,9 @@ CC42 | Ordonnance : obésité de l'adulte | 97b96338-e994 | fait 03/12
 CC33 | Ordonnance : diabète de type 1 | 55d6b952-fe38 | fait 03/12
 CC29 | Ordonnance : maladie thromboembolique veineuse | 9668ff16-ea0c | fait 03/12
 CC35 | Ordonnance : reflux gastro-œsophagien | baaa1f5a-fade | fait 03/12
-CC38 | Ordonnance : douleurs neuropathiques | f7b7e8d3-6167 | à faire
-CC22 | Ordonnance : dermatite atopique | a8d8f259-c00b | à faire
-CC34 | Ordonnance : mésusage de l'alcool | 74b52096-97f5 | à faire
+CC38 | Ordonnance : douleurs neuropathiques | f7b7e8d3-6167 | fait 03/12
+CC22 | Ordonnance : dermatite atopique | a8d8f259-c00b | fait 03/12
+CC34 | Ordonnance : mésusage de l'alcool | 74b52096-97f5 | fait 03/12
 CC40 | Ordonnance : troubles bipolaires | b6dc9d15-d2ef | à faire
 CC43 | Ordonnance : épilepsie de l'enfant | a89e06eb-ed0f | à faire
 CC44 | Ordonnance : nausées et vomissements des anticancéreux | f336bcf2-e056 | à faire
@@ -59,3 +59,5 @@ Journal 03/12 (3e passage) : CC49, CC45, CC39 enrichis. Correction dans CC39 : l
 Journal 03/12 (4e passage) : CC37 (adaptation rénale du valaciclovir, signes neurologiques, codéine sur ordonnance sécurisée 12 semaines, lidocaïne emplâtre, exceptions Shingrix), CC41 (schémas HAS 2024 génital, aciclovir topique non recommandé en génital, Virpax), CC42 (rattrapage 4 j Mounjaro / 5 j Wegovy, prescripteurs initiaux remboursés depuis le 15/06/2026, NAION, grossesse 1 mois / 2 mois). Écartés : durée de conservation hors frigo de Mounjaro (module/cahier à 30 j, source EMA lue ambiguë, non tranché), limite de 14 jours de la codéine et intervalle de 8 h chez l'insuffisant rénal (non retrouvés), seuil de récurrences pour la prophylaxie (HAS 4 à 6 indicatif vs cahier 6, non corrigé), affirmation du module CC41 sur les patchs (le cahier dit sans preuve de réduction de la transmission : à surveiller).
 
 Journal 03/12 (5e passage) : CC33 (glucagon nasal Baqsimi, interactions, pompe et boucle fermée, alerte ANSM/DGCCRF du 31/03/2025 sur les montres sans piqûre), CC29 (oublis apixaban et rivaroxaban, relais héparine/AVK, apixaban 2,5 mg après 6 mois, durées post-prothèse, interactions AOD, compression), CC35 (escitalopram et clopidogrel avec oméprazole/ésoméprazole, rabéprazole en grossesse, HAS 2020 durées et nourrisson). Écartés : remboursement du lecteur et de l'autopiqueur (non retrouvé), règle de l'oubli d'apixaban à 6 h du cahier (le RCP actuel dit autre chose), arrêt de l'apixaban 48 h avant extraction dentaire (guide régional), durée de voyage à risque 4 h vs 6 h (contradiction), vaccinations du diabétique, danazol (niveau d'interaction non vérifié).
+
+Journal 03/12 (6e passage) : CC38 (attestation carbamazépine depuis 06/01/2025 et 30/06/2025, prégabaline malformations x1,5, cadre compassionnel Versatis du 24/01/2025, Fervex sous tricyclique, doses en bithérapie), CC22 (dupilumab oubli 7 jours, anti-JAK ANSM, delgocitinib remboursé le 08/02/2026, dermocorticoïdes et herpès), CC34 (nalméfène, acamprosate par poids, baclofène, naltrexone, disulfirame, Gayet-Wernicke). Écartés : durée du craving (10 min vs 15-20 min, contradiction du cahier), conservation hors frigo du Dupixent (non retrouvée), délais de contraception après arrêt des anti-JAK (non vérifiés), location du neurostimulateur 6 mois et lot d'électrodes (non vérifiés), seuils du questionnaire Audit, dose maximale de paracétamol chez l'alcoolodépendant, alitrétinoïne (conditions de prescription non vérifiées), AMM d'entretien de la fluticasone.

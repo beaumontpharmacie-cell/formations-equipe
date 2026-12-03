@@ -93,7 +93,24 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : topiques, dupilumab, anti-JAK et eczéma des mains",
+   "blocs": [
+    {
+     "ul": [
+      "Dermocorticoïdes : activité modérée sur le visage, forte sur le corps. Crème pour le suintant et les plis, pommade pour le lichénifié, émulsion pour les zones pileuses, lotion pour le cuir chevelu. Deux applications par jour n'apportent rien de plus. Une plaque qui résiste ou de nouvelles lésions : penser à une sensibilisation (eczéma de contact).",
+      "Vésicules groupées, varicelle, zona ou molluscum chez un patient sous dermocorticoïde : arrêter le topique et consulter. En cas d'herpès, le topique n'est repris qu'au moins 48 heures après le début de l'antiviral.",
+      "Effets locaux à connaître : atrophie, télangiectasies, vergetures, dépigmentation sur peau foncée, hypertrichose. Sur les paupières, risque de cataracte et de glaucome : usage très encadré.",
+      "Tacrolimus topique : jamais avant 2 ans ; peau fine (paupières, plis, visage) ; chaleur et prurit la première semaine ; l'alcool peut provoquer des rougeurs.",
+      "Dupilumab : dose de 600 mg (deux injections de 300 mg) puis 300 mg toutes les 2 semaines. Injection oubliée : à faire dans les 7 jours qui suivent, puis calendrier d'origine ; au-delà de 7 jours, on attend la prochaine date. Conjonctivite ou kératite plus fréquentes : tout symptôme oculaire nouveau est signalé, un œil qui ne guérit pas relève de l'ophtalmologue. Vaccins vivants à jour avant le début, à éviter ensuite ; vaccins inactivés possibles.",
+      "Anti-JAK (baricitinib, abrocitinib, upadacitinib), ANSM : à n'utiliser qu'en l'absence d'alternative chez les 65 ans et plus, les fumeurs ou anciens fumeurs de longue date et les patients à risque cardiovasculaire ou de cancer ; prudence en cas de facteur de thrombose veineuse ; examen de la peau régulier.",
+      "Ciclosporine : pas de jus de pamplemousse, tension et fonction rénale surveillées ; interactions nombreuses (CYP3A4, glycoprotéine P), à repasser en revue à chaque nouveau médicament.",
+      "Eczéma chronique des mains de l'adulte : delgocitinib crème (Anzupgo), remboursé à 65 % depuis le 08/02/2026, prescription réservée aux dermatologues et aux allergologues, en 2e ligne après échec, intolérance ou contre-indication aux dermocorticoïdes. Fine couche deux fois par jour à 12 heures d'intervalle ; arrêt si aucune amélioration après 12 semaines ; pas d'autre topique juste avant ou après ; l'aidant se lave les mains ensuite ; cancers cutanés non mélanome possibles : protection solaire et examen de la peau."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « La règle de la phalangette : ce qui tient sur la dernière phalange de l'index traite une surface grande comme deux mains. »"
@@ -190,6 +207,28 @@
    ],
    "bon": 1,
    "expl": "Elles irritent et sensibilisent."
+  },
+  {
+   "q": "Un patient atopique sous dupilumab a oublié son injection depuis 4 jours. Que lui dire ?",
+   "choix": [
+    "Attendre la prochaine date prévue",
+    "Injecter maintenant (rattrapage possible jusqu'à 7 jours) puis reprendre le calendrier d'origine",
+    "Faire une double dose à la prochaine date",
+    "Arrêter le traitement"
+   ],
+   "bon": 1,
+   "expl": "Dans les 7 jours qui suivent la date prévue, on injecte puis on reprend le rythme initial ; au-delà, on attend la dose suivante."
+  },
+  {
+   "q": "Pour quel patient un anti-JAK n'est-il utilisable qu'en l'absence d'alternative ?",
+   "choix": [
+    "Un enfant de 8 ans",
+    "Un fumeur de longue date de 58 ans, ou un patient de 65 ans et plus",
+    "Une femme de 25 ans sportive",
+    "Tout patient dont la peau est sèche"
+   ],
+   "bon": 1,
+   "expl": "L'ANSM restreint les anti-JAK chez les 65 ans et plus, les fumeurs ou anciens fumeurs de longue date et les patients à risque cardiovasculaire ou de cancer."
   }
  ],
  "sources": [
