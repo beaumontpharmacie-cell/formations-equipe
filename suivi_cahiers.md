@@ -12,9 +12,9 @@ CC21 | VIH : dépistage et prévention | 94ed3958-f074 | fait 02/12
 CC05 | Sevrage tabagique, populations particulières | 16da4a06-ceee | fait 02/12
 CC04 | Coqueluche | 0e3cc402-58ba | fait 02/12
 CC09 | Bilans de prévention | 621c6555-9ee5 | fait 02/12
-CC10 | Biosimilaires | 2b27be09-479f | à faire
-CC06 | Voyageur diabétique | 96ecf53e-81f9 | à faire
-CC08 | Communication interpersonnelle | 75bb0e28-f4ed | à faire
+CC10 | Biosimilaires | 2b27be09-479f | fait 03/12
+CC06 | Voyageur diabétique | 96ecf53e-81f9 | fait 03/12
+CC08 | Communication interpersonnelle | 75bb0e28-f4ed | fait 03/12
 CC46 | Iatrogénie : anticoagulants oraux | a0323f9e-ef2d | à faire
 CC47 | Iatrogénie : antidépresseurs | cc93e93f-05fe | à faire
 CC48 | Iatrogénie : antipsychotiques | 7337de5b-626c | à faire
@@ -49,3 +49,5 @@ CC36 | Ordonnance : vitiligo | 21936454-e518 | à faire
 Journal 02/12 (2e passage) : CC07, CC11, CC21 enrichis. Corrigé dans CC21 : durée du TPE 28 → 30 jours, suivi PrEP (1 mois puis 3 à 6 mois). Écartés : posologies céfuroxime/cefpodoxime/clarithromycine (non vérifiées), schéma Bexsero et paracétamol, contraception sous rifampicine, vaccination des contacts d'un cas B, vaccination des voyageurs à l'officine (non vérifiés) ; statut des nourrissons déjà vaccinés C (Vidal 2024 et calendrier 2026 divergent) laissé en l'état dans CC11.
 
 Journal 02/12 (3e passage) : CC05, CC04, CC09 enrichis, aucune correction. Écartés (non vérifiés) : disponibilité de la varénicline, règles de vapotage de la HAS, pictogramme sur les boîtes de substituts, posologies des antibiotiques de la coqueluche (image dans le cahier), bilan refait non payé, obligation de formation pour le bilan de prévention.
+
+Journal 03/12 : CC10, CC06, CC08 enrichis, aucune correction. Vérifié : 13 groupes de biosimilaires substituables (arrêté du JO du 22/09/2026), dénosumab 60 mg et 120 mg en deux groupes, tiers payant contre biosimilaires au 01/09/2026, angiœdème bradykinique (ANSM 2019). Écartés (non vérifiés) : exclusion des insulines asparte, glargine et lispro, conditions de volume d'injection de l'adalimumab, délivrance pour départ à l'étranger (6 mois, mention du médecin, accord de la caisse : seul un forum Ameli non officiel trouvé), précautions du racécadotril avec IEC et gliptines, recommandation ANSM sur la chlorhexidine, doses de glucagon et âge minimal de Baqsimi. À noter dans CC06 : le module affirme que l'insuline gèle en soute, l'expert de la Fédération des diabétiques juge ce risque négligeable ; nuance ajoutée sans supprimer le texte existant.

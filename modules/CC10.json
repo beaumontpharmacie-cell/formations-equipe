@@ -122,7 +122,32 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Groupes substituables et pièges par molécule",
+   "blocs": [
+    {
+     "ul": [
+      "Liste actuelle : 13 groupes substituables (arrêté publié au Journal officiel du 22 septembre 2026). Aux 9 groupes de départ (adalimumab, étanercept, filgrastim, pegfilgrastim, follitropine alfa, tériparatide, énoxaparine, époétine alfa, ranibizumab) se sont ajoutés l'aflibercept, l'ustékinumab et deux groupes de dénosumab.",
+      "Dénosumab : deux groupes distincts selon le dosage. 60 mg (référence Prolia, ostéoporose) et 120 mg (référence Xgeva, complications osseuses du cancer). On ne passe jamais d'un groupe à l'autre.",
+      "Le laboratoire fournit des dispositifs factices pour apprendre le nouveau stylo. Le prescripteur peut préciser le type de dispositif à privilégier, et le patient peut revenir à la spécialité initiale si son ressenti l'impose.",
+      "Froid et température ambiante : la durée hors réfrigérateur varie d'un produit à l'autre (adalimumab de 14 jours à 8 semaines). Relire la notice du produit réellement délivré avant de dire « 2 semaines ».",
+      "Étanercept en stylo : 25 °C au plus pendant 4 semaines, puis on ne le remet plus au froid. Époétine : ne pas secouer, 25 °C au plus pendant 3 jours en déplacement.",
+      "Filgrastim et pegfilgrastim : ne pas agiter la seringue, car les agrégats rendent le produit inactif. Énoxaparine : ne pas chasser la bulle d'air, sinon on perd de la dose.",
+      "Follitropine : Bemfola est un stylo jetable, Ovaleap passe par un stylo réutilisable avec cartouches. Vérifier que le patient a le bon stylo et le bon protocole avant de changer de marque.",
+      "Tériparatide : les aiguilles ne sont pas fournies avec le stylo Forsteo. Terrosa existe en stylo de 28 doses, Movymia en cartouches avec stylo réutilisable."
+     ]
+    },
+    {
+     "alerte": "Signes à faire signaler au prescripteur",
+     "ul": [
+      "Anti-TNF (adalimumab, étanercept) : fièvre, plaie qui traîne, problème dentaire ; changement d'un grain de beauté. Contraception efficace pendant le traitement, au moins 5 mois après l'adalimumab et 3 semaines après l'étanercept. Aucun vaccin vivant.",
+      "Filgrastim, pegfilgrastim : toux ou fièvre avec gêne respiratoire, urines rares ou sanglantes, gonflement, douleur en haut à gauche de l'abdomen ou à la pointe de l'épaule (rate).",
+      "Follitropine : douleurs du bas-ventre avec nausées ou vomissements, possible hyperstimulation ovarienne."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Même molécule, même efficacité : seul le stylo change, et on le manipule ensemble avant de partir. »"
@@ -241,6 +266,28 @@
    ],
    "bon": 1,
    "expl": "La traçabilité du nom et du lot permet de remonter en cas d'alerte."
+  },
+  {
+   "q": "Combien de groupes de biosimilaires sont substituables à l'officine depuis l'arrêté publié au Journal officiel du 22 septembre 2026 ?",
+   "choix": [
+    "9",
+    "11",
+    "13",
+    "15"
+   ],
+   "bon": 2,
+   "expl": "Les 9 groupes de départ ont été complétés par l'aflibercept, l'ustékinumab et deux groupes de dénosumab, soit 13."
+  },
+  {
+   "q": "Une patiente a une ordonnance de Prolia (dénosumab 60 mg). Quelle affirmation est exacte ?",
+   "choix": [
+    "Elle peut recevoir un biosimilaire du groupe dénosumab 120 mg",
+    "Seul un biosimilaire du groupe dénosumab 60 mg est possible, en gardant ensuite le même produit",
+    "La substitution est interdite pour l'ostéoporose",
+    "Le prescripteur doit être prévenu seulement si la patiente refuse"
+   ],
+   "bon": 1,
+   "expl": "Les groupes 60 mg et 120 mg sont distincts. Après substitution, on note nom et lot, on informe le prescripteur et on garde le même produit."
   }
  ],
  "sources": [

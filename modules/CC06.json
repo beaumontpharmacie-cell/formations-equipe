@@ -109,7 +109,33 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Repères chiffrés : hypoglycémie, alcool, sport et matériel",
+   "blocs": [
+    {
+     "ul": [
+      "Hypoglycémie sous 0,7 g/l : resucrer avec 15 g de glucides (3 morceaux de sucre, une briquette de 15 cl de jus ou de soda, une cuillère à soupe de confiture ou de miel). Contrôle 15 minutes plus tard, puis glucides lents. Ni fruit, ni chocolat, ni barre : l'absorption est trop lente.",
+      "Signes parfois masqués : alcool, bêtabloquants, grand âge (humeur, ralentissement, confusion). Un mal des transports ressemble à une hypoglycémie : au moindre doute, mesurer la glycémie.",
+      "Alcool : hypoglycémie possible jusqu'à 24 heures après le dernier verre. Repère : 2 verres par jour au plus et pas tous les jours, jamais à jeun, glycémie et collation au coucher. En cas d'hypoglycémie sévère liée à l'alcool, le glucagon agit peu (réserves de glycogène du foie vidées) : sucre oral ou glucose injectable.",
+      "Sport : sous 1,30 g/l avant l'effort, pas d'exercice et collation de 10 à 20 g de glucides. Au-dessus de 2,50 g/l, chercher les corps cétoniques, pas d'exercice en cas de cétose. Effort programmé sous insuline : réduire par exemple de moitié l'insuline rapide du repas précédent. Surveillance renforcée pendant 8 heures après.",
+      "Froid et chaleur : sous 4 °C, lecteurs et bandelettes donnent des résultats faux. Un bloc réfrigérant ne doit jamais toucher l'insuline ni le glucagon, qui gèlent à son contact. Selon l'expert de la Fédération française des diabétiques, le gel en soute est surtout un risque au contact d'une glace ; la cabine reste la règle prudente.",
+      "Capteurs neufs et pompes filaires : pas aux rayons X, passage sous le portique magnétique. Pompe en altitude : des bulles peuvent se former dans la cartouche, à purger avant de reconnecter.",
+      "Réserve : un quart de traitement en plus au minimum ; l'expert de la Fédération garde 3 jours d'avance sur lui.",
+      "Anti-inflammatoires : l'insuffisance rénale qu'ils favorisent expose à l'hypoglycémie sous sulfamides et à l'acidose lactique sous metformine.",
+      "Diarrhée : lopéramide 2 jours au plus ; diosmectite à 2 heures d'écart des autres médicaments. Boire, surveiller glycémie et cétones, sans arrêter le traitement sans avis.",
+      "Sulfamides hypoglycémiants (gliclazide, glimépiride) : photosensibilisants, d'où l'écran solaire très haute protection."
+     ]
+    },
+    {
+     "alerte": "Angiœdème bradykinique",
+     "ul": [
+      "Gonflement du visage, des lèvres, de la langue ou de la gorge, gêne pour avaler ou respirer, douleurs abdominales, sous IEC, sartan ou gliptine : arrêt du médicament et urgence.",
+      "Le début peut survenir des heures ou des années après le premier jour de traitement, et les récidives sont plus sévères."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Tout le traitement en cabine, en double, réparti dans deux sacs. »"
@@ -206,6 +232,28 @@
    ],
    "bon": 1,
    "expl": "Chaleur, baignade et décalage favorisent les incidents."
+  },
+  {
+   "q": "Un voyageur diabétique sous insuline fait une hypoglycémie à 0,6 g/l, conscient. Quel resucrage convient ?",
+   "choix": [
+    "Trois morceaux de sucre, puis contrôle 15 minutes plus tard",
+    "Une barre chocolatée",
+    "Un fruit frais",
+    "Un grand verre d'eau"
+   ],
+   "bon": 0,
+   "expl": "15 g de glucides rapides, puis contrôle à 15 minutes et glucides lents. Fruits, chocolat et barres sont absorbés trop lentement."
+  },
+  {
+   "q": "Pourquoi le glucagon agit-il peu dans une hypoglycémie sévère liée à l'alcool ?",
+   "choix": [
+    "Le foie a vidé ses réserves de glycogène",
+    "L'alcool détruit le glucagon",
+    "Il est incompatible avec le sucre",
+    "Il n'agit que par voie nasale"
+   ],
+   "bon": 0,
+   "expl": "Le glucagon libère le glycogène du foie ; après alcool, ces réserves sont vides. Il faut du sucre oral ou du glucose injectable."
   }
  ],
  "sources": [

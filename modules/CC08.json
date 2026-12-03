@@ -100,7 +100,27 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Désamorcer la résistance : brancher la prise, puis le « soit/soit »",
+   "blocs": [
+    {
+     "ul": [
+      "Deux étapes dans l'ordre : d'abord la connexion émotionnelle (« brancher la prise »), ensuite seulement le conseil (« faire circuler le courant »). Un conseil exact n'est pas entendu tant que le patient ne se sent pas compris.",
+      "Minimiser l'émotion (« vous êtes bien entouré », « ça va aller ») la renforce. Nommer la tristesse, la colère ou la crainte sans la discuter apaise.",
+      "Colère après une rupture de stock : se justifier calme peu. Rejoindre d'abord (« je comprends que vous soyez furieux, ça me contrarie aussi, surtout pour votre traitement »), puis expliquer les ruptures.",
+      "Réactance : plus on insiste, plus le patient défend sa liberté et peut faire l'inverse (effet boomerang). Répéter la consigne du médecin ou la posologie empire la situation.",
+      "Technique du « soit/soit » : montrer de l'empathie, présenter les options avec leurs avantages et inconvénients, rappeler que le choix lui appartient, proposer d'y réfléchir ensemble. Même contenu, liberté préservée.",
+      "Question fermée orientée vers le oui (« Vous savez bien prendre ce médicament ? ») : on n'apprend rien. Préférer « Comment se passe la prise de ce médicament ? ».",
+      "Refus d'un traitement avant d'avoir tendu l'ordonnance (cortisone inhalée, par exemple) : demander « expliquez-moi ce qui vous chagrine », reformuler et valider la crainte, puis seulement expliquer.",
+      "Non-verbal : se synchroniser sur la posture, le débit et l'énergie de l'interlocuteur. L'empathie doit être perçue pour servir."
+     ]
+    },
+    {
+     "cle": "Structure commune aux situations tendues : empathie, question ouverte ou reformulation, information, choix laissé au patient."
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Qu'avez-vous déjà essayé ? » : la question qui évite de proposer ce qui a déjà échoué."
@@ -184,6 +204,28 @@
    ],
    "bon": 1,
    "expl": "Elle sécurise le conseil."
+  },
+  {
+   "q": "Une patiente diabétique refuse l'activité physique prescrite et chaque rappel la braque. Quelle approche limite la réactance ?",
+   "choix": [
+    "Répéter plus fermement la consigne du médecin",
+    "Le « soit/soit » : options avec avantages et inconvénients, choix laissé à la patiente",
+    "Lui annoncer les complications possibles",
+    "Changer de sujet définitivement"
+   ],
+   "bon": 1,
+   "expl": "Même contenu, mais la liberté de choix est préservée. L'insistance déclenche la réactance et peut produire l'effet inverse."
+  },
+  {
+   "q": "Un patient furieux frappe le comptoir à cause d'une rupture de stock. Quelle est la première réponse la plus efficace ?",
+   "choix": [
+    "Lui expliquer les causes des ruptures en détail",
+    "Rejoindre sa colère, puis expliquer",
+    "Lui demander de se calmer",
+    "Proposer aussitôt un autre produit"
+   ],
+   "bon": 1,
+   "expl": "Se justifier calme peu une personne au sommet de l'émotion. Rejoindre sa colère crée le lien, l'explication vient ensuite."
   }
  ],
  "sources": [
