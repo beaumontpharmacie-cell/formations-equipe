@@ -98,7 +98,22 @@
    ]
   },
   {
-   "titre": "3. Le conseil d'expert",
+   "titre": "3. Pièges de délivrance : Siklos 100 mg ou 1 000 mg, prescription et manipulation",
+   "blocs": [
+    {
+     "ul": [
+      "Alerte ANSM du 25/08/2026 : nouveau cas d'erreur grave entre Siklos 100 mg et 1 000 mg en pharmacie de ville (alerte déjà émise en 2019), avec risque de surdosage ou de sous-dosage. Repères : 100 mg = boîte dorée, comprimé sécable gravé « H » ; 1 000 mg = boîte rouge, comprimé plus grand, quadrisécable, gravé « T ».",
+      "À chaque délivrance : demander la fiche d'aide à la compréhension de la prescription remise par le prescripteur, relire le dosage, et appeler le prescripteur au moindre doute avant de délivrer. L'ordonnance doit porter dosage, poids et âge du patient.",
+      "Prescription (Vidal) : liste I, prescription initiale hospitalière annuelle réservée aux spécialistes en hématologie, pédiatrie ou médecine interne ; le renouvellement n'est pas restreint.",
+      "Manipulation : se laver les mains avant et après, fractionner le comprimé à l'écart des aliments, essuyer toute poudre avec une lingette à usage unique jetable ; une personne qui ne prend pas le médicament, surtout une femme enceinte, évite le contact.",
+      "Surveillance biologique d'après le Vidal : hémogramme chaque mois au début (par exemple les deux premiers mois), puis tous les 2 mois chez le patient stable à faible dose. Fièvre ou saignement chez un patient sous hydroxycarbamide : avis le jour même.",
+      "Projet de grossesse : arrêt idéalement 3 à 6 mois avant, pour l'homme comme pour la femme ; contraception efficace chez la femme en âge de procréer."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Fièvre à 38,5 chez une personne drépanocytaire : c'est les urgences, même si elle va bien. »"
@@ -181,6 +196,28 @@
    ],
    "bon": 1,
    "expl": "Pour les deux sexes."
+  },
+  {
+   "q": "Une mère présente une ordonnance de Siklos pour son enfant sans préciser le dosage du comprimé. Quelle conduite ?",
+   "choix": [
+    "Délivrer le 100 mg, c'est le plus courant",
+    "Appeler le prescripteur avant de délivrer : l'ANSM alerte sur la confusion entre Siklos 100 mg et 1 000 mg, et demande de vérifier le dosage",
+    "Délivrer le 1 000 mg et le fractionner",
+    "Laisser la mère choisir la boîte"
+   ],
+   "bon": 1,
+   "expl": "Alerte ANSM du 25/08/2026 : vérifier le dosage prescrit à chaque délivrance et contacter le prescripteur en cas de doute ; boîte dorée pour 100 mg, rouge pour 1 000 mg."
+  },
+  {
+   "q": "Qui peut faire la prescription initiale de Siklos, et à quelle fréquence ?",
+   "choix": [
+    "Tout médecin, une fois",
+    "Un spécialiste en hématologie, pédiatrie ou médecine interne, chaque année ; le renouvellement n'est pas restreint",
+    "Uniquement un médecin hospitalier, à chaque délivrance",
+    "Le pharmacien, après avis téléphonique"
+   ],
+   "bon": 1,
+   "expl": "Liste I, prescription initiale hospitalière annuelle réservée à ces spécialités, renouvellement libre (Vidal)."
   }
  ],
  "sources": [

@@ -103,7 +103,22 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : Kaftrio, oublis de prise, interactions et bilan hépatique",
+   "blocs": [
+    {
+     "ul": [
+      "Schéma (RCP) : dès 12 ans, ou 6 ans et plus à 30 kg et plus, 2 comprimés 75/50/100 mg le matin et 1 comprimé d'ivacaftor 150 mg le soir ; de 6 à moins de 12 ans sous 30 kg, 2 comprimés 37,5/25/50 mg le matin et 1 d'ivacaftor 75 mg le soir. Deux prises à environ 12 heures d'intervalle, avec un repas ou une collation gras ; comprimés avalés entiers, ni croqués, ni cassés.",
+      "Oubli : moins de 6 heures de retard, prendre la dose puis reprendre le rythme habituel ; plus de 6 heures après la dose du matin, prendre la dose oubliée sans la dose du soir ; plus de 6 heures après la dose du soir, ne pas la rattraper. Jamais les deux doses ensemble.",
+      "Inhibiteurs puissants du CYP3A (itraconazole, voriconazole, posaconazole, kétoconazole, clarithromycine, télithromycine) : schéma allégé à 2 comprimés le matin seulement, deux fois par semaine à 3 ou 4 jours d'intervalle. Inhibiteurs modérés (fluconazole, érythromycine, vérapamil) : alternance un jour sur deux entre dose standard et dose réduite, sans ivacaftor le soir. Ces adaptations se font avec le centre.",
+      "Inducteurs (rifampicine, rifabutine, phénobarbital, carbamazépine, phénytoïne, millepertuis) : association non recommandée, l'efficacité peut chuter. Pamplemousse et dérivés à éviter.",
+      "Contraception hormonale : les éruptions cutanées sont plus fréquentes chez les femmes qui en prennent ; en cas d'éruption, le centre peut envisager de suspendre les deux traitements. Ne pas arrêter un des deux de sa propre initiative.",
+      "Surveillance hépatique : ALAT, ASAT et bilirubine avant le début, tous les 3 mois la première année, puis une fois par an. Arrêt du traitement si transaminases au-delà de 5 fois la normale, ou 3 fois avec une bilirubine au-delà de 2 fois. Insuffisance hépatique modérée (Child-Pugh B) : non recommandé sauf nécessité absolue, à dose réduite ; sévère (C) : ne pas traiter."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Les enzymes se prennent au début du repas, et de toute collation qui contient du gras. »"
@@ -200,6 +215,28 @@
    ],
    "bon": 1,
    "expl": "Et jamais mélangée dans la cuve."
+  },
+  {
+   "q": "Un patient sous Kaftrio oublie sa prise du matin et s'en aperçoit 8 heures plus tard. Que lui dire ?",
+   "choix": [
+    "Prendre la dose du matin et celle du soir ensemble",
+    "Prendre la dose du matin oubliée dès que possible, avec un repas gras, et ne pas prendre la dose du soir",
+    "Sauter la dose et reprendre le lendemain",
+    "Doubler la dose du lendemain"
+   ],
+   "bon": 1,
+   "expl": "RCP : au-delà de 6 heures après la dose du matin, on prend la dose oubliée sans la dose du soir ; jamais les deux doses en même temps."
+  },
+  {
+   "q": "Un patient sous Kaftrio reçoit de l'itraconazole pour une aspergillose. Que faire ?",
+   "choix": [
+    "Rien, aucune interaction",
+    "Prévenir le centre : l'itraconazole est un inhibiteur puissant du CYP3A, le schéma de Kaftrio doit être allégé (2 comprimés le matin seulement, 2 fois par semaine)",
+    "Doubler Kaftrio",
+    "Arrêter Kaftrio sans avis"
+   ],
+   "bon": 1,
+   "expl": "Pour les inhibiteurs puissants du CYP3A, le RCP prévoit une dose réduite deux fois par semaine, sans prise du soir."
   }
  ],
  "sources": [

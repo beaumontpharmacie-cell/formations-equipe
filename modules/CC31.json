@@ -92,7 +92,23 @@
    ]
   },
   {
-   "titre": "3. Le conseil d'expert",
+   "titre": "3. Pièges de délivrance : pitolisant, oxybate de sodium et modafinil",
+   "blocs": [
+    {
+     "ul": [
+      "Pitolisant (Wakix) : une seule prise le matin au petit-déjeuner. Contraception efficace pendant le traitement et au moins 21 jours après l'arrêt ; il peut réduire l'efficacité des contraceptifs hormonaux, d'où une autre méthode fiable. Allaitement contre-indiqué ; grossesse non recommandée.",
+      "Pitolisant, interactions (RCP) : les anti-H1 qui passent la barrière hémato-encéphalique (chlorphéniramine, diphénhydramine, prométhazine, doxylamine) et les antidépresseurs tricycliques ou la mirtazapine peuvent diminuer son efficacité. Les inhibiteurs du CYP2D6 (paroxétine : exposition environ doublée, fluoxétine, venlafaxine, duloxétine, bupropion, terbinafine) imposent la prudence ; rifampicine, carbamazépine et millepertuis le diminuent.",
+      "Pitolisant, adaptation : insuffisance rénale, dose maximale 18 mg par jour ; insuffisance hépatique modérée, 18 mg par jour au plus ; sévère, contre-indiqué.",
+      "Oxybate de sodium (brochure ANSM 2024) : stupéfiant, délivrance hospitalière ; prescription initiale annuelle par neurologue ou médecin d'un centre du sommeil, limitée à 28 jours sur ordonnance sécurisée. Le patient présente son « Journal du patient », complété à chaque dispensation.",
+      "Oxybate, prise : dernier repas au moins 2 à 3 heures avant, deuxième prise 2 h 30 à 4 h après la première, seringue graduée en grammes fournie uniquement, dose préparée à jeter après 24 heures. Contre-indiqué avec opiacés et barbituriques, déconseillé avec alcool et hypnotiques sédatifs ; valproate : dose d'oxybate réduite de 20 %.",
+      "Oxybate, détournement : un flacon de 90 g suffit pour une soumission chimique ou une intoxication volontaire ; les cas d'abus ou de détournement se déclarent au CEIP-A.",
+      "Modafinil (Modiodal) : médicament d'exception, prescription initiale annuelle réservée aux neurologues et aux médecins des centres du sommeil, renouvellement non restreint. Contraception hormonale moins fiable pendant le traitement et 2 mois après l'arrêt ; ECG avant le début ; arrêt définitif au premier signe cutané ; non recommandé avant 18 ans ; grossesse et allaitement déconseillés."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Vos siestes sont un traitement : 15 minutes programmées valent mieux qu'un endormissement subi. »"
@@ -176,6 +192,28 @@
    ],
    "bon": 1,
    "expl": "Signe caractéristique de la maladie."
+  },
+  {
+   "q": "Une patiente sous pitolisant, avec des difficultés d'endormissement, demande de la doxylamine. Quelle réponse ?",
+   "choix": [
+    "Délivrer, c'est un simple somnifère en vente libre",
+    "Ne pas délivrer : les anti-H1 centraux dont la doxylamine peuvent diminuer l'efficacité du pitolisant ; rappeler la prise le matin et orienter vers le médecin",
+    "Délivrer en soirée seulement",
+    "Doubler la dose de pitolisant"
+   ],
+   "bon": 1,
+   "expl": "RCP du Wakix : les anti-H1 pénétrant dans le cerveau (doxylamine, prométhazine, chlorphéniramine) peuvent réduire son efficacité."
+  },
+  {
+   "q": "Que doit présenter le patient à chaque dispensation d'oxybate de sodium ?",
+   "choix": [
+    "Sa carte Vitale seule",
+    "Son « Journal du patient », complété par le pharmacien à chaque délivrance",
+    "Une ordonnance de moins de 7 jours",
+    "Un certificat de conduite"
+   ],
+   "bon": 1,
+   "expl": "Brochure de bon usage ANSM 2024 : le Journal du patient est présenté et complété à chaque dispensation."
   }
  ],
  "sources": [
