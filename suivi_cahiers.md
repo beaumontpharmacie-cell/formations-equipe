@@ -15,9 +15,9 @@ CC09 | Bilans de prévention | 621c6555-9ee5 | fait 02/12
 CC10 | Biosimilaires | 2b27be09-479f | fait 03/12
 CC06 | Voyageur diabétique | 96ecf53e-81f9 | fait 03/12
 CC08 | Communication interpersonnelle | 75bb0e28-f4ed | fait 03/12
-CC46 | Iatrogénie : anticoagulants oraux | a0323f9e-ef2d | à faire
-CC47 | Iatrogénie : antidépresseurs | cc93e93f-05fe | à faire
-CC48 | Iatrogénie : antipsychotiques | 7337de5b-626c | à faire
+CC46 | Iatrogénie : anticoagulants oraux | a0323f9e-ef2d | fait 03/12
+CC47 | Iatrogénie : antidépresseurs | cc93e93f-05fe | fait 03/12
+CC48 | Iatrogénie : antipsychotiques | 7337de5b-626c | fait 03/12
 CC49 | Iatrogénie : antiépileptiques | e001d56e-91f0 | à faire
 CC45 | Iatrogénie : antiarythmiques | cc2c0e59-19ed | à faire
 CC39 | Ordonnance : otites | 1a47859d-21bf | à faire
@@ -51,3 +51,5 @@ Journal 02/12 (2e passage) : CC07, CC11, CC21 enrichis. Corrigé dans CC21 : dur
 Journal 02/12 (3e passage) : CC05, CC04, CC09 enrichis, aucune correction. Écartés (non vérifiés) : disponibilité de la varénicline, règles de vapotage de la HAS, pictogramme sur les boîtes de substituts, posologies des antibiotiques de la coqueluche (image dans le cahier), bilan refait non payé, obligation de formation pour le bilan de prévention.
 
 Journal 03/12 : CC10, CC06, CC08 enrichis, aucune correction. Vérifié : 13 groupes de biosimilaires substituables (arrêté du JO du 22/09/2026), dénosumab 60 mg et 120 mg en deux groupes, tiers payant contre biosimilaires au 01/09/2026, angiœdème bradykinique (ANSM 2019). Écartés (non vérifiés) : exclusion des insulines asparte, glargine et lispro, conditions de volume d'injection de l'adalimumab, délivrance pour départ à l'étranger (6 mois, mention du médecin, accord de la caisse : seul un forum Ameli non officiel trouvé), précautions du racécadotril avec IEC et gliptines, recommandation ANSM sur la chlorhexidine, doses de glucagon et âge minimal de Baqsimi. À noter dans CC06 : le module affirme que l'insuline gèle en soute, l'expert de la Fédération des diabétiques juge ce risque négligeable ; nuance ajoutée sans supprimer le texte existant.
+
+Journal 03/12 (2e passage) : CC46, CC47, CC48 enrichis, aucune correction. Vérifié : surveillance des PNN sous clozapine et nouveau carnet d'octobre 2025 (ANSM via Vidal), suivi cardiométabolique minimal des antipsychotiques (ANSM), schéma et fenêtre de 7 jours du Xeplion (RCP), oubli de Xarelto en phase aiguë et seuils de clairance (RCP), contre-indication du dabigatran sous 30 ml/min, du vérapamil (110 mg x2) et des gélules à ne pas ouvrir (RCP Pradaxa), duloxétine contre-indiquée avec fluvoxamine ou ciprofloxacine (RCP), tamoxifène avec paroxétine ou fluoxétine déconseillé (Vidal). Écartés (non vérifiés ou contradictoires) : prise en charge à 100 % de l'automesure de l'INR depuis juin 2023 (seule la base LPPR de 2017, à 60 %, retrouvée), mention obligatoire de la numération sur l'ordonnance de clozapine, date d'ouverture de la prescription initiale en ville, alternative sertraline avec le tamoxifène et chiffres de baisse de l'endoxifène, seuils de charge anticholinergique (différents entre les cahiers antidépresseurs et antipsychotiques), doses de fluvoxamine et « électroencéphalogramme » avant tricyclique (points à valider du Plan), délais de rattrapage des anticoagulants selon sources (6 h/12 h ou 4 h/8 h : module laissé en l'état).

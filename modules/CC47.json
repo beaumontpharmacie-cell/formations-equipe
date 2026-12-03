@@ -131,7 +131,30 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Pièges de délivrance : interactions et effets plus rares",
+   "blocs": [
+    {
+     "ul": [
+      "Délai d'action : 2 à 4 semaines, parfois 6 à 12 semaines chez le sujet âgé. Annoncé dès la première délivrance, il évite l'arrêt précoce.",
+      "Syndrome d'arrêt : ce n'est pas une dépendance. Plus probable avec les ISRS à demi-vie courte (environ 24 heures, comme la paroxétine) qu'avec la fluoxétine (4 à 6 jours). Fourmillements, vertiges, anxiété, insomnie, régression en 2 semaines environ ; si gênant, reprendre la dose précédente et appeler le médecin.",
+      "Hyponatrémie : un ISRS, un thiazidique, un sartan (losartan) et un IPP abaissent chacun la natrémie, et leurs effets s'additionnent. Confusion brutale chez un senior : ionogramme rapide.",
+      "Escitalopram et citalopram : l'hydroxyzine, l'amiodarone, la dompéridone, la méthadone et la mizolastine sont à bloquer (torsades). Penser aux comprimés d'hydroxyzine « restants » : les faire rapporter.",
+      "Venlafaxine avec tramadol : syndrome sérotoninergique et baisse du seuil convulsif. Le patient oublie souvent de citer son antidépresseur : interroger, consulter le dossier pharmaceutique, proposer au médecin paracétamol avec codéine.",
+      "Tricycliques (clomipramine) : addition anticholinergique avec doxylamine (Donormyl), antihistaminiques H1 sédatifs ou diltiazem, surtout après 70 ans. Contre-indiqués en cas de glaucome à angle fermé, de rétention urinaire sur adénome ou d'infarctus récent.",
+      "Tamoxifène avec paroxétine ou fluoxétine : association déconseillée (inhibition du CYP2D6, activation du tamoxifène réduite). Appeler le prescripteur pour un autre antidépresseur.",
+      "Duloxétine avec fluvoxamine ou ciprofloxacine : contre-indiqué (inhibition du CYP1A2). Un relais croisé voulu par le psychiatre peut expliquer une ordonnance qui paraît incohérente : appeler avant de refuser, puis tracer l'intervention.",
+      "Milnacipran ou autre IRSNA chez l'homme âgé : dysurie, pollakiurie, urines foncées. Adénome de prostate possible, avis médical sans attendre.",
+      "Sertraline : diarrhée sévère avec hypokaliémie dans les deux premiers mois, penser à la colite microscopique. IMAO : poussée hypertensive avec fromages fermentés, bière, vasopresseurs et triptans.",
+      "Projet de grossesse : le pictogramme sur la boîte n'impose pas l'arrêt. Pas d'arrêt seule ; psychiatre et consultation préconceptionnelle, fiches du Crat."
+     ]
+    },
+    {
+     "cle": "Chaque ajout (antitussif, antihistaminique, antalgique, antibiotique) chez un patient sous antidépresseur se vérifie sur trois points : sérotonine, QT, charge anticholinergique."
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Les effets gênants arrivent la première semaine, les effets utiles après 2 à 4 semaines : c'est le passage difficile, pas le signe que ça ne marche pas. »"
@@ -237,6 +260,28 @@
    ],
    "bon": 0,
    "expl": "Ils allongent le QT : éviter les associations avec d'autres médicaments à risque."
+  },
+  {
+   "q": "Une femme de 58 ans, sous escitalopram depuis 15 jours, veut reprendre l'hydroxyzine qui lui reste. Que faites-vous ?",
+   "choix": [
+    "Accepter à demi-dose",
+    "Dissuader : association à bloquer (allongement du QT, torsades) ; faire rapporter les comprimés restants",
+    "Accepter si prise à 4 heures d'écart",
+    "Accepter uniquement le soir"
+   ],
+   "bon": 1,
+   "expl": "Escitalopram et hydroxyzine sont deux torsadogènes. En cas de palpitations : consultation immédiate ou urgences."
+  },
+  {
+   "q": "Un homme de 78 ans prend sertraline, losartan avec hydrochlorothiazide et oméprazole. Il devient brutalement confus. Quelle piste ?",
+   "choix": [
+    "Hyponatrémie, car les quatre médicaments peuvent abaisser la natrémie",
+    "Hypoglycémie due à la sertraline",
+    "Syndrome sérotoninergique dû à l'oméprazole",
+    "Surdosage de losartan seul"
+   ],
+   "bon": 0,
+   "expl": "Effets additifs sur la natrémie (inférieure à 135 mmol/l) : consultation rapide avec ionogramme."
   }
  ],
  "sources": [

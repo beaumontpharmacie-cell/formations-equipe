@@ -145,7 +145,43 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Pièges de délivrance et profils à risque",
+   "blocs": [
+    {
+     "ul": [
+      "INR : cible 3 à 4,5 pour certaines prothèses valvulaires mécaniques. Le patient doit connaître sa propre cible. Contrôle environ 3 jours après tout début, changement ou arrêt d'un médicament.",
+      "Initiation d'un AVK : un INR supérieur à 2 le matin du 4e jour traduit une hypersensibilité individuelle (variants VKORC1 ou CYP2C9) ; la dose doit baisser.",
+      "Tous les antibiotiques peuvent majorer l'effet des AVK. Macrolides, fluoroquinolones, cyclines, sulfamides et clindamycine sont les plus en cause : INR renforcé pendant et après la cure.",
+      "Mycose buccale chez un patient sous AVK, par exemple après corticoïde inhalé : pas de miconazole. Le prescripteur peut choisir la nystatine buvable ; rinçage de bouche après chaque inhalation.",
+      "Millepertuis découvert après des mois d'association : ne pas l'arrêter brutalement, le risque s'inverse (surdosage en AVK). Arrêt encadré, INR suivi. Harpagophyton et curcuma sont aussi déconseillés avec la warfarine.",
+      "Sujet âgé dénutri ou à jeun : moins d'albumine, donc plus d'AVK libre. Un saignement de nez chez lui impose de chercher AINS ou aspirine cachés, puis un INR rapide.",
+      "Dabigatran : contre-indiqué si clairance de la créatinine sous 30 ml/min. Avec le vérapamil, le prescripteur doit réduire à 110 mg deux fois par jour.",
+      "Rivaroxaban en fibrillation : 15 mg au lieu de 20 mg si clairance entre 15 et 49 ml/min. Canicule ou déshydratation chez la personne âgée : les gingivorragies ne sont pas dues au brossage, demander un bilan rénal et une NFS.",
+      "Gélules de dabigatran jamais ouvertes (biodisponibilité majorée d'environ 75 %). Si la déglutition devient difficile, demander au prescripteur un autre anticoagulant : les comprimés d'apixaban ou de rivaroxaban peuvent être écrasés (rivaroxaban suivi d'un aliment).",
+      "Rivaroxaban en phase aiguë de phlébite ou d'embolie : 15 mg deux fois par jour pendant 3 semaines, puis 20 mg une fois par jour. Oubli : prendre tout de suite, jusqu'à 2 comprimés ensemble pour atteindre 30 mg ce jour-là, reprise normale le lendemain."
+     ]
+    },
+    {
+     "alerte": "Fatigue, pâleur, essoufflement, tension basse",
+     "ul": [
+      "Sous anticoagulant, ce tableau évoque une anémie par saignement occulte, et aussi une embolie pulmonaire. Pas de vitamines : avis médical urgent avec NFS.",
+      "Vertiges isolés sous rivaroxaban, avec tension normale et sans pâleur : effet neurosensoriel fréquent, à signaler ; conduite déconseillée tant qu'ils persistent."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Diosmectite",
+       "q": "Diarrhée sous dabigatran (troubles digestifs fréquents) : hydratation d'abord, prise à 2 heures d'écart de l'anticoagulant. Si la diarrhée dure ou si un diurétique est associé, médecin.",
+       "e": "Smecta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Avant tout soin, chez le dentiste, le pédicure ou l'infirmier : je suis sous anticoagulant. »"
@@ -240,6 +276,28 @@
    ],
    "bon": 2,
    "expl": "La gaulthérie contient du salicylate de méthyle, absorbé par la peau : à éviter sous anticoagulant."
+  },
+  {
+   "q": "Un homme de 81 ans, sous rivaroxaban 20 mg pour fibrillation, a des gingivorragies en pleine canicule. Quelle piste est prioritaire ?",
+   "choix": [
+    "Un brossage de dents trop appuyé",
+    "Une déshydratation qui réduit la fonction rénale et fait monter le taux de rivaroxaban",
+    "Un manque de vitamine K",
+    "Une interaction avec le paracétamol"
+   ],
+   "bon": 1,
+   "expl": "Un tiers du rivaroxaban s'élimine par le rein. Déshydratation puis baisse de clairance : surexposition. Appeler le médecin pour bilan rénal et NFS ; en fibrillation, 15 mg si clairance de 15 à 49 ml/min."
+  },
+  {
+   "q": "Un patient sous dabigatran 150 mg ne parvient plus à avaler les gélules après un AVC. Que conseillez-vous ?",
+   "choix": [
+    "Ouvrir la gélule et mélanger la poudre à de la compote",
+    "Ne jamais ouvrir la gélule ; demander au prescripteur une alternative (apixaban ou rivaroxaban en comprimés écrasables)",
+    "Prendre une gélule sur deux",
+    "Passer aux AINS le temps de trouver une solution"
+   ],
+   "bon": 1,
+   "expl": "Ouvrir la gélule majore la biodisponibilité d'environ 75 % et le risque hémorragique. La solution passe par le prescripteur."
   }
  ],
  "sources": [

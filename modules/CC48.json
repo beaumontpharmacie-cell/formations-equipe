@@ -109,7 +109,33 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Clozapine, injections retard et pièges de délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Clozapine, rythme des contrôles de PNN : instauration si au moins 1 500/mm³ ; chaque semaine 18 semaines, chaque mois jusqu'à la fin de la première année, puis toutes les 12 semaines ; annuel après 2 ans sans neutropénie.",
+      "PNN entre 1 000 et 1 500/mm³ : suivi renforcé décidé par le prescripteur. Sous 1 000/mm³ : arrêt immédiat, sans réexposition. Neutropénie bénigne ethnique : seuils plus bas (arrêt sous 500/mm³).",
+      "Un nouveau carnet de suivi circule depuis octobre 2025 : seule cette version doit être remise aux patients. Un carnet ancien ou incomplet justifie un appel au prescripteur.",
+      "Clozapine, premiers mois : myocardite dans les deux premiers mois (fièvre, douleur thoracique, essoufflement, palpitations) en plus du risque sur les neutrophiles. Constipation sévère ou ventre ballonné : risque d'occlusion.",
+      "Palipéridone LP (Xeplion), entretien mensuel : injection possible jusqu'à 7 jours avant ou après la date. Au-delà de 6 semaines depuis la dernière, schéma de rattrapage du RCP ; au-delà de 6 mois, reprise de l'initiation (150 mg puis 100 mg une semaine après). Garder un calendrier des injections et rappeler avant la date.",
+      "Tiapride avec hydroxyzine, par exemple chez un enfant traité pour des tics et soigné pour une urticaire : deux torsadogènes, à bloquer. Appeler le prescripteur ; la desloratadine est un antihistaminique sans risque connu pour le QT.",
+      "Rhume chez un patient sous antipsychotique et correcteur anticholinergique : écarter les associations contenant de la phéniramine (Fervex), la doxylamine ou l'hydroxyzine. Proposer paracétamol seul et spray d'eau de mer hypertonique.",
+      "Correcteurs anticholinergiques (bipéridène, trihexyphénidyle, tropatépine) : pas systématiques, courte durée (2 à 3 mois), contre-indiqués en cas de glaucome à angle fermé, de rétention sur adénome ou de dyskinésies tardives.",
+      "Suivi cardiométabolique minimal selon l'ANSM : bilan avant traitement, puis à 1 mois, 3 mois, chaque trimestre et chaque année. Plus de 5 % de poids pris dès le premier mois annonce une prise importante ; transmettre toute glycémie ou tout bilan lipidique anormal au psychiatre.",
+      "Hyperprolactinémie (amisulpride, rispéridone, 1re génération) : pannes sexuelles, gynécomastie, troubles des règles. Le psychiatre peut doser la prolactine et changer de molécule ; ne pas arrêter seul.",
+      "Désir de grossesse : ne pas arrêter ; décision partagée psychiatre et gynécologue, consultation préconceptionnelle, fiches du Crat."
+     ]
+    },
+    {
+     "alerte": "Parkinsonien avec hallucinations",
+     "ul": [
+      "Neurologue rapidement. La clozapine est le seul antipsychotique ayant une AMM dans la psychose de la maladie de Parkinson ; les dopaminergiques sont à réduire en priorité."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Trois jours sans selles sous clozapine, c'est un appel au médecin, pas une simple gêne. »"
@@ -193,6 +219,28 @@
    ],
    "bon": 1,
    "expl": "Addition des effets extrapyramidaux."
+  },
+  {
+   "q": "Un patient sous lévomépromazine et trihexyphénidyle a un rhume et prend du Fervex donné par sa mère. Quel est le problème ?",
+   "choix": [
+    "La vitamine C interagit avec la lévomépromazine",
+    "La phéniramine ajoute une charge anticholinergique (rétention, constipation, confusion)",
+    "Le paracétamol est contre-indiqué avec les antipsychotiques",
+    "Aucun, Fervex est sans risque"
+   ],
+   "bon": 1,
+   "expl": "Préférer paracétamol seul et spray d'eau de mer hypertonique, en évitant les antihistaminiques H1 anticholinergiques."
+  },
+  {
+   "q": "Un patient stabilisé sous Xeplion en entretien a manqué son rendez-vous d'injection de 3 jours. Que dire ?",
+   "choix": [
+    "Reprendre le schéma d'initiation complet",
+    "L'injection reste possible jusqu'à 7 jours de retard : reprogrammer vite avec l'infirmier",
+    "Doubler la dose à la prochaine injection",
+    "Passer seul à la rispéridone orale"
+   ],
+   "bon": 1,
+   "expl": "En entretien, la fenêtre est de 7 jours avant ou après la date prévue. Au-delà de 6 semaines depuis la dernière injection, schéma de rattrapage du RCP."
   }
  ],
  "sources": [
