@@ -122,7 +122,23 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : interactions du lithium et de la quétiapine",
+   "blocs": [
+    {
+     "ul": [
+      "Lithiémie : prélèvement le matin, environ 12 heures après la prise du soir et avant la première dose de la journée ; concentration minimale efficace visée de 0,5 à 0,8 mmol/l (forme à libération immédiate, RCP). Fièvre, vomissements, régime sans sel ou changement d'apport en sodium : lithiémie à recontrôler.",
+      "Caféine : l'arrêt brutal d'une forte consommation de café ou de médicaments contenant de la caféine peut faire monter la lithiémie. À l'inverse, théophylline, acétazolamide, mannitol, bicarbonate de sodium (certains antiacides) et chlorure de sodium la font baisser, avec perte d'efficacité.",
+      "Précaution d'emploi, lithiémie à surveiller : métronidazole, diurétiques épargneurs de potassium, topiramate au-delà de 200 mg/j, méthyldopa. Une prescription de métronidazole chez un patient sous lithium mérite donc un appel au prescripteur.",
+      "Lithium avec un ISRS (sertraline, citalopram, fluoxétine) : précaution d'emploi, risque de syndrome sérotoninergique (confusion, agitation, tachycardie, fièvre, diarrhée, tremblements). Pas de tramadol, de millepertuis ni de griffonia en automédication.",
+      "Lithium avec la carbamazépine : association déconseillée (neurotoxicité : signes cérébelleux, confusion, ataxie).",
+      "Quétiapine : contre-indiquée avec les inhibiteurs puissants du CYP3A4, c'est-à-dire les macrolides (clarithromycine, érythromycine), les azolés (kétoconazole), les antiprotéases du VIH et la néfazodone. Une ordonnance de clarithromycine chez un patient sous quétiapine impose d'appeler le prescripteur avant de délivrer. Jus de pamplemousse déconseillé ; carbamazépine et phénytoïne réduisent fortement l'exposition.",
+      "Lithium et quétiapine ensemble : tremblements, somnolence et prise de poids plus fréquents qu'avec le lithium seul (RCP quétiapine)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Avec le lithium, trois ennemis : les anti-inflammatoires, la déshydratation et le régime sans sel. »"
@@ -206,6 +222,28 @@
    ],
    "bon": 1,
    "expl": "Risque de virage de l'humeur et interactions."
+  },
+  {
+   "q": "Un patient sous lithium décide d'arrêter brutalement ses 6 cafés par jour. Quel risque ?",
+   "choix": [
+    "Aucun, la caféine n'interagit pas",
+    "La lithiémie peut monter : il faut le signaler au prescripteur et surveiller les signes de surdosage",
+    "La lithiémie baisse et le traitement devient inefficace",
+    "Il doit doubler sa dose de lithium"
+   ],
+   "bon": 1,
+   "expl": "Le RCP du lithium signale que l'arrêt brutal d'une forte consommation de caféine peut augmenter la lithiémie."
+  },
+  {
+   "q": "Un patient sous quétiapine reçoit une ordonnance de clarithromycine pour une angine. Que faire ?",
+   "choix": [
+    "Délivrer normalement",
+    "Ne pas délivrer sans avis : la clarithromycine, inhibiteur puissant du CYP3A4, est contre-indiquée avec la quétiapine",
+    "Délivrer en espaçant les prises de 2 heures",
+    "Conseiller du pamplemousse pour compenser"
+   ],
+   "bon": 1,
+   "expl": "Les inhibiteurs puissants du CYP3A4 (macrolides, azolés, antiprotéases) augmentent fortement l'exposition à la quétiapine : contre-indication du RCP."
   }
  ],
  "sources": [

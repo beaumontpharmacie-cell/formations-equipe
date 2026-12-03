@@ -126,7 +126,22 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Pièges de délivrance : midazolam buccal, contraception et valproate chez le garçon",
+   "blocs": [
+    {
+     "ul": [
+      "Midazolam buccal (Buccolam), dose selon l'âge : 2,5 mg (0,5 ml) de 3 mois à moins de 1 an ; 5 mg (1 ml) de 1 à moins de 5 ans ; 7,5 mg (1,5 ml) de 5 à moins de 10 ans ; 10 mg (2 ml) dès 10 ans. De 3 à 6 mois, administration réservée à l'hôpital.",
+      "Conduite remise à la famille : une seule seringue entière ; si la crise n'est pas arrêtée au bout de 10 minutes, appeler le 15 et donner la seringue vide aux secours. Une deuxième dose, ou une nouvelle dose si les crises reprennent, n'est donnée qu'après avis médical. Chez un petit enfant, la moitié du volume de chaque côté de la bouche, entre gencive et joue. Jamais d'aiguille.",
+      "Délivrance et conservation : liste I, ordonnance sécurisée, prescription initiale annuelle réservée aux neurologues et aux pédiatres, renouvellement par tout médecin. Ne pas réfrigérer ; durée de conservation 18 mois pour le 2,5 mg et 2 ans pour les autres dosages. Contre-indications : myasthénie, insuffisance respiratoire sévère, apnée du sommeil, insuffisance hépatique sévère.",
+      "Valproate chez le garçon et l'adolescent : contraception efficace de la partenaire pendant le traitement et au moins 3 mois après l'arrêt (ANSM 2023, père traité dans les 3 mois précédant la conception) ; pas d'arrêt sans avis médical.",
+      "Adolescente sous carbamazépine (ou phénytoïne, millepertuis) et contraception d'urgence : privilégier le DIU au cuivre ; à défaut, doubler la dose de lévonorgestrel (3 mg au lieu de 1,5 mg).",
+      "Pilule œstroprogestative et lamotrigine : l'éthinylestradiol associé au lévonorgestrel double la clairance de la lamotrigine. Début ou arrêt de la pilule = surveillance clinique et dose de lamotrigine à réajuster par le neurologue ; des crises qui reviennent après le début d'une pilule font suspecter cette interaction."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Pendant une crise : on chronomètre, on protège la tête, on ne met rien dans la bouche. Au-delà de 5 minutes, traitement d'urgence et le 15. »"
@@ -245,6 +260,28 @@
    ],
    "bon": 1,
    "expl": "Le CBD interagit avec plusieurs antiépileptiques et n'a pas sa place en conseil."
+  },
+  {
+   "q": "Quelle dose de midazolam buccal (Buccolam) pour un enfant de 7 ans en crise prolongée ?",
+   "choix": [
+    "2,5 mg",
+    "5 mg",
+    "7,5 mg (1,5 ml)",
+    "10 mg"
+   ],
+   "bon": 2,
+   "expl": "2,5 mg de 3 mois à moins de 1 an, 5 mg de 1 à moins de 5 ans, 7,5 mg de 5 à moins de 10 ans, 10 mg dès 10 ans."
+  },
+  {
+   "q": "Un adolescent de 16 ans est traité par valproate. Quel message pour la contraception ?",
+   "choix": [
+    "Aucun, seules les filles sont concernées",
+    "Contraception efficace de la partenaire pendant le traitement et au moins 3 mois après l'arrêt",
+    "Contraception seulement le premier mois",
+    "Arrêter le valproate avant tout rapport"
+   ],
+   "bon": 1,
+   "expl": "L'ANSM a signalé en 2023 un risque possible de troubles neurodéveloppementaux chez l'enfant dont le père a été traité dans les 3 mois précédant la conception."
   }
  ],
  "sources": [

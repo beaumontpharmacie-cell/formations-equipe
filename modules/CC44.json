@@ -110,7 +110,24 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : aprépitant, ondansétron et métoclopramide",
+   "blocs": [
+    {
+     "ul": [
+      "Aprépitant (Emend) en gélules : 125 mg à J1, 1 heure avant la chimiothérapie, puis 80 mg le matin à J2 et J3 ; avec ou sans aliments, gélule avalée entière. Gélules à partir de 12 ans, suspension buvable en dessous.",
+      "Aprépitant et corticoïde : la dose orale de dexaméthasone est réduite d'environ moitié (le CYP3A4 est inhibé) ; une dose basse sur l'ordonnance n'est donc pas une erreur.",
+      "Aprépitant et antivitamine K : INR surveillé de près pendant le traitement et jusqu'à 14 jours après chaque cure de 3 jours.",
+      "Aprépitant et grossesse : à éviter sauf nécessité absolue. Méthode contraceptive non hormonale pendant le traitement et 2 mois après la dernière prise (l'efficacité d'une pilule peut être réduite jusqu'à 28 jours après).",
+      "Ondansétron : l'ANSM (13/12/2019, mise à jour 30/03/2021) indique qu'il ne doit pas être prescrit pendant le premier trimestre de la grossesse pour les nausées et vomissements liés à une chimiothérapie : environ 3 cas supplémentaires de fente labiale ou palatine pour 10 000 femmes exposées. Une patiente en âge de procréer qui découvre une grossesse sous ondansétron appelle le prescripteur sans arrêter la chimiothérapie de sa propre initiative.",
+      "Métoclopramide adulte : 10 mg par prise, 1 à 3 fois par jour, 30 mg au plus par 24 heures, au moins 6 heures entre deux prises même en cas de vomissement, 5 jours au maximum.",
+      "Métoclopramide chez l'enfant : contre-indiqué avant 1 an ; de 1 à 18 ans, seulement en deuxième intention pour les vomissements retardés, 0,1 à 0,15 mg/kg par prise sans dépasser 0,5 mg/kg par jour.",
+      "Métoclopramide : contre-indiqué avec la lévodopa et les agonistes dopaminergiques, en cas d'épilepsie, de maladie de Parkinson ou d'antécédent de dyskinésie tardive. Alcool déconseillé ; fluoxétine et paroxétine augmentent son exposition ; avec un ISRS, risque de syndrome sérotoninergique."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « L'antinauséeux se prend à l'heure prescrite, avant d'avoir la nausée, même si tout va bien. »"
@@ -194,6 +211,28 @@
    ],
    "bon": 1,
    "expl": "Effet modeste sur les nausées légères."
+  },
+  {
+   "q": "Une patiente de 30 ans, enceinte de 8 semaines (ce qu'elle vient de découvrir), a une ordonnance d'ondansétron pour sa chimiothérapie. Que faire ?",
+   "choix": [
+    "Délivrer, aucun risque",
+    "Appeler le prescripteur : l'ANSM déconseille l'ondansétron au premier trimestre (fentes labiales ou palatines) pour ce type d'indication",
+    "Délivrer à demi-dose",
+    "Remplacer par du gingembre"
+   ],
+   "bon": 1,
+   "expl": "L'ANSM indique que l'ondansétron ne doit pas être prescrit au premier trimestre dans les nausées et vomissements de chimiothérapie ; d'autres antiémétiques existent."
+  },
+  {
+   "q": "Un patient sous warfarine débute un cycle d'Emend (aprépitant) sur 3 jours. Quelle consigne ?",
+   "choix": [
+    "Aucune surveillance particulière",
+    "INR surveillé de près pendant le traitement et jusqu'à 14 jours après la cure",
+    "Doubler la warfarine",
+    "Arrêter la warfarine 7 jours"
+   ],
+   "bon": 1,
+   "expl": "L'aprépitant modifie l'effet des antivitamines K : le RCP demande un INR étroitement surveillé pendant et 14 jours après chaque cure de 3 jours."
   }
  ],
  "sources": [
