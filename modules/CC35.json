@@ -94,7 +94,24 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : interactions, durées et enfants",
+   "blocs": [
+    {
+     "ul": [
+      "Escitalopram ou citalopram avec oméprazole ou ésoméprazole : interaction par le CYP2C19, concentrations en hausse, risque de torsades ; précaution d'emploi avec surveillance clinique et ECG. Pantoprazole en alternative. À repérer sur un conseil OTC chez un patient antidépresseur.",
+      "Clopidogrel : association déconseillée avec l'oméprazole et l'ésoméprazole (baisse d'environ 40 à 45 % du métabolite actif). Le pantoprazole peut être associé ; antiacides et anti-H2 n'interfèrent pas.",
+      "Atazanavir : ne pas associer à un IPP. Itraconazole et kétoconazole : absorption réduite sous IPP (milieu moins acide). Rabéprazole : contre-indiqué pendant la grossesse et l'allaitement.",
+      "Durée (HAS 2020) : dans le RGO, durée initiale de 8 semaines au plus, puis réévaluation ; si les symptômes persistent, fibroscopie. En protection digestive sous AINS, demi-dose, sauf l'oméprazole à pleine dose.",
+      "Nourrisson : aucun IPP n'a d'AMM avant 1 an ou en dessous de 10 kg. Un RGO physiologique (régurgitations) n'est pas une indication, l'IPP n'y a pas d'efficacité démontrée ; il se discute pour une œsophagite. Gaviscon Nourrissons après la tétée, sans mélanger au lait. Couchage à plat sur le dos, sans tête relevée.",
+      "RGO qui apparaît ou s'aggrave après un nouveau médicament : théophylline, inhibiteurs calciques, dérivés nitrés, anticholinergiques relâchent le sphincter ; AINS, bisphosphonates et cyclines irritent l'œsophage (verre d'eau plein, rester droit).",
+      "Antiacides : le bicarbonate apporte beaucoup de sodium (hypertension, insuffisance cardiaque ou rénale) ; aluminium et calcium constipent, magnésium donne la diarrhée ; hyperkaliémie possible chez l'insuffisant rénal en usage prolongé.",
+      "Au long cours : diarrhée chronique = colite microscopique possible ; crampes, fourmillements ou troubles du rythme chez un patient âgé sous digitalique ou diurétique = hypomagnésémie à rechercher. Parmi les risques évoqués, seules les infections digestives sont bien établies (HAS 2020)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « L'alginate se prend après le repas, jamais avant : il doit flotter au-dessus du contenu de l'estomac. »"
@@ -179,6 +196,28 @@
    ],
    "bon": 1,
    "expl": "Un rebond acide est fréquent pendant quelques semaines."
+  },
+  {
+   "q": "Un patient sous clopidogrel demande de l'ésoméprazole sans ordonnance pour des brûlures. Quelle est la bonne réponse ?",
+   "choix": [
+    "Oui, aucun risque",
+    "Association déconseillée : orienter vers le médecin ou le pantoprazole, ou proposer un alginate ou un antiacide",
+    "Doubler la dose de clopidogrel",
+    "Prendre l'IPP le soir seulement"
+   ],
+   "bon": 1,
+   "expl": "Oméprazole et ésoméprazole réduisent l'activation du clopidogrel ; le pantoprazole peut être associé, antiacides et alginates n'interfèrent pas."
+  },
+  {
+   "q": "Une patiente sous escitalopram demande de l'oméprazole en vente libre. Que faire ?",
+   "choix": [
+    "Délivrer, sans interaction connue",
+    "Repérer la précaution d'emploi (CYP2C19, QT) et en parler au médecin ; pantoprazole en alternative",
+    "Contre-indiquer tout traitement du reflux",
+    "Réduire l'escitalopram de moitié"
+   ],
+   "bon": 1,
+   "expl": "L'oméprazole et l'ésoméprazole augmentent les concentrations d'escitalopram : surveillance clinique et ECG, ou choix d'un autre IPP."
   }
  ],
  "sources": [

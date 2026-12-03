@@ -95,7 +95,26 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Pièges de délivrance : oublis, relais, interactions et grossesse",
+   "blocs": [
+    {
+     "ul": [
+      "Apixaban oublié : la dose du matin se prend dès qu'on s'en aperçoit, éventuellement avec celle du soir ; la dose du soir ne se rattrape que le soir même, jamais deux doses le lendemain matin.",
+      "Rivaroxaban oublié : pendant les 21 jours à 15 mg deux fois par jour, prendre le comprimé aussitôt (jusqu'à deux comprimés ensemble pour atteindre 30 mg dans la journée), puis reprendre le rythme normal le lendemain. À 20 mg par jour : prise le jour même, jamais deux doses le même jour. Toujours au cours d'un repas, y compris écrasé (eau ou compote, suivi d'un repas).",
+      "Relais d'une héparine : apixaban à l'heure de la prochaine injection prévue, jamais en même temps ; rivaroxaban de 0 à 2 heures avant l'heure prévue. Héparine non fractionnée en perfusion : rivaroxaban au moment de l'arrêt.",
+      "Relais d'un AVK : apixaban dès que l'INR est inférieur à 2 ; rivaroxaban dès qu'il est de 2,5 ou moins dans la MTEV. Dans l'autre sens, l'apixaban est poursuivi au moins 2 jours après le début de l'AVK, et l'INR n'est interprétable que 24 heures après la dernière dose de rivaroxaban (il est faussement élevé).",
+      "Apixaban : après 6 mois de traitement, la dose de 2,5 mg deux fois par jour est prévue pour prévenir les récidives. Après prothèse de hanche, la prophylaxie dure 32 à 38 jours ; après prothèse de genou, 10 à 14 jours.",
+      "Cancer : le rivaroxaban est contre-indiqué en cas de tumeur à haut risque hémorragique ; les tumeurs digestives et génito-urinaires majorent les saignements.",
+      "Interactions des AOD : azolés antifongiques, ritonavir et dronédarone à éviter avec le rivaroxaban ; inhibiteurs puissants du CYP3A4 et de la P-gp non recommandés avec l'apixaban. Inducteurs (rifampicine, phénytoïne, carbamazépine, phénobarbital, millepertuis) : baisse d'efficacité, pas d'apixaban dans ce contexte. Clarithromycine, érythromycine, fluconazole : hausse modérée, vigilance chez le patient fragile. ISRS, AINS, aspirine : risque hémorragique. Oméprazole : pas d'interaction notable avec le rivaroxaban.",
+      "AVK : INR dans les 72 heures après tout ajout ou arrêt de médicament. Miconazole (gel buccal ou ovule) contre-indiqué, millepertuis aussi. Canneberge, boldo, glucosamine, oméga-3 et pamplemousse majorent l'effet ; les légumes verts ne sont pas interdits, il faut les répartir régulièrement.",
+      "Grossesse et allaitement : AOD contre-indiqués, rivaroxaban compris. Femme en âge de procréer sous AOD : contraception efficace, grossesse = avis immédiat pour passer à une héparine.",
+      "Compression : contre-indiquée en cas d'artériopathie oblitérante, de microangiopathie diabétique sévère, de thrombose septique, de phlébite bleue, d'insuffisance cardiaque décompensée ou de dermatose suintante. Enfilage par retournement, lavage à 30-40 °C sans assouplissant, séchage à plat loin de toute chaleur."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une prise oubliée se rattrape selon une règle précise : appelez-nous plutôt que de doubler. »"
@@ -192,6 +211,28 @@
    ],
    "bon": 0,
    "expl": "L'enfilage est la principale difficulté."
+  },
+  {
+   "q": "Un patient est sous rivaroxaban 15 mg deux fois par jour (premières semaines). À 19 h, il s'aperçoit qu'il a oublié la prise du matin. Que lui dire ?",
+   "choix": [
+    "Sauter la dose et reprendre demain",
+    "Prendre aussitôt le comprimé oublié, éventuellement avec celui du soir, pour atteindre 30 mg dans la journée, puis reprendre normalement le lendemain",
+    "Prendre 40 mg ce soir",
+    "Attendre 24 heures"
+   ],
+   "bon": 1,
+   "expl": "Pendant la phase à 15 mg deux fois par jour, la dose quotidienne de 30 mg doit être assurée ; à 20 mg une fois par jour, il ne faut jamais doubler le même jour."
+  },
+  {
+   "q": "Un patient passe d'une héparine de bas poids moléculaire à l'apixaban. Quand débuter l'apixaban ?",
+   "choix": [
+    "En même temps que la dernière injection, pour être sûr",
+    "À l'heure de la prochaine injection prévue, sans chevauchement",
+    "Après 3 jours sans anticoagulant",
+    "Seulement après un INR à 2"
+   ],
+   "bon": 1,
+   "expl": "Le relais se fait à la prochaine dose programmée ; l'INR ne sert que pour le relais d'un AVK."
   }
  ],
  "sources": [

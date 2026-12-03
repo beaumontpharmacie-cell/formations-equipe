@@ -127,7 +127,24 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Pièges de délivrance : glucagon, interactions, pompe et faux capteurs",
+   "blocs": [
+    {
+     "ul": [
+      "Glucagon nasal (Baqsimi, dès 1 an) : une seule narine, embout enfoncé jusqu'à ce que le doigt touche le nez, puis piston appuyé à fond. Inutile d'inspirer. Patient inconscient : sur le côté, appel du 15, puis sucre par la bouche dès qu'il réagit. Tube conservé fermé, à 30 °C au plus ; un tube ouvert se remplace.",
+      "Glucagon peu ou pas efficace en cas de jeûne, d'insuffisance surrénalienne, d'alcoolisme chronique ou d'hypoglycémies répétées (réserves de glycogène vides) : du glucose est alors nécessaire. Effets fréquents : larmoiement, nez irrité, céphalées, nausées, vomissements.",
+      "Interactions : les bêtabloquants, même en collyre, masquent les signes d'hypoglycémie ; les IEC l'aggravent ; corticoïdes, bêta-2 mimétiques et neuroleptiques font monter la glycémie ; alcool sans repas = hypoglycémie retardée. Éviter aussi les préparations qui contiennent de l'alcool (certains sirops et solutions buvables).",
+      "Délais avant le repas : analogue rapide environ 15 minutes, ultrarapide juste avant, insuline humaine 30 minutes. Insulines troubles (NPH, mélanges) : rouler 10 fois entre les paumes avant injection.",
+      "Sites : abdomen et haut des bras pour les rapides, cuisses et fesses pour les lentes, injections espacées d'au moins 3 cm. Une aiguille trop longue peut atteindre le muscle : absorption plus rapide, hypoglycémie. D'où 4 à 5 mm.",
+      "Pompe : réservoir et cathéter changés tous les 2 à 3 jours, déconnexion de 1 à 2 heures au plus. En boucle fermée, capteurs et consommables viennent du prestataire ; l'officine délivre l'insuline, les lancettes, les bandelettes et le matériel de secours (stylos). L'ordonnance indique un nombre de flacons, pas des doses.",
+      "Hyperglycémie inexpliquée sous pompe : chercher les cétones sans attendre (cathéter bouché ou décroché) et passer à l'insuline au stylo le temps de comprendre. Capteur : le glucose interstitiel suit la glycémie avec un retard, contrôle capillaire au moindre doute.",
+      "Montres, bagues ou bracelets qui prétendent mesurer la glycémie sans piqûre : alerte ANSM et DGCCRF du 31/03/2025, aucun n'est fiable. Seuls les lecteurs sur goutte de sang et les capteurs à filament sous-cutané le sont. Ces vendeurs utilisent à tort les logos de l'ANSM ou de la Fédération française des diabétiques."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « La règle du 15 : 15 grammes de sucre, 15 minutes d'attente, puis on recontrôle. »"
@@ -246,6 +263,28 @@
    ],
    "bon": 1,
    "expl": "Un collecteur DASRI est remis avec chaque dispositif."
+  },
+  {
+   "q": "Comment administrer le glucagon nasal (Baqsimi) à un patient inconscient ?",
+   "choix": [
+    "Une dose dans chaque narine, en demandant d'inspirer fort",
+    "Une seule narine, piston appuyé à fond, sans besoin d'inspirer ; patient sur le côté et appel du 15",
+    "Sous la langue",
+    "Par la bouche avec un peu d'eau sucrée"
+   ],
+   "bon": 1,
+   "expl": "Une seule dose, dans une narine, sans inspiration nécessaire. On place la personne sur le côté, on appelle les secours et on resucre dès qu'elle réagit."
+  },
+  {
+   "q": "Un patient diabétique de type 1 veut remplacer son capteur par une montre qui annonce mesurer la glycémie sans piqûre. Que répondez-vous ?",
+   "choix": [
+    "C'est équivalent, à condition de recalibrer chaque semaine",
+    "Ces appareils ne sont pas fiables (alerte ANSM et DGCCRF) : seuls lecteurs sur sang et capteurs à filament le sont",
+    "C'est fiable s'il est vendu en pharmacie",
+    "C'est autorisé pour l'adulte seulement"
+   ],
+   "bon": 1,
+   "expl": "L'ANSM et la DGCCRF ont alerté en mars 2025 : une mesure erronée peut retarder la prise en charge d'une hypoglycémie ou d'une hyperglycémie."
   }
  ],
  "sources": [
