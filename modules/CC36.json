@@ -81,7 +81,23 @@
    ]
   },
   {
-   "titre": "3. Le conseil d'expert",
+   "titre": "3. Pièges de délivrance : Opzelura et tacrolimus en accès compassionnel",
+   "blocs": [
+    {
+     "ul": [
+      "Ruxolitinib crème (Opzelura) : vitiligo non segmentaire avec atteinte du visage, dès 12 ans ; prescription réservée aux dermatologues ; dispensé en ville depuis juillet 2024, remboursé à 65 % (Vidal). Fine couche 2 fois par jour, au moins 8 heures d'intervalle, sur 10 % de la surface corporelle au maximum (environ dix paumes, doigts compris) et pas plus de 2 tubes de 100 g par mois.",
+      "Durée (RCP) : plus de 24 semaines sont souvent nécessaires ; à 52 semaines, moins de 25 % de repigmentation conduit à envisager l'arrêt ; arrêt sans décroissance une fois la repigmentation obtenue, reprise possible si les taches reviennent.",
+      "Application : attendre au moins 2 heures avant de laver la zone ou d'appliquer émollient, solaire ou autre topique ; se laver les mains sauf si elles sont traitées ; pas sur les lèvres, ni les yeux, ni les muqueuses (essuyer et rincer abondamment en cas de contact). Conservation : au plus 30 °C, 6 mois après la première ouverture.",
+      "Sécurité (RCP) : contraindiqué pendant la grossesse et l'allaitement ; contraception efficace pendant le traitement et 4 semaines après l'arrêt. Carcinomes basocellulaires rapportés sans lien établi : examen régulier de la peau, surtout en cas de facteurs de risque. Zona : une réactivation a été rapportée, interruption temporaire à envisager.",
+      "Tacrolimus 0,1 % pommade : cadre de prescription compassionnelle de l'ANSM publié le 21/03/2024 pour trois ans (jusqu'en mars 2027 environ), adulte et enfant dès 2 ans. Prescription réservée aux dermatologues, avec la mention « Prescription au titre d'un accès compassionnel en dehors du cadre de l'autorisation de mise sur le marché » ; le formulaire de médicament d'exception ne s'applique pas.",
+      "Tacrolimus, schéma du protocole : couche mince 2 fois par jour sur les seules lésions ; traitement d'attaque de 6 mois au maximum, puis arrêt, fenêtres thérapeutiques ou entretien à la dose minimale efficace (par exemple 2 fois par semaine selon la réponse) ; pas de repigmentation attendue avant 6 à 12 mois de traitement ininterrompu. Ne pas traiter les muqueuses ; 2 heures d'écart avec un émollient ; éviter douche ou baignade juste après l'application.",
+      "Soleil et tacrolimus : le protocole recommande une exposition solaire modérée mais quotidienne, à distance de l'application, tout en gardant les mesures de protection (temps limité, écran, vêtements)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Le frottement fait apparaître de nouvelles taches : on tamponne, on ne frotte pas. »"
@@ -165,6 +181,28 @@
    ],
    "bon": 0,
    "expl": "Signes thyroïdiens à signaler."
+  },
+  {
+   "q": "Une patiente de 27 ans, sous pilule, reçoit une ordonnance d'Opzelura. Quel point vérifier ou rappeler avant de délivrer ?",
+   "choix": [
+    "Rien de particulier, c'est une crème",
+    "Absence de projet de grossesse et d'allaitement, contraception efficace pendant le traitement et 4 semaines après l'arrêt, prescripteur dermatologue",
+    "Appliquer sous un pansement occlusif",
+    "Le tube se garde 2 ans après ouverture"
+   ],
+   "bon": 1,
+   "expl": "RCP : contre-indication pendant grossesse et allaitement, contraception jusqu'à 4 semaines après l'arrêt ; prescription réservée aux dermatologues ; tube utilisable 6 mois après ouverture."
+  },
+  {
+   "q": "Que doit porter l'ordonnance de tacrolimus 0,1 % pommade prescrit dans le vitiligo ?",
+   "choix": [
+    "Rien de particulier",
+    "La mention « Prescription au titre d'un accès compassionnel en dehors du cadre de l'autorisation de mise sur le marché », par un dermatologue",
+    "Le formulaire de médicament d'exception",
+    "Un accord préalable de l'ANSM pour chaque patient"
+   ],
+   "bon": 1,
+   "expl": "Protocole ANSM du 21/03/2024 : prescription réservée aux dermatologues avec cette mention ; le formulaire de médicament d'exception ne s'applique pas."
   }
  ],
  "sources": [
