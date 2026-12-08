@@ -1,5 +1,5 @@
 {
- "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 50 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
+ "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 60 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
  "maj": "2026-12-02",
  "actus": [
   {
