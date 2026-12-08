@@ -198,12 +198,18 @@ header h1{font-size:21px}
 header h1::before{width:30px;height:30px;background-size:19px}
 nav button.on{background:var(--vc);border-color:var(--navy)}
 }
+
+.intro{padding:6px 2px 2px}
+.intro h2{margin:0 0 4px;font-family:var(--serif);font-size:22px;color:var(--navy)}
+.intro p{margin:0 0 4px;color:var(--grey);font-size:15px;line-height:1.45}
+.intro .aut{font-size:14px}
+.intro .lien{color:var(--navy);font-weight:700;text-decoration:underline;cursor:pointer}
 </style>
 </head>
 <body>
 <header><h1>Formations de l'équipe</h1><p>Outil interne de l'équipe · Winpharma, actualités et conseils comptoir</p></header>
 <nav>
-<button data-v="formations" class="on" aria-label="Formations"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="lb">Formations</span><span class="lc">Formations</span></button>
+<button data-v="formations" class="on" aria-label="Winpharma"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="lb">Winpharma</span><span class="lc">Winpharma</span></button>
 <button data-v="actus" aria-label="Actualités"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span class="lb">Actualités</span><span class="lc">Actus</span></button>
 <button data-v="conseils" aria-label="Conseils comptoir"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span class="lb">Conseils comptoir</span><span class="lc">Conseils</span></button>
 <button data-v="videos" aria-label="Vidéos"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></span><span class="lb">Vidéos</span><span class="lc">Vidéos</span></button>
@@ -381,7 +387,7 @@ function carteFormation(f) {
 
 function vueFormations() {
   const domaines = [...new Set(D.formations.map(f => f.domaine))].sort();
-  vue.innerHTML = '<div id="zj">' + blocJour(false) + '</div><input type="search" id="q" placeholder="Votre difficulté : rejet, promis, stock, vaccin…" value="' + esc(etat.q) + '">' +
+  vue.innerHTML = '<div class="intro"><h2>Formations Winpharma</h2><p>Apprendre à utiliser le logiciel, pas à pas. Cherchez votre difficulté ou parcourez par domaine.</p><p class="aut">Les conseils santé aux patients sont dans l\'onglet <span class="lien" data-aller="conseils">Conseils comptoir</span>.</p></div><input type="search" id="q" placeholder="Votre difficulté : rejet, promis, stock, vaccin…" value="' + esc(etat.q) + '">' +
     '<div class="filtres"><select id="dom"><option value="">Tous les domaines</option>' +
     domaines.map(d => '<option' + (d === etat.domaine ? ' selected' : '') + '>' + esc(d) + '</option>').join('') + '</select>' +
     '<select id="prio"><option value="">Toutes les priorités</option><option value="1"' + (etat.prio === '1' ? ' selected' : '') + '>Prioritaires seulement</option>' +
@@ -451,7 +457,7 @@ function listerActus() {
 }
 function vueConseils() {
   const rubs = [...new Set(D.conseils.map(c => c.rubrique))];
-  vue.innerHTML = '<p class="note">' + Object.keys(D.modules).length + ' formations complètes avec quiz, rédigées pour l\'équipe. Touchez une formation pour l\'ouvrir. Elles ne remplacent ni l\'avis d\'un pharmacien ni les recommandations officielles.</p>' +
+  vue.innerHTML = '<div class="intro"><h2>Conseils comptoir</h2><p>' + Object.keys(D.modules).length + ' formations santé avec quiz : bien conseiller le patient au comptoir. Elles ne remplacent ni l\'avis d\'un pharmacien ni les recommandations officielles.</p><p class="aut">Pour apprendre à utiliser le logiciel, voir l\'onglet <span class="lien" data-aller="formations">Winpharma</span>.</p></div>' +
     '<div id="zj">' + blocJour(true) + '</div><input type="search" id="qc" placeholder="Chercher : otite, pilule, zona…" value="' + esc(etatC.q) + '">' +
     '<div class="filtres"><select id="rubc"><option value="">Toutes les rubriques</option>' +
     rubs.map(c => '<option' + (c === etatC.rub ? ' selected' : '') + '>' + esc(c) + '</option>').join('') + '</select></div>' +
@@ -604,6 +610,7 @@ function aller(v) {
   majNiveau();
   window.scrollTo(0, 0);
 }
+document.addEventListener('click', e => { const l = e.target.closest('[data-aller]'); if (l) { aller(l.dataset.aller); window.scrollTo(0, 0); } });
 document.querySelector('nav').onclick = e => { const b = e.target.closest('button[data-v]'); if (b) aller(b.dataset.v); };
 const prog = document.createElement('div'); prog.id = 'prog'; document.body.appendChild(prog);
 const haut = document.createElement('button'); haut.id = 'haut'; haut.innerHTML = IC.haut; haut.setAttribute('aria-label', 'Remonter en haut de la page'); document.body.appendChild(haut);
