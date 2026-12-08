@@ -567,20 +567,29 @@ function vueConseils() {
   document.getElementById('rubc').onchange = e => { etatC.rub = e.target.value; listerConseils(); };
   listerConseils();
 }
+// Ordre d'apparition : du plus courant au comptoir au plus rare (l'intervention pharmaceutique est un cas à part, en dernier).
+const CC_A = ['CC02', 'CC07', 'CC39', 'CC12', 'CC16', 'CC14', 'CC35', 'CC13', 'CC03', 'CC46', 'CC37', 'CC41', 'CC47', 'CC05', 'CC24'], CC_B = ['CC17', 'CC10', 'CC08', 'CC09', 'CC42', 'CC45', 'CC22', 'CC38', 'CC33', 'CC29', 'CC20', 'CC11', 'CC04', 'CC48', 'CC49', 'CC19', 'CC15', 'CC34', 'CC40', 'CC21'], CC_C = ['CC06', 'CC18', 'CC44', 'CC25', 'CC27', 'CC28', 'CC31', 'CC36', 'CC43', 'CC23', 'CC26', 'CC30', 'CC32', 'CC01'];
+const CC_ORDRE = CC_A.concat(CC_B, CC_C);
+const CC_GROUPES = [['Les plus courants au comptoir', 'Les situations que l\'équipe rencontre le plus souvent.', CC_A], ['Fréquents', 'Traitements et conseils réguliers.', CC_B], ['Situations plus rares', 'Pathologies spécialisées et cas particuliers, à voir quand le cas se présente.', CC_C]];
 function listerConseils() {
   const mots = norm(etatC.q).split(/\s+/).filter(Boolean);
   const r = D.conseils.filter(c => (!etatC.rub || c.rubrique === etatC.rub) &&
     mots.every(m => norm(c.sujet + ' ' + c.a_retenir + ' ' + c.orienter + ' ' + c.rubrique + ' ' + (D.modules[c.id] ? D.modules[c.id].titre + ' ' + D.modules[c.id].objectifs.join(' ') : '')).includes(m)));
   document.getElementById('comptec').textContent = r.length + ' formation' + (r.length > 1 ? 's' : '');
-  r.sort((a, b) => (D.modules[b.id] ? 1 : 0) - (D.modules[a.id] ? 1 : 0));
+  const rk = id => { const i = CC_ORDRE.indexOf(id); return i < 0 ? 999 : i; };
+  r.sort((a, b) => (D.modules[b.id] ? 1 : 0) - (D.modules[a.id] ? 1 : 0) || rk(a.id) - rk(b.id));
+  const filtreC = mots.length || etatC.rub;
+  let gp = -1;
   document.getElementById('listec').innerHTML = r.map(c => {
+    let ent = '';
+    if (!filtreC) { const g = CC_GROUPES.findIndex(x => x[2].includes(c.id)); if (g !== gp && g >= 0) { gp = g; ent = '<div class="niv"><h3>' + CC_GROUPES[g][0] + '</h3><p>' + CC_GROUPES[g][1] + '</p></div>'; } }
     const lu = !!vus[c.id];
     let d = '<h4>À retenir au comptoir</h4><ul>' + String(c.a_retenir).split(/\s+\|\s+/).map(p => '<li>' + esc(p) + '</li>').join('') + '</ul>';
     if (c.orienter) d += '<h4>Orienter sans attendre</h4><p>' + esc(c.orienter) + '</p>';
     if (c.lien_cahier) d += '<a class="btn clair" target="_blank" rel="noopener" href="' + esc(c.lien_cahier) + '">Cahier complet (abonnés)</a><br>';
     d += '<button class="btn ' + (lu ? 'fait' : '') + '" data-vu="' + esc(c.id) + '">' + (lu ? 'Lu ' + IC.coche : "J'ai lu cette fiche") + '</button>';
     const mod = D.modules[c.id];
-    return '<div class="carte"' + (mod ? ' data-mod="' : ' data-id="') + esc(c.id) + '"><h3>' + esc(mod ? mod.titre : c.sujet) + '</h3><div class="tags"><span class="tag">' + esc(c.rubrique) + '</span>' +
+    return ent + '<div class="carte"' + (mod ? ' data-mod="' : ' data-id="') + esc(c.id) + '"><h3>' + esc(mod ? mod.titre : c.sujet) + '</h3><div class="tags"><span class="tag">' + esc(c.rubrique) + '</span>' +
       (D.modules[c.id] ? '<span class="tag rouge">Formation ' + esc(D.modules[c.id].duree) + ' + quiz</span>' : '') +
       (quiz[c.id] ? '<span class="tag vert">Quiz ' + quiz[c.id].n + '/' + quiz[c.id].sur + '</span>' : '') +
       (lu ? '<span class="tag vert">Lu</span>' : '') + '</div>' +
