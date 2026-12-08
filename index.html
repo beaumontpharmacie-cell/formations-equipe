@@ -406,7 +406,7 @@ function confettis() {
 }
 let etat = { q: '', domaine: '', prio: '' };
 // Parcours conseillé : du plus utile au comptoir au plus spécialisé (à l'intérieur de chaque niveau de priorité).
-const ORDRE = ['TP02','TP11','TP04','FA02','SG01','ST05','ST04','MI01','MI02','TP05','ST01','ST02','ST03','RG01','MI04',
+const ORDRE = ['TP04','FA02','SG01','ST05','ST04','MI01','MI02','TP11','TP05','ST01','ST02','ST03','RG01','MI04','TP02',
  'FA01','FA03','FA04','FA12','FA10','PR01','PR03','MI05','MI07','TP07','TP06','ST10','ST07','ST17','ST06','PX01','PX02','PX03','SG03','FA14','FA05','FA06','MI03','RG04','RG02','SE02','SG02','ST08','ST09','ST11','TP09','TP12','FI01','PI02','PI03',
  'FA07','TP08','TP13','FA11','FA13','SG04','SG05','MI06','MI08','MI09','PR04','FA15','FA08','FA09','ST16','ST12','ST14','ST15','ST18','ST19','TP10'];
 const rangDe = id => { const i = ORDRE.indexOf(id); return i < 0 ? 999 : i; };
