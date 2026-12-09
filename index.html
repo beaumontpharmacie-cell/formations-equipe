@@ -269,6 +269,10 @@ input[type=search]:focus,select:focus{border-color:var(--bleu);box-shadow:0 0 0 
 .badge.on{background:var(--orclair)}
 main>h3{font-family:var(--sans);font-weight:800;letter-spacing:-.025em;color:var(--ink);font-size:20px}
 #haut{background:#0b6b52}
+/* Actualités lues : discrètes, en bas de liste */
+.carte.lue{box-shadow:none;background:transparent;border:1.5px dashed var(--line);opacity:.7;padding-top:12px;padding-bottom:12px}
+.carte.lue h3{font-size:16px;font-weight:650}
+.carte.lue .car,.carte.lue details{display:none}
 @media(max-width:700px){
 header{padding:18px 18px 22px;border-radius:0 0 24px 24px}
 header h1{font-size:25px}
@@ -540,10 +544,15 @@ function listerActus() {
   const r = D.actus.filter(a => (!etatA.cat || a.categorie === etatA.cat) &&
     mots.every(m => norm(a.titre + ' ' + a.a_retenir + ' ' + a.categorie + ' ' + (a.detail || '')).includes(m)));
   document.getElementById('comptea').textContent = r.length + ' information' + (r.length > 1 ? 's' : '');
+  // Les actualités lues descendent en bas de la liste, sous « Déjà lues » (ordre d'origine conservé).
+  r.sort((a, b) => !!vus[a.id] - !!vus[b.id]);
+  let sepLu = false;
   document.getElementById('listea').innerHTML = r.map(a => {
     const lu = !!vus[a.id];
+    let ent = '';
+    if (lu && !sepLu) { sepLu = true; ent = '<div class="niv"><h3>Déjà lues</h3></div>'; }
     const det = (Array.isArray(a.detail) ? a.detail : String(a.detail || '').split(/\s+\|\s+/)).filter(Boolean);
-    return '<div class="carte' + (a.categorie === 'Rappels de lots' ? ' p1' : '') + '" style="cursor:auto"><h3>' + esc(a.titre) + '</h3>' +
+    return ent + '<div class="carte' + (a.categorie === 'Rappels de lots' ? ' p1' : '') + (lu ? ' lue' : '') + '" style="cursor:auto"><h3>' + esc(a.titre) + '</h3>' +
       '<p class="car">' + esc(a.a_retenir) + '</p>' + (det.length ? '<details><summary>En savoir plus</summary><ul>' + det.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details>' : '') + '<div class="tags"><span class="tag">' + (PICTO[a.categorie] ? PICTO[a.categorie] + ' ' : '') + esc(a.categorie) + '</span>' +
       (a.date ? '<span class="tag">' + esc(a.date) + '</span>' : '') + (recent(a) ? '<span class="tag rouge">Nouveau</span>' : '') + (lu ? '<span class="tag vert">Lu</span>' : '') + '</div>' +
       '<button class="btn ' + (lu ? 'fait' : 'clair') + '" data-vu="' + esc(a.id) + '">' + (lu ? 'Lu ' + IC.coche : "J'ai lu") + '</button></div>';
