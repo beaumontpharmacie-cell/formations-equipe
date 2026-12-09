@@ -1,5 +1,5 @@
 # Outil : ajoute des sections à un module avant « Le conseil d'expert », corrige des phrases, ajoute des questions.
-import json,os
+import json,os,datetime
 def enrichir(mid, corrections, sections, questions, duree=None):
     f=os.path.join(os.path.dirname(__file__),'..','modules',mid+'.json')
     s=open(f,encoding='utf-8').read()
@@ -12,7 +12,7 @@ def enrichir(mid, corrections, sections, questions, duree=None):
     for e in exp: d['sections'].remove(e)
     for x in sections+exp:
         x['titre']=str(len(d['sections'])+1)+'. '+x['titre'].split('. ',1)[-1]; d['sections'].append(x)
-    d['quiz']+=questions; d['maj']='28/11/2026'
+    d['quiz']+=questions; d['maj']=datetime.date.today().strftime('%d/%m/%Y')
     if duree: d['duree']=duree
     json.dump(d,open(f,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
     print(mid,[x['titre'] for x in d['sections']],len(d['quiz']))
