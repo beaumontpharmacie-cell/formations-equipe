@@ -21,10 +21,12 @@ Site : https://beaumontpharmacie-cell.github.io/formations-equipe/
 - `modules/CCxx.json` : les modules Conseils comptoir, un fichier chacun.
 - `actus.json` : actualités, lues en direct par le site.
 - `docs/` : PDF hébergés. `fiches/` : fiches Winpharma en texte.
-- `suivi_cahiers.md` : cahiers du Moniteur intégrés (49 sur 49). `suivi_reserve.md` : réserve de fiches restant à exploiter.
+- `suivi_cahiers.md` : cahiers du Moniteur intégrés (49 sur 49). `suivi_reserve.md` : réserve de fiches restant à exploiter et nouvelles formations validées.
 
 ## Outils (à lancer depuis la racine)
 - `outils/enrichir.py` : ajoute une section et des questions à un module.
 - `outils/verifier_modules.py` : contrôle les modules, doit afficher OK.
 - `outils/maj_modules.py` : recopie `modules/` dans `index.html`.
+- `outils/ajouter_module.py` : crée un nouveau module (fichier, carte, place dans l'ordre), seulement pour un thème validé par Romain.
+- `outils/tester_page.js` : contrôle que la page et un module s'affichent sans erreur (`node outils/tester_page.js CC50`).
 - `outils/lire_base.py` : met en texte un sous-onglet de la base Claude Docs lu pendant la session (la base n'est jamais copiée ici).

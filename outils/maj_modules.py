@@ -8,7 +8,9 @@ D=json.loads(m.group(2).replace('<\\/','</'))
 mods={}
 for p in sorted(glob.glob(os.path.join(R,'modules','CC*.json'))):
     d=json.load(open(p,encoding='utf-8')); mods[d['id']]=d
-assert len(mods)==len(D['modules']),(len(mods),len(D['modules']))
+assert set(mods)==set(D['modules']),('module sans entrée dans index.html : utiliser outils/ajouter_module.py',sorted(set(mods)^set(D['modules'])))
+cartes={c['id'] for c in D['conseils']}; ordre=set(re.findall(r"'(CC\d+)'",''.join(re.findall(r'CC_[ABC] = \[[^\]]*\]',h))))
+assert set(mods)<=cartes and set(mods)<=ordre,('module sans carte ou hors ordre',sorted(set(mods)-cartes),sorted(set(mods)-ordre))
 n=sum(1 for k in mods if mods[k]!=D['modules'].get(k))
 D['modules']=mods
 s=json.dumps(D,ensure_ascii=False).replace('</','<\\/')

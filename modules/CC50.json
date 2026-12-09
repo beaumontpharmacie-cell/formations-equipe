@@ -1,0 +1,320 @@
+{
+ "id": "CC50",
+ "titre": "La diarrhée aiguë de l'adulte et de l'enfant",
+ "duree": "12 min",
+ "maj": "10/12/2026",
+ "objectifs": [
+  "Repérer en quelques questions la diarrhée qui ne relève pas du conseil.",
+  "Délivrer un soluté de réhydratation orale avec le bon mode d'emploi.",
+  "Choisir entre lopéramide, racécadotril et diosmectite selon l'âge et les traitements en cours.",
+  "Proposer le probiotique adapté et connaître ses contre-indications."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical le jour même",
+     "ul": [
+      "Enfant de moins de 2 ans : avis médical dans tous les cas, en donnant le soluté de réhydratation sans attendre.",
+      "Sang ou glaires dans les selles, fièvre élevée, vomissements qui empêchent de boire.",
+      "Déshydratation : bouche sèche, yeux creux, pleurs sans larmes, somnolence, enfant qui refuse de boire. Une perte de poids proche de 10 % est une urgence.",
+      "Patient âgé ou fragile : sous diurétique, insuffisant cardiaque ou rénal, immunodéprimé.",
+      "Diarrhée pendant ou après un traitement antibiotique, retour d'un pays à risque, absence d'amélioration en 48 heures."
+     ]
+    },
+    {
+     "p": "Avant tout conseil, chercher un médicament en cause dans l'historique : antibiotique, metformine, colchicine, laxatif."
+    },
+    {
+     "cle": "Diarrhée sous colchicine : signe possible de surdosage. Pas d'antidiarrhéique : le traitement doit être réduit ou arrêté, le patient rappelle son médecin le jour même."
+    }
+   ]
+  },
+  {
+   "titre": "2. Réhydrater : le soluté d'abord",
+   "blocs": [
+    {
+     "cle": "Chez le nourrisson et le jeune enfant, le soluté de réhydratation orale (SRO) est le seul traitement indispensable. Il se délivre avant même la consultation."
+    },
+    {
+     "ul": [
+      "Préparation : 1 sachet dans 200 ml d'eau, sans rien ajouter. Se garde 24 heures au réfrigérateur.",
+      "Administration : petites quantités répétées. En cas de vomissements, une cuillère ou une gorgée toutes les 5 à 10 minutes, puis à volonté.",
+      "Allaitement poursuivi, en alternance avec le soluté.",
+      "Lait infantile habituel et alimentation repris dans les 4 à 6 heures. Le lait sans lactose n'est plus systématique : sur avis médical, pour une diarrhée sévère ou de plus de 7 jours.",
+      "Les pastilles et poudres d'hydratation pour le sport ou la chaleur ne sont pas des SRO : pas pour un nourrisson.",
+      "Patient âgé : proposer aussi un SRO, la soif est chez lui un signal tardif."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Soluté de réhydratation orale en sachets",
+       "q": "Dès la naissance. À délivrer à tout parent de nourrisson qui décrit une diarrhée ou des vomissements.",
+       "e": "Adiaril, Picolite, Novalac Hydranova, Viatol"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les antidiarrhéiques : pour qui et à quelle dose",
+   "blocs": [
+    {
+     "ul": [
+      "Lopéramide 2 mg, en conseil à partir de 15 ans : 2 gélules d'emblée, puis 1 après chaque selle non moulée, 6 par jour au plus, 2 jours au plus.",
+      "Racécadotril 100 mg, en conseil chez l'adulte : 1 gélule d'emblée, 3 au plus le premier jour, puis 1 trois fois par jour avant les repas. Avis médical si la diarrhée dure plus de 3 jours.",
+      "Diosmectite, à partir de 2 ans : 4 sachets par jour pendant 3 jours puis 2 par jour pendant 4 jours chez l'enfant ; 3 sachets par jour chez l'adulte. À plus de 2 heures des autres médicaments."
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Racécadotril avec un IEC, un sartan, une gliptine ou sacubitril/valsartan : association déconseillée, risque d'angio-œdème. Ouvrir l'historique avant de le proposer.",
+      "Lopéramide : jamais en cas de sang dans les selles, de fièvre importante ou de diarrhée survenue après des antibiotiques. Avant 15 ans, uniquement sur ordonnance.",
+      "Diosmectite : pas avant 2 ans (ANSM, 2019, traces possibles de plomb) ; non recommandée pendant la grossesse et l'allaitement.",
+      "Vomissements de l'enfant : aucun antiémétique en conseil. C'est le soluté donné par petites prises qui les fait céder.",
+      "Fièvre chez un enfant qui se déshydrate : paracétamol, pas d'ibuprofène (risque rénal)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Lopéramide 2 mg",
+       "q": "Adulte sans fièvre ni sang dans les selles, qui a besoin d'un effet rapide. Forme orodispersible pratique hors de chez soi.",
+       "e": "Imodiumcaps, Imodiumlingual, Diarétyl"
+      },
+      {
+       "t": "Classique",
+       "n": "Racécadotril 100 mg",
+       "q": "Adulte, pour réduire les selles sans bloquer le transit, après contrôle des traitements en cours.",
+       "e": "Tiorfast, Diarfix"
+      },
+      {
+       "t": "Classique",
+       "n": "Diosmectite",
+       "q": "À partir de 2 ans, en complément de la réhydratation.",
+       "e": "Smecta, Smectalia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Probiotiques et produits naturels",
+   "blocs": [
+    {
+     "ul": [
+      "Deux souches ont les meilleures preuves dans la diarrhée aiguë, en plus de la réhydratation : Saccharomyces boulardii et Lactobacillus rhamnosus GG, pendant 5 à 7 jours (recommandations pédiatriques européennes).",
+      "À proposer aussi dès le début d'un traitement antibiotique chez le patient qui a déjà fait une diarrhée sous antibiotique."
+     ]
+    },
+    {
+     "alerte": "Saccharomyces boulardii : contre-indications",
+     "ul": [
+      "Patient porteur d'un cathéter veineux central, immunodéprimé ou en état critique : risque de passage de la levure dans le sang (ANSM, 2018)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Saccharomyces boulardii",
+       "q": "Adulte et enfant, dès le premier jour, et pendant un traitement antibiotique.",
+       "e": "Ultra-Levure, Ultra-Baby"
+      },
+      {
+       "t": "Naturel",
+       "n": "Lactobacillus rhamnosus GG",
+       "q": "Nourrisson et enfant, 5 à 7 jours avec le soluté.",
+       "e": "Babybiane Imedia, Lactibiane ATB Enfant"
+      },
+      {
+       "t": "Naturel",
+       "n": "Charbon végétal activé",
+       "q": "Adulte, quand les ballonnements dominent. À 2 heures des autres médicaments.",
+       "e": "Charbon de Belloc, Carbolevure"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Prévenir : le vaccin contre le rotavirus",
+   "blocs": [
+    {
+     "ul": [
+      "Vaccin buvable, recommandé pour tous les nourrissons et remboursé à 65 %.",
+      "Rotarix : 2 doses, à 2 et 3 mois, schéma terminé avant 24 semaines. RotaTeq : 3 doses, à 2, 3 et 4 mois, schéma terminé avant 32 semaines.",
+      "Dans les 7 jours qui suivent une dose : pleurs inhabituels, refus de boire, vomissements, pâleur ou sang dans les selles imposent une consultation sans délai (invagination intestinale)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le soluté se donne à la petite cuillère toutes les cinq minutes : c'est la régularité qui réhydrate, pas la quantité bue d'un coup. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Demander le poids habituel de l'enfant et le faire peser : la perte de poids est le meilleur repère de gravité.",
+      "Montrer la dilution sur le sachet de soluté : un sachet, 200 ml, rien d'autre.",
+      "Ouvrir l'historique avant de sortir un antidiarrhéique : IEC ou sartan, colchicine, antibiotique récent, metformine.",
+      "Annoncer la limite : 2 jours pour le lopéramide, 3 jours pour le racécadotril, puis médecin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Une boîte de soluté d'avance dans la pharmacie familiale",
+       "q": "À proposer aux parents de nourrisson lors de la délivrance du vaccin contre le rotavirus ou avant un départ en vacances.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un père vient pour sa fille de 9 mois : quatre selles liquides depuis le matin, elle boit bien. Il demande de la diosmectite et s'il doit changer de lait.",
+   "reponse": "Pas de diosmectite avant 2 ans. Soluté de réhydratation tout de suite, par petites prises, lait habituel repris dans les 4 à 6 heures sans en changer. À cet âge, avis médical dans la journée ; urgence si elle refuse de boire, devient somnolente ou vomit tout."
+  },
+  {
+   "situation": "Un homme de 62 ans traité par ramipril demande du racécadotril pour une gastroentérite débutée hier, sans fièvre ni sang dans les selles.",
+   "reponse": "Racécadotril déconseillé avec un IEC (risque d'angio-œdème). Proposer le lopéramide, 2 jours au plus, avec Saccharomyces boulardii. Médecin si la diarrhée dure plus de 48 heures."
+  },
+  {
+   "situation": "Une patiente sous colchicine depuis trois jours pour une crise de goutte demande un antidiarrhéique.",
+   "reponse": "La diarrhée est un signe possible de surdosage en colchicine. Ne pas délivrer d'antidiarrhéique : elle contacte son médecin le jour même pour réduire ou arrêter le traitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À partir de quel âge peut-on délivrer la diosmectite ?",
+   "choix": [
+    "Dès la naissance",
+    "6 mois",
+    "2 ans",
+    "6 ans"
+   ],
+   "bon": 2,
+   "expl": "L'ANSM demande depuis 2019 de ne plus l'utiliser avant 2 ans, par précaution (traces possibles de plomb)."
+  },
+  {
+   "q": "Lopéramide en conseil : quelle est la dose maximale ?",
+   "choix": [
+    "4 gélules par jour pendant 5 jours",
+    "6 gélules par jour pendant 2 jours",
+    "8 gélules par jour pendant 2 jours",
+    "2 gélules par jour sans limite de durée"
+   ],
+   "bon": 1,
+   "expl": "2 gélules d'emblée, puis 1 après chaque selle non moulée, sans dépasser 6 par jour ni 2 jours."
+  },
+  {
+   "q": "Avec quel traitement le racécadotril est-il déconseillé ?",
+   "choix": [
+    "Un IEC comme le ramipril",
+    "Le paracétamol",
+    "Une statine",
+    "La lévothyroxine"
+   ],
+   "bon": 0,
+   "expl": "Avec un IEC, un sartan ou une gliptine, le risque d'angio-œdème augmente."
+  },
+  {
+   "q": "Comment se prépare un sachet de soluté de réhydratation orale ?",
+   "choix": [
+    "Dans 100 ml de jus de pomme",
+    "Dans 200 ml d'eau, sans rien ajouter",
+    "Dans un biberon de lait",
+    "Dans 500 ml d'eau sucrée"
+   ],
+   "bon": 1,
+   "expl": "Un sachet dans 200 ml d'eau : la composition est calculée pour cette dilution."
+  },
+  {
+   "q": "Chez quel patient Saccharomyces boulardii est-il contre-indiqué ?",
+   "choix": [
+    "L'enfant de 3 ans",
+    "Le patient sous antibiotique",
+    "Le patient porteur d'un cathéter veineux central",
+    "La femme de plus de 65 ans"
+   ],
+   "bon": 2,
+   "expl": "Cathéter veineux central, immunodépression ou état critique : risque de fongémie."
+  },
+  {
+   "q": "Quel est le schéma du vaccin Rotarix ?",
+   "choix": [
+    "1 dose à 2 mois",
+    "2 doses, à 2 et 3 mois",
+    "3 doses, à 2, 4 et 11 mois",
+    "2 doses, à 12 et 16 mois"
+   ],
+   "bon": 1,
+   "expl": "Rotarix : 2 doses à 2 et 3 mois. RotaTeq : 3 doses à 2, 3 et 4 mois."
+  },
+  {
+   "q": "Une patiente sous colchicine décrit une diarrhée. Que faire ?",
+   "choix": [
+    "Délivrer du lopéramide",
+    "Conseiller un probiotique et revoir dans une semaine",
+    "Lui dire d'appeler son médecin le jour même : signe possible de surdosage",
+    "Proposer de la diosmectite à distance de la colchicine"
+   ],
+   "bon": 2,
+   "expl": "Diarrhée, nausées ou vomissements sous colchicine imposent de réduire ou d'arrêter le traitement."
+  },
+  {
+   "q": "Après le début de la réhydratation, quand reprendre le lait habituel d'un nourrisson ?",
+   "choix": [
+    "Dans les 4 à 6 heures",
+    "Après 48 heures",
+    "Seulement quand les selles sont moulées",
+    "Jamais : passer à un lait sans lactose"
+   ],
+   "bon": 0,
+   "expl": "La réalimentation est précoce ; le lait sans lactose relève d'un avis médical."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "ANSM : médicaments à base d'argile et diarrhée aiguë de l'enfant",
+   "url": "https://ansm.sante.fr/informations-de-securite/medicaments-a-base-dargile-dans-le-traitement-symptomatique-de-la-diarrhee-aigue-chez-lenfant"
+  },
+  {
+   "nom": "Base de données publique des médicaments : lopéramide 2 mg sans ordonnance",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61203061/extrait"
+  },
+  {
+   "nom": "Vidal : gastroentérite aiguë de l'enfant",
+   "url": "https://www.vidal.fr/maladies/recommandations/gastroenterite-aigue-de-l-enfant-1662.html"
+  },
+  {
+   "nom": "ANSM : Saccharomyces boulardii, contre-indications",
+   "url": "https://ansm.sante.fr/informations-de-securite/saccharomyces-boulardii-ultra-levure-ajout-dune-contre-indication-chez-les-patients-en-etat-critique-ou-immunodeprimes"
+  },
+  {
+   "nom": "HAS : recommandation vaccinale contre les infections à rotavirus",
+   "url": "https://www.has-sante.fr/jcms/p_3321070/fr/recommandation-vaccinale-contre-les-infections-a-rotavirus"
+  },
+  {
+   "nom": "ANSM : colchicine, signes de surdosage",
+   "url": "https://ansm.sante.fr/informations-de-securite/prise-en-charge-par-colchicine-de-la-goutte-une-nouvelle-posologie-plus-faible-et-un-message-dalerte-sur-les-boites-pour-reduire-le-risque-de-surdosage"
+  }
+ ]
+}

@@ -46,8 +46,25 @@ Les nombres de fiches sont ceux du relevé du 10/12/2026 ; « + » signale une s
 ## Modules déjà enrichis depuis cette réserve
 CC10, CC33, CC42, CC43, CC47 (02/12/2026, une section chacun).
 
+## Nouvelles formations validées par Romain le 10/12/2026 (une par passage, dans l'ordre)
+Chaque ligne : numéro | thème | où trouver les fiches (sous-onglet « Pathologies et questions de comptoir », id 43394d84-cba5, sauf mention) | statut.
+Chercher aussi les fiches utiles dans « Premiers soins et produits conseil » (id 02f3d4bb-e30b), sections « Phytothérapie et aromathérapie » et « Premiers soins et urgences », avec l'option -t du script.
+N1 | Diarrhée de l'adulte et de l'enfant | Digestif ; Femme, grossesse et enfant | fait 10/12 (CC50)
+N2 | Constipation et hémorroïdes | Digestif | à faire
+N3 | Toux | ORL et respiratoire ; Hiver | à faire
+N4 | Rhinite allergique | ORL et respiratoire | à faire
+N5 | Bouche : aphtes, bouche sèche, hygiène dentaire | ORL et respiratoire ; Femme, grossesse et enfant | à faire
+N6 | Douleurs musculaires, entorse, lombalgie | Douleur et sommeil | à faire
+N7 | Troubles du sommeil | Douleur et sommeil | à faire
+N8 | Verrues et mycoses | Peau | à faire
+N9 | Poux, impétigo, érythème fessier | Peau | à faire
+N10 | Acné et chute de cheveux | Peau | à faire
+N11 | Nausées de grossesse et allaitement | Femme, grossesse et enfant | à faire
+N12 | Mal des transports, voyage, piqûres | Digestif ; Voyage, piqûres et morsures | à faire
+
 ## Propositions de nouvelles formations (à valider par Romain avant toute publication)
-Aucune validée pour l'instant.
+Aucune pour l'instant. Y noter seulement un titre et la section d'où il vient, sans rien publier.
 
 ## Journal
 10/12/2026 : inventaire de la réserve et outil de lecture créés. Aucune fiche traitée.
+10/12/2026 (2e passage) : Romain valide 12 nouvelles formations. CC50 diarrhée créé (fiches Digestif 1, 2, 8 ; Femme 5 et 8). Vérifié : lopéramide sans ordonnance (base publique des médicaments), racécadotril (Vidal), diosmectite (ANSM 2019 et RCP), Saccharomyces boulardii (ANSM 2018), rotavirus (HAS, Vidal), colchicine (ANSM 2023), réalimentation (Vidal). Corrigé par rapport aux fiches : racécadotril en conseil réservé à l'adulte, et non dès 15 ans. Écartés (non vérifiés) : doses chiffrées des probiotiques, jus de pomme dilué en dépannage, intervalle de 4 semaines entre deux doses de vaccin, liste des aliments conseillés.
