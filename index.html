@@ -291,6 +291,20 @@ main>h3{font-family:var(--sans);font-weight:800;letter-spacing:-.025em;color:var
 .puces::-webkit-scrollbar{display:none}
 .puces button{flex:none;border:0;background:#fff;box-shadow:var(--ombre);color:var(--navy);font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:99px;cursor:pointer}
 .puces button.on{background:var(--navy);color:#fff}
+
+/* Accueil */
+.acc{background:#fff;border-radius:24px;box-shadow:var(--ombre);padding:18px 18px 16px;margin:14px 0}
+.acc .et{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--navy)}
+.acc h3{margin:2px 0 4px;font-size:22px;font-weight:800;letter-spacing:-.025em;color:var(--ink)}
+.acc p{margin:0 0 10px;color:var(--grey);font-size:15px;line-height:1.45}
+.acc .barre{background:var(--vc);height:10px;border-radius:99px;overflow:hidden}
+.acc .barre div{background:linear-gradient(90deg,#12a37a,#2fd3a0);height:10px;border-radius:99px}
+.acc .mini{font-size:13px;margin:6px 0 12px}
+.acc .btn{display:block;width:100%;text-align:center;margin:8px 0 0}
+.tuiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.tuile{background:#fff;border:0;border-radius:22px;box-shadow:var(--ombre);padding:16px;text-align:left;font:inherit;cursor:pointer;color:var(--ink)}
+.tuile b{display:block;font-size:32px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1}
+.tuile span{display:block;margin-top:6px;font-size:14px;color:var(--grey)}
 /* Actualités lues : discrètes, en bas de liste */
 .carte.lue{box-shadow:none;background:transparent;border:1.5px dashed var(--line);opacity:.7;padding-top:12px;padding-bottom:12px}
 .carte.lue h3{font-size:16px;font-weight:650}
@@ -314,11 +328,11 @@ select{padding:10px 12px;font-size:14px;min-height:48px}
 <body>
 <header><h1>Formations de l'équipe</h1><p>Outil interne de l'équipe · Winpharma, actualités et conseils comptoir</p></header>
 <nav>
-<button data-v="formations" class="on" aria-label="Winpharma"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="lb">Winpharma</span><span class="lc">Winpharma</span></button>
-<button data-v="actus" aria-label="Actualités"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span class="lb">Actualités</span><span class="lc">Actus</span></button>
+<button data-v="accueil" class="on" aria-label="Accueil"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V20h14V9.5"/></svg></span><span class="lb">Accueil</span><span class="lc">Accueil</span></button>
+<button data-v="formations" aria-label="Winpharma"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="lb">Winpharma</span><span class="lc">Winpharma</span></button>
 <button data-v="conseils" aria-label="Conseils comptoir"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span class="lb">Conseils comptoir</span><span class="lc">Conseils</span></button>
+<button data-v="actus" aria-label="Actualités"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg></span><span class="lb">Actualités</span><span class="lc">Actus</span></button>
 <button data-v="videos" aria-label="Vidéos"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg></span><span class="lb">Vidéos</span><span class="lc">Vidéos</span></button>
-<button data-v="resumes" aria-label="Résumés"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span><span class="lb">Résumés</span><span class="lc">Résumés</span></button>
 <button data-v="suivi" aria-label="Mon suivi"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg></span><span class="lb">Mon suivi</span><span class="lc">Suivi</span></button>
 </nav>
 <div id="niveau"></div>
@@ -486,6 +500,7 @@ function carteFormation(f, rang) {
   });
   if (!t && f.note && liens.length > 1) d += '';
   if (liens.length) d += '<br>';
+  d += '<button class="btn clair" data-lien="formation=' + esc(f.id) + '">Partager le lien</button>';
   d += '<button class="btn ' + (fait ? 'fait' : '') + '" data-vu="' + esc(f.id) + '">' + (fait ? 'Vu ' + IC.coche : "J'ai vu cette formation") + '</button>';
   return '<div class="carte ' + (f.priorite === 1 ? 'p1' : '') + (rang ? ' rg' : '') + '" data-id="' + esc(f.id) + '">' +
     (rang ? '<span class="rang" aria-label="Étape ' + rang + '">' + rang + '</span>' : '') +
@@ -500,6 +515,26 @@ function carteFormation(f, rang) {
 }
 
 // Carte « Prochaine étape » : la première formation pas encore faite, dans l'ordre du parcours.
+function vueAccueil() {
+  let p = ''; try { p = localStorage.getItem('winpilot_prenom') || ''; } catch (e) {}
+  const nW = D.formations.filter(f => vus[f.id]).length, nC = Object.keys(D.modules).filter(reussi).length, nA = D.actus.filter(a => !vus[a.id]).length;
+  const tW = D.formations.length, tC = Object.keys(D.modules).length;
+  const sW = D.formations.filter(f => !REJETS.includes(f.id) && !vus[f.id]).sort((a, b) => a.priorite - b.priorite || rangDe(a.id) - rangDe(b.id))[0];
+  const sC = CC_ORDRE.find(i => D.modules[i] && !reussi(i));
+  const titreW = f => { const t = D.tutos[f.id]; return t ? t.texte.split('\n')[0].replace(/^#\s*/, '').replace(/^\S+\s+[–-]\s+/, '') : f.ressource; };
+  const barre = (n, t) => '<div class="barre"><div style="width:' + Math.round(100 * n / t) + '%"></div></div>';
+  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2><p>Deux parcours pour progresser au comptoir : utiliser Winpharma, et bien conseiller le patient.</p></div>' +
+    '<div class="acc"><span class="et">Logiciel</span><h3>Formations Winpharma</h3><p>Apprendre à utiliser le logiciel, pas à pas : facturation, tiers payant, stock, commandes.</p>' + barre(nW, tW) +
+      '<p class="mini">' + nW + ' vue' + (nW > 1 ? 's' : '') + ' sur ' + tW + '</p>' +
+      (sW ? '<button class="btn" data-suite="' + esc(sW.id) + '">Continuer : ' + esc(titreW(sW)) + '</button>' : '') +
+      '<button class="btn clair" data-onglet="formations">Toutes les formations Winpharma</button></div>' +
+    '<div class="acc"><span class="et">Santé</span><h3>Conseils comptoir</h3><p>Bien conseiller le patient : ' + tC + ' formations avec quiz, des plus courantes aux plus rares.</p>' + barre(nC, tC) +
+      '<p class="mini">' + nC + ' quiz réussi' + (nC > 1 ? 's' : '') + ' sur ' + tC + '</p>' +
+      (sC ? '<button class="btn" data-suitec="' + esc(sC) + '">Continuer : ' + esc(D.modules[sC].titre) + '</button>' : '') +
+      '<button class="btn clair" data-onglet="conseils">Tous les conseils comptoir</button></div>' +
+    '<div class="tuiles"><button class="tuile" data-onglet="actus"><b>' + nA + '</b><span>actualité' + (nA > 1 ? 's' : '') + ' à lire</span></button>' +
+      '<button class="tuile" data-onglet="videos"><b>' + (D.videos.length + D.resumes.length) + '</b><span>vidéos et résumés</span></button></div>';
+}
 function carteSuite(titre, sous, attr, val) {
   return '<div class="suite"><div><span class="et">Prochaine étape</span><b>' + esc(titre) + '</b>' + (sous ? '<span class="sous">' + esc(sous) + '</span>' : '') + '</div><button class="btn" ' + attr + '="' + esc(val) + '">Ouvrir</button></div>';
 }
@@ -511,7 +546,7 @@ function suiteWinpharma() {
 }
 function vueFormations() {
   const domaines = [...new Set(D.formations.map(f => f.domaine))].sort();
-  vue.innerHTML = suiteWinpharma() + '<div class="intro"><h2>Formations Winpharma</h2><p>Apprendre à utiliser le logiciel, pas à pas. Cherchez votre difficulté ou parcourez par domaine.</p><p class="aut">Les conseils santé aux patients sont dans l\'onglet <span class="lien" data-aller="conseils">Conseils comptoir</span>.</p></div><input type="search" id="q" placeholder="Votre difficulté : rejet, promis, stock, vaccin…" value="' + esc(etat.q) + '">' +
+  vue.innerHTML = suiteWinpharma() + '<div class="intro"><h2>Formations Winpharma</h2><p>Apprendre à utiliser le logiciel, pas à pas. Cherchez votre difficulté ou parcourez par domaine.</p><p class="aut">Les conseils santé aux patients sont dans l\'onglet <span class="lien" data-onglet="conseils">Conseils comptoir</span>.</p></div><input type="search" id="q" placeholder="Votre difficulté : rejet, promis, stock, vaccin…" value="' + esc(etat.q) + '">' +
     '<div class="filtres"><select id="dom"><option value="">Tous les domaines</option>' +
     domaines.map(d => '<option' + (d === etat.domaine ? ' selected' : '') + '>' + esc(d) + '</option>').join('') + '</select>' +
     '<select id="prio"><option value="">Toutes les priorités</option><option value="1"' + (etat.prio === '1' ? ' selected' : '') + '>Prioritaires seulement</option>' +
@@ -593,11 +628,11 @@ function listerActus() {
 }
 function suiteConseils() {
   const id = CC_ORDRE.find(i => D.modules[i] && !reussi(i));
-  return id ? carteSuite(D.modules[id].titre, 'Formation de ' + D.modules[id].duree + ' avec quiz', 'data-suiteC', id) : '';
+  return id ? carteSuite(D.modules[id].titre, 'Formation de ' + D.modules[id].duree + ' avec quiz', 'data-suitec', id) : '';
 }
 function vueConseils() {
   const rubs = [...new Set(D.conseils.map(c => c.rubrique))];
-  vue.innerHTML = '<div class="intro"><h2>Conseils comptoir</h2><p>' + Object.keys(D.modules).length + ' formations santé avec quiz : bien conseiller le patient au comptoir. Elles ne remplacent ni l\'avis d\'un pharmacien ni les recommandations officielles.</p><p class="aut">Pour apprendre à utiliser le logiciel, voir l\'onglet <span class="lien" data-aller="formations">Winpharma</span>.</p></div>' +
+  vue.innerHTML = '<div class="intro"><h2>Conseils comptoir</h2><p>' + Object.keys(D.modules).length + ' formations santé avec quiz : bien conseiller le patient au comptoir. Elles ne remplacent ni l\'avis d\'un pharmacien ni les recommandations officielles.</p><p class="aut">Pour apprendre à utiliser le logiciel, voir l\'onglet <span class="lien" data-onglet="formations">Winpharma</span>.</p></div>' +
     suiteConseils() + '<div id="zj">' + blocJour(true) + '</div><input type="search" id="qc" placeholder="Chercher : otite, pilule, zona…" value="' + esc(etatC.q) + '">' +
     '<div class="filtres"><select id="rubc"><option value="">Toutes les rubriques</option>' +
     rubs.map(c => '<option' + (c === etatC.rub ? ' selected' : '') + '>' + esc(c) + '</option>').join('') + '</select></div>' +
@@ -664,7 +699,7 @@ function vueModule(id) {
   compter('/conseil/' + id, m.titre);
   const retour = '<button class="btn clair" data-retour="1">' + IC.gauche + ' Retour aux conseils comptoir</button>';
   const fc = D.conseils.find(c => c.id === id);
-  vue.innerHTML = retour + '<div class="module"><h2>' + esc(m.titre) + '</h2><div class="tags"><span class="tag">Formation</span><span class="tag">' + esc(m.duree) +
+  vue.innerHTML = retour + '<button class="btn clair" data-lien="conseil=' + esc(id) + '">Partager le lien</button><div class="module"><h2>' + esc(m.titre) + '</h2><div class="tags"><span class="tag">Formation</span><span class="tag">' + esc(m.duree) +
     '</span><span class="tag">Quiz : ' + m.quiz.length + ' questions</span></div>' +
     '<div class="somm">' + m.sections.map((x, i) => '<button data-aller="sec' + i + '"' + (/expert/i.test(x.titre) ? ' class="x">' + IC.etoile + ' ' : '>') + esc(x.titre.replace(/^\d+\.\s*/, '')) + '</button>').join('') +
       '<button data-aller="seccas">Cas au comptoir</button><button data-aller="secquiz">Quiz</button></div>' +
@@ -713,9 +748,9 @@ function corriger(id) {
 let etatV = { q: '', t: '' };
 function vueVideos() {
   const types = [...new Set(D.videos.map(v => v.type).filter(Boolean))];
-  vue.innerHTML = '<div class="intro"><h2>Vidéos Winpharma</h2><p>' + D.videos.length + ' vidéos et webinaires retenus pour la formation. Elles s\'ouvrent sur YouTube.</p></div>' +
+  vue.innerHTML = '<div class="intro"><h2>Vidéos Winpharma</h2><p>' + D.videos.length + ' vidéos et webinaires retenus pour la formation (ils s\'ouvrent sur YouTube), et ' + D.resumes.length + ' résumés de vidéos longues à lire.</p></div>' +
     '<input type="search" id="qv" aria-label="Chercher une vidéo" placeholder="Chercher : promis, vaccination, facture…" value="' + esc(etatV.q) + '">' +
-    '<div class="puces" id="tv"><button data-t="" class="' + (etatV.t ? '' : 'on') + '">Toutes</button>' + types.map(t => '<button data-t="' + esc(t) + '" class="' + (etatV.t === t ? 'on' : '') + '">' + esc(t) + '</button>').join('') + '</div>' +
+    '<div class="puces" id="tv"><button data-t="" class="' + (etatV.t ? '' : 'on') + '">Toutes</button>' + types.concat(['Résumé']).map(t => '<button data-t="' + esc(t) + '" class="' + (etatV.t === t ? 'on' : '') + '">' + esc(t) + (t === 'Résumé' ? 's' : '') + '</button>').join('') + '</div>' +
     '<div class="compte" id="comptev"></div><div id="listev"></div>';
   document.getElementById('qv').oninput = e => { etatV.q = e.target.value; listerVideos(); };
   document.getElementById('tv').onclick = e => { const b = e.target.closest('button[data-t]'); if (!b) return; etatV.t = b.dataset.t; document.querySelectorAll('#tv button').forEach(x => x.classList.toggle('on', x.dataset.t === etatV.t)); listerVideos(); };
@@ -723,11 +758,12 @@ function vueVideos() {
 }
 function listerVideos() {
   const mots = norm(etatV.q).split(/\s+/).filter(Boolean);
-  const r = D.videos.filter(v => (!etatV.t || v.type === etatV.t) && mots.every(m => norm(v.titre + ' ' + (v.type || '')).includes(m)));
-  document.getElementById('comptev').textContent = r.length + ' vidéo' + (r.length > 1 ? 's' : '');
-  document.getElementById('listev').innerHTML = r.map(v => '<div class="carte" style="cursor:auto"><h3>' + esc(v.titre) + '</h3><div class="tags">' +
+  const r = D.videos.filter(v => etatV.t !== 'Résumé' && (!etatV.t || v.type === etatV.t) && mots.every(m => norm(v.titre + ' ' + (v.type || '')).includes(m)));
+  const rs = D.resumes.map((x, i) => [x, i]).filter(([x]) => (!etatV.t || etatV.t === 'Résumé') && mots.every(m => norm(x.titre).includes(m)));
+  document.getElementById('comptev').textContent = (r.length + rs.length) + ' élément' + (r.length + rs.length > 1 ? 's' : '');
+  document.getElementById('listev').innerHTML = rs.map(([x, i]) => '<div class="carte" data-id="r' + i + '"><h3>' + esc(x.titre) + '</h3><div class="tags"><span class="tag">Résumé à lire</span></div><div class="detail">' + md(x.texte) + '</div></div>').join('') + r.map(v => '<div class="carte" style="cursor:auto"><h3>' + esc(v.titre) + '</h3><div class="tags">' +
     (v.type ? '<span class="tag">' + esc(v.type) + '</span>' : '') + (v.duree ? '<span class="tag">' + esc(v.duree) + '</span>' : '') +
-    '</div><a class="btn clair" target="_blank" rel="noopener" href="' + esc(v.url) + '">Regarder</a></div>').join('') || '<p class="note">Aucune vidéo ne correspond.</p>';
+    '</div><a class="btn clair" target="_blank" rel="noopener" href="' + esc(v.url) + '">Regarder</a></div>').join('') || '<p class="note">Aucun élément ne correspond.</p>';
 }
 function vueResumes() {
   vue.innerHTML = '<p class="note">Résumés de vidéos longues : l\'essentiel en quelques minutes de lecture.</p>' +
@@ -746,11 +782,11 @@ function vueSuivi() {
     '<p class="note">' + (D.cfg && D.cfg.url ? 'Suivi enregistré sous le prénom : ' + esc(prenom || '(non renseigné)') : 'Ce suivi est enregistré sur cet appareil uniquement.') + '</p>' +
     '<h3>Prioritaires restant à voir</h3>' + (p1.filter(f => !vus[f.id]).map(f => carteFormation(f)).join('') || '<p>Tout est vu. Bravo !</p>');
 }
-const VUES = { formations: vueFormations, actus: vueActus, conseils: vueConseils, videos: vueVideos, resumes: vueResumes, suivi: vueSuivi };
-let courante = 'formations';
+const VUES = { accueil: vueAccueil, formations: vueFormations, actus: vueActus, conseils: vueConseils, videos: vueVideos, resumes: () => { etatV.t = 'Résumé'; vueVideos(); }, suivi: vueSuivi };
+let courante = 'accueil';
 // Mesure d'audience anonyme (GoatCounter) : aucun cookie, aucun nom, aucune donnée personnelle.
 const GC = 'https://winpilot-formations.goatcounter.com/count';
-const NOMS_VUES = { formations: 'Formations Winpharma', actus: 'Actualités', conseils: 'Conseils comptoir', videos: 'Vidéos', resumes: 'Résumés', suivi: 'Mon suivi' };
+const NOMS_VUES = { accueil: 'Accueil', formations: 'Formations Winpharma', actus: 'Actualités', conseils: 'Conseils comptoir', videos: 'Vidéos', resumes: 'Résumés', suivi: 'Mon suivi' };
 const fileGC = [];
 function compter(p, t, ev) {
   const o = { path: p, title: t || p, event: !!ev };
@@ -772,7 +808,7 @@ function aller(v) {
   majNiveau();
   window.scrollTo(0, 0);
 }
-document.addEventListener('click', e => { const l = e.target.closest('[data-aller]'); if (l) { aller(l.dataset.aller); window.scrollTo(0, 0); } });
+document.addEventListener('click', e => { const l = e.target.closest('[data-onglet]'); if (l) { aller(l.dataset.onglet); window.scrollTo(0, 0); } });
 document.querySelector('nav').onclick = e => { const b = e.target.closest('button[data-v]'); if (b) aller(b.dataset.v); };
 const prog = document.createElement('div'); prog.id = 'prog'; document.body.appendChild(prog);
 const haut = document.createElement('button'); haut.id = 'haut'; haut.innerHTML = IC.haut; haut.setAttribute('aria-label', 'Remonter en haut de la page'); document.body.appendChild(haut);
@@ -793,6 +829,15 @@ vue.onclick = e => {
     try { localStorage.setItem('winpilot_qdj', JSON.stringify(qdj)); } catch (e2) {}
     compter('question-du-jour', 'Question du jour répondue', true);
     document.getElementById('zj').innerHTML = blocJour(courante === 'conseils');
+    return;
+  }
+  const lk = e.target.closest('[data-lien]');
+  if (lk) {
+    const u = location.origin + location.pathname + '#' + lk.dataset.lien;
+    const ok = () => { lk.textContent = 'Lien copié'; };
+    if (navigator.share) navigator.share({ title: document.title, url: u }).catch(() => {});
+    else if (navigator.clipboard) navigator.clipboard.writeText(u).then(ok, () => { prompt('Copiez ce lien', u); });
+    else prompt('Copiez ce lien', u);
     return;
   }
   const bm = e.target.closest('[data-mod]');
@@ -819,20 +864,34 @@ vue.onclick = e => {
   if (e.target.closest('.detail')) return;
   const sw = e.target.closest('[data-suite]');
   if (sw) {
+    if (courante !== 'formations') aller('formations');
     const c2 = document.querySelector('.carte[data-id="' + sw.dataset.suite + '"]');
     if (c2) { c2.classList.add('ouverte'); c2.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     else { etat = { q: sw.dataset.suite, domaine: '', prio: '' }; vueFormations(); }
     return;
   }
-  const sc = e.target.closest('[data-suiteC]');
-  if (sc) { vueModule(sc.dataset.suiteC); return; }
+  const sc = e.target.closest('[data-suitec]');
+  if (sc) { if (courante !== 'conseils') aller('conseils'); vueModule(sc.dataset.suitec); return; }
   const c = e.target.closest('.carte[data-id]');
   if (c) {
     c.classList.toggle('ouverte');
     if (c.classList.contains('ouverte')) { const h = c.querySelector('h3'); compter('/' + courante + '/' + c.dataset.id, h ? h.textContent : c.dataset.id); }
   }
 };
-aller('formations');
+function ouvrirLien() {
+  const m = location.hash.match(/^#(formation|conseil)=([A-Za-z0-9_-]+)/);
+  if (!m) return false;
+  if (m[1] === 'conseil' && D.modules[m[2]]) { aller('conseils'); vueModule(m[2]); return true; }
+  if (m[1] === 'formation' && D.formations.some(f => f.id === m[2])) {
+    aller('formations');
+    const c = document.querySelector('.carte[data-id="' + m[2] + '"]');
+    if (c) { c.classList.add('ouverte'); c.scrollIntoView({ block: 'start' }); }
+    return true;
+  }
+  return false;
+}
+if (!ouvrirLien()) aller('accueil');
+window.addEventListener('hashchange', ouvrirLien);
 demanderPrenom();
 chargerActus();
 </script>
