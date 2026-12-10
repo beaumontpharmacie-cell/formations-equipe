@@ -1,7 +1,56 @@
 {
  "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 60 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
- "maj": "2026-12-02",
+ "maj": "2026-12-10",
  "actus": [
+  {
+   "id": "AC49",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/10/2026",
+   "ajoute_le": "2026-12-10",
+   "retirer_le": "2027-06-10",
+   "titre": "ALD : les médicaments à service médical rendu faible ne sont plus remboursés à 100 %",
+   "a_retenir": "Depuis le 01/10/2026, ils sont remboursés à 15 %, même sur une ordonnance d'ALD. Le reste va à la complémentaire ou au patient : l'expliquer avant de facturer.",
+   "detail": "Exemples : Gaviscon, Spasfon, Météospasmyl, Dexeryl. | Rien à régler dans le logiciel, le taux s'applique tout seul. | Les autres traitements de l'ALD restent pris en charge à 100 %."
+  },
+  {
+   "id": "AC50",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/10/2026",
+   "ajoute_le": "2026-12-10",
+   "retirer_le": "2027-06-10",
+   "titre": "Culottes et coupes menstruelles remboursées avant 26 ans et en C2S",
+   "a_retenir": "Depuis le 01/10/2026 : deux produits par an, pris en charge à 60 % avant 26 ans et à 100 % en C2S. Seules les références qui ont un code LPP par marque sont facturables.",
+   "detail": "Prix limites : 19 € la culotte, 15,80 € la coupe. | Aucune pièce à numériser : le pharmacien saisit son numéro RPPS à la place du prescripteur. | Lire la carte Vitale. Demander si la patiente en a déjà retiré ailleurs dans l'année."
+  },
+  {
+   "id": "AC51",
+   "categorie": "Ruptures et remplacements",
+   "date": "03/12/2026",
+   "ajoute_le": "2026-12-10",
+   "retirer_le": "2027-06-10",
+   "titre": "Furosémide 20 et 40 mg : gélules magistrales et délivrance à l'unité",
+   "a_retenir": "Des gélules magistrales peuvent remplacer la spécialité sans nouvelle ordonnance ; elles sont remboursées à 65 %. La délivrance à l'unité des comprimés est aussi permise.",
+   "detail": "Noter le remplacement sur l'ordonnance, avec le numéro d'ordonnancier et la posologie, et prévenir le prescripteur dès la première fois. | Respecter la posologie prescrite : gélules à 20 mg ou à 40 mg. | Gélules facturées avec le code acte PMR. | La délivrance à l'unité est une possibilité, pas une obligation."
+  },
+  {
+   "id": "AC52",
+   "categorie": "Délivrance et remboursement",
+   "date": "29/08/2026",
+   "ajoute_le": "2026-12-10",
+   "retirer_le": "2027-06-10",
+   "titre": "Carte Vitale possible dès 12 ans",
+   "a_retenir": "Un mineur de 12 à 15 ans peut présenter sa propre carte Vitale, en version physique seulement. À partir de 16 ans : carte physique ou application carte Vitale."
+  },
+  {
+   "id": "AC53",
+   "categorie": "Délivrance et remboursement",
+   "date": "16/06/2026",
+   "ajoute_le": "2026-12-10",
+   "retirer_le": "2027-06-10",
+   "titre": "Finastéride 1 mg : attestation à présenter à chaque délivrance",
+   "a_retenir": "Pas de délivrance sans l'attestation annuelle d'information cosignée par le médecin et le patient, en plus de l'ordonnance. Elle est valable un an.",
+   "detail": "Obligatoire pour tous les patients depuis le 16/06/2026. | Concerne le finastéride 1 mg (chute de cheveux), pas le 5 mg. | Risques rappelés par l'ANSM : troubles psychiatriques et troubles de la fonction sexuelle. Changement d'humeur signalé par le patient : voir un pharmacien."
+  },
   {
    "id": "AC48",
    "categorie": "Vaccination",
@@ -138,15 +187,6 @@
    "retirer_le": "2027-04-22",
    "titre": "9 nouveaux groupes génériques",
    "a_retenir": "Dont Mucomyst 200 mg sachet, Solupred 5 mg, Jakavi et Xeljanz : la substitution devient possible."
-  },
-  {
-   "id": "AC05",
-   "categorie": "Ruptures et remplacements",
-   "date": "18/11/2026",
-   "ajoute_le": "2026-11-15",
-   "retirer_le": "2027-06-30",
-   "titre": "Furosémide 20 et 40 mg : remplacement possible",
-   "a_retenir": "Des gélules magistrales peuvent remplacer la spécialité sans nouvelle ordonnance. Le noter sur l'ordonnance et prévenir le prescripteur."
   },
   {
    "id": "AC06",
