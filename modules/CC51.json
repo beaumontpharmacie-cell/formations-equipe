@@ -1,0 +1,408 @@
+{
+ "id": "CC51",
+ "titre": "Constipation et hémorroïdes",
+ "duree": "12 min",
+ "maj": "10/12/2026",
+ "objectifs": [
+  "Repérer la constipation ou le saignement anal qui ne relève pas du conseil.",
+  "Choisir le laxatif selon le profil du patient et annoncer son délai d'action.",
+  "Bloquer les mauvais usages : stimulant au long cours, paraffine chez le patient fragile, antidiarrhéique sur un fécalome.",
+  "Soulager une crise hémorroïdaire en 7 jours et traiter la constipation qui l'entretient."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Constipation : avis médical",
+     "ul": [
+      "Appel au 15 : vomissements, douleurs abdominales et arrêt des gaz (occlusion possible).",
+      "Dans la journée : fièvre avec fortes douleurs du ventre.",
+      "Dans les jours qui viennent : constipation récente et marquée après 50 ans, sang ou glaires dans les selles, amaigrissement, alternance diarrhée-constipation, maladie de Crohn ou rectocolite, échec des mesures déjà prises.",
+      "Enfant : pas de laxatif sans avis médical. Femme enceinte ou qui allaite : avis du médecin ou de la sage-femme."
+     ]
+    },
+    {
+     "alerte": "Hémorroïdes : avis médical",
+     "ul": [
+      "Premier saignement anal ou saignement qui se répète : consultation pour examen proctologique, même si le patient « sait » que ce sont des hémorroïdes.",
+      "Sans attendre : selles noires, saignement abondant, douleur anale brutale et très intense, douleur avec fièvre au-dessus de 38 °C, douleur sans selles depuis plus de 48 heures.",
+      "Pas d'amélioration après 7 jours de traitement local."
+     ]
+    },
+    {
+     "p": "Repères : moins de trois selles par semaine définit la constipation ; elle est dite chronique au-delà de six mois."
+    }
+   ]
+  },
+  {
+   "titre": "2. Choisir le laxatif : lest ou osmotique d'abord",
+   "blocs": [
+    {
+     "ul": [
+      "Macrogol 4000 (sachet de 10 g), adulte et enfant à partir de 8 ans : 1 à 2 sachets par jour, plutôt le matin. Effet en 24 à 48 heures : l'annoncer, sinon le patient double la dose le soir même.",
+      "Lactulose, lactitol, sorbitol : même délai, davantage de ballonnements et de gaz.",
+      "Ispaghul (psyllium), réservé à l'adulte : 1 sachet à chaque repas principal, effet en 12 à 24 heures, maximal en 2 à 3 jours. Chaque sachet avec un grand verre d'eau (200 ml), jamais allongé ni juste avant le coucher, à 1 heure des autres médicaments.",
+      "Ispaghul contre-indiqué : troubles de la déglutition, fécalome, sténose ou occlusion, douleurs abdominales inexpliquées. Pris avec trop peu d'eau, il peut faire bouchon dans l'œsophage ou l'intestin.",
+      "Macrogol contre-indiqué : poussée sévère de maladie inflammatoire de l'intestin, occlusion ou sténose, douleurs abdominales inexpliquées."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Macrogol 4000 en sachets de 10 g",
+       "q": "Premier choix chez l'adulte, la personne âgée et le patient sous médicament constipant.",
+       "e": "Forlax, ForlaxLib, TransipegLib, DulcoSoft"
+      },
+      {
+       "t": "Classique",
+       "n": "Lactulose",
+       "q": "Alternative au macrogol ; prévenir des ballonnements les premiers jours.",
+       "e": "Duphalac, génériques"
+      },
+      {
+       "t": "Naturel",
+       "n": "Ispaghul (tégument de psyllium blond)",
+       "q": "Adulte qui boit suffisamment, sans trouble de la déglutition ; dose augmentée sur plusieurs jours.",
+       "e": "Spagulax mucilage pur, Psylia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Stimulants, paraffine, voie rectale : les pièges de délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Bisacodyl 5 mg : 1 à 2 comprimés par jour, le soir, effet en 5 à 10 heures. Pas plus de 10 jours sans avis médical. Contre-indiqué avant 6 ans ; chez l'enfant, exceptionnel et sur prescription.",
+      "Paraffine en gel oral, adulte : 1 à 3 cuillères à soupe par jour à distance des repas, effet en 6 à 8 heures, 15 jours au plus. Ne pas s'allonger dans les 2 heures qui suivent la prise.",
+      "Microlavement au sorbitol, adulte : effet en 5 à 20 minutes, parfois plus d'une heure chez le patient alité.",
+      "Voie rectale : premier choix quand la gêne est terminale (sensation de blocage, évacuation incomplète). Jamais au long cours : le réflexe d'exonération s'émousse."
+     ]
+    },
+    {
+     "alerte": "À bloquer au comptoir",
+     "ul": [
+      "Laxatif stimulant (bisacodyl, séné, bourdaine, aloès) avec un médicament à risque de torsades de pointes (amiodarone, sotalol, disopyramide, quinidiniques) : association déconseillée, la perte de potassium en est la cause.",
+      "Stimulant avec digoxine, diurétique hypokaliémiant ou corticoïde : risque d'hypokaliémie majoré, préférer un osmotique.",
+      "Bisacodyl avalé avec du lait, un antiacide ou un inhibiteur de la pompe à protons : l'enrobage se dissout trop tôt. Séparer les prises.",
+      "Paraffine : contre-indiquée en cas de troubles de la déglutition (pneumopathie par inhalation) ; prudence chez le patient alité ou qui a un reflux. Au long cours, elle réduit l'absorption des vitamines A, D, E et K.",
+      "Microlavement : à éviter pendant une poussée hémorroïdaire, une fissure anale ou une rectocolite.",
+      "Les tisanes et gélules « transit » à base de séné ou de bourdaine sont des stimulants : mêmes limites, même accoutumance."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Bisacodyl 5 mg",
+       "q": "Constipation occasionnelle de l'adulte, en dépannage de quelques jours, après contrôle de l'historique.",
+       "e": "Dulcolax, Contalax"
+      },
+      {
+       "t": "Classique",
+       "n": "Paraffine liquide en gel oral",
+       "q": "Selles dures de l'adulte autonome, sur une courte durée.",
+       "e": "Lansoÿl"
+      },
+      {
+       "t": "Classique",
+       "n": "Microlavement ou suppositoire",
+       "q": "Gêne terminale, besoin d'un effet dans l'heure.",
+       "e": "Microlax, Eductyl, suppositoires à la glycérine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Selon le profil du patient",
+   "blocs": [
+    {
+     "ul": [
+      "Médicament en cause : opioïdes (antalgiques et antitussifs), anticholinergiques (antidépresseurs tricycliques, antipsychotiques, traitements de l'incontinence urinaire, antihistaminiques H1), inhibiteurs calciques, certains antiépileptiques et médicaments de l'acidité gastrique. Ouvrir l'historique avant de délivrer.",
+      "Sous opioïde : osmotique dès le début. L'ispaghul n'y est possible que sous surveillance médicale (risque d'iléus, selon son RCP). Voir le module « L'entretien court opioïdes ».",
+      "Personne âgée : préférer l'osmotique, qui prévient le fécalome. Des écoulements liquides ou glaireux chez un patient constipé de longue date évoquent un fécalome : pas d'antidiarrhéique, médecin.",
+      "Grossesse : lest et osmotiques sont les plus sûrs ; stimulants à éviter (contractions utérines) ; paraffine à éviter ; suppositoire effervescent possible ponctuellement.",
+      "Enfant : le macrogol existe en sachets de 4 g de 6 mois à 8 ans, sur avis médical et 3 mois au plus. Constipation depuis la maternité, ventre ballonné ou prise de poids insuffisante chez un nourrisson : médecin."
+     ]
+    },
+    {
+     "cle": "Sauf avis médical, on n'associe pas et on n'alterne pas deux laxatifs de composition différente."
+    }
+   ]
+  },
+  {
+   "titre": "5. Crise hémorroïdaire : soulager en 7 jours",
+   "blocs": [
+    {
+     "ul": [
+      "Topique avec anesthésique local (lidocaïne 2 %) : applications espacées d'au moins 3 heures, 7 jours au plus, pas de cures répétées. Avant 6 ans : non ; chez l'enfant plus grand, avis médical.",
+      "Veinotonique à forte dose en cure courte : fraction flavonoïque 1 000 mg, 3 comprimés par jour pendant 4 jours puis 2 par jour pendant 3 jours, aux repas. Non évalué avant 18 ans.",
+      "Douleur : paracétamol. Un AINS est efficace mais contre-indiqué à partir du sixième mois de grossesse, et réservé à la prescription avant.",
+      "Les topiques qui contiennent un corticoïde sont sur ordonnance et ne se prolongent pas.",
+      "Toujours ajouter un laxatif de lest ou osmotique si les selles sont dures : la constipation entretient la crise."
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Demande de traitement « de fond » : les veinotoniques n'ont aucun effet préventif, et les associer entre eux n'apporte rien. Pour le choix des molécules, voir le module « Les jambes lourdes ».",
+      "Femme enceinte : les RCP de la fraction flavonoïque 1 000 mg et de la crème à la lidocaïne demandent d'éviter par précaution. Froid local, paracétamol, régulation du transit, et avis du médecin ou de la sage-femme.",
+      "Crème redemandée tous les mois : la répétition est à éviter (passage de la lidocaïne par la muqueuse) et impose un examen proctologique."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Crème ou suppositoire avec anesthésique local",
+       "q": "Crise douloureuse de l'adulte, 7 jours au plus.",
+       "e": "Titanoréine lidocaïne 2 %"
+      },
+      {
+       "t": "Classique",
+       "n": "Fraction flavonoïque purifiée 1 000 mg",
+       "q": "Crise de l'adulte, cure de 7 jours à dose dégressive.",
+       "e": "Daflon 1000, génériques de diosmine"
+      },
+      {
+       "t": "Naturel",
+       "n": "Topique protecteur aux extraits végétaux (dispositif médical)",
+       "q": "Gêne modérée ou démangeaisons, patient qui ne veut pas d'anesthésique.",
+       "e": "Cicatridine, Neofitoroid"
+      },
+      {
+       "t": "Matériel",
+       "n": "Lingettes ou mousse lavante sans savon ni parfum",
+       "q": "Toilette après chaque selle, puis séchage par tamponnement.",
+       "e": "Calmorrhoïde lingettes"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La crème calme la crise, mais c'est le laxatif doux qui évite la suivante. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Ouvrir l'historique avant tout laxatif : médicament constipant récent, amiodarone, digoxine, diurétique.",
+      "Annoncer le délai : 1 à 2 jours pour un osmotique, une nuit pour le bisacodyl, 20 minutes pour un microlavement.",
+      "Demander depuis quand le patient prend son laxatif stimulant : au-delà de 10 jours, proposer le relais par un osmotique et le médecin.",
+      "Chiffrer les fibres : viser 25 g par jour, en montant sur deux semaines pour limiter les gaz.",
+      "Devant tout saignement, poser la question : « Est-ce la première fois ? »"
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Froid local en stick réutilisable",
+       "q": "Crise douloureuse, en complément du topique ; utile pendant la grossesse, quand les médicaments sont limités.",
+       "e": "Cryochrono Hemo Coldstick"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente de 78 ans, sous amiodarone et furosémide, redemande le bisacodyl qu'elle prend « depuis des semaines ».",
+   "reponse": "Laxatif stimulant déconseillé avec l'amiodarone (torsades de pointes), et le furosémide majore la perte de potassium. Durée dépassée : 10 jours au plus. Proposer un macrogol en annonçant 24 à 48 heures de délai, et l'adresser à son médecin pour cette constipation qui dure."
+  },
+  {
+   "situation": "Un homme de 45 ans demande une crème : il a vu du sang rouge sur le papier pour la première fois et pense à des hémorroïdes.",
+   "reponse": "Un premier saignement anal impose une consultation avec examen proctologique. La crème peut accompagner, 7 jours au plus, sans retarder le rendez-vous. Laxatif osmotique si les selles sont dures."
+  },
+  {
+   "situation": "Une femme enceinte de 7 mois, en crise hémorroïdaire douloureuse, demande de l'ibuprofène et un veinotonique.",
+   "reponse": "AINS contre-indiqué depuis le sixième mois : paracétamol. Veinotonique et crème à la lidocaïne à éviter par précaution selon leurs RCP : froid local, toilette douce, et avis du médecin ou de la sage-femme. Si elle est constipée, laxatif de lest ou osmotique, jamais de stimulant."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "En combien de temps agit un laxatif osmotique comme le macrogol ?",
+   "choix": [
+    "5 à 20 minutes",
+    "5 à 10 heures",
+    "24 à 48 heures",
+    "4 à 5 jours"
+   ],
+   "bon": 2,
+   "expl": "L'effet arrive en un à deux jours. L'annoncer évite que le patient augmente la dose ou change de produit dès le premier soir."
+  },
+  {
+   "q": "Bisacodyl en conseil : quelle durée ne pas dépasser sans avis médical ?",
+   "choix": [
+    "3 jours",
+    "10 jours",
+    "1 mois",
+    "3 mois"
+   ],
+   "bon": 1,
+   "expl": "Au-delà de 10 jours, le risque est l'accoutumance et la perte de potassium."
+  },
+  {
+   "q": "Avec quoi le comprimé de bisacodyl ne doit-il pas être avalé ?",
+   "choix": [
+    "Du lait ou un antiacide",
+    "Un grand verre d'eau",
+    "Un jus de fruits frais",
+    "Un repas riche en fibres"
+   ],
+   "bon": 0,
+   "expl": "Le lait, les antiacides et les inhibiteurs de la pompe à protons dissolvent trop tôt l'enrobage gastro-résistant."
+  },
+  {
+   "q": "Chez quel patient la paraffine par voie orale est-elle contre-indiquée ?",
+   "choix": [
+    "Le patient hypertendu sous sartan",
+    "Le patient traité par lévothyroxine",
+    "Le patient asthmatique sous corticoïde inhalé",
+    "Le patient qui a des troubles de la déglutition"
+   ],
+   "bon": 3,
+   "expl": "Une fausse route d'huile de paraffine peut provoquer une pneumopathie. Prudence aussi chez le patient alité ou qui a un reflux."
+  },
+  {
+   "q": "Un patient âgé, constipé de longue date, décrit des écoulements liquides. Que faut-il évoquer ?",
+   "choix": [
+    "Une gastroentérite virale banale",
+    "Un fécalome avec fausse diarrhée",
+    "Une allergie alimentaire tardive",
+    "Une intolérance récente au lactose"
+   ],
+   "bon": 1,
+   "expl": "Le fécalome laisse passer des écoulements que le patient prend pour une diarrhée. Un antidiarrhéique aggraverait le blocage : médecin."
+  },
+  {
+   "q": "Quel est le schéma de la fraction flavonoïque 1 000 mg dans la crise hémorroïdaire ?",
+   "choix": [
+    "1 comprimé par jour pendant 30 jours",
+    "2 comprimés par jour pendant 15 jours",
+    "3 par jour pendant 4 jours, puis 2 par jour pendant 3 jours",
+    "6 par jour pendant 2 jours, puis 1 par jour pendant 5 jours"
+   ],
+   "bon": 2,
+   "expl": "Cure courte de 7 jours à dose dégressive, aux repas. Les veinotoniques n'ont pas d'effet préventif."
+  },
+  {
+   "q": "Un patient signale un saignement anal pour la première fois. Quelle est la conduite ?",
+   "choix": [
+    "Consultation pour examen proctologique",
+    "Crème pendant 7 jours, puis faire le point",
+    "Veinotonique en cure courte pour commencer",
+    "Laxatif osmotique et simple surveillance"
+   ],
+   "bon": 0,
+   "expl": "Tout premier saignement, ou tout saignement répété, doit être examiné pour écarter une autre cause, dont un polype ou un cancer colorectal."
+  },
+  {
+   "q": "Crème à la lidocaïne 2 % : quelle durée de traitement au plus ?",
+   "choix": [
+    "3 jours",
+    "7 jours",
+    "15 jours",
+    "30 jours"
+   ],
+   "bon": 1,
+   "expl": "7 jours au plus, sans cures répétées. Si les symptômes persistent, un examen proctologique est nécessaire."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : constipation de l'adulte, définition et causes",
+   "url": "https://www.ameli.fr/assure/sante/themes/constipation-adulte/definition-symptomes-facteurs-favorisants"
+  },
+  {
+   "nom": "Assurance maladie : constipation de l'adulte, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/constipation-adulte/que-faire-quand-consulter"
+  },
+  {
+   "nom": "Assurance maladie : constipation de l'enfant, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/constipation-enfant/bons-reflexes"
+  },
+  {
+   "nom": "Assurance maladie : hémorroïdes, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/hemorroides/que-faire-quand-consulter"
+  },
+  {
+   "nom": "Assurance maladie : hémorroïdes, consultation et traitement",
+   "url": "https://www.ameli.fr/assure/sante/themes/hemorroides/traitement"
+  },
+  {
+   "nom": "Vidal : les traitements de la constipation chez l'adulte",
+   "url": "https://www.vidal.fr/maladies/estomac-intestins/constipation-adulte/traitements.html"
+  },
+  {
+   "nom": "Vidal : constipation et grossesse",
+   "url": "https://www.vidal.fr/maladies/estomac-intestins/constipation-adulte/grossesse.html"
+  },
+  {
+   "nom": "Vidal Recommandations : constipation de l'adulte",
+   "url": "https://www.vidal.fr/maladies/recommandations/constipation-de-l-adulte-2484.html"
+  },
+  {
+   "nom": "Vidal : Eductyl adultes, suppositoire effervescent",
+   "url": "https://www.vidal.fr/medicaments/eductyl-suppos-effervescent-adultes-5847.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Forlax 10 g",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69298346/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Forlax 4 g",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69198794/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Spagulax mucilage pur",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64854611/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Dulcolax 5 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65323898/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Microlax",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67904304/extrait"
+  },
+  {
+   "nom": "ANSM : RCP de Lansoÿl framboise, gel oral",
+   "url": "https://agence-prd.ansm.sante.fr/php/ecodex/rcp/R0438953.htm"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Titanoréine à la lidocaïne 2 %",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61165034/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Daflon 1000 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66617130/extrait"
+  },
+  {
+   "nom": "ANSM : AINS chez les femmes enceintes (25/04/2025)",
+   "url": "https://ansm.sante.fr/actualites/anti-inflammatoires-non-steroidiens-ains-chez-les-femmes-enceintes-ameliorer-linformation-sur-les-risques-pour-un-meilleur-usage"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Constipation et hémorroïdes",
+  "a_retenir": "Laxatif de lest ou osmotique d'abord : effet en 1 à 2 jours, à annoncer au patient. | Stimulant : 10 jours au plus, jamais avec l'amiodarone ou un autre médicament à risque de torsades de pointes. | Crise hémorroïdaire : topique et veinotonique 7 jours au plus, sans effet préventif ; traiter la constipation.",
+  "orienter": "Premier saignement anal, constipation récente après 50 ans, amaigrissement, alternance diarrhée-constipation, vomissements avec arrêt des gaz, écoulements liquides chez un patient âgé constipé.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
