@@ -2,7 +2,7 @@
  "id": "CC05",
  "titre": "Le sevrage tabagique dans les populations particulières",
  "duree": "9 min",
- "maj": "28/11/2026",
+ "maj": "10/12/2026",
  "objectifs": [
   "Doser et associer les substituts nicotiniques.",
   "Adapter le conseil : grossesse, maladie cardiaque, trouble psychiatrique, adolescent.",
@@ -128,7 +128,22 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Sachets de nicotine : interdits depuis le 1er avril 2026",
+   "blocs": [
+    {
+     "ul": [
+      "Depuis le 1er avril 2026, les produits à usage oral contenant de la nicotine sont interdits en France : vente, achat, détention et usage (décret du 5 septembre 2025).",
+      "Sont visés les sachets à glisser sous la lèvre, les billes, pâtes, liquides, gommes et pastilles vendus hors du circuit du médicament.",
+      "Les substituts nicotiniques qui ont le statut de médicament ne sont pas concernés : gommes, comprimés à sucer, pastilles, sprays et patchs restent délivrés normalement."
+     ]
+    },
+    {
+     "cle": "Un ancien utilisateur de sachets qui passe au comptoir est un candidat au sevrage : c'est le moment de lui proposer un substitut nicotinique et un accompagnement."
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une envie de fumer dure 3 à 5 minutes : la gomme ou le spray sert à tenir ces minutes-là. »"
@@ -247,6 +262,17 @@
    ],
    "bon": 1,
    "expl": "Le test de Fagerström sous-estime la dépendance pendant la grossesse. L'hémodilution peut même exiger des doses plus fortes ; un petit dosage expose à l'échec."
+  },
+  {
+   "q": "Un client demande des sachets de nicotine à glisser sous la lèvre. Que répondre ?",
+   "choix": [
+    "On peut en commander",
+    "Ils sont interdits en France depuis le 1er avril 2026 ; on propose un substitut nicotinique",
+    "Ils sont réservés aux majeurs",
+    "Ils sont vendus sur ordonnance"
+   ],
+   "bon": 1,
+   "expl": "Les produits oraux nicotinés hors médicaments sont interdits depuis le 1er avril 2026. Les substituts nicotiniques, qui sont des médicaments, restent disponibles."
   }
  ],
  "sources": [
@@ -257,6 +283,10 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Service-public.gouv.fr : produits oraux contenant de la nicotine interdits au 1er avril 2026",
+   "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18450"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "id": "CC16",
  "titre": "L'ophtalmologie au comptoir",
  "duree": "14 min",
- "maj": "28/11/2026",
+ "maj": "10/12/2026",
  "objectifs": [
   "Reconnaître l'œil rouge qui ne relève pas du conseil.",
   "Choisir le bon produit pour l'œil sec, l'allergie, la conjonctivite, l'orgelet.",
@@ -301,7 +301,33 @@
    ]
   },
   {
-   "titre": "7. Le conseil d'expert",
+   "titre": "7. Atropine en collyre chez le petit enfant : attention au dosage",
+   "blocs": [
+    {
+     "ul": [
+      "Les collyres Atropine Alcon (0,3 %, 0,5 % et 1 %) ne peuvent plus être commandés. Le 0,3 %, celui des moins de 3 ans, est arrêté depuis fin décembre 2025.",
+      "Ils sont remplacés par Colirofta atropina, importé d'Espagne, en deux dosages : 5 mg/ml (soit 0,5 %) et 10 mg/ml (soit 1 %).",
+      "Le dosage est écrit en mg/ml sur la boîte, et non en pourcentage : c'est la source des erreurs. L'équivalence figure sur la contre-étiquette, sur un côté de la boîte."
+     ]
+    },
+    {
+     "alerte": "Avant 3 ans",
+     "ul": [
+      "Seul le 5 mg/ml (0,5 %) peut être délivré.",
+      "Une goutte par œil et par jour au maximum (recommandation de l'ANSM).",
+      "Les deux boîtes se ressemblent : relire la concentration à chaque délivrance et la redire aux parents."
+     ]
+    },
+    {
+     "ul": [
+      "Des flacons Alcon peuvent encore circuler jusqu'à leur péremption (mars 2027) : les deux présentations coexistent.",
+      "Signes de surdosage à faire connaître aux parents : cœur rapide, agitation, confusion ou somnolence, vomissements, constipation. Dans ce cas, avis médical sans attendre."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "8. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Douleur, vue qui baisse ou lumière insupportable : ce n'est pas pour nous, c'est l'ophtalmologue aujourd'hui. »"
@@ -421,6 +447,17 @@
    ],
    "bon": 2,
    "expl": "Rinçage immédiat et prolongé, puis urgences : les produits basiques sont les plus graves."
+  },
+  {
+   "q": "Ordonnance d'atropine en collyre pour un enfant de 2 ans. Quelle boîte de Colirofta atropina délivrer ?",
+   "choix": [
+    "10 mg/ml",
+    "5 mg/ml",
+    "L'une ou l'autre, en adaptant le nombre de gouttes",
+    "Aucune : il faut une préparation"
+   ],
+   "bon": 1,
+   "expl": "Avant 3 ans, seul le 5 mg/ml (0,5 %) est utilisable, à une goutte par œil et par jour au maximum. Le 10 mg/ml correspond à l'atropine 1 %."
   }
  ],
  "sources": [
@@ -431,6 +468,10 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "ANSM : collyres d'atropine, risques d'erreurs chez les nourrissons et les enfants de moins de 3 ans (2026)",
+   "url": "https://ansm.sante.fr/actualites/collyres-datropine-risques-derreurs-medicamenteuses-chez-les-nourrissons-et-les-enfants-de-moins-de-3-ans"
   }
  ]
 }
