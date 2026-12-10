@@ -316,5 +316,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Rougeole, oreillons et rubéole",
+  "a_retenir": "Trois maladies très contagieuses, toujours présentes faute de couverture vaccinale suffisante. | Vaccin vivant : contre-indiqué pendant la grossesse et chez l'immunodéprimé. | Vérifier le carnet : deux doses pour toute personne née depuis 1980.",
+  "orienter": "Fièvre avec éruption chez une personne non vaccinée : appeler le médecin avant de se déplacer, pour ne pas contaminer la salle d'attente.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/rougeole-oreillons-et-rubeole/",
+  "date_cahier": "27/03/2026",
+  "equipe": "oui"
+ }
 }

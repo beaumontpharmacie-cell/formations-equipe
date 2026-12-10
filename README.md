@@ -4,29 +4,53 @@ Outil de formation de l'équipe (WinPilot), commun à la Pharmacie Beaumont et �
 Site : https://beaumontpharmacie-cell.github.io/formations-equipe/
 
 ## Règle de base : ce dépôt fait foi (décision de Romain, 10/12/2026)
-- Le site en ligne est le fichier `index.html` de la branche `main`. Pousser sur `main` publie.
+- Le site en ligne est le contenu de la branche `main`. Pousser sur `main` publie.
 - Toute session commence par `git pull` et travaille sur la version du dépôt, jamais sur une copie plus ancienne.
-- On ne reconstruit pas `index.html` depuis le dossier WinPilot du PC : son générateur (`construire_app.py`) est plus ancien que le site. Le PC sert à collecter (veille du Moniteur, vérifications dans Winpharma), pas à publier.
+- Le dossier WinPilot du PC et son générateur (`construire_app.py`) ne servent plus à publier. Le PC sert à collecter (veille du Moniteur, vérifications dans Winpharma).
 - On ajoute, on ne supprime rien sauf erreur avérée. Aucune donnée de patient, aucun mot de passe.
+
+## Structure : le code d'un côté, le contenu de l'autre (depuis le 10/12/2026)
+`index.html` ne contient plus aucun contenu : seulement le code et le design de la page. À l'ouverture, la page lit les fichiers ci-dessous. Elle garde une copie du dernier contenu lu sur l'appareil, s'ouvre aussitôt avec, puis se met à jour en arrière-plan.
+
+| Fichier | Contenu | Qui l'écrit |
+| --- | --- | --- |
+| `modules/CCxx.json` | un module Conseils comptoir complet, avec sa carte (`carte`) | `outils/ajouter_module.py`, `outils/enrichir.py` |
+| `modules/ordre.json` | l'ordre d'affichage des modules, par groupe ; un module absent de cette liste n'est pas affiché | `outils/ajouter_module.py` |
+| `donnees/formations.json` | le catalogue des 71 formations Winpharma | à la main, par script |
+| `donnees/fiches.json` | le texte des fiches Winpharma (clé = identifiant de la formation) | à la main, par script |
+| `donnees/videos.json` | vidéos et résumés de vidéos | à la main, par script |
+| `donnees/site.json` | adresse et clé publique du suivi par prénom, liste des PDF hébergés dans `docs/` | à la main |
+| `actus.json` | actualités | tâche « Veille Le Moniteur des pharmacies » |
+
+Conséquences pratiques :
+- **Mettre à jour du contenu = modifier un de ces fichiers, lancer les contrôles, pousser.** On ne touche pas à `index.html`. Deux mises à jour de contenu faites en même temps ne se gênent plus (fichiers différents, une ligne par élément).
+- **Modifier le code ou le design = modifier `index.html`, puis lancer `python3 outils/version.py`** avant de pousser : il inscrit la même version dans `index.html` et dans `version.json`, ce qui fait recharger la page sur les téléphones de l'équipe.
+- Un fichier de module illisible n'empêche pas le site de s'ouvrir : le module concerné n'est simplement pas affiché, et le contrôle le signale.
+- Ne jamais mettre de clé secrète dans `donnees/site.json` : le dépôt et le site sont publics.
 
 ## Qui fait quoi
 | Rôle | Où | A besoin du PC | Écrit dans |
 | --- | --- | --- | --- |
 | Collecte (lecture du Moniteur avec l'abonnement) | tâche « Veille Le Moniteur des pharmacies » | oui | base Claude Docs, `actus.json` |
-| Fabrication (modules, quiz, corrections) | sessions et tâches dans le cloud | non | `modules/`, `index.html`, fichiers de suivi |
+| Fabrication (modules, quiz, corrections) | sessions et tâche « Réserve du Moniteur vers le site » dans le cloud | non | `modules/`, `donnees/`, fichiers de suivi |
+| Code et design | sessions dans le cloud | non | `index.html`, `version.json`, `outils/` |
 | Site | GitHub Pages | non | rien |
 
-## Contenu
-- `index.html` : l'application entière ; données dans le bloc `<script id="donnees">`.
-- `modules/CCxx.json` : les modules Conseils comptoir, un fichier chacun.
-- `actus.json` : actualités, lues en direct par le site.
-- `docs/` : PDF hébergés. `fiches/` : fiches Winpharma en texte.
+## Autres fichiers
+- `docs/` : PDF hébergés. `fiches/` : quelques fiches Winpharma en texte (historique, non lues par la page).
 - `suivi_cahiers.md` : cahiers du Moniteur intégrés (49 sur 49). `suivi_reserve.md` : réserve de fiches restant à exploiter et nouvelles formations validées.
+- `.github/workflows/controle.yml` (s'il est présent) : relance les deux contrôles à chaque publication ; GitHub prévient par courriel si l'un échoue.
 
 ## Outils (à lancer depuis la racine)
+- `outils/verifier_modules.py` : contrôle tout le contenu (modules, cartes, ordre, fichiers de `donnees/`, actualités). Doit afficher OK.
+- `outils/tester_page.js` : ouvre la page sur un serveur local, parcourt les onglets, ouvre un module (`node outils/tester_page.js CC50`). Doit afficher OK.
 - `outils/enrichir.py` : ajoute une section et des questions à un module.
-- `outils/verifier_modules.py` : contrôle les modules, doit afficher OK.
-- `outils/maj_modules.py` : recopie `modules/` dans `index.html`. Met aussi à jour la date du pied de page, la liste de secours des actualités et `version.json`. **À lancer avant toute publication qui modifie `index.html`** : c'est `version.json` qui fait recharger la page sur les téléphones de l'équipe (les actualités seules, dans `actus.json`, n'en ont pas besoin).
-- `outils/ajouter_module.py` : crée un nouveau module (fichier, carte, place dans l'ordre), seulement pour un thème validé par Romain.
-- `outils/tester_page.js` : contrôle que la page et un module s'affichent sans erreur (`node outils/tester_page.js CC50`).
+- `outils/ajouter_module.py` : crée un nouveau module (fichier avec sa carte, place dans `ordre.json`), seulement pour un thème validé par Romain.
+- `outils/version.py` : à lancer après toute modification de `index.html` (voir plus haut).
+- `outils/maj_modules.py` : gardé pour les anciennes consignes ; relance seulement le contrôle du contenu.
 - `outils/lire_base.py` : met en texte un sous-onglet de la base Claude Docs lu pendant la session (la base n'est jamais copiée ici).
+
+## Avant de pousser
+1. `python3 outils/verifier_modules.py` : OK.
+2. Si `index.html` a changé : `python3 outils/version.py`.
+3. `node outils/tester_page.js CC50` : OK.

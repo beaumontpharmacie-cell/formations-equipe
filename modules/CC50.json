@@ -316,5 +316,14 @@
    "nom": "ANSM : colchicine, signes de surdosage",
    "url": "https://ansm.sante.fr/informations-de-securite/prise-en-charge-par-colchicine-de-la-goutte-une-nouvelle-posologie-plus-faible-et-un-message-dalerte-sur-les-boites-pour-reduire-le-risque-de-surdosage"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Diarrhée aiguë de l'adulte et de l'enfant",
+  "a_retenir": "Nourrisson et jeune enfant : soluté de réhydratation d'abord, par petites prises répétées. | Lopéramide dès 15 ans, racécadotril chez l'adulte, diosmectite à partir de 2 ans. | Racécadotril déconseillé avec un IEC ou un sartan ; diarrhée sous colchicine : appeler le médecin.",
+  "orienter": "Moins de 2 ans, sang dans les selles, fièvre élevée, signes de déshydratation, patient âgé ou fragile : avis médical le jour même.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
 }

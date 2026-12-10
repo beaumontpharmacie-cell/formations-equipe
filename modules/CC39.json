@@ -247,5 +247,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Les otites",
+  "a_retenir": "Douleur : paracétamol en premier. | Pas de gouttes dans l'oreille si le tympan peut être percé, par exemple en cas d'écoulement. | L'antibiotique n'est pas systématique après 2 ans : c'est le médecin qui décide.",
+  "orienter": "Enfant de moins de 2 ans, fièvre élevée, écoulement, douleur après 48 heures, diabétique avec oreille très douloureuse : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/les-otites/",
+  "date_cahier": "17/11/2026",
+  "equipe": "oui"
+ }
 }

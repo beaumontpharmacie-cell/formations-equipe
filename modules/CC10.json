@@ -303,5 +303,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Les biosimilaires",
+  "a_retenir": "Un biosimilaire n'est pas un générique : c'est un médicament biologique équivalent, avec ses propres études. | À la substitution : montrer le nouveau stylo ou la nouvelle seringue, avec le dispositif de démonstration si possible. | Noter la substitution et rassurer : le retour au produit initial reste possible.",
+  "orienter": "Patient en difficulté avec le nouveau dispositif : en parler à un pharmacien.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/les-biosimilaires/",
+  "date_cahier": "12/09/2025",
+  "equipe": "oui"
+ }
 }

@@ -249,5 +249,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Le mésusage de l’alcool",
+  "a_retenir": "Repères : pas plus de 10 verres par semaine, pas plus de 2 par jour, et des jours sans alcool. | Toute réduction est déjà un progrès : valoriser sans juger. | Un arrêt brutal chez une personne dépendante peut être dangereux : il se prépare avec le médecin.",
+  "orienter": "Tremblements, sueurs, agitation à l'arrêt : médecin en urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/le-mesusage-de-lalcool/",
+  "date_cahier": "23/01/2026",
+  "equipe": "oui"
+ }
 }

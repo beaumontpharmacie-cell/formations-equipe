@@ -296,5 +296,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Le diabète de type 1",
+  "a_retenir": "Insuline lente et insuline rapide aux repas, ou pompe : jamais d'arrêt de l'insuline. | Toujours avoir du sucre sur soi ; l'entourage doit connaître les signes d'hypoglycémie. | Inspection quotidienne des pieds et suivi annuel des complications.",
+  "orienter": "Soif intense, nausées, haleine fruitée, respiration rapide : urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/le-diabete-de-type-1/",
+  "date_cahier": "12/12/2025",
+  "equipe": "oui"
+ }
 }

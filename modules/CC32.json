@@ -260,5 +260,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La polyarthrite rhumatoïde",
+  "a_retenir": "Le traitement de fond se prend même sans douleur ; son effet se juge après plusieurs semaines. | Méthotrexate : une prise par semaine, toujours le même jour. | L'arrêt du tabac améliore l'évolution de la maladie.",
+  "orienter": "Fièvre, toux, essoufflement ou infection sous traitement de fond : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-polyarthrite-rhumatoide/",
+  "date_cahier": "01/12/2025",
+  "equipe": "oui"
+ }
 }

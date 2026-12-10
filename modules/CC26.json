@@ -245,5 +245,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La greffe rénale",
+  "a_retenir": "Traitement antirejet à vie, à heure fixe, sans aucun oubli. | Les formes à libération immédiate et prolongée du tacrolimus ne sont pas interchangeables. | Interactions très nombreuses : aucune automédication, aucune plante, pas de pamplemousse sans avis.",
+  "orienter": "Fièvre, diminution des urines, oubli de plusieurs prises : centre de greffe.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-greffe-renale/",
+  "date_cahier": "04/06/2026",
+  "equipe": "oui"
+ }
 }

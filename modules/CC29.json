@@ -244,5 +244,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La maladie thromboembolique veineuse",
+  "a_retenir": "Phlébite et embolie pulmonaire : le traitement anticoagulant dure plusieurs mois, sans interruption. | La compression limite les séquelles après une phlébite. | Situations à risque : chirurgie récente, immobilisation, pilule combinée, grossesse, cancer.",
+  "orienter": "Mollet douloureux et gonflé, essoufflement brutal, douleur dans la poitrine : 15.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-maladie-thromboembolique-veineuse/",
+  "date_cahier": "02/02/2026",
+  "equipe": "oui"
+ }
 }

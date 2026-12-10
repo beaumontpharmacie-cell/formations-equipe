@@ -229,5 +229,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La dysfonction érectile",
+  "a_retenir": "Sujet à aborder sans gêne : il peut révéler un problème cardiovasculaire. | Les traitements à la demande n'agissent qu'avec une stimulation ; il faut plusieurs essais avant de parler d'échec. | Vérifier l'absence de dérivés nitrés dans le traitement.",
+  "orienter": "Trouble installé depuis plus de 3 mois sans bilan récent : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-dysfonction-erectile/",
+  "date_cahier": "21/10/2026",
+  "equipe": "oui"
+ }
 }

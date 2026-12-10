@@ -248,5 +248,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La mucoviscidose",
+  "a_retenir": "Maladie génétique suivie dans des centres spécialisés ; elle concerne aujourd'hui aussi beaucoup d'adultes. | Les traitements récents ont transformé le pronostic, mais tous les patients n'y sont pas éligibles. | Rôle de l'officine : disponibilité des traitements et vérification des interactions.",
+  "orienter": "",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-mucoviscidose/",
+  "date_cahier": "21/09/2026",
+  "equipe": "oui"
+ }
 }

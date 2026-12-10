@@ -301,5 +301,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Médicaments à dispensation particulière : mentions et documents obligatoires",
+  "a_retenir": "Certains médicaments ne se délivrent qu'avec une mention précise sur l'ordonnance ou un document du patient (carnet, attestation). | Exemples : clozapine (numération sanguine datée), capécitabine (recherche du déficit en DPD), certains progestatifs (suivi par IRM). | Avant de délivrer : vérifier la mention, la qualité du prescripteur et la date ; reporter la délivrance sur le carnet si besoin.",
+  "orienter": "Mention absente ou périmée : ne pas délivrer sans l'avis d'un pharmacien.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/medicaments-a-dispensation-particuliere-mentions-et-documents-obligatoires/",
+  "date_cahier": "11/05/2026",
+  "equipe": "oui"
+ }
 }

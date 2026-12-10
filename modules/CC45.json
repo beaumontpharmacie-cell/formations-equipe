@@ -259,5 +259,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Médicaments à surveiller",
+  "sujet": "Les antiarythmiques",
+  "a_retenir": "Amiodarone : protection solaire indispensable ; signaler fatigue, prise ou perte de poids, palpitations. | Flécaïnide : troubles de la vision possibles, prudence au volant. | Bêtabloquants : cauchemars possibles ; jamais d'arrêt brutal.",
+  "orienter": "Malaise, essoufflement, palpitations nouvelles : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-iatrogenie/les-antiarythmiques/",
+  "date_cahier": "06/11/2024",
+  "equipe": "oui"
+ }
 }

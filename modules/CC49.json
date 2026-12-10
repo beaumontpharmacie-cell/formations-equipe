@@ -259,5 +259,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Médicaments à surveiller",
+  "sujet": "Les antiépileptiques",
+  "a_retenir": "Ne jamais interrompre le traitement : un oubli répété peut déclencher une crise. | Plusieurs antiépileptiques diminuent l'efficacité de la pilule : vérifier la contraception. | Valproate et topiramate chez la femme en âge d'avoir des enfants : attestation annuelle et prescription spécialisée à contrôler.",
+  "orienter": "Fièvre, jaunisse, éruption cutanée, idées noires ou projet de grossesse : médecin rapidement.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-iatrogenie/les-antiepileptiques/",
+  "date_cahier": "11/09/2026",
+  "equipe": "oui"
+ }
 }

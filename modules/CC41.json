@@ -232,5 +232,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "L’herpès",
+  "a_retenir": "Bouton de fièvre : contagieux dès les premiers picotements et jusqu'à la guérison complète. | Ne pas toucher, ne pas embrasser, linge de toilette personnel. | Les crèmes antivirales ont peu d'intérêt ; le traitement par comprimés relève du médecin.",
+  "orienter": "Atteinte de l'œil, nourrisson, personne immunodéprimée, femme enceinte, ou plus de 6 poussées par an : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/lherpes/",
+  "date_cahier": "03/02/2025",
+  "equipe": "oui"
+ }
 }

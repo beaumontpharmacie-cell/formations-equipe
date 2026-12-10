@@ -250,5 +250,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La maladie rénale chronique",
+  "a_retenir": "Maladie silencieuse : le dépistage concerne surtout les diabétiques et les hypertendus. | Automédication : pas d'anti-inflammatoire. | Vérifier les doses des médicaments éliminés par le rein avec un pharmacien.",
+  "orienter": "Œdèmes, grande fatigue, diminution des urines : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-maladie-renale-chronique/",
+  "date_cahier": "10/10/2025",
+  "equipe": "oui"
+ }
 }

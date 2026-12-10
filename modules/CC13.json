@@ -276,5 +276,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "L’accompagnement du patient hypertendu",
+  "a_retenir": "Automédication : pas de vasoconstricteur contre le rhume, éviter les comprimés effervescents riches en sel. | L'automesure à domicile est plus fiable que la mesure au cabinet ; le seuil à la maison est de 135/85 en moyenne. | Écouter les plaintes : toux sèche, chevilles gonflées, fatigue ou confusion peuvent venir du traitement.",
+  "orienter": "Toux persistante, œdèmes, confusion ou malaise sous traitement : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/laccompagnement-du-patient-hypertendu/",
+  "date_cahier": "13/11/2025",
+  "equipe": "oui"
+ }
 }

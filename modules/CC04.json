@@ -239,5 +239,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "La coqueluche",
+  "a_retenir": "La protection ne dure pas : ni la maladie ni le vaccin ne protègent à vie. | Y penser devant une toux qui dure plus d'une semaine, surtout avec un nourrisson dans l'entourage. | Vérifier les rappels de l'entourage d'un nouveau-né et la vaccination pendant la grossesse.",
+  "orienter": "Toux persistante au contact d'un nourrisson, ou toute toux du nourrisson de moins de 3 mois : médecin sans attendre.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/la-coqueluche/",
+  "date_cahier": "16/01/2026",
+  "equipe": "oui"
+ }
 }

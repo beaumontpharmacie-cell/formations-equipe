@@ -240,5 +240,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La dermatite atopique",
+  "a_retenir": "Émollient tous les jours sur toute la peau, même en dehors des poussées. | Dermocorticoïde pendant les poussées, une fois par jour jusqu'à disparition des plaques, sans crainte. | Repère de quantité : une phalange de crème couvre la surface de deux paumes.",
+  "orienter": "Plaques qui suintent, croûtes jaunes, fièvre, ou poussées qui ne cèdent pas : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-dermatite-atopique/",
+  "date_cahier": "13/07/2026",
+  "equipe": "oui"
+ }
 }

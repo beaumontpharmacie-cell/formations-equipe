@@ -246,5 +246,14 @@
    "nom": "ANSM : la vaccination contre les méningocoques",
    "url": "https://ansm.sante.fr/dossiers-thematiques/la-vaccination-pilier-de-la-prevention-contre-les-meningocoques"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Les infections à méningocoques",
+  "a_retenir": "Infection rare mais grave, qui touche surtout le nourrisson, l'adolescent et le jeune adulte. | Les recommandations de vaccination ont évolué : vérifier le carnet des nourrissons et des adolescents. | La transmission demande un contact proche et prolongé.",
+  "orienter": "Fièvre avec taches rouges ou violacées qui ne s'effacent pas à la pression : appeler le 15.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/les-infections-a-meningocoques/",
+  "date_cahier": "18/02/2025",
+  "equipe": "oui"
+ }
 }

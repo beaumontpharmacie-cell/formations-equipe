@@ -1,0 +1,73 @@
+{
+ "_mode_emploi": "Ordre d'affichage des Conseils comptoir, groupe par groupe. Un module absent de cette liste n'est pas affiché. Outil : outils/ajouter_module.py.",
+ "groupes": [
+  {
+   "titre": "Les plus courants au comptoir",
+   "texte": "Les situations que l'équipe rencontre le plus souvent.",
+   "ids": [
+    "CC50",
+    "CC02",
+    "CC07",
+    "CC39",
+    "CC12",
+    "CC16",
+    "CC14",
+    "CC35",
+    "CC13",
+    "CC03",
+    "CC46",
+    "CC37",
+    "CC41",
+    "CC47",
+    "CC05",
+    "CC24"
+   ]
+  },
+  {
+   "titre": "Fréquents",
+   "texte": "Traitements et conseils réguliers.",
+   "ids": [
+    "CC17",
+    "CC10",
+    "CC08",
+    "CC09",
+    "CC42",
+    "CC45",
+    "CC22",
+    "CC38",
+    "CC33",
+    "CC29",
+    "CC20",
+    "CC11",
+    "CC04",
+    "CC48",
+    "CC49",
+    "CC19",
+    "CC15",
+    "CC34",
+    "CC40",
+    "CC21"
+   ]
+  },
+  {
+   "titre": "Situations plus rares",
+   "texte": "Pathologies spécialisées et cas particuliers, à voir quand le cas se présente.",
+   "ids": [
+    "CC06",
+    "CC18",
+    "CC44",
+    "CC25",
+    "CC27",
+    "CC28",
+    "CC31",
+    "CC36",
+    "CC43",
+    "CC23",
+    "CC26",
+    "CC30",
+    "CC32",
+    "CC01"
+   ]
+  }
+ ]
+}

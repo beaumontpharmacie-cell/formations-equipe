@@ -476,5 +476,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Oncologie : soins de la peau, des phanères et des muqueuses",
+  "a_retenir": "Avant la chimiothérapie : ongles courts, sans faux ongles ni vernis permanent ; bilan chez le dentiste et le pédicure. | Pendant le traitement : toilette douce sans savon, brosse à dents très souple, hydratation de la peau, des lèvres et des ongles, protection solaire très haute. | À éviter : produits alcoolisés, dissolvant à l'acétone, vernis semi-permanent, appareils chauffants pour les cheveux.",
+  "orienter": "Toute lésion douloureuse de la bouche, de la peau ou des ongles : en parler à l'équipe d'oncologie.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/oncologie-soins-de-la-peau-des-phaneres-et-des-muqueuses/",
+  "date_cahier": "04/07/2026",
+  "equipe": "oui"
+ }
 }

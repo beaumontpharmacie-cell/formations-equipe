@@ -256,5 +256,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Médicaments à surveiller",
+  "sujet": "Les antipsychotiques",
+  "a_retenir": "Constipation fréquente et à prendre au sérieux : fibres, eau, laxatif doux si besoin. | Surveiller le poids dès le premier mois ; se lever lentement pour éviter les vertiges. | Attention aux associations qui agissent sur le rythme cardiaque : signaler toute automédication.",
+  "orienter": "Constipation de plusieurs jours avec ventre gonflé, fièvre sous clozapine, mouvements anormaux : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-iatrogenie/les-antipsychotiques/",
+  "date_cahier": "20/03/2026",
+  "equipe": "oui"
+ }
 }

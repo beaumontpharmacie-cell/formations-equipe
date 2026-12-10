@@ -352,5 +352,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Les jambes lourdes",
+  "a_retenir": "Bouger, surélever les jambes, éviter la chaleur, limiter le surpoids. | La compression est le traitement de référence : elle se met le matin et se garde la journée. | Veinotoniques : bénéfice modeste, en cures lors des poussées.",
+  "orienter": "Jambe rouge, chaude, gonflée et douloureuse d'un seul côté : médecin en urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/les-jambes-lourdes/",
+  "date_cahier": "10/09/2025",
+  "equipe": "oui"
+ }
 }

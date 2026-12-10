@@ -395,5 +395,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "La contraception hormonale régulière",
+  "a_retenir": "Pilule combinée : un oubli se rattrape dans les 12 heures. | Au-delà : prendre le comprimé oublié, continuer la plaquette, et proposer la contraception d'urgence s'il y a eu un rapport dans les 5 jours précédents. | Vomissement dans les 4 heures après la prise : reprendre un comprimé.",
+  "orienter": "Douleur du mollet, essoufflement, maux de tête inhabituels sous pilule combinée : avis médical rapide.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/la-contraception-hormonale-reguliere/",
+  "date_cahier": "16/11/2025",
+  "equipe": "oui"
+ }
 }

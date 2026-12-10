@@ -332,5 +332,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "L’entretien court opioïdes",
+  "a_retenir": "Concerne l'adulte sous opioïde faible (codéine, tramadol, poudre d'opium) dès le premier renouvellement. | Messages : constipation et somnolence fréquentes, pas d'alcool, ne pas augmenter les doses seul, ne pas arrêter brutalement. | Parler de la naloxone, l'antidote du surdosage, disponible sans ordonnance.",
+  "orienter": "Doses qui augmentent, ordonnances multiples, usage pour dormir ou contre l'anxiété : en parler à un pharmacien.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/lentretien-court-opioides/",
+  "date_cahier": "20/02/2026",
+  "equipe": "oui"
+ }
 }

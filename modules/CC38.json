@@ -236,5 +236,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Les douleurs neuropathiques",
+  "a_retenir": "Brûlures, décharges électriques, fourmillements : les antalgiques habituels soulagent peu. | Le traitement repose sur certains antidépresseurs et antiépileptiques, à dose progressive. | L'effet demande plusieurs semaines : encourager à poursuivre.",
+  "orienter": "Somnolence importante, vertiges ou chutes après une augmentation de dose : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/les-douleurs-neuropathiques/",
+  "date_cahier": "25/08/2025",
+  "equipe": "oui"
+ }
 }

@@ -242,5 +242,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La maladie de Crohn",
+  "a_retenir": "Maladie chronique par poussées : diarrhée, douleurs, grande fatigue. | Le traitement de fond se poursuit en dehors des poussées. | Pas d'anti-inflammatoire en automédication ; l'arrêt du tabac améliore l'évolution.",
+  "orienter": "Sang dans les selles, fièvre, douleur ou écoulement autour de l'anus : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/maladie-de-crohn/",
+  "date_cahier": "04/03/2025",
+  "equipe": "oui"
+ }
 }

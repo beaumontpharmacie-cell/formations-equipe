@@ -354,5 +354,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Orthopédie : haut du corps",
+  "a_retenir": "Une orthèse n'est efficace que si elle est portée : prendre les mesures avec soin et toujours faire essayer. | Expliquer quand la porter, comment la mettre, comment l'entretenir. | Le sur-mesure est réservé aux titulaires du DU d'orthopédie.",
+  "orienter": "Douleur qui augmente, fourmillements ou marques sous l'orthèse : revoir le réglage, puis le médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/orthopedie-haut-du-corps/",
+  "date_cahier": "24/04/2026",
+  "equipe": "oui"
+ }
 }

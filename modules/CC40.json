@@ -259,5 +259,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Les troubles bipolaires",
+  "a_retenir": "Le traitement se prend même quand tout va bien : il évite les rechutes. | Lithium : pas d'anti-inflammatoire en automédication ; bien s'hydrater. | Signaler toute modification du sommeil ou de l'humeur.",
+  "orienter": "Tremblements marqués, diarrhée, confusion sous lithium, ou idées suicidaires : urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/les-troubles-bipolaires/",
+  "date_cahier": "16/11/2026",
+  "equipe": "oui"
+ }
 }

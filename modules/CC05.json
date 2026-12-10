@@ -288,5 +288,14 @@
    "nom": "Service-public.gouv.fr : produits oraux contenant de la nicotine interdits au 1er avril 2026",
    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18450"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Le sevrage tabagique dans les populations particulières",
+  "a_retenir": "Femme enceinte : les substituts nicotiniques sont possibles, à dose suffisante. | Adolescent : substituts possibles, créer la confiance avant de conseiller. | L'arrêt du tabac modifie l'effet de certains médicaments : le signaler à un pharmacien.",
+  "orienter": "",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/le-sevrage-tabagique-dans-les-populations-particulieres/",
+  "date_cahier": "24/10/2024",
+  "equipe": "oui"
+ }
 }

@@ -229,5 +229,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La drépanocytose",
+  "a_retenir": "Prévenir les crises : boire beaucoup, éviter le froid, l'effort intense, l'altitude, l'alcool et le tabac. | Pas de corticoïdes sans avis spécialisé. | Vérifier la vaccination et l'antibiotique de prévention chez l'enfant.",
+  "orienter": "Douleur qui résiste aux antalgiques prescrits, fièvre, pâleur ou essoufflement brutal : urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-drepanocytose/",
+  "date_cahier": "17/06/2026",
+  "equipe": "oui"
+ }
 }

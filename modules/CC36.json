@@ -214,5 +214,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Le vitiligo",
+  "a_retenir": "Maladie non contagieuse, au fort retentissement psychologique. | Plus le traitement est précoce, mieux la peau se repigmente. | Protection solaire sur les zones dépigmentées.",
+  "orienter": "Taches qui s'étendent, démangent ou apparaissent en petits points blancs : dermatologue rapidement.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/le-vitiligo/",
+  "date_cahier": "05/12/2025",
+  "equipe": "oui"
+ }
 }

@@ -309,5 +309,14 @@
    "nom": "ANSM : anticoagulants",
    "url": "https://ansm.sante.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Médicaments à surveiller",
+  "sujet": "Les anticoagulants oraux",
+  "a_retenir": "Le patient sous AVK doit connaître son INR cible. | En cas d'oubli, le délai de rattrapage dépend du médicament : demander à un pharmacien, ne jamais doubler la dose. | Pas d'anti-inflammatoire ni d'aspirine en automédication.",
+  "orienter": "Saignement inhabituel, fatigue avec pâleur, mollet douloureux, essoufflement, trouble de la parole : urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-iatrogenie/anticoagulants-oraux/",
+  "date_cahier": "11/04/2025",
+  "equipe": "oui"
+ }
 }

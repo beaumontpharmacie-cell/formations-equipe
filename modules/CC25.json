@@ -236,5 +236,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La dégénérescence maculaire liée à l’âge",
+  "a_retenir": "Autosurveillance régulière, un œil après l'autre, avec la grille d'Amsler. | Arrêt du tabac et alimentation riche en oméga-3. | Après une injection dans l'œil : douleur, rougeur ou baisse de vision qui augmentent doivent alerter.",
+  "orienter": "Lignes qui ondulent, tache au centre de la vision, baisse brutale : ophtalmologiste en urgence.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-degenerescence-maculaire-liee-a-lage/",
+  "date_cahier": "19/09/2025",
+  "equipe": "oui"
+ }
 }

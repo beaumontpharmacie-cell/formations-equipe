@@ -297,5 +297,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "L’épilepsie de l’enfant",
+  "a_retenir": "Le traitement se donne à heure fixe ; pas d'arrêt sans avis médical. | Ne pas changer de marque ou de forme sans accord du médecin. | Le sport est encouragé, hors activités à risque en cas de crise.",
+  "orienter": "Crise qui dure plus de 5 minutes ou crises qui se répètent : 15.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/lepilepsie-de-lenfant/",
+  "date_cahier": "25/11/2024",
+  "equipe": "oui"
+ }
 }

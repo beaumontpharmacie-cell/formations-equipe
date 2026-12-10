@@ -1,0 +1,485 @@
+{
+ "videos": [
+  {
+   "id": "QzJWKcdw_GE",
+   "titre": "Formation perfectionnement winAutopilote",
+   "duree": "28:25",
+   "type": "Formation",
+   "url": "https://www.youtube.com/watch?v=QzJWKcdw_GE",
+   "liee": ""
+  },
+  {
+   "id": "-tFBRwkq9RY",
+   "titre": "La minute démo - Les promis",
+   "duree": "1:02",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=-tFBRwkq9RY",
+   "liee": ""
+  },
+  {
+   "id": "xIdpnWCCAvs",
+   "titre": "La minute démo - Ajouter une mutuelle dans Winpharma",
+   "duree": "1:28",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=xIdpnWCCAvs",
+   "liee": ""
+  },
+  {
+   "id": "kF8CNrO9akI",
+   "titre": "La minute démo - Le plan de posologie",
+   "duree": "1:21",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=kF8CNrO9akI",
+   "liee": ""
+  },
+  {
+   "id": "NttFOLLYi4o",
+   "titre": "La minute démo - Génériques et princeps",
+   "duree": "0:59",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=NttFOLLYi4o",
+   "liee": ""
+  },
+  {
+   "id": "DDoEukYrYyI",
+   "titre": "La minute démo - Accès à la monographie",
+   "duree": "1:06",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=DDoEukYrYyI",
+   "liee": ""
+  },
+  {
+   "id": "fQqMmT9t9ic",
+   "titre": "La minute démo - Passer d'une vente simple à une vente ordonnance",
+   "duree": "1:11",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=fQqMmT9t9ic",
+   "liee": ""
+  },
+  {
+   "id": "1HGhl0FXYNQ",
+   "titre": "La recherche intuitive des produits en facturation",
+   "duree": "1:41",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=1HGhl0FXYNQ",
+   "liee": ""
+  },
+  {
+   "id": "2484vXzIHpA",
+   "titre": "Tableau de bord de génialitude (performances winAutopilote)",
+   "duree": "1:10",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=2484vXzIHpA",
+   "liee": ""
+  },
+  {
+   "id": "DA1Lq4Qp3-M",
+   "titre": "Zoom sur les Bilans de prévention (Rencontres 2026)",
+   "duree": "13:34",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=DA1Lq4Qp3-M",
+   "liee": ""
+  },
+  {
+   "id": "MHHzevPan9k",
+   "titre": "Bilans de prévention intégrés au comptoir",
+   "duree": "2:17",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=MHHzevPan9k",
+   "liee": ""
+  },
+  {
+   "id": "X-4W4CQ4p_g",
+   "titre": "Zoom sur le suivi des remises génériques (Rencontres 2026)",
+   "duree": "10:51",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=X-4W4CQ4p_g",
+   "liee": ""
+  },
+  {
+   "id": "Z4ixMtIbzKE",
+   "titre": "Zoom sur la délivrance éclairée (Rencontres 2026)",
+   "duree": "8:02",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=Z4ixMtIbzKE",
+   "liee": ""
+  },
+  {
+   "id": "Sp0-6DiGGH4",
+   "titre": "Zoom sur WAP Baisse de prix (Rencontres 2026)",
+   "duree": "8:23",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=Sp0-6DiGGH4",
+   "liee": ""
+  },
+  {
+   "id": "GVHVfwEwgR4",
+   "titre": "Zoom sur Winpharma x Vidal",
+   "duree": "9:36",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=GVHVfwEwgR4",
+   "liee": ""
+  },
+  {
+   "id": "EUpK65vVmIY",
+   "titre": "Zoom sur les avancées winPrescription",
+   "duree": "12:37",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=EUpK65vVmIY",
+   "liee": ""
+  },
+  {
+   "id": "9ogBUVlKvMc",
+   "titre": "Zoom sur Zone Robot",
+   "duree": "3:26",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=9ogBUVlKvMc",
+   "liee": ""
+  },
+  {
+   "id": "96UiL3DUWfY",
+   "titre": "Zoom sur winQuota",
+   "duree": "4:47",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=96UiL3DUWfY",
+   "liee": ""
+  },
+  {
+   "id": "zMnOqnkn1Ds",
+   "titre": "Zoom sur winFacture",
+   "duree": "6:16",
+   "type": "Nouveauté",
+   "url": "https://www.youtube.com/watch?v=zMnOqnkn1Ds",
+   "liee": ""
+  },
+  {
+   "id": "9FLZuzxdIdw",
+   "titre": "Retours aux fournisseurs et avoirs (webinaire)",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=9FLZuzxdIdw",
+   "liee": ""
+  },
+  {
+   "id": "nEj7NPQCDlE",
+   "titre": "Gestion des RDV vaccination - Part 2",
+   "duree": "2:11",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=nEj7NPQCDlE",
+   "liee": ""
+  },
+  {
+   "id": "hXVi4CB-eOI",
+   "titre": "Gestion RDV vaccination dans Winpharma",
+   "duree": "1:34",
+   "type": "Tuto",
+   "url": "https://www.youtube.com/watch?v=hXVi4CB-eOI",
+   "liee": ""
+  },
+  {
+   "id": "Dx19YG5D5Mk",
+   "titre": "Spécial Été : ventes associées avec winProduitsConseil",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=Dx19YG5D5Mk",
+   "liee": "PX03"
+  },
+  {
+   "id": "cCzEqNOWhCg",
+   "titre": "winAutopilote Giphar en action",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=cCzEqNOWhCg",
+   "liee": ""
+  },
+  {
+   "id": "i7YE0NIiYPw",
+   "titre": "La gestion des produits remplacés",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=i7YE0NIiYPw",
+   "liee": "ST09"
+  },
+  {
+   "id": "OzQpwUYcPTI",
+   "titre": "Indicateurs winAutopilote : agir efficacement !",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=OzQpwUYcPTI",
+   "liee": "ST02"
+  },
+  {
+   "id": "EAeDpO8KNzw",
+   "titre": "winLocation : gérer vos locations",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=EAeDpO8KNzw",
+   "liee": "FA06"
+  },
+  {
+   "id": "nUGnGVm1U58",
+   "titre": "Réforme fauteuils roulants",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=nUGnGVm1U58",
+   "liee": "FA05"
+  },
+  {
+   "id": "QshJ_H33PFQ",
+   "titre": "Comprendre la facturation – Partie 2",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=QshJ_H33PFQ",
+   "liee": "FA01"
+  },
+  {
+   "id": "WLk41KRR-5A",
+   "titre": "Les clés pour digitaliser votre officine",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=WLk41KRR-5A",
+   "liee": ""
+  },
+  {
+   "id": "TpdG-dZQf0I",
+   "titre": "L'essentiel de Winpharma",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=TpdG-dZQf0I",
+   "liee": ""
+  },
+  {
+   "id": "I64VvwjSIhk",
+   "titre": "Maximiser les bénéfices de l'automatisation",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=I64VvwjSIhk",
+   "liee": "ST03"
+  },
+  {
+   "id": "rhjUQR2cDQ8",
+   "titre": "winVenteMobile",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=rhjUQR2cDQ8",
+   "liee": ""
+  },
+  {
+   "id": "muulGvq693k",
+   "titre": "Réussir ses premiers pas sur Winpharma",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=muulGvq693k",
+   "liee": "base"
+  },
+  {
+   "id": "Ry6K_YE-K6I",
+   "titre": "Comment gagner 8h par semaine ?",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=Ry6K_YE-K6I",
+   "liee": ""
+  },
+  {
+   "id": "mYwE6aeddb4",
+   "titre": "7 raisons de passer à l'auto réception",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=mYwE6aeddb4",
+   "liee": ""
+  },
+  {
+   "id": "WfmNnA1S7CE",
+   "titre": "Dites adieu aux ruptures génériques",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=WfmNnA1S7CE",
+   "liee": ""
+  },
+  {
+   "id": "_iHCz5u-Vos",
+   "titre": "Automatisation des commandes directes",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=_iHCz5u-Vos",
+   "liee": ""
+  },
+  {
+   "id": "dsaMEVYbSiQ",
+   "titre": "Mise en place de winAutopilote",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=dsaMEVYbSiQ",
+   "liee": "ST03"
+  },
+  {
+   "id": "7nhjzau_ttY",
+   "titre": "Automatisez vos commandes et ruptures génériques",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=7nhjzau_ttY",
+   "liee": ""
+  },
+  {
+   "id": "TpdG-dZQf0I",
+   "titre": "L'essentiel de Winpharma en 20 min",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=TpdG-dZQf0I",
+   "liee": ""
+  },
+  {
+   "id": "99aTOWCnJQo",
+   "titre": "Maîtriser les coupons Nifty",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=99aTOWCnJQo",
+   "liee": ""
+  },
+  {
+   "id": "ZmmNf8W0aEQ",
+   "titre": "Comprendre la facturation – Partie 1",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=ZmmNf8W0aEQ",
+   "liee": "FA01"
+  },
+  {
+   "id": "Bs237RDmLyo",
+   "titre": "Les missions du pharmacien 2025",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=Bs237RDmLyo",
+   "liee": "MI03"
+  },
+  {
+   "id": "ypfCe4oHRWE",
+   "titre": "Utilisation et gestion du DMP",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=ypfCe4oHRWE",
+   "liee": "SG02"
+  },
+  {
+   "id": "ILOlRiIBAEU",
+   "titre": "Retours d'expériences E-prescription",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=ILOlRiIBAEU",
+   "liee": "SG01"
+  },
+  {
+   "id": "ctaMXcPpYJU",
+   "titre": "Utilisation de la E-prescription",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=ctaMXcPpYJU",
+   "liee": "SG01"
+  },
+  {
+   "id": "9poD9Jb1Tf4",
+   "titre": "Bonnes pratiques contre la cybermalveillance",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=9poD9Jb1Tf4",
+   "liee": "SE02"
+  },
+  {
+   "id": "cR4tBCRK_Qo",
+   "titre": "L'aide de Winpharma au quotidien",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=cR4tBCRK_Qo",
+   "liee": "PR03"
+  },
+  {
+   "id": "VyQP-XvtDl4",
+   "titre": "Gestion des entretiens pharmaceutiques",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=VyQP-XvtDl4",
+   "liee": "MI01"
+  },
+  {
+   "id": "CW1GfQjJ-z0",
+   "titre": "Gestion des stupéfiants",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=CW1GfQjJ-z0",
+   "liee": "RG01"
+  },
+  {
+   "id": "7LM1eIg6TyM",
+   "titre": "Utilisation des filtres",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=7LM1eIg6TyM",
+   "liee": "FI01"
+  },
+  {
+   "id": "gbL50363p3I",
+   "titre": "Gestion des clients en compte",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=gbL50363p3I",
+   "liee": "FA09"
+  },
+  {
+   "id": "5b0j7w6xBfk",
+   "titre": "Winpharma Ségur – Partie 2",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=5b0j7w6xBfk",
+   "liee": "SG02"
+  },
+  {
+   "id": "p7BIHcDpWHI",
+   "titre": "Winpharma Ségur – Partie 1",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=p7BIHcDpWHI",
+   "liee": "SG02"
+  },
+  {
+   "id": "wzhLgyD5X20",
+   "titre": "Gestion des promotions",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=wzhLgyD5X20",
+   "liee": "PX02"
+  },
+  {
+   "id": "OB1WYyhuyUQ",
+   "titre": "Gestion des fiches produits",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=OB1WYyhuyUQ",
+   "liee": ""
+  },
+  {
+   "id": "G8PbcTpK5ng",
+   "titre": "Gestion des catalogues",
+   "duree": "",
+   "type": "Webinaire",
+   "url": "https://www.youtube.com/watch?v=G8PbcTpK5ng",
+   "liee": "ST08"
+  }
+ ],
+ "resumes": [
+  {
+   "fichier": "E-cmXVtUr-k_tiers_payant.md",
+   "titre": "Webinaire « La gestion du tiers payant dans Winpharma » (18/11/2025, 48 min, YouTube E-cmXVtUr-k)",
+   "texte": "# Webinaire « La gestion du tiers payant dans Winpharma » (18/11/2025, 48 min, YouTube E-cmXVtUr-k)\nSource : transcription automatique, lue le 23/11/2026. Résumé.\n\n## Plan\n1. Fondamentaux (0:00) · 2. Éviter les rejets (6:06) · 3. Télétransmission et retours (14:11) · 4. Suivi du tiers payant + top 10 des rejets (24:13) · Questions (33:47)\n\n## Points clés\n- **Centres** : Listes > Centres > Nouveau ; cocher « FSE Sésame » et « en utilisation » pour télétransmettre.\n- **Mutuelles** : depuis la facturation, champ Mutu + touche **Inser** ; renseigner code AMC, code interne, code préfectoral, nom, contrat. **Maj+Entrée** en facturation ouvre directement la fiche du centre ou de la mutuelle.\n- **Concentrateur** (Réseau Pharma, Hospharm, Crédit Mutuel…) : reçoit les lots, renvoie accusés, rejets, paiements. **SCOR** : serveur commun, consulté par les organismes, accusé de réception à la télétransmission suivante.\n- **Contrôle des ordonnances** (Gestion > Contrôle des ordonnances) : sélection période / opérateurs / critères, signer, Modifier, bouton Autre = marquer une erreur (croix rouge). Bouton Statistiques = taux d'erreur (pas par opérateur).\n- **Télétransmission automatique** : Dossier > Préférences > Options, **onglet 2 Confirmation**, rubrique Télétransmission FSE/SCOR. N'envoie que les factures **contrôlées et signées** ; part à la saisie du code porteur CPS ou à minuit si le serveur reste allumé. Astuce : contrôler la veille seulement pour n'envoyer que la veille.\n- **Retours (RSP = rejet, signalement, paiement)** : Listes > Journal de télétransmission, filtre RSP, double-clic pour voir, imprimer ; Gestion > Télétransmission > Revoir retour.\n- **Retrouver un lot** (courrier CPAM/mutuelle) : Listes > Liste des bordereaux. Numéro Winpharma à 6 chiffres = dernier chiffre de l'année + mois (2 chiffres) + n° de lot (3 chiffres) ; ex. novembre 2025, lot 123 → 511123. Attention au J+1 (lot envoyé le 30, reçu le 1er = mois précédent). Lettre S = sécurisé, D = dégradé, « + » = accusé de réception positif.\n- **Pièces justificatives** : Listes > Liste des lots PJ, Imprimer → « lot émis AM » (preuve d'envoi) à renvoyer à la CPAM, pas les PJ elles-mêmes.\n- **Suivi des subrogations** (Listes) : bouton Vu → période, Tous centres / Toutes mutuelles, cocher Litige (+ Écart de règlement) ; ou Non réglé SS / Non réglé mutu / non réglé à la date. Bouton violet = filtre actif ; Vu ou Annuler pour l'enlever.\n- **Recycler** : facture → Modifier → Modifier la facture → corriger selon le motif → **F7** (ou F11) → choisir la part à renvoyer (SS, mutuelle, les deux) → **Ctrl+Entrée**. Délai : 2 ans.\n- **Mutuelles cogérées / CMU-C2S** : éviter le recyclage (risque de double paiement) ; traiter en papier.\n- **Annuler une facture télétransmise par erreur** (cas exceptionnel : doublon, décès) : d'abord appeler la CPAM, puis Modifier, **Ctrl+U** (annuler l'état), **Ctrl+A** (annulation de vente). Uniquement dans ce cas.\n- Couleurs Visiodroits / ADRi : menu Aide > Aide contextuelle > Sigles.\n\n## Top 10 des rejets et la correction\n| Rejet | Correction |\n|---|---|\n| Prescripteur incorrect | Vérifier via l'annuaire de santé intégré (RPPS/FINESS) |\n| Établissement prescripteur incorrect | Annuaire de santé intégré |\n| Droits SS non ouverts / code remboursement | Bouton ADRi (à droite du code remboursement) |\n| Centre incorrect | ADRi |\n| Quantité aberrante | Fiche produit : quantité max délivrable (LPP, stupéfiants) |\n| Patient inconnu | Vérifier le NIR sur ameli |\n| Droits mutuelle non ouverts | Visiodroits si éligible, sinon appeler la mutuelle |\n| Contrat mutuelle incorrect | Idem |\n| Mutuelle incorrecte | Attestation numérisée, numéro AMC de la fiche client |\n| Code remboursement + nature d'assurance | ADRi (AM, CMU, maternité, AT, prévention) |\n"
+  },
+  {
+   "fichier": "QzJWKcdw_GE_winautopilote_perfectionnement.md",
+   "titre": "Formation perfectionnement winAutopilote (YouTube QzJWKcdw_GE, 28 min, publiée le 04/12/2023)",
+   "texte": "# Formation perfectionnement winAutopilote (YouTube QzJWKcdw_GE, 28 min, publiée le 04/12/2023)\nSource : transcription automatique YouTube (fichier transcriptions_youtube_winpharma_2026-11-26.md). Première lecture le 23/11/2026, relue en entier le 26/11/2026. Résumé, pas de citation intégrale.\nIntervenants : Antoine (titulaire, pharmacie des Amandiers, winAutopilote depuis environ un an), Lolita (pharmacie du Relais, winAutopilote depuis avril 2018), Karen (Winpharma).\n\n## 1. winAutopilote Génériques (0:00-12:10)\n- Avant : Antoine vérifiait à la main, plusieurs fois par jour, les disponibilités des autres génériqueurs pendant les ruptures. Avec le module, c'est automatique : les manquants d'un grossiste passent au suivant, puis au suivant, sur tout le répertoire de la molécule. Plus de commandes par jour, sans oubli.\n- Effet constaté : il a pu servir des patients pendant les ruptures et en attirer de nouveaux. Une fois automatisé, il ne reviendrait pas en arrière.\n- Surstock : selon lui, c'est le pharmacien qui le crée quand il force les fiches ; si on laisse la machine travailler, elle achète selon les besoins (plus quand on a plus vendu, moins sinon).\n- Doublons (plusieurs marques d'une même molécule en stock) : inévitables avec les ruptures (160 sur son indicateur). Une alerte en facturation propose d'écouler d'abord l'autre marque.\n- Les statistiques de vente de toutes les marques d'un groupe sont transférées sur le génériqueur prioritaire.\n- **Astuce 1 - patient qui veut une autre marque** : dans la gestion des génériques (menu Achats > Gestion des génériques, Ctrl+Maj+G d'après carte/menus.md ; la vidéo dit seulement « par le menu ou le raccourci »), ouvrir le produit → « ne pas transférer les statistiques / remplacer lors de rupture » → Appliquer. La fiche passe « gérée en stock » avec un symbole d'exception (ST barré). Réversible.\n- **Astuce 2 - changer le génériqueur prioritaire d'un groupe** (meilleures conditions chez un autre labo) : même écran, changer l'ordre de priorité → Appliquer. Tout le groupe passe sur ce labo, qui hérite des statistiques de vente. Une bulle indique le rang du génériqueur en facturation, en liste de produits et en liste des commandes.\n- **Fiche produit winAutopilote** : à la place des réglages optimisation / mini-maxi / stock fixé / géré en promis, un graphe de rotation et une explication en texte de ce que fait l'automate (ex. « géré en promis imposé par le transfert de stat »).\n\n## 2. Indicateurs winAutopilote, le « baromètre de génialitude » (12:10-28:20)\n- Menu **Achats > Les indicateurs winAutopilote**. Calculés une fois par semaine, mis à jour **le lundi** : à regarder chaque semaine, pas chaque jour.\n- Score global = moyenne arithmétique de 4 axes : **temps, fiabilité du stock, service patient, niveau de stock**. Tableau d'évolution semaine par semaine, avec un trait vertical au démarrage de winAutopilote (avant / après).\n- Note de 1 à 5 par item (vert / orange / rouge), calculée par rapport aux meilleures pharmacies ; une cible indique l'objectif pour avoir 5 ; une flèche compare à la semaine précédente ; classement parmi les pharmacies équipées.\n- Les valeurs en bleu sont cliquables → détail et liste des produits en cause.\n- **Témoignage de Lolita** : indicateurs consultés chaque lundi matin avec l'équipe, devenu un rituel ; une aide au lâcher-prise, pour faire confiance à la machine. Quand un indicateur était très rouge, point avec l'accompagnement Winpharma tous les 15 jours jusqu'à l'amélioration. L'équipe s'implique : une préparatrice apprend à l'élève à faire la réception en une seule fois, sinon le score passe au rouge.\n- **Karen (Winpharma)** : certains indicateurs se corrigent facilement, d'autres demandent du temps (un stock ne baisse pas du jour au lendemain, sauf produit mal rentré).\n- **Fiabilité du stock** :\n  - Modifications de stock : exemple vu 10,6 %, objectif 1 % pour avoir 5. Le but est de toucher le moins possible au stock : c'est souvent l'humain qui crée les erreurs, et elles faussent les commandes. Un taux élevé révèle un problème de process, de méthode ou de formation.\n  - Modifications inutiles : deux modifications du même stock dans la journée (-1 le matin, +1 l'après-midi). Indicateur très sévère. Exemple : avances à une pharmacie voisine faites à la main dans la fiche produit ; réglé en les passant en facturation, ce qui permet aussi de les tracer.\n  - Une hausse ponctuelle après un inventaire est normale.\n  - Stock négatif depuis trop longtemps (exemple : 33 produits) : à corriger.\n- **Niveau de stock** : histogrammes par taux de TVA (stock et chiffre d'affaires). Un surstock saisonnier ou lié à une ouverture de marché peut être normal. À surveiller surtout : les **invendus**, produits entrés et non vendus depuis au moins 12 mois. Image du coach : la pharmacie a besoin de stock comme le corps a besoin de graisse, mais les invendus sont la graisse abdominale à faire fondre.\n\n## Compléments vérifiés dans d'autres webinaires winAutopilote\n- **Temps** = temps passé sur les commandes, à l'envoi comme à la réception (OzQpwUYcPTI, 12:02 et 16:47).\n- **Service patient** = les promis (OzQpwUYcPTI, 18:30 ; mYwE6aeddb4, 26:45).\n- **Fiabilité du stock** suit aussi les produits laissés en manuel (OzQpwUYcPTI, 17:59). Winpharma annonce près de 98 % de fiches automatisables (7nhjzau_ttY, 23:56).\n- **Niveau de stock** compare le stock au stock attendu par taux de TVA ; les invendus = produits non vendus depuis plus d'un an (OzQpwUYcPTI, 21:17 à 24:56).\n\n## Corrections par rapport à la version du 23/11\n- Le raccourci Ctrl+Maj+G vient de carte/menus.md, pas de la vidéo (source indiquée).\n- « Replay Rencontres de l'innovation » n'est pas indiqué dans la vidéo : retiré.\n- Délais de correction : la vidéo dit « certains rapides, d'autres plus longs », sans parler d'une semaine ni de plusieurs mois.\n"
+  },
+  {
+   "fichier": "_iHCz5u-Vos_winautopilote_commandes_directes.md",
+   "titre": "Webinaire winAutopilote : automatiser les commandes, même les directes (YouTube _iHCz5u-Vos, 39 min, avril 2023)",
+   "texte": "# Webinaire winAutopilote : automatiser les commandes, même les directes (YouTube _iHCz5u-Vos, 39 min, avril 2023)\nSource : transcription automatique YouTube (fichier transcriptions_youtube_winpharma_2026-11-26.md), lue le 26/11/2026. Résumé (pas de citation intégrale).\n\n## Principe\n- winAutopilote ne remplace pas les décisions de la pharmacie : il les automatise. Un audit des achats avec un coach expert sert à le calibrer (canaux d'achat, règles, choix de la pharmacie).\n- Fin du fonctionnement en mini/maxi : un algorithme commande le bon produit, au bon prix, au bon moment.\n- Règles de gestion dynamiques des produits : optimisation, promis, dépannage, bloqués. Canal d'achat défini en un clic par fournisseur, gamme ou type de produit (laboratoire, plateforme, grossiste).\n- Un écran unique de pilotage : le tableau de bord des commandes (séquençage de la semaine, types de fournisseurs, réceptions, codes spéciaux). Filtre « type » pour n'afficher que les commandes directes.\n\n## Commandes directes labo\n- Chiffres annoncés par l'éditeur : 1 400 pharmacies équipées, 85 % génèrent leurs commandes directes, 50 % les envoient aussi automatiquement (PharmaML ou e-mail). La mise en place du direct se fait en général dans un second temps du coaching (3 mois).\n- Usages : commandes directes de réassort, et commandes directes de promis pour ne pas les oublier (exemple cité : orthopédie).\n- 3 briques :\n  1. Catalogues référentiels (Achats > Catalogue référentiel) : activation par une glissière, mise à jour automatique en temps réel, ancien catalogue archivé, gammes fournisseur importables. Un nouveau produit suit automatiquement les règles d'achat. Catalogue absent : écrire à catalogue@winpharma.com.\n  2. Le catalogue lui-même : prix, remises, conditions et paliers (produits surlignés en saumon, onglet « Conditions »). Les remises du palier atteint s'appliquent à la commande.\n  3. Le paramétrage de la commande directe dans le tableau de bord : fréquence (semaine, mois), envoi PharmaML ou e-mail, d'abord générée sans envoi pour tester, franco minimum et plafond de sécurité. Dans l'intervalle : envoi automatique possible ; hors intervalle : la commande reste en préparation pour vérification.\n- Quantités : codes d'optimisation dédiés à chaque commande (sur mesure, avec le coach).\n- Option pour compléter la commande jusqu'au palier de remise supérieur.\n\n## Pilotage\n- Tableau de bord « de génialitude » : temps consommé, fiabilité des stocks, service patient, niveau de stock ; score sur 5 et position anonyme parmi les pharmacies comparables.\n\n## Témoignage (pharmacien, 117 labos automatisés)\n- Chaque lundi, il génère un quart du catalogue direct : en 4 semaines, tous les catalogues sont balayés. Plus d'oubli, beaucoup moins de manquants, donc plus de chiffre d'affaires.\n"
+  }
+ ]
+}

@@ -301,5 +301,14 @@
    "nom": "Haute Autorité de santé",
    "url": "https://www.has-sante.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Intervention pharmaceutique",
+  "a_retenir": "Une intervention pharmaceutique, c'est un problème repéré sur une ordonnance et résolu avec le prescripteur. | Chaque intervention se note : elle prouve la valeur du travail de l'équipe. | Signaler toute anomalie à un pharmacien, même si elle paraît mineure.",
+  "orienter": "",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/intervention-pharmaceutique/",
+  "date_cahier": "18/02/2025",
+  "equipe": "oui"
+ }
 }

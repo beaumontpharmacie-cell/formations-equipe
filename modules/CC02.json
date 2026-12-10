@@ -408,5 +408,14 @@
    "nom": "Agence régionale de santé : campagne de prévention 2026-2027",
    "url": "https://www.iledefrance.ars.sante.fr/bronchiolite-des-nourrissons-la-campagne-de-prevention-2026-2027"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "La bronchiolite",
+  "a_retenir": "Laver le nez souvent, surtout avant les repas ; fractionner les repas. | Coucher le bébé sur le dos, dans une chambre à 19 °C au plus, sans tabac. | Deux moyens de prévention existent : le vaccin pendant la grossesse ou l'anticorps donné au nourrisson.",
+  "orienter": "Bébé de moins de 3 mois, gêne pour respirer, boit moins de la moitié de ses biberons : médecin ou 15.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/la-bronchiolite/",
+  "date_cahier": "06/12/2024",
+  "equipe": "oui"
+ }
 }

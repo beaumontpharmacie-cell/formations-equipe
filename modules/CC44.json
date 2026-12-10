@@ -248,5 +248,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Nausées et vomissements induits par les anticancéreux",
+  "a_retenir": "Les antiémétiques se prennent en prévention, selon le calendrier prescrit, même sans nausée. | Repas fractionnés, froids ou tièdes, boissons entre les repas. | L'objectif fixé par les soignants est l'absence de vomissement.",
+  "orienter": "Vomissements malgré le traitement, impossibilité de boire : prévenir l'équipe d'oncologie.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/nausees-et-vomissements-induits-par-les-traitements-anticancereux/",
+  "date_cahier": "09/01/2025",
+  "equipe": "oui"
+ }
 }

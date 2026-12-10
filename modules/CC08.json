@@ -233,5 +233,14 @@
    "nom": "Haute Autorité de santé",
    "url": "https://www.has-sante.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Les bases de la communication interpersonnelle",
+  "a_retenir": "Écouter avant de conseiller : questions ouvertes, puis reformuler ce que dit le patient. | Un conseil imposé provoque souvent l'effet inverse : proposer un choix. | L'émotion compte autant que l'argument : montrer qu'on a compris l'inquiétude.",
+  "orienter": "",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/les-bases-de-la-communication-interpersonnelle/",
+  "date_cahier": "24/10/2024",
+  "equipe": "oui"
+ }
 }

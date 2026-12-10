@@ -265,5 +265,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Le voyageur diabétique",
+  "a_retenir": "Trousse : paracétamol en premier choix, prudence avec les anti-inflammatoires. | Diarrhée ou forte chaleur : risque de déshydratation, prévoir des solutés de réhydratation. | Emporter le double du traitement, réparti entre deux bagages, avec l'ordonnance.",
+  "orienter": "Diarrhée avec fièvre ou sang, vomissements répétés : médecin sur place.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/le-voyageur-diabetique/",
+  "date_cahier": "28/10/2024",
+  "equipe": "oui"
+ }
 }

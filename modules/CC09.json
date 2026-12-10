@@ -238,5 +238,14 @@
    "nom": "Haute Autorité de santé",
    "url": "https://www.has-sante.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Les bilans de prévention",
+  "a_retenir": "Un entretien de 30 à 45 minutes, réalisé par un pharmacien, à des âges clés de la vie. | Il se termine par un plan personnalisé remis au patient et, sauf refus, transmis au médecin traitant. | Rôle de toute l'équipe : repérer les patients concernés et proposer le rendez-vous.",
+  "orienter": "",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/les-bilans-de-prevention/",
+  "date_cahier": "03/11/2025",
+  "equipe": "oui"
+ }
 }

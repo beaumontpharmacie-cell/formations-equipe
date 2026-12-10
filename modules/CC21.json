@@ -268,5 +268,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "VIH : dépistage et prévention",
+  "a_retenir": "La prévention combine préservatif, dépistage, PrEP et traitement après exposition. | Une personne traitée dont la charge virale est indétectable ne transmet pas le virus par voie sexuelle. | Préservatifs pris en charge sans avance de frais avant 26 ans ; penser au lubrifiant compatible.",
+  "orienter": "Rapport à risque récent : orienter en urgence vers les urgences ou un centre de dépistage pour un traitement après exposition.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/vih-depistage-et-prevention/",
+  "date_cahier": "19/12/2025",
+  "equipe": "oui"
+ }
 }

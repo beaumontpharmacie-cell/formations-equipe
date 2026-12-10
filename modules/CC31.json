@@ -225,5 +225,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "La narcolepsie",
+  "a_retenir": "Maladie rare : accès de sommeil irrésistibles, parfois chutes du tonus déclenchées par une émotion. | Les médicaments éveillants se prennent le matin et à midi, jamais le soir. | Certains traitements sont des stupéfiants : règles de prescription et de délivrance à vérifier.",
+  "orienter": "",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/la-narcolepsie/",
+  "date_cahier": "24/10/2024",
+  "equipe": "oui"
+ }
 }

@@ -233,5 +233,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Le reflux gastro-œsophagien",
+  "a_retenir": "Mesures simples : repas légers le soir, ne pas se coucher juste après, surélever la tête du lit. | Symptômes occasionnels : antiacide ou alginate après le repas. | Les inhibiteurs de la pompe à protons se prennent à jeun, avant le petit-déjeuner, et pour une durée limitée.",
+  "orienter": "Début après 50 ans, difficulté à avaler, amaigrissement, toux ou enrouement chroniques, douleur thoracique : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/le-reflux-gastro-oesophagien/",
+  "date_cahier": "10/11/2025",
+  "equipe": "oui"
+ }
 }

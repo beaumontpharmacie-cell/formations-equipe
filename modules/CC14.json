@@ -374,5 +374,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "L’arthrose",
+  "a_retenir": "Le premier traitement est le mouvement : une activité physique adaptée et régulière. | En cas de surpoids avec arthrose du genou, une perte de poids même modeste soulage. | Les antiarthrosiques d'action lente ont un effet modeste : juger après 2 à 3 mois.",
+  "orienter": "Articulation rouge, chaude, gonflée, ou douleur nocturne nouvelle : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/larthrose/",
+  "date_cahier": "09/02/2026",
+  "equipe": "oui"
+ }
 }

@@ -297,5 +297,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "L’obésité de l’adulte",
+  "a_retenir": "C'est une maladie chronique : pas de jugement, parler de santé plutôt que de poids. | Les traitements injectables ou oraux viennent après plusieurs mois de mesures alimentaires et d'activité physique. | Sous traitement : nausées et troubles digestifs fréquents au début, bien s'hydrater.",
+  "orienter": "Vomissements répétés, douleur abdominale forte sous traitement : médecin.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/lobesite-de-ladulte/",
+  "date_cahier": "08/06/2026",
+  "equipe": "oui"
+ }
 }

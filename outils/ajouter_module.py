@@ -1,4 +1,5 @@
-# Outil : crée un NOUVEAU module « Conseils comptoir » (fichier, carte, place dans l'ordre) sans le PC.
+# Outil : crée un NOUVEAU module « Conseils comptoir » : le fichier modules/CCxx.json (module et carte) et sa place dans modules/ordre.json.
+# La page lit ces fichiers directement : index.html n'est pas modifié.
 # À n'utiliser que pour un thème validé par Romain (liste « Nouvelles formations validées » de suivi_reserve.md).
 #
 # Usage, dans un script lancé depuis la racine du dépôt :
@@ -52,35 +53,29 @@ def _controle(m, c):
 def ajouter(module, carte):
     err = _controle(module, carte)
     assert not err, err
-    f = os.path.join(R, 'index.html'); h = open(f, encoding='utf-8').read()
-    mm = re.search(r'(<script id="donnees" type="application/json">)(.*?)(</script>)', h, re.S)
-    D = json.loads(mm.group(2).replace('<\\/', '</'))
+    fo = os.path.join(R, 'modules', 'ordre.json'); O = json.load(open(fo, encoding='utf-8'))
+    existants = {}
+    for p in glob.glob(os.path.join(R, 'modules', 'CC*.json')):
+        x = json.load(open(p, encoding='utf-8')); existants[x['id']] = x
     norm = lambda s: re.sub(r'[^a-z]', '', s.lower())
-    assert all(norm(x['titre']) != norm(module['titre']) for x in D['modules'].values()), 'un module porte déjà ce titre'
-    nums = [int(k[2:]) for k in D['modules']] + [int(os.path.basename(p)[2:4]) for p in glob.glob(os.path.join(R, 'modules', 'CC*.json'))]
-    mid = 'CC%02d' % (max(nums) + 1)
+    assert all(norm(x['titre']) != norm(module['titre']) for x in existants.values()), 'un module porte déjà ce titre'
+    mid = 'CC%02d' % (max(int(k[2:]) for k in existants) + 1)
     secs = []
     for i, s in enumerate(module['sections']):
         secs.append({'titre': '%d. %s' % (i + 1, re.sub(r'^\d+\.\s*', '', s['titre'])), 'blocs': s['blocs']})
     d = {'id': mid, 'titre': module['titre'], 'duree': module['duree'], 'maj': datetime.date.today().strftime('%d/%m/%Y'),
-         'objectifs': module['objectifs'], 'sections': secs, 'cas': module['cas'], 'quiz': module['quiz'], 'sources': module['sources']}
-    c = {'id': mid, 'rubrique': 'Conseil au comptoir', 'sujet': carte['sujet'], 'a_retenir': ' | '.join(carte['a_retenir']),
-         'orienter': carte['orienter'], 'lien_cahier': '', 'date_cahier': '', 'equipe': 'oui'}
-    # Place dans l'ordre d'affichage : en tête du groupe A, après les nouveaux modules (CC50 et suivants) déjà placés.
-    ma = re.search(r"const CC_A = \[([^\]]*)\]", h)
-    assert ma, 'liste CC_A introuvable dans index.html'
-    ids = re.findall(r"'(CC\d+)'", ma.group(1))
-    assert mid not in ids
+         'objectifs': module['objectifs'], 'sections': secs, 'cas': module['cas'], 'quiz': module['quiz'], 'sources': module['sources'],
+         'carte': {'rubrique': 'Conseil au comptoir', 'sujet': carte['sujet'], 'a_retenir': ' | '.join(carte['a_retenir']),
+                   'orienter': carte['orienter'], 'lien_cahier': '', 'date_cahier': '', 'equipe': 'oui'}}
+    # Place dans l'ordre d'affichage : en tête du premier groupe, après les nouveaux modules (CC50 et suivants) déjà placés.
+    ids = O['groupes'][0]['ids']
+    assert all(mid not in g['ids'] for g in O['groupes'])
     pos = 0
     while pos < len(ids) and int(ids[pos][2:]) >= 50: pos += 1
     ids.insert(pos, mid)
-    liste = "const CC_A = [" + ', '.join("'%s'" % i for i in ids) + "]"
-    D['modules'][mid] = d; D['conseils'].append(c)
-    s = json.dumps(D, ensure_ascii=False).replace('</', '<\\/')
-    h2 = h[:mm.start(2)] + s + h[mm.end(2):]
-    h2 = h2.replace(ma.group(0), liste, 1)
-    assert h2.count(liste) == 1
-    json.dump(d, open(os.path.join(R, 'modules', mid + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    open(f, 'w', encoding='utf-8').write(h2)
-    print('Module ajouté :', mid, '|', d['titre'], '|', len(secs), 'sections,', len(d['quiz']), 'questions | position', pos + 1, 'du groupe A')
+    with open(os.path.join(R, 'modules', mid + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(d, f, ensure_ascii=False, indent=1); f.write('\n')
+    with open(fo, 'w', encoding='utf-8') as f:
+        json.dump(O, f, ensure_ascii=False, indent=1); f.write('\n')
+    print('Module ajouté :', mid, '|', d['titre'], '|', len(secs), 'sections,', len(d['quiz']), 'questions | position', pos + 1, 'du premier groupe')
     return mid

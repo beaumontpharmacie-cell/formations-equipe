@@ -286,5 +286,14 @@
    "nom": "Ministère de la santé : zona, vaccination",
    "url": "https://sante.fr/zona-1"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Comprendre une ordonnance",
+  "sujet": "Le zona",
+  "a_retenir": "Ne pas gratter ni percer les vésicules ; hygiène des mains ; pas de talc. | Contagieux jusqu'au stade des croûtes pour les personnes qui n'ont pas eu la varicelle : éviter femmes enceintes, nourrissons et immunodéprimés. | Le traitement antiviral est d'autant plus utile qu'il commence tôt.",
+  "orienter": "Zona du visage ou près de l'œil, personne de plus de 50 ans ou immunodéprimée, douleur intense : médecin dans la journée.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-ordonnance/le-zona/",
+  "date_cahier": "12/05/2025",
+  "equipe": "oui"
+ }
 }

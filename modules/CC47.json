@@ -297,5 +297,14 @@
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Médicaments à surveiller",
+  "sujet": "Les antidépresseurs",
+  "a_retenir": "Prévenir dès la première délivrance : l'effet apparaît en 2 à 4 semaines, les effets gênants arrivent avant et s'atténuent souvent. | Ne jamais arrêter seul ni brutalement. | Automédication à vérifier : millepertuis, tramadol, triptans, anti-inflammatoires.",
+  "orienter": "Idées noires, agitation, fièvre avec tremblements : médecin sans attendre.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-iatrogenie/les-antidepresseurs/",
+  "date_cahier": "20/11/2024",
+  "equipe": "oui"
+ }
 }

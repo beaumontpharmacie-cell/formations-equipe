@@ -473,5 +473,14 @@
    "nom": "ANSM : collyres d'atropine, risques d'erreurs chez les nourrissons et les enfants de moins de 3 ans (2026)",
    "url": "https://ansm.sante.fr/actualites/collyres-datropine-risques-derreurs-medicamenteuses-chez-les-nourrissons-et-les-enfants-de-moins-de-3-ans"
   }
- ]
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "L’ophtalmologie au comptoir",
+  "a_retenir": "Œil rouge qui colle le matin, démange ou larmoie, sans douleur ni baisse de vision : lavages, hygiène des mains, antiseptique ou antiallergique selon le cas. | Orgelet : chaleur locale et lavages, guérison en une à deux semaines. | Demander toujours : douleur ? baisse de vision ? lentilles ? choc ou projection ?",
+  "orienter": "Douleur intense, baisse de vision, gêne forte à la lumière, corps étranger, produit chimique ou traumatisme : urgence ophtalmologique.",
+  "lien_cahier": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/lophtalmologie-au-comptoir/",
+  "date_cahier": "10/09/2025",
+  "equipe": "oui"
+ }
 }
