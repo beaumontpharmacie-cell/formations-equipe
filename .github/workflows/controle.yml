@@ -1,0 +1,26 @@
+# Relance les deux contrôles du site à chaque publication sur main.
+# En cas d'échec, GitHub envoie un courriel au propriétaire du dépôt : le site reste en ligne, mais il faut regarder.
+name: Contrôle du site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Contenu (modules, ordre, données, actualités)
+        run: python3 outils/verifier_modules.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Navigateur de test
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Affichage de la page et d'un module
+        run: node outils/tester_page.js CC50
