@@ -9,8 +9,8 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Formations">
-<title>Formations Winpharma - équipe</title>
+<meta name="apple-mobile-web-app-title" content="WinPilot">
+<title>WinPilot · formations de l'équipe</title>
 <style>
 :root{--ink:#1b2333;--navy:#1f3864;--bleu:#2e5aa8;--red:#b42318;--grey:#5b6474;--line:#dfe3ea;--fond:#f3f5f9;--panel:#fff;--ok:#1e6b3a;--or:#e0a100;--orclair:#fff7e0}
 *{box-sizing:border-box}
@@ -214,15 +214,16 @@ nav button.on{background:var(--vc);border-color:var(--navy)}
 /* === Design 2027 : app de formation moderne (couche finale) === */
 :root{--sans:"Inter","SF Pro Display",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:var(--sans);--ink:#0f1a17;--navy:#0b6b52;--bleu:#12a37a;--vc:#e6f6ef;--fond:#f4f7f6;--line:#e3ebe7;--grey:#5d6b66;--or:#f59e0b;--orclair:#fff6e0;--ombre:0 1px 2px rgba(10,40,30,.05),0 10px 30px -12px rgba(10,60,45,.18)}
 body{font-family:var(--sans);background:var(--fond);letter-spacing:-.005em}
-header{background:radial-gradient(120% 140% at 85% -20%,#2fd3a0 0,rgba(47,211,160,0) 55%),linear-gradient(135deg,#06382c,#0b6b52);border-bottom:0;border-radius:0 0 28px 28px;padding:22px 20px 26px;max-width:none}
-header h1{font-family:var(--sans);font-weight:800;font-size:28px;letter-spacing:-.03em;line-height:1.1}
-header h1::before{border-radius:12px;width:38px;height:38px;background-color:rgba(255,255,255,.95)}
-header p{opacity:.8;font-size:14px;margin-top:8px}
-#niveau{padding-top:14px}
-#niveau .nv{background:#fff;border:0;border-radius:20px;box-shadow:var(--ombre);padding:12px 16px;font-size:14px}
+header{background:radial-gradient(120% 140% at 85% -20%,#2fd3a0 0,rgba(47,211,160,0) 55%),linear-gradient(135deg,#06382c,#0b6b52);border-bottom:0;border-radius:0 0 22px 22px;padding:12px 16px 13px;max-width:none;display:flex;align-items:center;gap:12px}
+header h1{font-family:var(--sans);font-weight:800;font-size:22px;letter-spacing:-.03em;line-height:1.1}
+header h1::before{border-radius:10px;width:30px;height:30px;background-color:rgba(255,255,255,.95)}
+header p{opacity:.85;font-size:14px;margin:0;display:block}
+#niveau{padding-top:10px}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#12503e;color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;font-weight:600;z-index:80;box-shadow:0 6px 20px rgba(0,0,0,.25);transition:opacity .5s}.toast.part{opacity:0}
+#niveau .nv{background:#fff;border:0;border-radius:20px;box-shadow:var(--ombre);padding:8px 14px;font-size:13px}
 #niveau .barre{background:var(--vc);height:10px;border-radius:99px}
 #niveau .barre div{background:linear-gradient(90deg,#12a37a,#2fd3a0);height:10px;border-radius:99px}
-.intro h2{font-family:var(--sans);font-weight:800;font-size:28px;letter-spacing:-.03em;color:var(--ink);margin-top:10px}
+.intro h2{font-family:var(--sans);font-weight:800;font-size:24px;letter-spacing:-.03em;color:var(--ink);margin-top:4px}
 .intro p{color:var(--grey)}
 .intro .lien{color:var(--navy);text-decoration:none;background:var(--vc);padding:2px 10px;border-radius:99px;white-space:nowrap}
 input[type=search],select{border:1.5px solid transparent;background:#fff;border-radius:16px;box-shadow:var(--ombre);min-height:52px}
@@ -328,17 +329,33 @@ nav{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));border:
 nav button{border:0;border-radius:20px;padding:7px 2px 6px;color:var(--grey)}
 nav button.on{background:linear-gradient(135deg,#12a37a,#0b6b52);color:#fff;border:0;border-radius:20px;box-shadow:0 6px 14px -6px rgba(11,107,82,.7)}
 #haut{bottom:calc(86px + env(safe-area-inset-bottom))}
-nav button{font-size:10px;letter-spacing:-.02em;padding:7px 0 6px;overflow:hidden}
+nav button{font-size:11px;letter-spacing:-.02em;padding:7px 0 6px;overflow:hidden}
+@media(max-width:350px){nav button{font-size:9.5px}}
 nav button .lc{max-width:100%}
 .filtres{grid-template-columns:1fr 1fr;gap:8px}
-select{padding:10px 12px;font-size:14px;min-height:48px}
+select{padding:10px 8px;font-size:14px;min-height:48px;text-overflow:ellipsis}
 .carte.rg{padding-left:62px}
 .rang{left:14px;top:15px;width:36px;height:36px}
+}
+/* liens lisibles, groupes repliables, écran large */
+.module a:not(.btn),.note a,.carte .detail a{color:var(--navy);text-decoration:underline}
+details.grp>summary{list-style:none;cursor:pointer;position:relative;padding-right:30px;margin-top:22px}
+details.grp>summary::-webkit-details-marker{display:none}
+details.grp>summary::after{content:"";position:absolute;right:8px;top:14px;width:9px;height:9px;border-right:2.5px solid var(--grey);border-bottom:2.5px solid var(--grey);transform:rotate(45deg);transition:transform .2s}
+details.grp[open]>summary::after{transform:rotate(-135deg)}
+details.grp>summary .niv{margin:0}
+.niv h3 .nb{display:inline-block;margin-left:6px;font-size:13px;font-weight:700;color:var(--grey);background:var(--vc);border-radius:99px;padding:1px 9px;vertical-align:middle}
+.carte[tabindex]:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media(min-width:1000px){
+main,#niveau,#qui{max-width:1040px!important}
+#liste,#listec,#listea,#listev,.gi{display:grid;grid-template-columns:1fr 1fr;gap:0 16px;align-items:start}
+#liste>.niv,#listec>.niv,#listea>.niv,#liste>details,#listec>details{grid-column:1/-1}
+.module{max-width:780px;margin-left:auto;margin-right:auto}
 }
 </style>
 </head>
 <body>
-<header><h1>Formations de l'équipe</h1><p>Outil interne de l'équipe · Winpharma, actualités et conseils comptoir</p></header>
+<header><h1>WinPilot</h1><p>Formations de l'équipe</p></header>
 <nav>
 <button data-v="accueil" class="on" aria-label="Accueil"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 9.5V20h14V9.5"/></svg></span><span class="lb">Accueil</span><span class="lc">Accueil</span></button>
 <button data-v="formations" aria-label="Winpharma"><span class="ic"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><span class="lb">Winpharma</span><span class="lc">Winpharma</span></button>
@@ -357,7 +374,7 @@ select{padding:10px 12px;font-size:14px;min-height:48px}
 <script>
 // Le contenu n'est plus dans la page : il est lu dans les fichiers du site (donnees/, modules/, actus.json), voir « Contenu » plus bas.
 const D = {};
-const VERSION = '10/12/2026 à 04h00'; // version du code de la page, identique à version.json (outils/version.py)
+const VERSION = '10/12/2026 à 05h25'; // version du code de la page, identique à version.json (outils/version.py)
 const CLE = 'winpilot_vus';
 let vus = {};
 try { vus = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) { vus = {}; }
@@ -374,16 +391,18 @@ function envoyer(id, vu) {
 }
 function demanderPrenom() {
   const z = document.getElementById('qui');
-  z.style.display = prenom ? 'none' : 'block';
-  document.getElementById('plustard').onclick = () => { z.style.display = 'none'; };
+  let tard = 0; try { tard = +localStorage.getItem('winpilot_plustard') || 0; } catch (e) {}
+  z.style.display = prenom || Date.now() - tard < 7 * 864e5 ? 'none' : 'block';
+  document.getElementById('plustard').onclick = () => { z.style.display = 'none'; try { localStorage.setItem('winpilot_plustard', String(Date.now())); } catch (e) {} };
   document.getElementById('prenom').onkeydown = e => { if (e.key === 'Enter') document.getElementById('okprenom').click(); };
   document.getElementById('okprenom').onclick = () => {
-    const v = document.getElementById('prenom').value.trim();
+    const v = document.getElementById('prenom').value.trim().replace(/(^|[\s-])(\p{L})/gu, (m, a, b) => a + b.toUpperCase());
     if (!v) return;
     prenom = v;
     try { localStorage.setItem('winpilot_prenom', v); } catch (e) {}
     z.style.display = 'none';
     Object.keys(vus).forEach(id => envoyer(id, true));
+    if (courante === 'suivi') vueSuivi();
   };
 }
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -409,16 +428,55 @@ function md(t) {
 function sansVerif(t) { const s = String(t).split(/\n## V[ée]rification/)[0]; const i = s.indexOf('\n## '); return i > 0 ? s.slice(i) : s; }
 const vue = document.getElementById('vue');
 const IC = {"etoile": "<svg class=\"i\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polygon points=\"12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2\"/></svg>", "hasard": "<svg class=\"i\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"16 3 21 3 21 8\"/><line x1=\"4\" y1=\"20\" x2=\"21\" y2=\"3\"/><polyline points=\"21 16 21 21 16 21\"/><line x1=\"15\" y1=\"15\" x2=\"21\" y2=\"21\"/><line x1=\"4\" y1=\"4\" x2=\"9\" y2=\"9\"/></svg>", "coche": "<svg class=\"i\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><polyline points=\"20 6 9 17 4 12\"/></svg>", "gauche": "<svg class=\"i\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"19\" y1=\"12\" x2=\"5\" y2=\"12\"/><polyline points=\"12 19 5 12 12 5\"/></svg>", "haut": "<svg class=\"i\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><line x1=\"12\" y1=\"19\" x2=\"12\" y2=\"5\"/><polyline points=\"5 12 12 5 19 12\"/></svg>"};
-const NIV = [[0, '', 'Débutant'], [5, '', 'Apprenti'], [15, '', 'Confirmé'], [40, '', 'Expert'], [80, '', 'Maître du comptoir']];
+const NIV = [[0, '', 'Débutant'], [25, '', 'Apprenti'], [80, '', 'Confirmé'], [200, '', 'Expert'], [380, '', 'Maître du comptoir']];
 const med = k => '<span class="med m' + k + '">' + (k + 1) + '</span>';
 const reussi = id => !!(quiz[id] && quiz[id].n >= quiz[id].sur - 1);
-function points() { return D.formations.filter(f => vus[f.id]).length + Object.keys(D.modules).filter(reussi).length; }
+// ---- Barème des points ----
+// Une fiche Winpharma : 2 points × importance (priorité 1 : 1,5 ; 2 : 1 ; 3 : 0,75) × complexité (Expert : 1,5).
+// Un module Conseils comptoir : 5 points × importance (groupe du parcours : 1,3 / 1 / 0,8) × complexité (durée de la formation),
+//   × note du quiz (proportionnelle, rien en dessous de 50 %), × tentative (1 ; 0,85 ; 0,7 ; 0,6), × sérieux (0,5 si les réponses sont données en moins de 3 s chacune).
+// La question du jour juste : 2 points + 0,5 par jour de série (plafond 4), 100 points au maximum en tout.
+// Le niveau affiché ne redescend jamais (le plus haut niveau atteint est conservé).
+const arr1 = x => Math.round(x * 10) / 10;
+const fmt = x => String(arr1(x)).replace('.', ',');
+const noteCoef = r => r < 0.5 ? 0 : Math.pow((r - 0.5) / 0.5, 1.3);
+const ptsFiche = f => arr1(2 * ({ 1: 1.5, 2: 1, 3: 0.75 }[f.priorite] || 1) * (f.niveau === 'Expert' ? 1.5 : 1));
+function ptsBaseModule(id) {
+  const m = D.modules[id], g = CC_GROUPES.findIndex(x => x[2].includes(id));
+  return arr1(5 * ([1.3, 1, 0.8][g] || 1) * Math.min(1.6, 0.8 + (parseInt(m && m.duree, 10) || 8) / 20));
+}
+const ptsQuiz = id => { const q = quiz[id]; if (!q || !D.modules[id]) return 0; return q.pts != null ? q.pts : arr1(ptsBaseModule(id) * noteCoef(q.n / q.sur)); };
+let bonusQdj = 0; try { bonusQdj = +localStorage.getItem('winpilot_qdjpts') || 0; } catch (e) {}
+function detailPoints() {
+  let f = 0, q = 0;
+  D.formations.forEach(x => { if (vus[x.id]) f += ptsFiche(x); });
+  Object.keys(D.modules).forEach(id => { q += ptsQuiz(id); });
+  return { f: arr1(f), q: arr1(q), j: arr1(Math.min(100, bonusQdj)) };
+}
+function points() { const d = detailPoints(); return arr1(d.f + d.q + d.j); }
 function rang(n) { let i = 0; NIV.forEach((x, k) => { if (n >= x[0]) i = k; }); return i; }
-function majNiveau() {
-  const n = points(), i = rang(n), suiv = NIV[i + 1], base = NIV[i][0];
-  const pc = suiv ? Math.round(100 * (n - base) / (suiv[0] - base)) : 100;
-  document.getElementById('niveau').innerHTML = '<div class="nv">' + med(i) + '<div style="flex:1"><b>' + NIV[i][2] + '</b> · ' + n + ' formation' + (n > 1 ? 's' : '') + ' validée' + (n > 1 ? 's' : '') +
-    (suiv ? ' · encore ' + (suiv[0] - n) + ' pour devenir « ' + suiv[2] + ' »' : ' · tout est validé, bravo !') + '<div class="barre"><div style="width:' + pc + '%"></div></div></div></div>';
+// Niveau le plus haut déjà atteint. La première fois, il est calculé avec l'ancien barème (1 point par formation) : personne ne redescend.
+let rangMax = -1; try { const v = localStorage.getItem('winpilot_rang'); rangMax = v === null ? -1 : (parseInt(v, 10) || 0); } catch (e) {}
+function initRang() {
+  if (rangMax >= 0 || !D.modules) return;
+  const n = D.formations.filter(f => vus[f.id]).length + Object.keys(D.modules).filter(reussi).length;
+  rangMax = 0; [0, 5, 15, 40, 80].forEach((s, k) => { if (n >= s) rangMax = k; });
+  try { localStorage.setItem('winpilot_rang', String(rangMax)); } catch (e) {}
+}
+function rangAff() { initRang(); return Math.max(rang(points()), rangMax); }
+function toast(t) {
+  const d = document.createElement('div'); d.className = 'toast'; d.textContent = t; document.body.appendChild(d);
+  setTimeout(() => { d.classList.add('part'); setTimeout(() => d.remove(), 500); }, 4200);
+}
+function majNiveau(fete) {
+  initRang();
+  const n = points(), r = rang(n);
+  if (r > rangMax) { rangMax = r; try { localStorage.setItem('winpilot_rang', String(r)); } catch (e) {} if (fete) { toast('Niveau supérieur : ' + NIV[r][2]); confettis(); } }
+  const i = Math.max(r, rangMax), suiv = NIV[i + 1], base = NIV[i][0], np = Math.round(n);
+  const pc = suiv ? Math.max(0, Math.min(100, Math.round(100 * (n - base) / (suiv[0] - base)))) : 100;
+  const reste = suiv ? Math.max(1, Math.ceil(suiv[0] - n)) : 0;
+  document.getElementById('niveau').innerHTML = '<div class="nv">' + med(i) + '<div style="flex:1"><b>' + NIV[i][2] + '</b> · ' + np + ' point' + (np > 1 ? 's' : '') +
+    (suiv ? ' · encore ' + reste + ' avant «\u00a0' + suiv[2] + '\u00a0»' : ' · niveau maximum, bravo !') + '<div class="barre"><div style="width:' + pc + '%"></div></div></div></div>';
 }
 const jloc = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
 const auj = () => jloc(new Date());
@@ -459,7 +517,7 @@ function blocJour(avecPhrase) {
     const serie = (fait || qdj.jour === hier()) && qdj.serie > 1 ? ' · série de ' + qdj.serie + ' jours' : '';
     h += '<div class="jour"><span class="et">La question du jour' + serie + '</span><p class="note" style="margin:6px 0 0">Sujet : ' + esc(m.titre) + '</p><p><b>' + esc(q.q) + '</b></p>' +
       ordreChoix(q.choix, hache('o:' + j.q[0] + ':' + j.q[1] + ':' + numJour())).map(k => '<button class="rep' + (fait ? (k === q.bon ? ' bon' : (k === qdj.choix ? ' mauvais' : '')) : '') + '" data-rep="' + k + '"' + (fait ? ' disabled' : '') + '>' + (fait && k === q.bon ? '<span class="lbl">' + (k === qdj.choix ? 'Votre réponse · juste' : 'Bonne réponse') + '</span>' : (fait && k === qdj.choix ? '<span class="lbl">Votre réponse</span>' : '')) + esc(q.choix[k]) + '</button>').join('') +
-      (fait ? '<p class="expl"><b>' + (qdj.choix === q.bon ? 'Bravo. ' : 'Pourquoi : ') + '</b>' + esc(q.expl) + '</p>' +
+      (fait ? '<p class="expl"><b>' + (qdj.choix === q.bon ? 'Bravo' + (qdj.pts ? ', +' + fmt(qdj.pts) + ' points' : '') + '. ' : 'Pourquoi : ') + '</b>' + esc(q.expl) + '</p>' +
         '<span class="btn clair" data-mod="' + esc(j.q[0]) + '">Voir la formation : ' + esc(m.titre) + '</span><p class="note">Nouvelle question demain.</p>' : '') + '</div>';
   }
   return h;
@@ -533,7 +591,7 @@ function carteFormation(f, rang) {
     (rang ? '<span class="rang" aria-label="Étape ' + rang + '">' + rang + '</span>' : '') +
     '<h3>' + esc(t ? t.texte.split('\n')[0].replace(/^#\s*/, '').replace(/^\S+\s+[–-]\s+/, '') : f.ressource) + '</h3>' +
     '<p class="car">' + esc(f.carence) + '</p>' +
-    '<div class="tags"><span class="tag">' + esc(f.domaine) + '</span>' +
+    '<div class="tags"><span class="tag">' + esc(f.domaine) + '</span><span class="tag">' + fmt(ptsFiche(f)) + ' pts</span>' +
     (f.priorite === 1 ? '<span class="tag rouge">Prioritaire</span>' : '') +
     (f.public ? '<span class="tag">' + esc(f.public) + '</span>' : '') +
     (fait ? '<span class="tag vert">Vu</span>' : '') + '</div>' +
@@ -543,13 +601,13 @@ function carteFormation(f, rang) {
 // Carte « Prochaine étape » : la première formation pas encore faite, dans l'ordre du parcours.
 function vueAccueil() {
   let p = ''; try { p = localStorage.getItem('winpilot_prenom') || ''; } catch (e) {}
-  const nW = D.formations.filter(f => vus[f.id]).length, nC = Object.keys(D.modules).filter(reussi).length, nA = D.actus.filter(a => !vus[a.id]).length;
+  const nW = D.formations.filter(f => vus[f.id]).length, nC = Object.keys(D.modules).filter(reussi).length, nA = D.actus.filter(a => !vus[a.id] && recent(a)).length;
   const tW = D.formations.length, tC = Object.keys(D.modules).length;
   const sW = D.formations.filter(f => !REJETS.includes(f.id) && !vus[f.id]).sort((a, b) => a.priorite - b.priorite || rangDe(a.id) - rangDe(b.id))[0];
   const sC = CC_ORDRE.find(i => D.modules[i] && !reussi(i));
   const titreW = f => { const t = D.tutos[f.id]; return t ? t.texte.split('\n')[0].replace(/^#\s*/, '').replace(/^\S+\s+[–-]\s+/, '') : f.ressource; };
   const barre = (n, t) => '<div class="barre"><div style="width:' + Math.round(100 * n / t) + '%"></div></div>';
-  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2><p>Deux parcours pour progresser au comptoir : utiliser Winpharma, et bien conseiller le patient.</p></div>' +
+  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2></div><div id="zj">' + blocJour(false) + '</div>' +
     '<div class="acc"><span class="et">Logiciel</span><h3>Formations Winpharma</h3><p>Apprendre à utiliser le logiciel, pas à pas : facturation, tiers payant, stock, commandes.</p>' + barre(nW, tW) +
       '<p class="mini">' + nW + ' vue' + (nW > 1 ? 's' : '') + ' sur ' + tW + '</p>' +
       (sW ? '<button class="btn" data-suite="' + esc(sW.id) + '">Continuer : ' + esc(titreW(sW)) + '</button>' : '') +
@@ -558,7 +616,7 @@ function vueAccueil() {
       '<p class="mini">' + nC + ' quiz réussi' + (nC > 1 ? 's' : '') + ' sur ' + tC + '</p>' +
       (sC ? '<button class="btn" data-suitec="' + esc(sC) + '">Continuer : ' + esc(D.modules[sC].titre) + '</button>' : '') +
       '<button class="btn clair" data-onglet="conseils">Tous les conseils comptoir</button></div>' +
-    '<div class="tuiles"><button class="tuile" data-onglet="actus"><b>' + nA + '</b><span>actualité' + (nA > 1 ? 's' : '') + ' à lire</span></button>' +
+    '<div class="tuiles"><button class="tuile" data-onglet="actus"><b>' + nA + '</b><span>nouveauté' + (nA > 1 ? 's' : '') + ' cette semaine</span></button>' +
       '<button class="tuile" data-onglet="videos"><b>' + (D.videos.length + D.resumes.length) + '</b><span>vidéos et résumés</span></button></div>';
 }
 function carteSuite(titre, sous, attr, val) {
@@ -621,14 +679,14 @@ function vueActus() {
   document.getElementById('cata').onchange = e => { etatA.cat = e.target.value; listerActus(); };
   listerActus();
 }
-const PICTO = {};
 function listerActus() {
   const mots = norm(etatA.q).split(/\s+/).filter(Boolean);
   const r = D.actus.filter(a => (!etatA.cat || a.categorie === etatA.cat) &&
     mots.every(m => norm(a.titre + ' ' + a.a_retenir + ' ' + a.categorie + ' ' + (a.detail || '')).includes(m)));
   document.getElementById('comptea').textContent = r.length + ' information' + (r.length > 1 ? 's' : '');
   // Les actualités lues descendent en bas de la liste, sous « Déjà lues » (ordre d'origine conservé).
-  r.sort((a, b) => !!vus[a.id] - !!vus[b.id]);
+  const dj = a => { const m = String(a.date || '').match(/(\d+)\/(\d+)\/(\d+)/); return m ? +m[3] * 372 + +m[2] * 31 + +m[1] : 0; };
+  r.sort((a, b) => (!!vus[a.id] - !!vus[b.id]) || dj(b) - dj(a));
   let sepLu = false;
   document.getElementById('listea').innerHTML = r.map(a => {
     const lu = !!vus[a.id];
@@ -636,7 +694,7 @@ function listerActus() {
     if (lu && !sepLu) { sepLu = true; ent = '<div class="niv"><h3>Déjà lues</h3></div>'; }
     const det = (Array.isArray(a.detail) ? a.detail : String(a.detail || '').split(/\s+\|\s+/)).filter(Boolean);
     return ent + '<div class="carte' + (a.categorie === 'Rappels de lots' ? ' p1' : '') + (lu ? ' lue' : '') + '" style="cursor:auto"><h3>' + esc(a.titre) + '</h3>' +
-      '<p class="car">' + esc(a.a_retenir) + '</p>' + (det.length ? '<details><summary>En savoir plus</summary><ul>' + det.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details>' : '') + '<div class="tags"><span class="tag">' + (PICTO[a.categorie] ? PICTO[a.categorie] + ' ' : '') + esc(a.categorie) + '</span>' +
+      '<p class="car">' + esc(a.a_retenir) + '</p>' + (det.length ? '<details><summary>En savoir plus</summary><ul>' + det.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></details>' : '') + '<div class="tags"><span class="tag">' + esc(a.categorie) + '</span>' +
       (a.date ? '<span class="tag">' + esc(a.date) + '</span>' : '') + (recent(a) ? '<span class="tag rouge">Nouveau</span>' : '') + (lu ? '<span class="tag vert">Lu</span>' : '') + '</div>' +
       '<button class="btn ' + (lu ? 'fait' : 'clair') + '" data-vu="' + esc(a.id) + '">' + (lu ? 'Lu ' + IC.coche : "J'ai lu") + '</button></div>';
   }).join('') || '<p class="note">Aucune information ne correspond.</p>';
@@ -694,7 +752,7 @@ function listerConseils() {
     d += '<button class="btn ' + (lu ? 'fait' : '') + '" data-vu="' + esc(c.id) + '">' + (lu ? 'Lu ' + IC.coche : "J'ai lu cette fiche") + '</button>';
     const mod = D.modules[c.id];
     return ent + '<div class="carte"' + (mod ? ' data-mod="' : ' data-id="') + esc(c.id) + '"><h3>' + esc(mod ? mod.titre : c.sujet) + '</h3><div class="tags"><span class="tag">' + esc(c.rubrique) + '</span>' +
-      (D.modules[c.id] ? '<span class="tag rouge">Formation ' + esc(D.modules[c.id].duree) + ' + quiz</span>' : '') +
+      (D.modules[c.id] ? '<span class="tag rouge">Formation ' + esc(D.modules[c.id].duree) + ' + quiz</span><span class="tag">jusqu\'à ' + fmt(ptsBaseModule(c.id)) + ' pts</span>' : '') +
       (quiz[c.id] ? '<span class="tag vert">Quiz ' + quiz[c.id].n + '/' + quiz[c.id].sur + '</span>' : '') +
       (lu ? '<span class="tag vert">Lu</span>' : '') + '</div>' +
       (mod ? '<span class="btn">' + (reussi(c.id) ? 'Revoir la formation' : 'Suivre la formation') + '</span></div>' : '<div class="detail">' + d + '</div></div>');
@@ -716,8 +774,10 @@ function blocs(bs) {
     return h;
   }).join('');
 }
+let tQuiz = Date.now();
 function htmlQuiz(id) {
   const m = D.modules[id];
+  tQuiz = Date.now();
   return m.quiz.map((q, i) => '<fieldset class="q" data-q="' + i + '"><legend>' + (i + 1) + '. ' + esc(q.q) + '</legend>' +
       ordreChoix(q.choix).map(j => '<label><input type="radio" name="q' + i + '" value="' + j + '"> ' + esc(q.choix[j]) + '</label>').join('') + '<p class="expl"></p></fieldset>').join('') +
     '<button class="btn" data-valider="' + esc(id) + '">Valider mes réponses</button><p id="score" class="cle" style="display:none"></p>';
@@ -730,7 +790,7 @@ function vueModule(id) {
   const retour = '<button class="btn clair" data-retour="1">' + IC.gauche + ' Retour aux conseils comptoir</button>';
   const fc = D.conseils.find(c => c.id === id);
   vue.innerHTML = retour + '<button class="btn clair" data-lien="conseil=' + esc(id) + '">Partager le lien</button><div class="module"><h2>' + esc(m.titre) + '</h2><div class="tags"><span class="tag">Formation</span><span class="tag">' + esc(m.duree) +
-    '</span><span class="tag">Quiz : ' + m.quiz.length + ' questions</span></div>' +
+    '</span><span class="tag">Quiz : ' + m.quiz.length + ' questions</span><span class="tag">jusqu\'à ' + fmt(ptsBaseModule(id)) + ' points</span></div>' +
     '<div class="somm">' + m.sections.map((x, i) => '<button data-aller="sec' + i + '"' + (/expert/i.test(x.titre) ? ' class="x">' + IC.etoile + ' ' : '>') + esc(x.titre.replace(/^\d+\.\s*/, '')) + '</button>').join('') +
       '<button data-aller="seccas">Cas au comptoir</button><button data-aller="secquiz">Quiz</button></div>' +
     '<h3>Ce que vous saurez faire</h3><ul>' + m.objectifs.map(o => '<li>' + esc(o) + '</li>').join('') + '</ul>' +
@@ -763,10 +823,15 @@ function corriger(id) {
     if (!ok) { rep[i].closest('label').classList.add('mauvais'); rep[i].closest('label').insertAdjacentHTML('beforeend', '<span class="lbl">Votre réponse</span>'); }
     f.querySelector('.expl').innerHTML = '<b>' + (ok ? 'Juste. ' : 'Pourquoi : ') + '</b>' + esc(q.expl);
   });
-  const gagne = n >= m.quiz.length - 1;
+  const sur = m.quiz.length, gagne = n >= sur - 1;
   compter((gagne ? 'quiz-reussi/' : 'quiz-a-revoir/') + id, (gagne ? 'Quiz réussi : ' : 'Quiz à revoir : ') + m.titre, true);
-  // Un quiz déjà réussi le reste : le refaire et le rater ne retire rien.
-  if (gagne || !reussi(id)) quiz[id] = { n: n, sur: m.quiz.length, le: jour() };
+  initRang();
+  const avant = points(), anc = quiz[id], t = ((anc && anc.t) || 0) + 1;
+  const vite = (Date.now() - tQuiz) / 1000 < 3 * sur, fT = [1, 1, 0.85, 0.7][t] || 0.6;
+  const pNouv = arr1(ptsBaseModule(id) * noteCoef(n / sur) * fT * (vite ? 0.5 : 1)), pMax = Math.max(ptsQuiz(id), pNouv);
+  // On garde le meilleur résultat : refaire un quiz et le rater ne retire jamais rien.
+  const meilleur = !anc || n / sur > anc.n / anc.sur || (gagne && !reussi(id));
+  quiz[id] = meilleur ? { n: n, sur: sur, le: jour(), t: t, pts: pMax } : Object.assign({}, anc, { t: t, pts: pMax });
   // Les réponses sont figées ; une nouvelle tentative repart d'un quiz vierge, dans un autre ordre.
   vue.querySelectorAll('#zquiz input').forEach(x => { x.disabled = true; });
   const bv = vue.querySelector('[data-valider]');
@@ -775,9 +840,12 @@ function corriger(id) {
   if (gagne && !vus[id]) { vus[id] = jour(); sauver(); envoyer(id, true); }
   if (gagne) confettis();
   sc.scrollIntoView({ block: 'center' });
-  majNiveau();
-  sc.textContent = n + ' bonne' + (n > 1 ? 's' : '') + ' réponse' + (n > 1 ? 's' : '') + ' sur ' + m.quiz.length + '. ' +
-    (gagne ? 'Formation validée. Bravo !' : 'Relisez les corrections ci-dessus, puis recommencez : les réponses seront dans un autre ordre.');
+  const gain = arr1(points() - avant);
+  majNiveau(true);
+  sc.textContent = n + ' bonne' + (n > 1 ? 's' : '') + ' réponse' + (n > 1 ? 's' : '') + ' sur ' + sur + '. ' +
+    (gagne ? 'Formation validée. Bravo !' : 'Relisez les corrections ci-dessus, puis recommencez : les réponses seront dans un autre ordre.') +
+    (gain > 0 ? ' +' + fmt(gain) + ' point' + (gain >= 2 ? 's' : '') + '.' : ' Aucun point de plus : votre meilleur score est conservé.') +
+    (vite ? ' Réponses données très vite : points réduits de moitié. Prenez le temps de lire chaque question.' : (t > 1 && gain > 0 ? ' Tentative n°' + t + ' : points réduits à ' + Math.round(fT * 100) + ' %.' : ''));
 }
 let etatV = { q: '', t: '' };
 function vueVideos() {
@@ -790,32 +858,54 @@ function vueVideos() {
   document.getElementById('tv').onclick = e => { const b = e.target.closest('button[data-t]'); if (!b) return; etatV.t = b.dataset.t; document.querySelectorAll('#tv button').forEach(x => x.classList.toggle('on', x.dataset.t === etatV.t)); listerVideos(); };
   listerVideos();
 }
+const titreResume = t => String(t).replace(/\s*\((?=[^)]*YouTube)[^)]*\)\s*$/, '');
 function listerVideos() {
   const mots = norm(etatV.q).split(/\s+/).filter(Boolean);
   const r = D.videos.filter(v => etatV.t !== 'Résumé' && (!etatV.t || v.type === etatV.t) && mots.every(m => norm(v.titre + ' ' + (v.type || '')).includes(m)));
   const rs = D.resumes.map((x, i) => [x, i]).filter(([x]) => (!etatV.t || etatV.t === 'Résumé') && mots.every(m => norm(x.titre).includes(m)));
   document.getElementById('comptev').textContent = (r.length + rs.length) + ' élément' + (r.length + rs.length > 1 ? 's' : '');
-  document.getElementById('listev').innerHTML = rs.map(([x, i]) => '<div class="carte" data-id="r' + i + '"><h3>' + esc(x.titre) + '</h3><div class="tags"><span class="tag">Résumé à lire</span></div><div class="detail">' + md(x.texte) + '</div></div>').join('') + r.map(v => '<div class="carte" style="cursor:auto"><h3>' + esc(v.titre) + '</h3><div class="tags">' +
+  document.getElementById('listev').innerHTML = rs.map(([x, i]) => '<div class="carte" data-id="r' + i + '"><h3>' + esc(titreResume(x.titre)) + '</h3><div class="tags"><span class="tag">Résumé à lire</span></div><div class="detail">' + md(String(x.texte).replace(/^#[^\n]*\n/, '')) + '</div></div>').join('') + r.map(v => '<div class="carte" style="cursor:auto"><h3>' + esc(v.titre) + '</h3><div class="tags">' +
     (v.type ? '<span class="tag">' + esc(v.type) + '</span>' : '') + (v.duree ? '<span class="tag">' + esc(v.duree) + '</span>' : '') +
     '</div><a class="btn clair" target="_blank" rel="noopener" href="' + esc(v.url) + '">Regarder</a></div>').join('') || '<p class="note">Aucun élément ne correspond.</p>';
-}
-function vueResumes() {
-  vue.innerHTML = '<p class="note">Résumés de vidéos longues : l\'essentiel en quelques minutes de lecture.</p>' +
-    D.resumes.map((r, i) => '<div class="carte" data-id="r' + i + '"><h3>' + esc(r.titre) + '</h3><div class="detail">' + md(r.texte) + '</div></div>').join('');
 }
 function vueSuivi() {
   const p1 = D.formations.filter(f => f.priorite === 1 && !REJETS.includes(f.id)).sort((a, b) => rangDe(a.id) - rangDe(b.id));
   const n1 = p1.filter(f => vus[f.id]).length, n = D.formations.filter(f => vus[f.id]).length;
   const pc = x => Math.round(100 * x);
-  const nm = Object.keys(D.modules).filter(reussi).length, tm = Object.keys(D.modules).length, r = rang(points());
-  vue.innerHTML = '<h3>Mon niveau</h3><div class="badges">' + NIV.map((x, k) => '<div class="badge' + (k <= r ? ' on' : '') + '">' + med(k) + x[2] + '<br>' + x[0] + ' et +</div>').join('') + '</div>' +
-    '<p class="note">Une formation Winpharma vue ou un quiz Conseils comptoir réussi = 1 point. Ce niveau est personnel : il n\'y a aucun classement.</p>' +
+  const nm = Object.keys(D.modules).filter(reussi).length, tm = Object.keys(D.modules).length, r = rangAff(), dp = detailPoints();
+  vue.innerHTML = '<h3>Mon niveau</h3><div class="badges">' + NIV.map((x, k) => '<div class="badge' + (k <= r ? ' on' : '') + '">' + med(k) + x[2] + '<br>' + x[0] + ' points et +</div>').join('') + '</div>' +
+    '<p><b>' + Math.round(points()) + ' points</b> : ' + Math.round(dp.f) + ' en formations Winpharma, ' + Math.round(dp.q) + ' en quiz Conseils comptoir, ' + Math.round(dp.j) + ' avec la question du jour.</p>' +
+    '<details><summary>Comment sont comptés les points ?</summary><ul class="note"><li>Plus une formation est importante et complexe, plus elle rapporte : le nombre de points est indiqué sur chaque formation.</li><li>Un quiz rapporte selon votre note, pas en tout ou rien : sous 50 % de bonnes réponses, rien ; à 100 %, le maximum.</li><li>Chaque nouvelle tentative rapporte un peu moins, et des réponses données en quelques secondes seulement comptent pour moitié.</li><li>Votre meilleur score est toujours conservé.</li><li>La question du jour juste rapporte 2 points, plus 0,5 par jour de série consécutif (4 au maximum).</li><li>Votre niveau ne redescend jamais. Ce niveau est personnel : il n\'y a aucun classement.</li></ul></details>' +
     '<h3>Quiz Conseils comptoir réussis</h3><div class="barre"><div style="width:' + pc(nm / (tm || 1)) + '%"></div></div><p>' + nm + ' sur ' + tm + '</p>' +
     '<h3>Formations prioritaires</h3><div class="barre"><div style="width:' + pc(n1 / (p1.length || 1)) + '%"></div></div><p>' + n1 + ' vues sur ' + p1.length + '</p>' +
     '<h3>Toutes les formations</h3><div class="barre"><div style="width:' + pc(n / (D.formations.length || 1)) + '%"></div></div><p>' + n + ' vues sur ' + D.formations.length + '</p>' +
-    '<p class="note">' + (D.cfg && D.cfg.url ? 'Suivi enregistré sous le prénom : ' + esc(prenom || '(non renseigné)') : 'Ce suivi est enregistré sur cet appareil uniquement.') + '</p>' +
+    '<p class="note">' + (D.cfg && D.cfg.url ? 'Suivi enregistré sous le prénom : ' + esc(prenom || '(non renseigné)') : 'Ce suivi est enregistré sur cet appareil uniquement.') + '</p>' + (D.cfg && D.cfg.url ? '<button class="btn clair" data-prenom="1">' + (prenom ? 'Modifier mon prénom' : 'Renseigner mon prénom') + '</button>' : '') +
     '<h3>Prioritaires restant à voir</h3>' + (p1.filter(f => !vus[f.id]).map(f => carteFormation(f)).join('') || '<p>Tout est vu. Bravo !</p>');
 }
+// Groupes de formations : le premier reste ouvert, les suivants se déplient d'un geste (l'état est conservé).
+const grpOuverts = {};
+function replier(zone) {
+  if (!zone) return;
+  [...zone.querySelectorAll(':scope > .niv')].forEach((h, k) => {
+    if (k === 0) return;
+    const cle = zone.id + ':' + h.textContent, d = document.createElement('details'), sm = document.createElement('summary');
+    d.className = 'grp'; d.open = !!grpOuverts[cle];
+    h.parentNode.insertBefore(d, h); sm.appendChild(h); d.appendChild(sm);
+    const gi = document.createElement('div'); gi.className = 'gi'; d.appendChild(gi);
+    let n = d.nextSibling, nb = 0;
+    while (n && !(n.classList && n.classList.contains('niv'))) { const x = n.nextSibling; if (n.classList && n.classList.contains('carte')) nb++; gi.appendChild(n); n = x; }
+    const t = h.querySelector('h3'); if (t) t.insertAdjacentHTML('beforeend', ' <span class="nb">' + nb + '</span>');
+    d.addEventListener('toggle', () => { grpOuverts[cle] = d.open; });
+  });
+}
+{ const l1 = lister, l2 = listerConseils;
+  lister = function () { l1(); replier(document.getElementById('liste')); };
+  listerConseils = function () { l2(); replier(document.getElementById('listec')); }; }
+// Clavier : les cartes cliquables se focalisent et s'ouvrent avec Entrée ou Espace.
+new MutationObserver(() => {
+  vue.querySelectorAll('.carte[data-id]:not([tabindex]),.carte[data-mod]:not([tabindex])').forEach(c => { if (c.style.cursor === 'auto') return; c.tabIndex = 0; c.setAttribute('role', 'button'); });
+}).observe(vue, { childList: true, subtree: true });
+vue.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.carte[tabindex]')) { e.preventDefault(); e.target.click(); } });
 const VUES = { accueil: vueAccueil, formations: vueFormations, actus: vueActus, conseils: vueConseils, videos: vueVideos, resumes: () => { etatV.t = 'Résumé'; vueVideos(); }, suivi: vueSuivi };
 let courante = 'accueil';
 // Mesure d'audience anonyme (GoatCounter) : aucun cookie, aucun nom, aucune donnée personnelle.
@@ -909,10 +999,14 @@ vue.onclick = e => {
   if (br) {
     const j = duJour(), choix = +br.dataset.rep;
     if (!j.q) return;
-    qdj = { jour: auj(), choix: choix, serie: qdj.jour === hier() ? (qdj.serie || 1) + 1 : 1, id: j.q[0], i: j.q[1] };
+    const serie = qdj.jour === hier() ? (qdj.serie || 1) + 1 : 1;
+    const gagne = choix === D.modules[j.q[0]].quiz[j.q[1]].bon ? 2 + 0.5 * Math.min(serie - 1, 4) : 0;
+    qdj = { jour: auj(), choix: choix, serie: serie, id: j.q[0], i: j.q[1], pts: gagne };
+    if (gagne) { bonusQdj = arr1(bonusQdj + gagne); try { localStorage.setItem('winpilot_qdjpts', String(bonusQdj)); } catch (e3) {} }
     try { localStorage.setItem('winpilot_qdj', JSON.stringify(qdj)); } catch (e2) {}
     compter('question-du-jour', 'Question du jour répondue', true);
     document.getElementById('zj').innerHTML = blocJour(courante === 'conseils');
+    majNiveau(true);
     return;
   }
   const lk = e.target.closest('[data-lien]');
@@ -934,6 +1028,8 @@ vue.onclick = e => {
   }
   const sa = e.target.closest('[data-aller]');
   if (sa) { const c = document.getElementById(sa.dataset.aller); if (c) c.scrollIntoView({ behavior: 'smooth' }); return; }
+  const pn = e.target.closest('[data-prenom]');
+  if (pn) { const z = document.getElementById('qui'); z.style.display = 'block'; document.getElementById('prenom').value = prenom; document.getElementById('prenom').focus(); window.scrollTo(0, 0); return; }
   const bv = e.target.closest('[data-valider]');
   if (bv) { corriger(bv.dataset.valider); return; }
   const rf = e.target.closest('[data-refaire]');
@@ -944,7 +1040,7 @@ vue.onclick = e => {
     const id = b.dataset.vu;
     if (vus[id]) delete vus[id]; else { vus[id] = new Date().toISOString().slice(0, 10); compter('marquee-vue/' + id, 'Marquée « vue » : ' + id, true); }
     sauver();
-    majNiveau();
+    majNiveau(!!vus[id]);
     envoyer(id, !!vus[id]);
     const ouverte = id;
     if (courante === 'formations') lister(); else if (courante === 'actus') listerActus(); else if (courante === 'conseils') listerConseils(); else VUES[courante]();

@@ -1,6 +1,6 @@
 {
- "name": "Formations de l'équipe",
- "short_name": "Formations",
+ "name": "WinPilot",
+ "short_name": "WinPilot",
  "start_url": "./",
  "display": "standalone",
  "background_color": "#f4f7f6",
