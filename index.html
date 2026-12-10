@@ -292,6 +292,16 @@ main>h3{font-family:var(--sans);font-weight:800;letter-spacing:-.025em;color:var
 .puces button{flex:none;border:0;background:#fff;box-shadow:var(--ombre);color:var(--navy);font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border-radius:99px;cursor:pointer}
 .puces button.on{background:var(--navy);color:#fff}
 
+/* Étiquettes de correction des quiz */
+.rep .lbl,.q label .lbl{display:block;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;margin-bottom:4px}
+.q label .lbl{order:-1;flex-basis:100%;margin:0}
+.q label.bon,.q label.mauvais{flex-wrap:wrap}
+.rep.bon .lbl,.q label.bon .lbl{color:#0b6b52}
+.rep.mauvais .lbl,.q label.mauvais .lbl{color:#b3261e}
+.rep.bon,.q label.bon{font-weight:600}
+.q label.mauvais,.q label.mauvais:has(input:checked){border-color:#b3261e;background:#fdf1f0}
+.q label.bon,.q label.bon:has(input:checked){border-color:#0b6b52;background:#eef8f2}
+.jour .expl{font-weight:400}
 /* Accueil */
 .acc{background:#fff;border-radius:24px;box-shadow:var(--ombre);padding:18px 18px 16px;margin:14px 0}
 .acc .et{font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--navy)}
@@ -443,11 +453,11 @@ function blocJour(avecPhrase) {
   let h = '';
   if (avecPhrase && j.p) h += '<div class="jour ph" data-mod="' + esc(j.p[0]) + '"><span class="et">La phrase du jour</span><p>' + esc(j.p[1]) + '</p><span class="note">' + esc(D.modules[j.p[0]].titre) + ' · ouvrir la formation</span></div>';
   if (j.q) {
-    const m = D.modules[j.q[0]], q = m.quiz[j.q[1]], fait = qdj.jour === auj();
+    const m = D.modules[j.q[0]], q = m.quiz[j.q[1]], fait = qdj.jour === auj() && qdj.id === j.q[0] && qdj.i === j.q[1];
     const serie = (fait || qdj.jour === hier()) && qdj.serie > 1 ? ' · série de ' + qdj.serie + ' jours' : '';
     h += '<div class="jour"><span class="et">La question du jour' + serie + '</span><p class="note" style="margin:6px 0 0">Sujet : ' + esc(m.titre) + '</p><p><b>' + esc(q.q) + '</b></p>' +
-      ordreChoix(q.choix, hache('o:' + j.q[0] + ':' + j.q[1] + ':' + numJour())).map(k => '<button class="rep' + (fait ? (k === q.bon ? ' bon' : (k === qdj.choix ? ' mauvais' : '')) : '') + '" data-rep="' + k + '"' + (fait ? ' disabled' : '') + '>' + esc(q.choix[k]) + '</button>').join('') +
-      (fait ? '<p class="expl">' + (qdj.choix === q.bon ? 'Juste. ' : 'Réponse attendue : ' + esc(q.choix[q.bon]) + '. ') + esc(q.expl) + '</p>' +
+      ordreChoix(q.choix, hache('o:' + j.q[0] + ':' + j.q[1] + ':' + numJour())).map(k => '<button class="rep' + (fait ? (k === q.bon ? ' bon' : (k === qdj.choix ? ' mauvais' : '')) : '') + '" data-rep="' + k + '"' + (fait ? ' disabled' : '') + '>' + (fait && k === q.bon ? '<span class="lbl">' + (k === qdj.choix ? 'Votre réponse · juste' : 'Bonne réponse') + '</span>' : (fait && k === qdj.choix ? '<span class="lbl">Votre réponse</span>' : '')) + esc(q.choix[k]) + '</button>').join('') +
+      (fait ? '<p class="expl"><b>' + (qdj.choix === q.bon ? 'Bravo. ' : 'Pourquoi : ') + '</b>' + esc(q.expl) + '</p>' +
         '<span class="btn clair" data-mod="' + esc(j.q[0]) + '">Voir la formation : ' + esc(m.titre) + '</span><p class="note">Nouvelle question demain.</p>' : '') + '</div>';
   }
   return h;
@@ -762,9 +772,11 @@ function corriger(id) {
     f.classList.remove('juste', 'faux');
     f.classList.add(ok ? 'juste' : 'faux');
     f.querySelectorAll('label').forEach(l => l.classList.remove('bon', 'mauvais'));
-    f.querySelector('input[value="' + q.bon + '"]').closest('label').classList.add('bon');
-    if (!ok) rep[i].closest('label').classList.add('mauvais');
-    f.querySelector('.expl').textContent = (ok ? 'Juste. ' : 'Réponse attendue : ' + q.choix[q.bon] + '. ') + q.expl;
+    f.querySelectorAll('.lbl').forEach(x => x.remove());
+    const lb = f.querySelector('input[value="' + q.bon + '"]').closest('label');
+    lb.classList.add('bon'); lb.insertAdjacentHTML('beforeend', '<span class="lbl">' + (ok ? 'Votre réponse · juste' : 'Bonne réponse') + '</span>');
+    if (!ok) { rep[i].closest('label').classList.add('mauvais'); rep[i].closest('label').insertAdjacentHTML('beforeend', '<span class="lbl">Votre réponse</span>'); }
+    f.querySelector('.expl').innerHTML = '<b>' + (ok ? 'Juste. ' : 'Pourquoi : ') + '</b>' + esc(q.expl);
   });
   const gagne = n >= m.quiz.length - 1;
   compter((gagne ? 'quiz-reussi/' : 'quiz-a-revoir/') + id, (gagne ? 'Quiz réussi : ' : 'Quiz à revoir : ') + m.titre, true);
