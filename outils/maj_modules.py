@@ -13,6 +13,14 @@ cartes={c['id'] for c in D['conseils']}; ordre=set(re.findall(r"'(CC\d+)'",''.jo
 assert set(mods)<=cartes and set(mods)<=ordre,('module sans carte ou hors ordre',sorted(set(mods)-cartes),sorted(set(mods)-ordre))
 n=sum(1 for k in mods if mods[k]!=D['modules'].get(k))
 D['modules']=mods
+# liste de secours des actualités (affichée avant le chargement d'actus.json) et date du pied de page
+import datetime
+try:
+    from zoneinfo import ZoneInfo; _now=datetime.datetime.now(ZoneInfo('Europe/Paris'))
+except Exception: _now=datetime.datetime.now()
+_a=os.path.join(R,'actus.json')
+if os.path.exists(_a): D['actus']=json.load(open(_a,encoding='utf-8'))['actus']
+D['maj']=_now.strftime('%d/%m/%Y à %Hh%M')
 s=json.dumps(D,ensure_ascii=False).replace('</','<\\/')
 open(f,'w',encoding='utf-8').write(h[:m.start(2)]+s+h[m.end(2):])
 print('modules mis à jour :',n,'sur',len(mods))
