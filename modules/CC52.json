@@ -1,0 +1,407 @@
+{
+ "id": "CC52",
+ "titre": "La toux de l'adulte et de l'enfant",
+ "duree": "11 min",
+ "maj": "10/12/2026",
+ "objectifs": [
+  "Repérer, selon l'âge et la durée, la toux qui ne relève pas du conseil.",
+  "Choisir entre antitussif, expectorant et sirop dispositif médical selon la toux et le patient.",
+  "Bloquer les erreurs : sirop avant 2 ans, antitussif sur une toux grasse ou chez l'asthmatique, antitussif associé à un fluidifiant.",
+  "Penser au médicament qui fait tousser et à la coqueluche devant une toux qui dure."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Appel au 15",
+     "ul": [
+      "Nourrisson de moins de 2 ans qui tousse avec battement des ailes du nez ou respiration bouche ouverte.",
+      "Enfant : toux bruyante et stridente, voix rauque, forte fièvre, difficulté à avaler ou à inspirer.",
+      "Quintes sèches apparues brutalement après un étouffement : corps étranger inhalé possible.",
+      "Douleur thoracique, crachats sanglants ou mousseux, gêne respiratoire intense, lèvres bleues."
+     ]
+    },
+    {
+     "alerte": "Médecin dans la journée",
+     "ul": [
+      "Tout bébé de moins de 3 mois qui tousse.",
+      "De 3 mois à 2 ans : toux avec difficulté à s'alimenter, gêne respiratoire, diarrhée, éruption ou fièvre.",
+      "Après 2 ans : comportement inhabituel, ou fièvre modérée depuis plus de 3 jours.",
+      "Fièvre au-dessus de 38 °C avec essoufflement, ou chez une personne âgée, un malade chronique, une femme enceinte."
+     ]
+    },
+    {
+     "alerte": "Médecin dans les jours qui viennent",
+     "ul": [
+      "Adulte qui tousse encore au bout de 3 semaines ; enfant sans fièvre qui tousse depuis plus de 8 jours.",
+      "Toux qui s'aggrave après la première semaine : penser à la coqueluche (voir le module « La coqueluche »).",
+      "Amaigrissement, fièvre prolongée, grande fatigue ; toux qui empêche de dormir malgré quelques jours de traitement.",
+      "Quintes sèches nocturnes qui persistent après un rhume : asthme à écarter.",
+      "Personne âgée avec une petite toux sèche et répétitive."
+     ]
+    },
+    {
+     "p": "Repères : toux aiguë avant 3 semaines, subaiguë de 3 à 8 semaines, chronique à partir de 8 semaines. La toux d'un rhume, sèche au début, devient grasse en quelques jours et s'éteint en 2 à 3 semaines."
+    }
+   ]
+  },
+  {
+   "titre": "2. Avant le sirop : la durée et l'historique",
+   "blocs": [
+    {
+     "ul": [
+      "Inhibiteur de l'enzyme de conversion (périndopril, ramipril, énalapril…) : toux sèche chez 5 à 20 % des patients, quelle que soit la dose, apparue 1 semaine à 6 mois après le début du traitement. Elle cesse 4 à 6 semaines après l'arrêt.",
+      "Aussi en cause : les sartans (l'olmésartan le plus souvent) et les bêtabloquants, collyres du glaucome compris.",
+      "Le patient ne stoppe pas son traitement lui-même : médecin. Voir le module « L'accompagnement du patient hypertendu ».",
+      "Toux chronique : les causes à faire rechercher sont le tabac, l'asthme, le reflux gastro-œsophagien, la rhinite chronique et la bronchopneumopathie chronique obstructive. Aucun antitussif n'y est indiqué.",
+      "Demande de sirop qui se répète : regarder les dates des achats précédents. Les antitussifs ne s'enchaînent pas."
+     ]
+    },
+    {
+     "cle": "Un antitussif ne vaut que pour une toux sèche, gênante et récente, pendant quelques jours. Si la toux persiste, on n'augmente pas la dose : on réévalue."
+    }
+   ]
+  },
+  {
+   "titre": "3. Toux sèche : les produits à conseiller",
+   "blocs": [
+    {
+     "ul": [
+      "Oxomémazine, adulte et enfant de plus de 2 ans : prises espacées d'au moins 4 heures, renouvelées seulement si besoin, 5 jours au plus. Sédative : la préférer le soir, sans alcool.",
+      "Oxomémazine contre-indiquée : risque de glaucome par fermeture de l'angle, troubles urétro-prostatiques avec risque de rétention urinaire.",
+      "Pentoxyvérine 0,15 %, à partir de 15 ans : 15 ml par prise, à renouveler après 6 heures si besoin, 4 prises par jour au plus, 5 jours au plus. Somnolence et vertiges possibles.",
+      "Pentoxyvérine contre-indiquée : insuffisance respiratoire, toux de l'asthmatique, risque de glaucome par fermeture de l'angle, troubles urétro-prostatiques.",
+      "Hélicidine : adulte, 2 cuillères à soupe 3 fois par jour, 5 à 6 jours au plus. Contre-indiquée en cas d'allergie aux escargots. Entre 2 et 8 ans, seulement sur avis médical.",
+      "Sirops dispositifs médicaux (miel, glycérol, plantes à mucilage) : ils tapissent la gorge. L'âge minimal change d'un produit à l'autre : le lire sur la boîte.",
+      "Miel au coucher : il apaise la gorge. Jamais avant 1 an (botulisme infantile), y compris dans un sirop."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Oxomémazine en sirop",
+       "q": "Toux sèche à prédominance nocturne, sans glaucome à angle fermé ni trouble prostatique.",
+       "e": "Toplexil, Humex Toux Sèche Oxomémazine, génériques"
+      },
+      {
+       "t": "Classique",
+       "n": "Pentoxyvérine 0,15 % adultes",
+       "q": "Toux sèche de l'adulte non asthmatique, dès 15 ans.",
+       "e": "Pentoxyvérine Clarix"
+      },
+      {
+       "t": "Classique",
+       "n": "Hélicidine en sirop",
+       "q": "Quand le glaucome ou la prostate écartent les deux précédents.",
+       "e": "Hélicidine"
+      },
+      {
+       "t": "Naturel",
+       "n": "Sirop dispositif médical au miel et aux plantes",
+       "q": "Toux d'irritation, patient qui refuse un médicament sédatif, complément du miel au coucher.",
+       "e": "Phytoxil, Grintuss, Toplexil Phyto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Toux grasse : la respecter, aider à cracher",
+   "blocs": [
+    {
+     "ul": [
+      "La toux grasse évacue les sécrétions : aucun antitussif. L'intérêt des fluidifiants n'est pas bien établi ; les proposer sans en faire un réflexe.",
+      "Carbocistéine 5 % adultes, à partir de 15 ans : 750 mg (3 cuillères-mesure) 3 fois par jour, 5 jours au plus. Prudence en cas d'ulcère gastroduodénal.",
+      "Ambroxol 0,6 %, réservé à l'adulte : 5 à 10 ml matin et soir, 8 à 10 jours au plus. Éruption cutanée : arrêt immédiat et médecin (réactions cutanées graves rapportées).",
+      "Lierre grimpant en sirop, dès 2 ans : 5 ml 3 fois par jour après 12 ans, 5 ml 2 fois par jour de 6 à 11 ans, 2,5 ml 2 fois par jour de 2 à 5 ans, une semaine au plus. Prudence en cas de gastrite ou d'ulcère.",
+      "Pommade aux dérivés terpéniques : sur la poitrine dès 6 ans, 2 applications par jour au plus, 3 jours. En inhalation, pas avant 12 ans.",
+      "Capsules d'huiles essentielles pour inhalation, dès 12 ans : 3 inhalations par jour au plus, espacées de 4 heures, 5 jours. Ne pas cumuler deux produits à base de terpènes.",
+      "Fièvre, crachats purulents ou essoufflement : médecin avant tout expectorant."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Carbocistéine 5 % adultes",
+       "q": "Encombrement récent de l'adulte qui peine à cracher.",
+       "e": "Bronchokod, génériques « conseil »"
+      },
+      {
+       "t": "Classique",
+       "n": "Ambroxol 0,6 %",
+       "q": "Alternative à la carbocistéine, chez l'adulte seulement.",
+       "e": "Ambroxol Viatris Conseil, Surbronc"
+      },
+      {
+       "t": "Naturel",
+       "n": "Extrait de feuille de lierre grimpant",
+       "q": "Toux grasse de l'adulte et de l'enfant de plus de 2 ans.",
+       "e": "Prospan, Lierre grimpant Phytoclarix"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Pommade ou capsules pour inhalation aux huiles essentielles",
+       "q": "Décongestionnant d'appoint, sans antécédent de convulsions.",
+       "e": "Vicks VapoRub, Pérubore inhalation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Les pièges de délivrance",
+   "blocs": [
+    {
+     "alerte": "À bloquer au comptoir",
+     "ul": [
+      "Avant 2 ans : antitussifs, fluidifiants, Hélicidine et sirop de lierre sont contre-indiqués. Lavage de nez, surveillance des signes d'alerte ; voir le module « La bronchiolite du nourrisson ».",
+      "Suppositoires aux dérivés terpéniques : contre-indiqués avant 30 mois, et chez tout enfant aux antécédents de convulsions fébriles ou d'épilepsie.",
+      "Antécédent de convulsions ou épilepsie : pas de pommade aux terpènes ; inhalation contre-indiquée chez l'enfant, avis médical chez l'adulte. Les huiles essentielles pures à cinéole (eucalyptus, niaouli, ravintsara) sont aussi des dérivés terpéniques : même prudence.",
+      "Antitussif avec un fluidifiant : association irrationnelle selon les RCP. Un seul des deux, selon la toux du moment.",
+      "Asthmatique ou insuffisant respiratoire qui tousse : ni pentoxyvérine ni antitussif opiacé. Médecin.",
+      "Grossesse : pas de médicament de la toux sans avis médical. Oxomémazine déconseillée au premier trimestre ; pentoxyvérine, ambroxol, lierre et terpènes déconseillés.",
+      "Allaitement : oxomémazine, pentoxyvérine, ambroxol et terpènes à éviter ; codéine et dextrométhorphane contre-indiqués."
+     ]
+    },
+    {
+     "h": "Sur ordonnance"
+    },
+    {
+     "ul": [
+      "Codéine et dextrométhorphane ne se délivrent que sur ordonnance. Codéine : ordonnance sécurisée, 12 semaines au plus (voir le module « Médicaments à dispensation particulière »).",
+      "Codéine : contre-indiquée avant 12 ans ; non recommandée de 12 à 18 ans en cas de troubles respiratoires.",
+      "Dextrométhorphane : contre-indiqué avec les IMAO irréversibles et le cinacalcet. Fluoxétine, paroxétine, sertraline ou terbinafine augmentent ses concentrations : risque de syndrome sérotoninergique.",
+      "Dextrométhorphane : usage détourné décrit chez les adolescents et les jeunes adultes. Regarder de près une ordonnance inhabituelle.",
+      "Pholcodine : autorisations retirées en 2023 (allergie croisée avec les curares). Reprendre les flacons rapportés ; le patient signale toute prise, même ancienne, avant une anesthésie générale."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une toux de rhume dure deux à trois semaines : le sirop la rend supportable, il ne la raccourcit pas. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Demander « depuis quand ? » avant « sèche ou grasse ? » : 8 jours chez l'enfant sans fièvre, 3 semaines chez l'adulte, 8 semaines pour la toux chronique.",
+      "Ouvrir l'historique devant toute toux sèche qui traîne : inhibiteur de l'enzyme de conversion, sartan, bêtabloquant, collyre compris.",
+      "Toux qui ne gêne que la nuit : une seule prise d'oxomémazine au coucher suffit souvent, puisque les prises ne se renouvellent qu'au besoin.",
+      "Annoncer la date limite en délivrant : 5 jours pour la plupart des sirops, puis médecin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Spray d'eau de mer ou sérum physiologique",
+       "q": "Toux qui démarre quand le patient s'allonge, avec écoulement dans l'arrière-gorge : laver le nez traite la cause.",
+       "e": "Physiomer, Stérimar, Marimer"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande un sirop pour son fils de 18 mois : nez encombré, toux depuis 3 jours, pas de fièvre, il mange bien.",
+   "reponse": "Aucun sirop avant 2 ans : antitussifs, fluidifiants et lierre sont contre-indiqués. Lavage de nez plusieurs fois par jour. Médecin dans la journée s'il mange moins, respire mal ou fait de la fièvre ; dans les jours qui viennent si la toux dépasse 8 jours."
+  },
+  {
+   "situation": "Un homme de 66 ans veut « un sirop plus fort » : toux sèche depuis 2 mois, trois sirops déjà essayés. L'historique montre du périndopril débuté il y a 4 mois.",
+   "reponse": "Pas de quatrième sirop : 8 semaines, c'est une toux chronique, sans indication d'antitussif. L'inhibiteur de l'enzyme de conversion est un suspect sérieux, la toux pouvant apparaître jusqu'à 6 mois après le début. Il ne l'arrête pas lui-même : médecin. Après un changement de traitement, la toux met 4 à 6 semaines à disparaître."
+  },
+  {
+   "situation": "Un homme de 58 ans, traité pour un adénome de la prostate, demande de l'oxomémazine pour une toux sèche qui le réveille depuis 4 jours après un rhume.",
+   "reponse": "Oxomémazine et pentoxyvérine sont contre-indiquées (risque de rétention urinaire). Proposer Hélicidine ou un sirop dispositif médical, du miel au coucher, un lavage de nez si la toux démarre à l'allongement. 5 à 6 jours au plus, puis médecin si la toux persiste."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Avant quel âge les antitussifs et les fluidifiants bronchiques sont-ils contre-indiqués ?",
+   "choix": [
+    "6 mois",
+    "1 an",
+    "2 ans",
+    "6 ans"
+   ],
+   "bon": 2,
+   "expl": "Jusqu'à 2 ans, aucun de ces sirops : lavage de nez et surveillance des signes d'alerte."
+  },
+  {
+   "q": "Oxomémazine en conseil : quelle durée ne pas dépasser sans avis médical ?",
+   "choix": [
+    "3 jours",
+    "5 jours",
+    "10 jours",
+    "15 jours"
+   ],
+   "bon": 1,
+   "expl": "5 jours au plus, sans augmenter les doses si la toux persiste."
+  },
+  {
+   "q": "Quand apparaît la toux sèche due à un inhibiteur de l'enzyme de conversion ?",
+   "choix": [
+    "Entre 1 semaine et 6 mois après le début",
+    "Dans les 48 heures après la première prise",
+    "Seulement après plus d'un an de traitement",
+    "Uniquement après une hausse de la dose"
+   ],
+   "bon": 0,
+   "expl": "Elle survient 1 semaine à 6 mois après le début, quelle que soit la dose, et cesse 4 à 6 semaines après l'arrêt décidé par le médecin."
+  },
+  {
+   "q": "À partir de quel âge peut-on conseiller le sirop de pentoxyvérine 0,15 % adultes ?",
+   "choix": [
+    "2 ans",
+    "6 ans",
+    "12 ans",
+    "15 ans"
+   ],
+   "bon": 3,
+   "expl": "Il est réservé à l'adulte, à partir de 15 ans, pour 5 jours au plus."
+  },
+  {
+   "q": "Lequel de ces produits de la toux sèche est contre-indiqué chez l'asthmatique qui tousse ?",
+   "choix": [
+    "L'Hélicidine",
+    "L'oxomémazine",
+    "La pentoxyvérine",
+    "Le sirop au miel"
+   ],
+   "bon": 2,
+   "expl": "La pentoxyvérine, comme les antitussifs opiacés, est contre-indiquée dans la toux de l'asthmatique et l'insuffisance respiratoire. Une toux chez un asthmatique s'adresse au médecin."
+  },
+  {
+   "q": "Un patient rapporte un vieux flacon de sirop à la pholcodine. Que lui dire ?",
+   "choix": [
+    "Finir le flacon s'il n'est pas encore périmé",
+    "Signaler toute prise, même ancienne, avant une anesthésie",
+    "Faire un bilan allergologique dans le mois qui vient",
+    "Le risque disparaît six mois après la dernière prise"
+   ],
+   "bon": 1,
+   "expl": "La pholcodine expose à une allergie grave aux curares, même longtemps après. Le flacon est repris et le patient prévient l'anesthésiste."
+  },
+  {
+   "q": "Un enfant de 5 ans tousse sans fièvre. Au-delà de combien de jours faut-il consulter ?",
+   "choix": [
+    "2 jours",
+    "4 jours",
+    "6 jours",
+    "8 jours"
+   ],
+   "bon": 3,
+   "expl": "Au-delà de 8 jours de toux sans fièvre, consultation dans les jours qui viennent. Une toux qui s'aggrave après une semaine fait penser à la coqueluche."
+  },
+  {
+   "q": "Un patient demande un fluidifiant pour le jour et un antitussif pour la nuit. Que répondre ?",
+   "choix": [
+    "Association irrationnelle : un seul, selon la toux",
+    "Bonne idée, à condition d'espacer de 4 heures",
+    "Possible, mais pendant 5 jours au maximum",
+    "Réservé à l'adulte de plus de 15 ans"
+   ],
+   "bon": 0,
+   "expl": "Fluidifier des sécrétions puis bloquer la toux qui les évacue n'a pas de sens : les RCP qualifient cette association d'irrationnelle."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : toux, mécanisme et causes",
+   "url": "https://www.ameli.fr/assure/sante/themes/toux/comprendre-mecanisme-toux"
+  },
+  {
+   "nom": "Assurance maladie : quand consulter et comment calmer la toux",
+   "url": "https://www.ameli.fr/assure/sante/themes/toux/calmer-toux-cas-faut-consulter"
+  },
+  {
+   "nom": "Assurance maladie : diagnostic et traitement en cas de toux",
+   "url": "https://www.ameli.fr/assure/sante/themes/toux/diagnostic-traitement"
+  },
+  {
+   "nom": "Vidal : les médicaments de la toux",
+   "url": "https://www.vidal.fr/maladies/voies-respiratoires/toux-adulte/traitements.html"
+  },
+  {
+   "nom": "Vidal : comment réagir en cas de toux",
+   "url": "https://www.vidal.fr/maladies/voies-respiratoires/toux-adulte/que-faire.html"
+  },
+  {
+   "nom": "Vidal Recommandations : toux de l'adulte",
+   "url": "https://www.vidal.fr/maladies/recommandations/toux-de-l-adulte-2737.html"
+  },
+  {
+   "nom": "Vidal : sirops contre la toux du nourrisson (Afssaps 2010)",
+   "url": "https://www.vidal.fr/actualites/17966-bebe-tousse-pas-de-sirop-sans-avis-medical.html"
+  },
+  {
+   "nom": "Vidal : suppositoires aux dérivés terpéniques (Afssaps 2012)",
+   "url": "https://www.vidal.fr/actualites/18187-retrait-de-certains-suppositoires-contre-la-bronchite-des-nourrissons.html"
+  },
+  {
+   "nom": "Vidal : pas de miel avant un an (Afssa 2010)",
+   "url": "https://www.vidal.fr/actualites/17888-pas-de-miel-pour-petit-ours.html"
+  },
+  {
+   "nom": "ANSM : sirops à la pholcodine, suspension puis retrait des autorisations",
+   "url": "https://ansm.sante.fr/actualites/risque-dallergie-grave-aux-curares-en-cas-dutilisation-des-sirops-contre-la-toux-contenant-de-la-pholcodine"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Oxomémazine Sandoz, sirop",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69042891/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Pentoxyvérine Clarix 0,15 % adultes",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67025669/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Hélicidine 10 % sans sucre",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61404858/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Carbocistéine Teva Conseil 5 % adultes",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67424846/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Ambroxol Viatris Conseil 0,6 %",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61119492/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Prospan sans sucre",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63775876/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Vicks VapoRub",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64072763/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Pérubore inhalation",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64424727/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Tussidane 1,5 mg/ml",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60940109/extrait"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "La toux",
+  "a_retenir": "Avant 2 ans, aucun sirop : antitussifs, fluidifiants et lierre sont contre-indiqués. | Antitussif : toux sèche récente seulement, 5 jours au plus, jamais avec un fluidifiant ; pentoxyvérine interdite chez l'asthmatique. | Toux sèche qui traîne : chercher un inhibiteur de l'enzyme de conversion, un sartan ou un bêtabloquant dans l'historique.",
+  "orienter": "Bébé de moins de 3 mois, gêne respiratoire, crachats sanglants, fièvre de plus de 3 jours, toux de plus de 8 jours chez l'enfant ou de 3 semaines chez l'adulte, toux qui s'aggrave après une semaine (coqueluche).",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
