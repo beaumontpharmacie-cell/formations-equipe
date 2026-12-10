@@ -430,7 +430,7 @@ function blocJour(avecPhrase) {
   if (j.q) {
     const m = D.modules[j.q[0]], q = m.quiz[j.q[1]], fait = qdj.jour === auj();
     const serie = (fait || qdj.jour === hier()) && qdj.serie > 1 ? ' · série de ' + qdj.serie + ' jours' : '';
-    h += '<div class="jour"><span class="et">La question du jour' + serie + '</span><p><b>' + esc(q.q) + '</b></p>' +
+    h += '<div class="jour"><span class="et">La question du jour' + serie + '</span><p class="note" style="margin:6px 0 0">Sujet : ' + esc(m.titre) + '</p><p><b>' + esc(q.q) + '</b></p>' +
       q.choix.map((c, k) => '<button class="rep' + (fait ? (k === q.bon ? ' bon' : (k === qdj.choix ? ' mauvais' : '')) : '') + '" data-rep="' + k + '"' + (fait ? ' disabled' : '') + '>' + esc(c) + '</button>').join('') +
       (fait ? '<p class="expl">' + (qdj.choix === q.bon ? 'Juste. ' : 'Réponse attendue : ' + esc(q.choix[q.bon]) + '. ') + esc(q.expl) + '</p>' +
         '<span class="btn clair" data-mod="' + esc(j.q[0]) + '">Voir la formation : ' + esc(m.titre) + '</span><p class="note">Nouvelle question demain.</p>' : '') + '</div>';
