@@ -11,7 +11,8 @@ try { ({ chromium } = require('playwright')); } catch (e) { console.log('Playwri
   p.on('pageerror', e => errs.push(String(e)));
   await p.goto(f); await p.waitForTimeout(800);
   const d = await p.evaluate(() => { const D = JSON.parse(document.getElementById('donnees').textContent);
-    return { modules: Object.keys(D.modules), cartes: D.conseils.map(c => c.id), ordre: typeof CC_ORDRE !== 'undefined' ? CC_ORDRE : [] }; });
+    return { maj: D.maj, modules: Object.keys(D.modules), cartes: D.conseils.map(c => c.id), ordre: typeof CC_ORDRE !== 'undefined' ? CC_ORDRE : [] }; });
+  try { const v = JSON.parse(require('fs').readFileSync(path.resolve(__dirname, '..', 'version.json'), 'utf8')).v; if (v !== d.maj) errs.push('version.json ne correspond pas à la page : lancer python3 outils/maj_modules.py'); } catch (e) { errs.push('version.json absent : lancer python3 outils/maj_modules.py'); }
   for (const m of d.modules) { if (!d.cartes.includes(m)) errs.push('module sans carte : ' + m); if (!d.ordre.includes(m)) errs.push('module hors ordre : ' + m); }
   if (id) {
     if (!d.modules.includes(id)) errs.push('module absent : ' + id);

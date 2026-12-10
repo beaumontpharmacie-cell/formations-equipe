@@ -21,6 +21,8 @@ except Exception: _now=datetime.datetime.now()
 _a=os.path.join(R,'actus.json')
 if os.path.exists(_a): D['actus']=json.load(open(_a,encoding='utf-8'))['actus']
 D['maj']=_now.strftime('%d/%m/%Y à %Hh%M')
+# version.json : la page le lit à l'ouverture et se recharge si sa propre date est différente
+json.dump({'v':D['maj']},open(os.path.join(R,'version.json'),'w',encoding='utf-8'),ensure_ascii=False)
 s=json.dumps(D,ensure_ascii=False).replace('</','<\\/')
 open(f,'w',encoding='utf-8').write(h[:m.start(2)]+s+h[m.end(2):])
 print('modules mis à jour :',n,'sur',len(mods))

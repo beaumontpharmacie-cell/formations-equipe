@@ -26,7 +26,7 @@ Site : https://beaumontpharmacie-cell.github.io/formations-equipe/
 ## Outils (à lancer depuis la racine)
 - `outils/enrichir.py` : ajoute une section et des questions à un module.
 - `outils/verifier_modules.py` : contrôle les modules, doit afficher OK.
-- `outils/maj_modules.py` : recopie `modules/` dans `index.html`.
+- `outils/maj_modules.py` : recopie `modules/` dans `index.html`. Met aussi à jour la date du pied de page, la liste de secours des actualités et `version.json`. **À lancer avant toute publication qui modifie `index.html`** : c'est `version.json` qui fait recharger la page sur les téléphones de l'équipe (les actualités seules, dans `actus.json`, n'en ont pas besoin).
 - `outils/ajouter_module.py` : crée un nouveau module (fichier, carte, place dans l'ordre), seulement pour un thème validé par Romain.
 - `outils/tester_page.js` : contrôle que la page et un module s'affichent sans erreur (`node outils/tester_page.js CC50`).
 - `outils/lire_base.py` : met en texte un sous-onglet de la base Claude Docs lu pendant la session (la base n'est jamais copiée ici).
