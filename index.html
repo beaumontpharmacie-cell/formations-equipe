@@ -277,7 +277,7 @@ main,#niveau,#qui{max-width:1040px!important}
 <script>
 // Le contenu n'est plus dans la page : il est lu dans les fichiers du site (donnees/, modules/, actus.json), voir « Contenu » plus bas.
 const D = {};
-const VERSION = '10/12/2026 à 05h35'; // version du code de la page, identique à version.json (outils/version.py)
+const VERSION = '10/12/2026 à 05h36'; // version du code de la page, identique à version.json (outils/version.py)
 const CLE = 'winpilot_vus';
 let vus = {};
 try { vus = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) { vus = {}; }
@@ -811,6 +811,10 @@ new MutationObserver(() => {
 vue.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.carte[tabindex]')) { e.preventDefault(); e.target.click(); } });
 const VUES = { accueil: vueAccueil, formations: vueFormations, actus: vueActus, conseils: vueConseils, videos: vueVideos, resumes: () => { etatV.t = 'Résumé'; vueVideos(); }, suivi: vueSuivi };
 let courante = 'accueil';
+// Page utilisable sans connexion après une première visite (voir sw.js : le réseau passe toujours en premier).
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
 // Mesure d'audience anonyme (GoatCounter) : aucun cookie, aucun nom, aucune donnée personnelle.
 const GC = 'https://winpilot-formations.goatcounter.com/count';
 const NOMS_VUES = { accueil: 'Accueil', formations: 'Formations Winpharma', actus: 'Actualités', conseils: 'Conseils comptoir', videos: 'Vidéos', resumes: 'Résumés', suivi: 'Mon suivi' };
