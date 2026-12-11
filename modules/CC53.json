@@ -1,0 +1,389 @@
+{
+ "id": "CC53",
+ "titre": "La rhinite allergique",
+ "duree": "11 min",
+ "maj": "11/12/2026",
+ "objectifs": [
+  "Distinguer une rhinite allergique d'un rhume et repérer l'asthme associé.",
+  "Choisir entre antihistaminique oral, cromoglicate et corticoïde nasal selon la gêne, l'âge et le terrain.",
+  "Bloquer les erreurs : vasoconstricteur, antihistaminique sédatif, corticoïde nasal avant 15 ans ou au-delà de 6 semaines.",
+  "Accompagner la délivrance d'un comprimé de désensibilisation."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Appel au 15",
+     "ul": [
+      "Gonflement de la langue, des lèvres ou de la gorge, voix modifiée, gêne pour avaler ou pour respirer.",
+      "Crise d'asthme importante, ou malaise avec signes cutanés, digestifs et respiratoires après un contact allergisant : choc anaphylactique possible."
+     ]
+    },
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Premier épisode, jamais diagnostiqué : les médicaments de conseil s'adressent à une rhinite allergique déjà reconnue par un médecin.",
+      "Toux, sifflements, essoufflement : asthme associé à rechercher.",
+      "Symptômes d'un seul côté, saignements de nez répétés, écoulement purulent ou fièvre.",
+      "Symptômes présents toute l'année, ou qui continuent hors saison pollinique.",
+      "Pas de mieux après 3 jours d'antihistaminique ou 1 semaine de corticoïde nasal.",
+      "Enfant de moins de 6 ans ; femme enceinte ou qui allaite avant tout antihistaminique."
+     ]
+    },
+    {
+     "p": "Repères : 25 % de la population est concernée. Rhinite intermittente si elle dure moins de 4 semaines, persistante au-delà de 4 semaines consécutives. Elle est modérée à sévère dès qu'elle perturbe le sommeil, le travail, l'école ou les activités."
+    },
+    {
+     "cle": "15 à 40 % des patients ont déjà fait des crises d'asthme, et 80 % des asthmatiques ont une rhinite allergique : la question de l'asthme se pose à chaque demande."
+    }
+   ]
+  },
+  {
+   "titre": "2. Rhume ou allergie : les questions qui trient",
+   "blocs": [
+    {
+     "ul": [
+      "Pour l'allergie : crises d'éternuements, écoulement clair, nez et gorge qui démangent, deux yeux rouges et larmoyants, jamais de fièvre. Les signes débutent quelques minutes à 2 ou 3 heures après le contact.",
+      "Écoulement jaune avec fièvre modérée : origine infectieuse plus probable.",
+      "« Rhume » de plus de 10 jours avec éternuements et larmoiement : penser à l'allergie.",
+      "Calendrier des pollens : arbres de février à avril, graminées de mai à juillet, herbacées d'août à octobre. Dans le Sud, surtout cyprès et olivier ; dans le Nord, bouleau.",
+      "Toute l'année : acariens, animaux (chat en tête), moisissures. Au travail : farines, latex.",
+      "Allergique au bouleau qui a le palais et la gorge qui démangent, ou les lèvres qui gonflent, après une pomme crue : allergie croisée (protéines PR 10). Allergologue."
+     ]
+    },
+    {
+     "h": "L'éviction qui compte"
+    },
+    {
+     "ul": [
+      "Pollens : suivre l'indice pollen d'Atmo France ; aérer avant le lever ou après le coucher du soleil ; pas de linge séché dehors ; se changer en rentrant ; vitres fermées en voiture ; lunettes et masque pour tondre.",
+      "Acariens : housses anti-acariens, draps lavés à 60 °C, chambre à 20 °C au plus, aspirateur à filtre HEPA, ni moquette ni peluches."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "ul": [
+      "Lavage de nez au sérum physiologique : recommandé dans toutes les rhinites allergiques. Nez mouché avant chaque spray traitant.",
+      "Cétirizine 10 mg, boîte de 7 : dès 6 ans. Un comprimé par jour après 12 ans ; un demi-comprimé matin et soir de 6 à 12 ans. Elle agit sur le nez et sur les yeux.",
+      "Loratadine 10 mg : adulte et enfant de plus de 30 kg (environ 12 ans), un comprimé par jour.",
+      "Fexofénadine 120 mg : après 12 ans, un comprimé par jour, à 2 heures au moins d'un antiacide à l'aluminium ou au magnésium.",
+      "Antihistaminique de conseil : médecin sans amélioration en 3 jours, et pas plus de 7 jours de suite sans avis médical.",
+      "Cromoglicate de sodium nasal à 2 % : adulte et enfant, une pulvérisation par narine 4 à 6 fois par jour, à intervalles réguliers, pendant toute l'exposition. Effet en quelques jours, moindre que celui d'un corticoïde, mais meilleure tolérance. Flacon à jeter 3 mois après ouverture.",
+      "Béclométasone nasale à 50 µg, sans ordonnance : rhume des foins déjà diagnostiqué, à partir de 15 ans. Une pulvérisation par narine 4 fois par jour, sans jamais dépasser. Pleine efficacité en 2 à 3 jours : ce n'est pas un traitement de la crise.",
+      "Yeux qui démangent : collyres dans le module « L'ophtalmologie au comptoir »."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Antihistaminique oral non sédatif",
+       "q": "Éternuements, écoulement, démangeaisons du nez et des yeux. Une prise par jour.",
+       "e": "Cétirizine (Zyrtecset, Humex Allergie Cétirizine), loratadine (Humex Allergie Loratadine), fexofénadine (Allervi)"
+      },
+      {
+       "t": "Classique",
+       "n": "Béclométasone nasale 50 µg",
+       "q": "Rhume des foins de l'adulte quand le nez bouché domine, pour la durée de la saison.",
+       "e": "Humex Rhume des Foins"
+      },
+      {
+       "t": "Classique",
+       "n": "Cromoglicate de sodium nasal 2 %",
+       "q": "Forme légère, enfant, patient qui ne veut ni somnolence ni cortisone.",
+       "e": "Alairgix Rhinite Allergique"
+      },
+      {
+       "t": "Naturel",
+       "n": "Sérum physiologique ou eau de mer isotonique",
+       "q": "Lavage du nez dans tous les cas, seul ou avant le spray traitant.",
+       "e": "Unidoses de sérum physiologique, Physiomer, Stérimar, Humer"
+      },
+      {
+       "t": "Naturel",
+       "n": "Spray nasal barrière (dispositif médical)",
+       "q": "Complément de l'éviction les jours de forte exposition. Âge minimal variable : le lire sur la boîte.",
+       "e": "AlleR'Lib, Humer Rhinite Allergique, Bloxallergi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges de délivrance",
+   "blocs": [
+    {
+     "alerte": "À bloquer au comptoir",
+     "ul": [
+      "Vasoconstricteur : aucune place dans la rhinite allergique. Pseudoéphédrine par voie orale sur ordonnance depuis le 11 décembre 2024 ; les formes nasales le sont depuis des années.",
+      "Antihistaminique sédatif (dexchlorphéniramine, méquitazine, cyproheptadine) : plus recommandé. Somnolence, effets atropiniques ; contre-indiqué en cas de glaucome à angle fermé ou d'hypertrophie de la prostate.",
+      "Béclométasone de conseil : pas avant 15 ans, pas plus de 6 semaines. Contre-indiquée en cas de saignements de nez, d'herpès de la bouche, du nez ou de l'œil, de tuberculose pulmonaire ou d'ulcère digestif non traités.",
+      "Sportif en compétition : la béclométasone nasale peut positiver un contrôle antidopage.",
+      "Cétirizine : demi-dose si le débit de filtration est entre 30 et 60 ml/min, contre-indiquée sous 15 ml/min et en cas d'allergie à l'hydroxyzine. Prudence en cas d'hypertrophie de la prostate ou d'épilepsie.",
+      "Loratadine : en cas d'insuffisance hépatique sévère, un comprimé un jour sur deux.",
+      "Grossesse et allaitement : lavage de nez d'abord ; le cromoglicate nasal est possible après avis médical. Aucun antihistaminique sans avis médical : loratadine non recommandée, fexofénadine à éviter.",
+      "Conduite : somnolence possible même avec un antihistaminique non sédatif. Le patient observe sa réaction aux premières prises, sans alcool.",
+      "Tests cutanés prévus : les antihistaminiques les faussent. Les RCP demandent 48 heures d'arrêt pour la loratadine, 3 jours pour la cétirizine ; Vidal Recommandations retient 5 à 7 jours. Le délai est fixé par l'allergologue."
+     ]
+    },
+    {
+     "h": "Sur ordonnance"
+    },
+    {
+     "ul": [
+      "Les autres antihistaminiques oraux (bilastine, desloratadine, ébastine, lévocétirizine, rupatadine) et les autres corticoïdes nasaux (mométasone, fluticasone, budésonide, triamcinolone).",
+      "Antihistaminique nasal (azélastine) : il agit sur le nez, pas sur les yeux. Il existe associé à un corticoïde dans le même flacon (Dymista ; Ryaltris, avec l'olopatadine) quand un seul des deux ne suffit pas.",
+      "Corticoïde nasal prolongé : saignements, irritation de la muqueuse ; à forte dose, cataracte, perte osseuse, croissance ralentie chez l'enfant. Fièvre, écoulement purulent ou candidose : arrêt et médecin.",
+      "Corticoïde injectable retard « pour la saison » : aucune place selon Vidal Recommandations, à cause de ses effets indésirables. Corticoïde oral : exceptionnel et très court."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Désensibilisation : accompagner les comprimés",
+   "blocs": [
+    {
+     "ul": [
+      "Pour une rhinite qui reste gênante malgré le traitement, une fois l'allergène identifié. Au moins 3 ans ; premiers bénéfices en 3 à 4 mois ; protection qui dure plusieurs années après l'arrêt, avec moins de risque d'asthme.",
+      "Comprimés sublinguaux, sur ordonnance : graminées (Oralair, Grazax), bouleau (Itulazax), acariens (Acarizax, Orylmyte). Gouttes et injections : préparations individuelles.",
+      "Oralair, dès 5 ans : début 4 mois avant la saison, jusqu'à sa fin. Montée de dose en 3 jours : 100 IR, 2 fois 100 IR, puis 300 IR par jour.",
+      "Acarizax, de 5 à 65 ans : un lyophilisat par jour, effet attendu en 8 à 14 semaines.",
+      "Première prise sous surveillance médicale de 30 minutes : le patient n'entame pas seul sa première boîte.",
+      "Prise : bouche vide, sous la langue 1 minute sans avaler, puis rien à boire ni à manger pendant 5 minutes.",
+      "Bouche, oreilles et gorge qui démangent, lèvres gonflées : très fréquent au début, régressif en 1 à 3 mois. Gêne pour respirer ou avaler, voix modifiée : arrêt et urgence."
+     ]
+    },
+    {
+     "alerte": "À vérifier à chaque renouvellement",
+     "ul": [
+      "Extraction dentaire, chirurgie ou plaie de la bouche : arrêt jusqu'à cicatrisation complète.",
+      "Interruption de plus de 7 jours : pas de reprise sans avis médical.",
+      "Asthme qui se dégrade : médecin avant de poursuivre (contre-indication si asthme non contrôlé ou exacerbation sévère dans les 3 derniers mois).",
+      "Bêtabloquant ajouté : le signaler, il réduit l'effet de l'adrénaline en cas de réaction grave.",
+      "Aucune amélioration nette après la première saison (graminées) ou la première année (acariens) : la poursuite n'est pas justifiée. Pas de début pendant une grossesse."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le spray à la cortisone met deux à trois jours à agir pleinement : il se prend chaque jour de la saison, pas seulement les jours de crise. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Demander à chaque fois : toux, sifflements, essoufflement ? L'asthme associé change tout : médecin.",
+      "Nez qui coule d'un seul côté : pas d'antihistaminique, médecin (une fuite de liquide céphalorachidien est à éliminer).",
+      "Boîte de 7 rachetée chaque semaine : la rhinite est persistante. Médecin pour un traitement de fond et un bilan allergologique.",
+      "Spray de béclométasone : agiter, amorcer la pompe, se moucher avant, un flacon par personne. Rendez-vous dans une semaine : sans mieux, médecin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Housses anti-acariens",
+       "q": "Rhinite qui dure toute l'année par allergie aux acariens : matelas, oreiller et couette, avec le lavage des draps à 60 °C. L'éviction est la mesure la plus efficace.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 34 ans, rhume des foins connu, commercial sur la route, demande « quelque chose qui débouche vraiment, comme Actifed ». Nez bouché depuis 5 jours, éternuements, yeux qui grattent.",
+   "reponse": "Pas de vasoconstricteur : sans place dans la rhinite allergique, et la pseudoéphédrine est sur ordonnance. Lavage de nez, antihistaminique non sédatif une fois par jour en observant sa vigilance aux premières prises, et béclométasone nasale pour le nez bouché : une pulvérisation par narine 4 fois par jour, plein effet en 2 à 3 jours. Lui demander s'il tousse ou siffle. Sans mieux en une semaine : médecin."
+  },
+  {
+   "situation": "Une mère demande un spray à la cortisone pour sa fille de 8 ans : comme chaque printemps, nez qui coule clair et yeux qui piquent. L'allergie aux graminées a été diagnostiquée l'an dernier.",
+   "reponse": "Béclométasone de conseil : pas avant 15 ans. Lavage de nez, cétirizine 10 mg à raison d'un demi-comprimé matin et soir, ou cromoglicate nasal, une pulvérisation par narine 4 à 6 fois par jour. Médecin sans amélioration en 3 jours, ou si une toux nocturne ou des sifflements apparaissent. Rappeler que la désensibilisation est possible dès 5 ans."
+  },
+  {
+   "situation": "Une patiente sous Oralair depuis février vient renouveler. Elle a arrêté 10 jours pendant ses vacances et se fait extraire une dent demain.",
+   "reponse": "Deux raisons de ne pas reprendre seule : après plus de 7 jours d'arrêt, la reprise se décide avec le médecin ; et le traitement s'interrompt de toute façon jusqu'à cicatrisation complète de la bouche. Elle appelle son médecin avant toute nouvelle prise."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À partir de quel âge la cétirizine 10 mg en comprimé de conseil est-elle indiquée ?",
+   "choix": [
+    "2 ans",
+    "6 ans",
+    "12 ans",
+    "15 ans"
+   ],
+   "bon": 1,
+   "expl": "Dès 6 ans : un demi-comprimé matin et soir de 6 à 12 ans, un comprimé par jour ensuite."
+  },
+  {
+   "q": "Béclométasone nasale de conseil : en combien de temps atteint-elle sa pleine efficacité ?",
+   "choix": [
+    "En 2 à 3 jours de prises régulières",
+    "En 15 minutes, comme un décongestionnant",
+    "En 2 à 3 semaines de traitement",
+    "Dès la toute première pulvérisation"
+   ],
+   "bon": 0,
+   "expl": "Deux à trois jours : ce n'est pas un traitement de la crise, elle se prend chaque jour pendant l'exposition."
+  },
+  {
+   "q": "Quelle place pour un vasoconstricteur dans la rhinite allergique ?",
+   "choix": [
+    "En première intention si le nez est bouché",
+    "En relais de l'antihistaminique après 3 jours",
+    "Réservé à l'adulte, 5 jours au plus",
+    "Aucune : effets indésirables graves"
+   ],
+   "bon": 3,
+   "expl": "Aucune place. La pseudoéphédrine orale est sur ordonnance depuis le 11 décembre 2024, les formes nasales depuis des années."
+  },
+  {
+   "q": "Un patient a le nez qui coule d'un seul côté depuis plusieurs jours. Que faire ?",
+   "choix": [
+    "Conseiller un antihistaminique pendant 7 jours",
+    "Proposer un corticoïde nasal de ce côté",
+    "L'adresser au médecin sans rien délivrer",
+    "Conseiller un lavage de nez et revoir à 10 jours"
+   ],
+   "bon": 2,
+   "expl": "Un écoulement d'un seul côté n'est pas une rhinite allergique banale : le médecin doit écarter une autre cause."
+  },
+  {
+   "q": "Fexofénadine et antiacide à l'aluminium ou au magnésium : quel intervalle ?",
+   "choix": [
+    "Aucun intervalle",
+    "30 minutes",
+    "2 heures au moins",
+    "12 heures"
+   ],
+   "bon": 2,
+   "expl": "Au moins 2 heures entre les deux prises."
+  },
+  {
+   "q": "Comprimé de désensibilisation interrompu depuis 10 jours : quelle conduite ?",
+   "choix": [
+    "Reprendre à la dose habituelle dès le lendemain",
+    "Avis médical avant de reprendre",
+    "Doubler la dose pendant 3 jours",
+    "Attendre la prochaine saison pollinique"
+   ],
+   "bon": 1,
+   "expl": "Au-delà de 7 jours d'arrêt, la reprise se décide avec le médecin."
+  },
+  {
+   "q": "Béclométasone nasale sans ordonnance : quelles limites d'âge et de durée ?",
+   "choix": [
+    "Dès 6 ans, 7 jours au plus",
+    "Dès 12 ans, 3 mois au plus",
+    "Dès 18 ans, sans limite de durée",
+    "Dès 15 ans, 6 semaines au plus"
+   ],
+   "bon": 3,
+   "expl": "Adulte à partir de 15 ans, pendant l'exposition aux pollens, 6 semaines au plus, et médecin sans mieux après une semaine."
+  },
+  {
+   "q": "Quel traitement nasal de conseil est indiqué chez l'enfant ?",
+   "choix": [
+    "Le cromoglicate de sodium à 2 %",
+    "La béclométasone à 50 µg",
+    "L'azélastine en solution nasale",
+    "Un vasoconstricteur nasal"
+   ],
+   "bon": 0,
+   "expl": "Le cromoglicate nasal est indiqué chez l'adulte et l'enfant : une pulvérisation par narine 4 à 6 fois par jour."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : rhinite allergique et rhume des foins, symptômes et causes",
+   "url": "https://www.ameli.fr/assure/sante/themes/rhinite-allergique-et-rhume-des-foins/rhinite-allergique-et-rhume-des-foins-symptomes-et-causes"
+  },
+  {
+   "nom": "Assurance maladie : rhinite allergique et rhume des foins, diagnostic et traitement",
+   "url": "https://www.ameli.fr/assure/sante/themes/rhinite-allergique-et-rhume-des-foins/rhinite-allergique-et-rhume-des-foins-diagnostic-et-traitement"
+  },
+  {
+   "nom": "Assurance maladie : symptômes et diagnostic de l'allergie",
+   "url": "https://www.ameli.fr/assure/sante/themes/allergie/symptomes-diagnostic"
+  },
+  {
+   "nom": "Assurance maladie : allergie alimentaire, définition et symptômes (allergies croisées)",
+   "url": "https://www.ameli.fr/assure/sante/themes/allergie-alimentaire/definition-symptomes"
+  },
+  {
+   "nom": "Vidal Recommandations : rhinite allergique",
+   "url": "https://www.vidal.fr/maladies/recommandations/rhinite-allergique-3526.html"
+  },
+  {
+   "nom": "Vidal : rhinite allergique (rhume des foins)",
+   "url": "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhinite-allergique-rhume-foins.html"
+  },
+  {
+   "nom": "Vidal : comment réagir face à une rhinite allergique",
+   "url": "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhinite-allergique-rhume-foins/que-faire.html"
+  },
+  {
+   "nom": "Vidal : les causes du rhume des foins",
+   "url": "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhinite-allergique-rhume-foins/causes.html"
+  },
+  {
+   "nom": "Vidal : les traitements de la rhinite allergique",
+   "url": "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhinite-allergique-rhume-foins/traitements.html"
+  },
+  {
+   "nom": "ANSM : ordonnance obligatoire pour les médicaments à base de pseudoéphédrine",
+   "url": "https://ansm.sante.fr/actualites/rhume-ordonnance-obligatoire-pour-toute-dispensation-de-medicament-a-base-de-pseudoephedrine"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Zyrtecset 10 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64949486/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Humex Allergie Loratadine 10 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68728738/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Allervi 120 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68712285/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Humex Rhume des Foins à la béclométasone",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63327481/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Alairgix Rhinite Allergique cromoglicate de sodium 2 %",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60568235/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Oralair 300 IR",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62764332/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Acarizax 12 SQ-HDM",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67813445/extrait"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "La rhinite allergique",
+  "a_retenir": "Antihistaminique non sédatif une fois par jour : cétirizine dès 6 ans, loratadine et fexofénadine vers 12 ans ; médecin sans mieux en 3 jours. | Béclométasone nasale de conseil : dès 15 ans, plein effet en 2 à 3 jours, 6 semaines au plus ; avant, cromoglicate nasal. | Jamais de vasoconstricteur ni d'antihistaminique sédatif dans la rhinite allergique.",
+  "orienter": "Gêne pour respirer ou avaler (15), toux ou sifflements (asthme), symptômes d'un seul côté, saignements répétés, fièvre, premier épisode jamais diagnostiqué, enfant de moins de 6 ans, grossesse.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
