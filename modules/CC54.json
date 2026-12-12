@@ -47,10 +47,11 @@
    "blocs": [
     {
      "ul": [
-      "Gel, spray ou bain de bouche filmogène, souvent à l'acide hyaluronique (dispositifs médicaux) : premier choix chez l'enfant et la femme enceinte. Âge minimal variable : le lire sur la boîte.",
+      "Gel, spray ou bain de bouche filmogène, souvent à l'acide hyaluronique (dispositifs médicaux) : premier choix chez l'enfant et la femme enceinte. Âge minimal variable, certains dès 24 à 30 mois : le lire sur la boîte.",
       "Gel à la lidocaïne : Aftagel, réservé à l'adulte, 4 à 6 applications par jour ; Dynexangival, dès 6 ans, 4 à 6 fois par jour chez l'adulte, 2 à 3 fois chez l'enfant. Un petit pois, 5 jours au plus.",
       "Salicylé local : Pansoral, réservé à l'adulte, 1 à 4 applications par jour ; Pyralvex, à partir de 16 ans, 2 à 4 applications par jour dont une au coucher, 5 jours au plus.",
       "Chlorhexidine en bain de bouche (Paroex 0,12 %, sans alcool) : dès 6 ans, pur, 1 minute, 1 à 3 fois par jour après le brossage, 5 jours au plus sans avis.",
+      "Autres options : bain de bouche à l'hexétidine (Hextril, dès 12 ans, 5 jours au plus) ; lysozyme en comprimé sublingual (Lyso 6).",
       "Douleur vive : paracétamol. Un seul antiseptique local à la fois.",
       "Aliments déclencheurs à rechercher : noix, cacahuètes, gruyère, parmesan, fraises, raisin, tomates non pelées."
      ]
@@ -95,6 +96,7 @@
       "Moins de salive, c'est plus de caries, de gingivites et de candidoses : le dentifrice fluoré et le suivi dentaire font partie du conseil.",
       "Substituts salivaires en gel ou en spray (dispositifs médicaux) : soulagement court, à renouveler dans la journée.",
       "Artisial : médicament sans ordonnance, remboursable à 15 %, 6 à 8 pulvérisations par jour.",
+      "Pastille adhésive XyliMelts : côté brun contre la gencive, près d'une molaire. Action de 1 à 4 h le jour et de 4 à 8 h la nuit ; pas avant 5 ans.",
       "Gomme à mâcher sans sucre, sauf si les glandes salivaires ne fonctionnent plus du tout. Bain de bouche sans alcool. Humidificateur dans la chambre.",
       "Risque carieux élevé : la HAS prévoit un dentifrice à 2 500 voire 5 000 ppm de fluor, sur prescription."
      ]
@@ -106,6 +108,12 @@
        "n": "Substitut salivaire en gel ou en spray",
        "q": "Bouche sèche liée à l'âge ou à un traitement, à répéter selon la gêne.",
        "e": "Aequasyal, BioXtra, Elgydium Clinic Xeroleave, Gum Hydral"
+      },
+      {
+       "t": "Matériel",
+       "n": "Pastille adhésive au xylitol",
+       "q": "Bouche sèche nocturne ou journée de parole : agit plus longtemps qu'un spray.",
+       "e": "XyliMelts"
       },
       {
        "t": "Classique",
@@ -140,12 +148,16 @@
      "ul": [
       "HAS, novembre 2026 : dentifrice fluoré jusqu'à 1 000 ppm chez l'enfant, à partir de 1 450 ppm chez l'adulte. Grain de riz jusqu'à 2 ans, petit pois ensuite.",
       "L'argumentaire de la HAS retient 1 000 ppm dès la première dent (500 ppm au plus avant 6 ans en 2010) et 1 450 ppm après 6 ans. Aucun dentifrice sans fluor en remplacement.",
-      "Deux brossages de 2 minutes par jour, dont celui du soir. Brosse souple à petite tête, inclinée à 45°, de la gencive vers la dent ; dentifrice posé sans eau.",
+      "Deux brossages de 2 minutes par jour, dont celui du soir. Brosse souple à petite tête, inclinée à 45°, de la gencive vers la dent ; dentifrice posé sans eau. Cracher sans rincer : le fluor reste en bouche.",
+      "À partir de 6 ans, méthode BROS : haut et bas séparément, brosse oblique à 45°, rouleau du rose vers le blanc, toutes les faces. Avant 6 ans, méthode des 4 temps (un quart de bouche à la fois).",
+      "Bain de bouche fluoré sans alcool : dès 6 ans si l'enfant sait recracher (12 ans selon le produit), en complément du brossage.",
       "Brosse changée au moins tous les 3 mois, et après une grippe ou une angine.",
       "Enfant : brossage dès la première dent, fait par les parents jusqu'à 6 ans environ, surveillé ensuite.",
       "Entre les dents : fil (30 à 40 cm), ou brossettes si les espaces sont larges, en cas de gencives malades ou d'orthodontie. Brossette changée au moins tous les 15 jours.",
       "Brossage impossible après un repas : rincer à l'eau ou mâcher une gomme sans sucre une dizaine de minutes.",
-      "Gencives qui saignent : continuer le brossage, plus doucement, avec un bain de bouche antiseptique en cure courte, et prendre rendez-vous chez le dentiste."
+      "Gencives qui saignent : continuer le brossage, plus doucement, avec un bain de bouche antiseptique en cure courte, et prendre rendez-vous chez le dentiste.",
+      "Pas de supplément de fluor si le foyer utilise du sel fluoré ou une eau à plus de 0,3 mg/l de fluor.",
+      "Repères : 33 à 50 % des adultes ont au moins une carie, un tiers une érosion dentaire, la moitié des plus de 35 ans une maladie des gencives (sévère dans 10 % des cas). Le dentifrice fluoré réduit les caries d'environ 24 % par rapport à un dentifrice sans fluor (Cochrane 2019)."
      ]
     },
     {
@@ -189,7 +201,7 @@
     {
      "alerte": "À bloquer au comptoir",
      "ul": [
-      "Avant 6 ans : ni bain de bouche à la chlorhexidine (Paroex, Eludril : contre-indiqués), ni gel à la lidocaïne.",
+      "Avant 6 ans : ni alcool, ni bain de bouche (Paroex, Eludril contre-indiqués), ni pastille, ni anesthésique local, ni dérivé terpénique. Hextril : pas avant 12 ans.",
       "Aftagel et Pansoral : adulte seulement. Pyralvex : contre-indiqué avant 16 ans.",
       "Gel anesthésiant : rien à boire ni à manger juste après (fausse route), risque de morsure de la joue ou de la langue. L'Assurance maladie le déconseille chez l'enfant et la personne âgée.",
       "Salicylés locaux : jamais en cas d'allergie aux salicylés ; Pansoral ne s'associe pas à l'aspirine.",
@@ -197,7 +209,8 @@
       "Pansoral contient 39 % d'alcool : éthylotest positif possible dans les 10 minutes ; à éviter chez un patient en sevrage alcoolique.",
       "Chlorhexidine : coloration brune des dents et de la langue, réversible, plus marquée avec le thé et le café. Bien rincer le dentifrice avant, il l'inactive.",
       "Chlorhexidine : pas d'usage continu (5 jours sans avis pour Paroex, 2 semaines pour Eludril). Allergie grave possible : gonflement ou gêne respiratoire, appel au 15.",
-      "Pyralvex : coloration jaune des dents, transitoire. Aftagel : contrôle antidopage positif possible."
+      "Pyralvex : coloration jaune des dents, transitoire. Aftagel : contrôle antidopage positif possible.",
+      "Propolis (pastilles, sirops) : preuves cliniques faibles, aucune allégation autorisée. À éviter en cas d'allergie aux pollens ou aux produits de la ruche, de terrain allergique ou d'asthme (Anses), en cure longue ou répétée, par voie orale avant 6 ans, pendant la grossesse. Lire aussi les autres composants des associations (échinacée, gelée royale, éleuthérocoque)."
      ]
     }
    ]
@@ -427,6 +440,18 @@
   {
    "nom": "Assurance maladie : examen bucco-dentaire pendant la maternité",
    "url": "https://www.ameli.fr/assure/sante/devenir-parent/grossesse/grossesse-en-bonne-sante/grossesse/femme-enceinte-soins-dentaire-mtdents"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Hextril 0,1 %, bain de bouche",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67376038/extrait"
+  },
+  {
+   "nom": "Vidal : XyliMelts, pastille adhésive",
+   "url": "https://www.vidal.fr/parapharmacie/xylimelts-past-adhesive-legerement-sucree-231732.html"
+  },
+  {
+   "nom": "Anses : allergie à la propolis dans les compléments alimentaires (avis NUT2017SA0215)",
+   "url": "https://www.anses.fr/fr/system/files/NUT2017SA0215.pdf"
   }
  ],
  "carte": {
