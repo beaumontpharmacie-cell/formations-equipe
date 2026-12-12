@@ -276,6 +276,19 @@ main,#niveau,#qui{max-width:1040px!important}
 .prodsem{border-top:4px solid var(--or)}
 .prodsem .et{color:#8a5200}
 .revision .rep{background:var(--fond)}
+.dom{background:#fff;border-radius:18px;box-shadow:var(--ombre);padding:12px 14px;margin:8px 0}
+.dom[data-suitec]{cursor:pointer}
+.dom .dl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dom .dl .nb{margin-left:auto;font-size:13px;font-weight:700;color:var(--grey)}
+.dom .barre{background:var(--vc);border-radius:99px}
+.dom .barre div{background:linear-gradient(90deg,#12a37a,#2fd3a0);border-radius:99px}
+.bilan{border-top:4px solid var(--bleu)}
+.bilan .chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.bilan .chiffres div{background:var(--fond);border-radius:14px;padding:10px 4px;text-align:center}
+.bilan .chiffres b{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--navy);line-height:1.1}
+.bilan .chiffres span{display:block;font-size:11.5px;color:var(--grey);line-height:1.25;margin-top:3px}
+.bilan p{color:var(--ink)}
+.bilan .plustard{display:block;margin-top:6px}
 </style>
 </head>
 <body>
@@ -302,7 +315,7 @@ main,#niveau,#qui{max-width:1040px!important}
 const D = {};
 const DEPUIS_RAPPEL = /[?&]src=rappel/.test(location.search);
 if (DEPUIS_RAPPEL) { try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {} }
-const VERSION = '12/12/2026 à 21h00'; // version du code de la page, identique à version.json (outils/version.py)
+const VERSION = '12/12/2026 à 21h05'; // version du code de la page, identique à version.json (outils/version.py)
 const CLE = 'winpilot_vus';
 let vus = {};
 try { vus = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) { vus = {}; }
@@ -750,6 +763,74 @@ function conseille() {
   const z = document.getElementById('zp'); if (z) z.innerHTML = blocProduit();
 }
 CLES_REPRISE.push('winpilot_prod', 'winpilot_acq');
+// ===== Lot 3 : la maîtrise par domaine (titre de Référent), le bilan de la semaine =====
+// Les domaines sont décrits dans donnees/domaines.json ; un module qui n'y figure pas est rangé dans « Autres sujets ».
+function domaines() {
+  const pris = new Set(), rg = id => { const i = CC_ORDRE.indexOf(id); return i < 0 ? 999 : i; };
+  const l = (D.domaines || []).map(d => { const ids = (d.ids || []).filter(id => D.modules[id] && !pris.has(id)); ids.forEach(id => pris.add(id)); return { code: d.code, nom: d.nom, ids: ids }; }).filter(d => d.ids.length && d.code && d.nom);
+  const autres = CC_ORDRE.filter(id => D.modules[id] && !pris.has(id));
+  if (autres.length) l.push({ code: '', nom: 'Autres sujets', ids: autres });
+  l.forEach(d => { d.ok = d.ids.filter(reussi).length; d.n = d.ids.length; d.pc = Math.round(100 * d.ok / d.n); d.suite = d.ids.filter(id => !reussi(id)).sort((a, b) => rg(a) - rg(b))[0] || ''; });
+  return l;
+}
+// Titres de Référent déjà obtenus : comme le niveau, un titre obtenu ne se perd pas (un nouveau module reste à valider).
+let referents = lsLire('winpilot_ref', []);
+function majReferents(fete) {
+  let change = false;
+  domaines().forEach(d => {
+    if (!d.code || d.ok < d.n || referents.includes(d.code)) return;
+    referents.push(d.code); change = true;
+    if (fete) { toast('Nouveau titre : Référent ' + d.nom); confettis(); compter('referent/' + d.code, 'Titre de Référent obtenu : ' + d.nom, true); envoyer('REF-' + d.code, true); }
+  });
+  if (change) lsEcrire('winpilot_ref', referents);
+}
+function blocDomaines() {
+  const l = domaines();
+  if (!l.length) return '';
+  return '<h3>Ma maîtrise par domaine</h3><p class="note">Tous les quiz d\'un domaine réussis : vous en devenez le Référent.</p>' + l.map(d => {
+    const ref = d.code && referents.includes(d.code);
+    return '<div class="dom"' + (d.suite ? ' data-suitec="' + esc(d.suite) + '" data-dom="' + esc(d.code) + '" role="button" tabindex="0"' : '') + '><div class="dl"><b>' + esc(d.nom) + '</b>' + (ref ? '<span class="tag vert">Référent</span>' : '') + '<span class="nb">' + d.ok + ' sur ' + d.n + '</span></div>' +
+      '<div class="barre"><div style="width:' + d.pc + '%"></div></div>' + (d.suite ? '<span class="note">' + (ref ? 'Nouvelle formation à valider : ' : (d.ok ? 'Continuer : ' : 'Commencer : ')) + esc(D.modules[d.suite].titre) + '</span>' : '') + '</div>';
+  }).join('');
+}
+// Bilan de la semaine passée, proposé à la première visite de la semaine.
+let semaines = lsLire('winpilot_semaines', {});
+function noterSemaine() {
+  const s = semaineId();
+  if (semaines[s] != null) return;
+  semaines[s] = points();
+  Object.keys(semaines).sort().slice(0, -8).forEach(k => { delete semaines[k]; });
+  lsEcrire('winpilot_semaines', semaines);
+}
+const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+function bilanSemaine() {
+  const d = new Date(), lundi = new Date(d.getFullYear(), d.getMonth(), d.getDate() - ((d.getDay() || 7) - 1) - 7), dim = new Date(lundi.getFullYear(), lundi.getMonth(), lundi.getDate() + 6);
+  const a = jloc(lundi), b = jloc(dim), dans = x => typeof x === 'string' && x >= a && x <= b, sp = semaineId(lundi);
+  const o = { du: lundi.getDate() + (lundi.getMonth() === dim.getMonth() ? '' : ' ' + MOIS[lundi.getMonth()]), au: dim.getDate() + ' ' + MOIS[dim.getMonth()] };
+  o.seances = Object.keys(jours).filter(k => dans(k) && jours[k] >= 3).length;
+  o.actifs = Object.keys(jours).filter(k => dans(k)).length;
+  o.fiches = D.formations.filter(f => dans(vus[f.id])).length;
+  o.quiz = Object.keys(D.modules).filter(id => quiz[id] && reussi(id) && dans(quiz[id].le)).length;
+  o.conseils = typeof prodS !== 'undefined' && prodS.sem === sp ? (prodS.n || 0) : 0;
+  o.pts = semaines[sp] != null && semaines[semaineId()] != null ? arr1(semaines[semaineId()] - semaines[sp]) : null;
+  o.vide = !o.actifs && !o.fiches && !o.quiz && !o.conseils;
+  const l = domaines().filter(x => x.code), entames = l.filter(x => x.ok > 0);
+  o.fort = entames.slice().sort((x, y) => y.pc - x.pc || y.ok - x.ok)[0] || null;
+  o.travail = entames.filter(x => x.suite && x !== o.fort).sort((x, y) => x.pc - y.pc)[0] || l.filter(x => x.suite && x !== o.fort)[0] || (o.fort && o.fort.suite ? o.fort : null);
+  return o;
+}
+function blocBilan(surAccueil) {
+  if (surAccueil && (lsLire('winpilot_bilanvu', '') === semaineId() || (!prenom && !points() && !Object.keys(jours).length))) return '';
+  const o = bilanSemaine(), ch = (n, t) => '<div><b>' + n + '</b><span>' + t + '</span></div>';
+  if (surAccueil && lsLire('winpilot_bilanaff', '') !== semaineId()) { lsEcrire('winpilot_bilanaff', semaineId()); compter('bilan-affiche', 'Bilan de la semaine affiché', true); }
+  return '<div class="acc bilan"><span class="et">Bilan · du ' + o.du + ' au ' + o.au + '</span><h3>Votre semaine dernière</h3>' +
+    (o.vide ? '<p>Pas de séance la semaine dernière. On reprend ? Deux minutes par jour suffisent.</p>' :
+      '<div class="chiffres">' + ch(o.seances, 'séance' + (o.seances > 1 ? 's' : '') + ' du jour') + ch(o.quiz, 'quiz réussi' + (o.quiz > 1 ? 's' : '')) + ch(o.fiches, 'fiche' + (o.fiches > 1 ? 's' : '') + ' Winpharma') + (o.pts != null ? ch((o.pts > 0 ? '+' : '') + fmt(o.pts), 'point' + (Math.abs(o.pts) >= 2 ? 's' : '')) : ch(o.conseils, 'conseil' + (o.conseils > 1 ? 's' : '') + ' au comptoir')) + '</div>') +
+    (o.fort ? '<p><b>Votre point fort.</b> ' + esc(o.fort.nom) + ' : ' + o.fort.ok + ' quiz réussi' + (o.fort.ok > 1 ? 's' : '') + ' sur ' + o.fort.n + '.</p>' : '') +
+    (o.travail ? '<p><b>À travailler cette semaine.</b> ' + esc(o.travail.nom) + '.</p><button class="btn" data-suitec="' + esc(o.travail.suite) + '" data-bilan="1" type="button">' + (o.travail.ok ? 'Continuer : ' : 'Commencer : ') + esc(D.modules[o.travail.suite].titre) + '</button>' : '') +
+    (surAccueil ? '<button class="plustard" data-bilanvu="1" type="button">J\'ai vu</button>' : '') + '</div>';
+}
+CLES_REPRISE.push('winpilot_ref', 'winpilot_semaines');
 function confettis() {
   const c = ['#e0a100', '#1e6b3a', '#2e5aa8', '#b42318', '#8e44ad'];
   for (let i = 0; i < 60; i++) {
@@ -835,7 +916,7 @@ function vueAccueil() {
   const sC = CC_ORDRE.find(i => D.modules[i] && !reussi(i));
   const titreW = f => { const t = D.tutos[f.id]; return t ? t.texte.split('\n')[0].replace(/^#\s*/, '').replace(/^\S+\s+[–-]\s+/, '') : f.ressource; };
   const barre = (n, t) => '<div class="barre"><div style="width:' + Math.round(100 * n / t) + '%"></div></div>';
-  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2></div><div id="zj">' + blocJour(false) + '</div><div id="zv">' + blocRevision() + '</div><div id="zr">' + blocRappel() + '</div><div id="zp">' + blocProduit() + '</div>' +
+  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2></div><div id="zb">' + blocBilan(true) + '</div><div id="zj">' + blocJour(false) + '</div><div id="zv">' + blocRevision() + '</div><div id="zr">' + blocRappel() + '</div><div id="zp">' + blocProduit() + '</div>' +
     '<div class="acc"><span class="et">Logiciel</span><h3>Formations Winpharma</h3><p>Apprendre à utiliser le logiciel, pas à pas : facturation, tiers payant, stock, commandes.</p>' + barre(nW, tW) +
       '<p class="mini">' + nW + ' vue' + (nW > 1 ? 's' : '') + ' sur ' + tW + '</p>' +
       (sW ? '<button class="btn" data-suite="' + esc(sW.id) + '">Continuer : ' + esc(titreW(sW)) + '</button>' : '') +
@@ -1068,6 +1149,7 @@ function corriger(id) {
   try { localStorage.setItem('winpilot_quiz', JSON.stringify(quiz)); } catch (e) {}
   if (gagne && !vus[id]) { vus[id] = jour(); sauver(); envoyer(id, true); }
   if (gagne) confettis();
+  if (gagne) majReferents(true);
   sc.scrollIntoView({ block: 'center' });
   const gain = arr1(points() - avant);
   majNiveau(true);
@@ -1105,6 +1187,7 @@ function vueSuivi() {
   vue.innerHTML = '<h3>Mon niveau</h3><div class="badges">' + NIV.map((x, k) => '<div class="badge' + (k <= r ? ' on' : '') + '">' + med(k) + x[2] + '<br>' + x[0] + ' points et +</div>').join('') + '</div>' +
     '<p><b>' + Math.round(points()) + ' points</b> : ' + Math.round(dp.f) + ' en formations Winpharma, ' + Math.round(dp.q) + ' en quiz Conseils comptoir, ' + Math.round(dp.j) + ' avec la séance du jour.</p>' +
     '<details><summary>Comment sont comptés les points ?</summary><ul class="note"><li>Plus une formation est importante et complexe, plus elle rapporte : le nombre de points est indiqué sur chaque formation.</li><li>Un quiz rapporte selon votre note, pas en tout ou rien : sous 50 % de bonnes réponses, rien ; à 100 %, le maximum.</li><li>Chaque nouvelle tentative rapporte un peu moins, et des réponses données en quelques secondes seulement comptent pour moitié.</li><li>Votre meilleur score est toujours conservé.</li><li>Dans la séance du jour, la question du jour juste rapporte 2 points, plus 0,5 par jour de série consécutif (4 au maximum) ; la question à revoir et la phrase du jour rapportent 1 point chacune.</li><li>Un joker par semaine sauve votre série après un ou deux jours sans séance.</li><li>Le produit de la semaine conseillé au comptoir rapporte 1 point, une fois par semaine.</li><li>Les révisions ne rapportent pas de points : elles servent à ancrer ce que vous aviez manqué.</li><li>Votre niveau ne redescend jamais. Ce niveau est personnel : il n\'y a aucun classement.</li></ul></details>' +
+    blocDomaines() + '<h3>Ma semaine dernière</h3>' + blocBilan(false) +
     '<h3>Mes révisions</h3><p>' + aRevoir().length + ' à revoir aujourd\'hui · ' + Object.keys(rev).length + ' en cours · ' + acquises + ' acquise' + (acquises > 1 ? 's' : '') + '</p>' + (aRevoir().length ? '<button class="btn" data-reviser="1" type="button">Réviser maintenant</button>' : '') +
     '<h3>Quiz Conseils comptoir réussis</h3><div class="barre"><div style="width:' + pc(nm / (tm || 1)) + '%"></div></div><p>' + nm + ' sur ' + tm + '</p>' +
     '<h3>Formations prioritaires</h3><div class="barre"><div style="width:' + pc(n1 / (p1.length || 1)) + '%"></div></div><p>' + n1 + ' vues sur ' + p1.length + '</p>' +
@@ -1135,6 +1218,7 @@ function replier(zone) {
 new MutationObserver(() => {
   vue.querySelectorAll('.carte[data-id]:not([tabindex]),.carte[data-mod]:not([tabindex])').forEach(c => { if (c.style.cursor === 'auto') return; c.tabIndex = 0; c.setAttribute('role', 'button'); });
 }).observe(vue, { childList: true, subtree: true });
+vue.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.dom[tabindex]')) { e.preventDefault(); e.target.click(); } });
 vue.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('.carte[tabindex]')) { e.preventDefault(); e.target.click(); } });
 const VUES = { accueil: vueAccueil, formations: vueFormations, actus: vueActus, conseils: vueConseils, videos: vueVideos, resumes: () => { etatV.t = 'Résumé'; vueVideos(); }, suivi: vueSuivi };
 let courante = 'accueil';
@@ -1252,6 +1336,10 @@ vue.onclick = e => {
   if (e.target.closest('[data-vnext]')) { revS.k++; afficherRevision(); window.scrollTo(0, 0); return; }
   if (e.target.closest('[data-reviser]')) { vueRevision(); return; }
   if (e.target.closest('[data-conseille]')) { conseille(); return; }
+  if (e.target.closest('[data-bilanvu]')) { lsEcrire('winpilot_bilanvu', semaineId()); compter('bilan-vu', 'Bilan de la semaine : « J\'ai vu »', true); const z = document.getElementById('zb'); if (z) z.innerHTML = ''; return; }
+  if (e.target.closest('[data-bilan]')) compter('bilan-continuer', 'Bilan de la semaine : formation ouverte', true);
+  const dm = e.target.closest('.dom[data-dom]');
+  if (dm) compter('domaine-ouvert/' + dm.dataset.dom, 'Maîtrise par domaine : formation ouverte', true);
   const sr = e.target.closest('[data-srep]');
   if (sr) { repondreSeance(+sr.dataset.srep); return; }
   if (e.target.closest('[data-snext]')) { seance.vue = (seance.vue || 0) + 1; lsEcrire('winpilot_seance', seance); rafraichirJour(); return; }
@@ -1331,7 +1419,7 @@ function ouvrirLien() {
 }
 // ----- Contenu -----
 // La page lit son contenu dans des fichiers séparés : une mise à jour de contenu ne touche jamais au code.
-//   donnees/site.json (réglages, PDF hébergés) · donnees/formations.json et donnees/fiches.json (Winpharma) · donnees/videos.json
+//   donnees/domaines.json (domaines des Conseils comptoir) · donnees/site.json (réglages, PDF hébergés) · donnees/formations.json et donnees/fiches.json (Winpharma) · donnees/videos.json
 //   modules/ordre.json (ordre des Conseils comptoir) · modules/CCxx.json (un module et sa carte) · actus.json (actualités)
 // Une copie du dernier contenu lu est gardée sur l'appareil : la page s'ouvre aussitôt, puis se met à jour en arrière-plan.
 const FICHIERS = { site: 'donnees/site.json', formations: 'donnees/formations.json', fiches: 'donnees/fiches.json', videos: 'donnees/videos.json', ordre: 'modules/ordre.json', actus: 'actus.json' };
@@ -1352,8 +1440,8 @@ function telecharger() {
     const b = {}; noms.forEach((n, i) => { b[n] = l[i]; });
     const ids = [].concat(...b.ordre.groupes.map(g => g.ids));
     // Un module illisible n'empêche pas le reste du site de s'ouvrir : on garde sa version précédente si on l'a.
-    return Promise.all(ids.map(id => lire2('modules/' + id + '.json').catch(() => (D.modules && D.modules[id]) || null))).then(ms => {
-      const N = { schema: SCHEMA, cfg: b.site.cfg, pdfs: b.site.pdfs, formations: b.formations, tutos: b.fiches, videos: b.videos.videos, resumes: b.videos.resumes, groupes: b.ordre.groupes, actusBrut: b.actus.actus, modules: {} };
+    return Promise.all([Promise.all(ids.map(id => lire2('modules/' + id + '.json').catch(() => (D.modules && D.modules[id]) || null))), lire2('donnees/domaines.json').catch(() => null)]).then(([ms, dom]) => {
+      const N = { schema: SCHEMA, cfg: b.site.cfg, pdfs: b.site.pdfs, formations: b.formations, tutos: b.fiches, videos: b.videos.videos, resumes: b.videos.resumes, groupes: b.ordre.groupes, actusBrut: b.actus.actus, modules: {}, domaines: dom && Array.isArray(dom.domaines) ? dom.domaines : (D.domaines || []) };
       ms.forEach((m, i) => { if (m && m.id === ids[i] && m.titre && m.carte && Array.isArray(m.sections) && Array.isArray(m.quiz) && Array.isArray(m.objectifs)) N.modules[m.id] = m; });
       if (!Array.isArray(N.formations) || !N.tutos || !Array.isArray(N.videos) || !Array.isArray(N.actusBrut) || !Object.keys(N.modules).length) throw new Error('contenu incomplet');
       const d = majFichiers ? new Date(majFichiers) : null, z = x => String(x).padStart(2, '0');
@@ -1365,6 +1453,7 @@ function telecharger() {
 function installer(N) {
   ['cfg', 'pdfs', 'formations', 'tutos', 'videos', 'resumes', 'modules', 'maj'].forEach(k => { D[k] = N[k]; });
   const a = jour();
+  D.domaines = N.domaines || [];
   D.actus = N.actusBrut.filter(x => x && x.id && x.titre && (!x.retirer_le || x.retirer_le >= a));
   D.conseils = Object.keys(D.modules).sort().map(id => Object.assign({ id: id }, D.modules[id].carte));
   CC_GROUPES = N.groupes.map(g => [g.titre, g.texte, g.ids.filter(id => D.modules[id])]);
@@ -1390,9 +1479,10 @@ function reafficher() {
   if (vue.querySelector('.module, .carte.ouverte') || (a && /^(INPUT|SELECT|TEXTAREA)$/.test(a.tagName))) return;
   const y = window.scrollY; VUES[courante](); majNiveau(); window.scrollTo(0, y);
 }
-const actualiser = () => rafraichir().then(ch => { if (ch) reafficher(); }).catch(() => {});
+const actualiser = () => rafraichir().then(ch => { if (ch) { majReferents(false); reafficher(); } }).catch(() => {});
 function lancer() {
   pret = true;
+  majReferents(false); noterSemaine();
   sansEtape(() => { if (!ouvrirLien()) aller('accueil'); });
   const m = location.hash.match(/^#conseil=([A-Za-z0-9_-]+)/);
   try { history.replaceState(m && D.modules[m[1]] ? { v: 'conseils', mod: m[1], i: 0 } : { v: courante, i: 0 }, ''); } catch (e) {}

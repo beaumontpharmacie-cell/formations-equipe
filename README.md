@@ -19,6 +19,7 @@ Site : https://beaumontpharmacie-cell.github.io/formations-equipe/
 | `donnees/formations.json` | le catalogue des 71 formations Winpharma | à la main, par script |
 | `donnees/fiches.json` | le texte des fiches Winpharma (clé = identifiant de la formation) | à la main, par script |
 | `donnees/videos.json` | vidéos et résumés de vidéos | à la main, par script |
+| `donnees/domaines.json` | les domaines des Conseils comptoir (maîtrise par domaine, titre de Référent) ; un module absent est rangé dans « Autres sujets » | à la main |
 | `donnees/site.json` | adresse et clé publique du suivi par prénom, liste des PDF hébergés dans `docs/` | à la main |
 | `actus.json` | actualités | tâche « Veille Le Moniteur des pharmacies » |
 
@@ -39,7 +40,7 @@ Conséquences pratiques :
 ## Autres fichiers
 - `docs/` : PDF hébergés. `fiches/` : quelques fiches Winpharma en texte (historique, non lues par la page).
 - `suivi_cahiers.md` : cahiers du Moniteur intégrés (49 sur 49). `suivi_reserve.md` : réserve de fiches restant à exploiter et nouvelles formations validées.
-- `lancement/` : une fiche par lot d'évolution (contenu, étapes de lancement, indicateurs). `supabase/` : SQL et fonction du rappel du matin, à appliquer au lancement du lot 1. `outils/essais/` : essais en navigateur de chaque lot (`node outils/essais/lot1.js`, `lot2.js`).
+- `lancement/` : une fiche par lot d'évolution (contenu, étapes de lancement, indicateurs). `supabase/` : SQL et fonction du rappel du matin, à appliquer au lancement du lot 1. `outils/essais/` : essais en navigateur de chaque lot (`node outils/essais/lot1.js`, `lot2.js`, `lot3.js`).
 - `.github/workflows/controle.yml` (s'il est présent) : relance les deux contrôles à chaque publication ; GitHub prévient par courriel si l'un échoue.
 
 ## Outils (à lancer depuis la racine)
@@ -49,6 +50,7 @@ Conséquences pratiques :
 - `outils/ajouter_module.py` : crée un nouveau module (fichier avec sa carte, place dans `ordre.json`), seulement pour un thème validé par Romain.
 - `outils/version.py` : à lancer après toute modification de `index.html` (voir plus haut).
 - `outils/maj_modules.py` : gardé pour les anciennes consignes ; relance seulement le contrôle du contenu.
+- `outils/recap_equipe.sql` : requêtes du récapitulatif d'équipe de la semaine (à lancer dans Supabase).
 - `outils/lire_base.py` : met en texte un sous-onglet de la base Claude Docs lu pendant la session (la base n'est jamais copiée ici).
 
 ## Avant de pousser

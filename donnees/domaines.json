@@ -1,0 +1,15 @@
+{
+ "note": "Domaines des formations Conseils comptoir (maîtrise par domaine, titre de Référent). Un module absent de cette liste est rangé dans « Autres sujets ».",
+ "domaines": [
+  {"code": "DIG", "nom": "Digestif", "ids": ["CC50", "CC51", "CC35", "CC27", "CC44"]},
+  {"code": "ORL", "nom": "ORL et respiratoire", "ids": ["CC52", "CC53", "CC02", "CC39", "CC30"]},
+  {"code": "PEAU", "nom": "Peau, bouche et yeux", "ids": ["CC54", "CC16", "CC22", "CC37", "CC41", "CC36", "CC18", "CC25"]},
+  {"code": "INF", "nom": "Infections et vaccins", "ids": ["CC07", "CC20", "CC11", "CC04", "CC21"]},
+  {"code": "COEUR", "nom": "Cœur et vaisseaux", "ids": ["CC12", "CC13", "CC46", "CC45", "CC29"]},
+  {"code": "DOUL", "nom": "Douleur, os et articulations", "ids": ["CC14", "CC38", "CC19", "CC15", "CC32"]},
+  {"code": "META", "nom": "Métabolisme, rein et sang", "ids": ["CC42", "CC33", "CC06", "CC28", "CC26", "CC23"]},
+  {"code": "PSY", "nom": "Psychiatrie, neurologie et addictions", "ids": ["CC47", "CC48", "CC49", "CC40", "CC34", "CC05", "CC31", "CC43"]},
+  {"code": "SEXE", "nom": "Contraception et santé sexuelle", "ids": ["CC03", "CC24"]},
+  {"code": "OFF", "nom": "Pratique officinale", "ids": ["CC01", "CC08", "CC09", "CC10", "CC17"]}
+ ]
+}

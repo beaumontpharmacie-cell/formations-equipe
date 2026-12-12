@@ -60,5 +60,18 @@ if A is not None:
         if len(ai)!=len(set(ai)): err.append(('actus.json','id en double',''))
         for a in A['actus']:
             if not a.get('id') or not a.get('titre') or not a.get('categorie'): err.append(('actus.json','actualité incomplète',a.get('id')))
+# domaines des Conseils comptoir : codes courts et uniques, modules existants, aucun module dans deux domaines
+# (un module absent de tout domaine n'est pas une erreur : la page le range dans « Autres sujets »)
+Dm=lire('donnees/domaines.json')
+if Dm is not None:
+    dl=Dm.get('domaines')
+    if not isinstance(dl,list): err.append(('domaines.json','domaines attendu',''))
+    else:
+        cs=[d.get('code') for d in dl]; di=[i for d in dl for i in d.get('ids',[])]
+        if len(cs)!=len(set(cs)): err.append(('domaines.json','code en double',''))
+        for d in dl:
+            if not d.get('nom') or not d.get('code') or len(d['code'])>8 or not d['code'].isalnum(): err.append(('domaines.json','domaine sans nom ou code invalide (8 lettres ou chiffres au plus)',d.get('code')))
+        if len(di)!=len(set(di)): err.append(('domaines.json','module dans deux domaines',sorted({i for i in di if di.count(i)>1})))
+        if set(di)-set(ids): err.append(('domaines.json','module sans fichier',sorted(set(di)-set(ids))))
 print('OK' if not err else err)
 sys.exit(1 if err else 0)
