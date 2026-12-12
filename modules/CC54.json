@@ -1,0 +1,441 @@
+{
+ "id": "CC54",
+ "titre": "La bouche : aphtes, bouche sèche, hygiène dentaire",
+ "duree": "11 min",
+ "maj": "12/12/2026",
+ "objectifs": [
+  "Reconnaître un aphte banal et repérer ce qui impose le médecin ou le dentiste.",
+  "Choisir le produit contre l'aphte selon l'âge, la grossesse et le terrain.",
+  "Rechercher le médicament en cause devant une bouche sèche et proposer un substitut salivaire.",
+  "Donner les repères 2026 sur le fluor et faire connaître les examens dentaires pris en charge."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Aphte de plus de 1 cm, plus de 10 lésions, ou lésion qui saigne.",
+      "Aphte non cicatrisé après 2 semaines.",
+      "Fièvre, grande fatigue, diarrhée, douleurs articulaires, amaigrissement, difficulté à s'alimenter.",
+      "Lésions génitales ou de la peau associées (maladie de Behçet à éliminer).",
+      "Aphtes apparus sous médicament : AINS, bêtabloquant, bisphosphonate, anticancéreux.",
+      "Plus de 4 poussées par an : carence (fer, B9, B12, zinc), maladie cœliaque ou maladie de Crohn à rechercher.",
+      "Enfant : douleur intense, ou fièvre avec ulcérations multiples (infection contagieuse, pas des aphtes).",
+      "Bouche sèche apparue avec un nouveau traitement, ou qui résiste aux produits de conseil."
+     ]
+    },
+    {
+     "alerte": "Dentiste",
+     "ul": [
+      "Gencives rouges, gonflées, qui saignent : dès les premiers signes, sans attendre.",
+      "Prothèse ou appareil qui blesse, dent cassée : cause fréquente d'aphtes à répétition.",
+      "Bouche sèche installée : contrôle au moins une fois par an, avec la liste des médicaments."
+     ]
+    },
+    {
+     "p": "Repères : l'aphte mesure 2 à 10 mm, fond jaune ou gris, bord rouge, souvent unique (jusqu'à 6). Il n'est pas contagieux et guérit seul en 10 à 15 jours, sans cicatrice. Il épargne la gencive attachée, le palais dur et le versant sec des lèvres."
+    },
+    {
+     "cle": "Une lésion sur le bord extérieur de la lèvre n'est pas un aphte : voir le module « L'herpès ». Une bouche abîmée sous chimiothérapie relève du module « Oncologie : soins de la peau, des ongles et des muqueuses »."
+    }
+   ]
+  },
+  {
+   "titre": "2. Aphte : les produits à conseiller",
+   "blocs": [
+    {
+     "ul": [
+      "Gel, spray ou bain de bouche filmogène, souvent à l'acide hyaluronique (dispositifs médicaux) : premier choix chez l'enfant et la femme enceinte. Âge minimal variable : le lire sur la boîte.",
+      "Gel à la lidocaïne : Aftagel, réservé à l'adulte, 4 à 6 applications par jour ; Dynexangival, dès 6 ans, 4 à 6 fois par jour chez l'adulte, 2 à 3 fois chez l'enfant. Un petit pois, 5 jours au plus.",
+      "Salicylé local : Pansoral, réservé à l'adulte, 1 à 4 applications par jour ; Pyralvex, à partir de 16 ans, 2 à 4 applications par jour dont une au coucher, 5 jours au plus.",
+      "Chlorhexidine en bain de bouche (Paroex 0,12 %, sans alcool) : dès 6 ans, pur, 1 minute, 1 à 3 fois par jour après le brossage, 5 jours au plus sans avis.",
+      "Douleur vive : paracétamol. Un seul antiseptique local à la fois.",
+      "Aliments déclencheurs à rechercher : noix, cacahuètes, gruyère, parmesan, fraises, raisin, tomates non pelées."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Filmogène ou acide hyaluronique (gel, spray, bain de bouche)",
+       "q": "Isole l'aphte, calme la douleur aux repas. Sans alcool : enfant, grossesse.",
+       "e": "Hyalugel, Urgo Aphtes, Bloxaphte, Aphtofix, Gum AftaClear"
+      },
+      {
+       "t": "Classique",
+       "n": "Gel anesthésique à la lidocaïne",
+       "q": "Douleur qui gêne pour manger ou parler, 5 jours au plus.",
+       "e": "Aftagel (adulte), Dynexangival (dès 6 ans)"
+      },
+      {
+       "t": "Classique",
+       "n": "Salicylé local",
+       "q": "Aphte ou gencive irritée de l'adulte. Contient de l'alcool.",
+       "e": "Pansoral (adulte), Pyralvex (dès 16 ans)"
+      },
+      {
+       "t": "Classique",
+       "n": "Bain de bouche à la chlorhexidine",
+       "q": "Plusieurs aphtes, bouche difficile à brosser. Cure courte.",
+       "e": "Paroex 0,12 % (sans alcool), Eludril (à diluer, contient de l'alcool)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Bouche sèche : chercher le médicament, puis soulager",
+   "blocs": [
+    {
+     "ul": [
+      "Plus de 500 médicaments assèchent la bouche : opioïdes, antihistaminiques, antidépresseurs, neuroleptiques, tranquillisants, antiépileptiques, antihypertenseurs, antiulcéreux. Ouvrir l'historique avant d'aller au rayon.",
+      "Autres causes : radiothérapie de la tête et du cou, syndrome de Gougerot-Sjögren, diabète de type 2 mal équilibré, insuffisance rénale chronique, sommeil bouche ouverte (nez bouché, ronflement).",
+      "Moins de salive, c'est plus de caries, de gingivites et de candidoses : le dentifrice fluoré et le suivi dentaire font partie du conseil.",
+      "Substituts salivaires en gel ou en spray (dispositifs médicaux) : soulagement court, à renouveler dans la journée.",
+      "Artisial : médicament sans ordonnance, remboursable à 15 %, 6 à 8 pulvérisations par jour.",
+      "Gomme à mâcher sans sucre, sauf si les glandes salivaires ne fonctionnent plus du tout. Bain de bouche sans alcool. Humidificateur dans la chambre.",
+      "Risque carieux élevé : la HAS prévoit un dentifrice à 2 500 voire 5 000 ppm de fluor, sur prescription."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Substitut salivaire en gel ou en spray",
+       "q": "Bouche sèche liée à l'âge ou à un traitement, à répéter selon la gêne.",
+       "e": "Aequasyal, BioXtra, Elgydium Clinic Xeroleave, Gum Hydral"
+      },
+      {
+       "t": "Classique",
+       "n": "Salive artificielle (médicament)",
+       "q": "Hyposialie, notamment après radiothérapie. 6 à 8 pulvérisations par jour.",
+       "e": "Artisial"
+      },
+      {
+       "t": "Matériel",
+       "n": "Dentifrice et bain de bouche « bouche sèche », sans alcool",
+       "q": "En remplacement des produits habituels, trop agressifs sur une muqueuse sèche.",
+       "e": "BioXtra, Gum Hydral"
+      }
+     ]
+    },
+    {
+     "h": "Sur ordonnance"
+    },
+    {
+     "ul": [
+      "Pilocarpine (Salagen 5 mg, liste I, non remboursé) : après radiothérapie, ou syndrome de Gougerot-Sjögren si les traitements locaux échouent. Prise pendant ou juste après le repas.",
+      "Salagen : fond d'œil avant de commencer. Contre-indiqué en cas d'asthme non contrôlé ou de glaucome par fermeture de l'angle. Sueurs très fréquentes ; vision gênée la nuit : prudence au volant.",
+      "Sulfarlem (anétholtrithione) : en vente sans ordonnance, mais Vidal ne lui reconnaît aucune preuve d'efficacité."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Hygiène dentaire : les repères 2026",
+   "blocs": [
+    {
+     "ul": [
+      "HAS, novembre 2026 : dentifrice fluoré jusqu'à 1 000 ppm chez l'enfant, à partir de 1 450 ppm chez l'adulte. Grain de riz jusqu'à 2 ans, petit pois ensuite.",
+      "L'argumentaire de la HAS retient 1 000 ppm dès la première dent (500 ppm au plus avant 6 ans en 2010) et 1 450 ppm après 6 ans. Aucun dentifrice sans fluor en remplacement.",
+      "Deux brossages de 2 minutes par jour, dont celui du soir. Brosse souple à petite tête, inclinée à 45°, de la gencive vers la dent ; dentifrice posé sans eau.",
+      "Brosse changée au moins tous les 3 mois, et après une grippe ou une angine.",
+      "Enfant : brossage dès la première dent, fait par les parents jusqu'à 6 ans environ, surveillé ensuite.",
+      "Entre les dents : fil (30 à 40 cm), ou brossettes si les espaces sont larges, en cas de gencives malades ou d'orthodontie. Brossette changée au moins tous les 15 jours.",
+      "Brossage impossible après un repas : rincer à l'eau ou mâcher une gomme sans sucre une dizaine de minutes.",
+      "Gencives qui saignent : continuer le brossage, plus doucement, avec un bain de bouche antiseptique en cure courte, et prendre rendez-vous chez le dentiste."
+     ]
+    },
+    {
+     "h": "Examens pris en charge à faire connaître"
+    },
+    {
+     "ul": [
+      "M'T dents : un examen par an de 3 à 24 ans, sans avance de frais. Courrier à 3, 6, 12 et 18 ans, courriel les autres années. Soins réalisés dans les 6 mois compris ; orthodontie, prothèses et inlays-onlays exclus.",
+      "Maternité : examen pris en charge à 100 % du 4e mois de grossesse au 6e mois après l'accouchement.",
+      "Gingivite de grossesse : fréquente du 3e au 9e mois. Après un vomissement : rincer (eau, bicarbonate ou bain de bouche fluoré) et attendre au moins 1 heure avant de brosser.",
+      "Scellement des sillons par le dentiste vers 6 ans puis vers 12 ans, sur les molaires définitives."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Dentifrice fluoré adapté à l'âge",
+       "q": "La teneur en ppm se lit sur le tube : c'est elle qui guide le choix, pas le dessin.",
+       "e": "Fluocaril, Elmex, Elgydium, Gum (gammes enfant et junior)"
+      },
+      {
+       "t": "Matériel",
+       "n": "Brossettes interdentaires et fil",
+       "q": "Espaces larges, gencives qui saignent, appareil d'orthodontie.",
+       "e": "TePe, Gum, Inava"
+      },
+      {
+       "t": "Matériel",
+       "n": "Révélateur de plaque",
+       "q": "Enfant ou porteur de bagues : montre les zones oubliées par le brossage.",
+       "e": "Gum Red-Cote, Inava Dentoplaque"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Les pièges de délivrance",
+   "blocs": [
+    {
+     "alerte": "À bloquer au comptoir",
+     "ul": [
+      "Avant 6 ans : ni bain de bouche à la chlorhexidine (Paroex, Eludril : contre-indiqués), ni gel à la lidocaïne.",
+      "Aftagel et Pansoral : adulte seulement. Pyralvex : contre-indiqué avant 16 ans.",
+      "Gel anesthésiant : rien à boire ni à manger juste après (fausse route), risque de morsure de la joue ou de la langue. L'Assurance maladie le déconseille chez l'enfant et la personne âgée.",
+      "Salicylés locaux : jamais en cas d'allergie aux salicylés ; Pansoral ne s'associe pas à l'aspirine.",
+      "Grossesse : Pyralvex contre-indiqué à partir du 6e mois, sans automédication avant ; Pansoral exclu au dernier trimestre ; Dynexangival, mieux vaut s'abstenir. Allaitement : Pyralvex et Pansoral déconseillés.",
+      "Pansoral contient 39 % d'alcool : éthylotest positif possible dans les 10 minutes ; à éviter chez un patient en sevrage alcoolique.",
+      "Chlorhexidine : coloration brune des dents et de la langue, réversible, plus marquée avec le thé et le café. Bien rincer le dentifrice avant, il l'inactive.",
+      "Chlorhexidine : pas d'usage continu (5 jours sans avis pour Paroex, 2 semaines pour Eludril). Allergie grave possible : gonflement ou gêne respiratoire, appel au 15.",
+      "Pyralvex : coloration jaune des dents, transitoire. Aftagel : contrôle antidopage positif possible."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un aphte guérit seul en dix à quinze jours. S'il est encore là après deux semaines, montrez-le à votre médecin. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Aphtes à répétition : regarder l'historique (AINS, bêtabloquant, bisphosphonate) et demander quel dentifrice est utilisé.",
+      "Patient en sevrage tabagique qui se plaint d'aphtes : l'arrêt du tabac peut déclencher une poussée. Le dire évite une reprise.",
+      "Bouche sèche : compter les médicaments asséchants de l'ordonnance, puis le signaler au médecin. Le patient n'arrête rien seul.",
+      "Dentifrice pour enfant : retourner le tube et lire les ppm avec le parent. 1 000 ppm dès la première dent, un grain de riz."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Dentifrice sans laurylsulfate de sodium",
+       "q": "Aphtes récidivants : ce tensioactif moussant peut les aggraver. À associer à une brosse très souple.",
+       "e": "Zendium, Gum ActiVital"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande « le gel qui endort » pour son fils de 4 ans : un aphte à l'intérieur de la lèvre depuis 3 jours. Il mange moins, n'a pas de fièvre, pas d'autre lésion.",
+   "reponse": "Pas de gel à la lidocaïne (Aftagel : adulte ; Dynexangival : dès 6 ans) ni de bain de bouche à la chlorhexidine avant 6 ans. Paracétamol si besoin, filmogène autorisé à son âge, aliments froids, ni acide ni épicé. Médecin s'il refuse de s'alimenter, si la douleur devient intense, en cas de fièvre ou de lésions multiples, ou sans cicatrisation en 2 semaines."
+  },
+  {
+   "situation": "Un homme de 72 ans se plaint d'une bouche sèche qui le réveille la nuit depuis un mois. Son médecin a ajouté du tramadol ; il prend aussi de l'hydroxyzine le soir.",
+   "reponse": "Opioïde et antihistaminique : deux médicaments asséchants, et une gêne apparue avec le nouveau traitement. Il en parle à son médecin sans rien arrêter. En attendant : substitut salivaire en spray ou en gel, ou Artisial (6 à 8 pulvérisations par jour), gomme sans sucre, bain de bouche sans alcool, dentifrice fluoré, contrôle dentaire annuel."
+  },
+  {
+   "situation": "Une femme enceinte de 5 mois a les gencives qui saignent au brossage depuis deux semaines. Elle demande Pyralvex, qu'elle utilisait avant sa grossesse.",
+   "reponse": "Gingivite de grossesse probable, fréquente du 3e au 9e mois. Pas de Pyralvex : aucun salicylé local en automédication, et contre-indication à partir du 6e mois. Elle continue le brossage avec une brosse souple, ajoute fil ou brossettes, et prend l'examen dentaire pris en charge à 100 % dès le 4e mois. Après un vomissement : rinçage, puis 1 heure d'attente avant le brossage."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Au bout de combien de temps un aphte non cicatrisé doit-il être montré au médecin ?",
+   "choix": [
+    "Après 5 jours",
+    "Après 2 semaines",
+    "Après 1 mois",
+    "Après 3 mois"
+   ],
+   "bon": 1,
+   "expl": "Un aphte banal guérit seul en 10 à 15 jours. Au-delà de 2 semaines, avis médical."
+  },
+  {
+   "q": "À partir de quel âge Dynexangival (crème à la lidocaïne) peut-il être conseillé ?",
+   "choix": [
+    "30 mois",
+    "3 ans",
+    "12 ans",
+    "6 ans"
+   ],
+   "bon": 3,
+   "expl": "Réservé à l'adulte et à l'enfant de plus de 6 ans : 2 à 3 applications par jour chez l'enfant, 5 jours au plus."
+  },
+  {
+   "q": "Pyralvex : quelle limite d'âge ?",
+   "choix": [
+    "Contre-indiqué avant 16 ans",
+    "Contre-indiqué avant 6 ans",
+    "Contre-indiqué avant 12 ans",
+    "Aucune limite d'âge"
+   ],
+   "bon": 0,
+   "expl": "Il contient de l'acide salicylique : contre-indiqué avant 16 ans, et à partir du 6e mois de grossesse."
+  },
+  {
+   "q": "HAS, novembre 2026 : quel dentifrice pour un enfant de 18 mois ?",
+   "choix": [
+    "Sans fluor, un petit pois",
+    "500 ppm, un petit pois",
+    "1 000 ppm, un grain de riz",
+    "1 450 ppm, un grain de riz"
+   ],
+   "bon": 2,
+   "expl": "1 000 ppm de fluor dès la première dent, en quantité d'un grain de riz jusqu'à 2 ans, d'un petit pois ensuite."
+  },
+  {
+   "q": "Quel est le statut d'Artisial, salive artificielle en spray ?",
+   "choix": [
+    "Liste I, non remboursé",
+    "Liste II, remboursé à 65 %",
+    "Dispositif médical, prix libre",
+    "Sans ordonnance, remboursable à 15 %"
+   ],
+   "bon": 3,
+   "expl": "Médicament non soumis à prescription, remboursable à 15 %. Posologie : 6 à 8 pulvérisations par jour."
+  },
+  {
+   "q": "Comment s'utilise Paroex 0,12 % ?",
+   "choix": [
+    "Dilué de moitié, avant le brossage",
+    "Pur, après brossage et rinçage",
+    "Pur, à la place du brossage",
+    "Dilué, puis avalé lentement"
+   ],
+   "bon": 1,
+   "expl": "Pur, 1 minute, 1 à 3 fois par jour après le brossage, bouche bien rincée : le dentifrice inactive la chlorhexidine. 5 jours au plus sans avis."
+  },
+  {
+   "q": "Sur quelle période l'examen dentaire de maternité est-il pris en charge à 100 % ?",
+   "choix": [
+    "Du 4e mois de grossesse au 6e mois après l'accouchement",
+    "Du 1er mois de grossesse jusqu'à l'accouchement",
+    "Du 6e mois de grossesse au 12e jour après l'accouchement",
+    "Pendant les 3 mois qui suivent l'accouchement"
+   ],
+   "bon": 0,
+   "expl": "Du 4e mois de grossesse jusqu'au 6e mois après l'accouchement."
+  },
+  {
+   "q": "Un patient vient d'appliquer Pansoral. Que faut-il savoir avant qu'il prenne le volant ?",
+   "choix": [
+    "Le gel provoque une somnolence",
+    "Le gel trouble la vision de près",
+    "Un éthylotest peut être positif 10 minutes",
+    "Rien de particulier à signaler"
+   ],
+   "bon": 2,
+   "expl": "Pansoral contient 39 % d'alcool : l'air expiré peut positiver un éthylotest dans les 10 minutes, sans passage dans le sang."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : aphte de la bouche, symptômes et causes",
+   "url": "https://www.ameli.fr/assure/sante/themes/aphte/definition-symptomes-facteurs-favorisants-causes"
+  },
+  {
+   "nom": "Assurance maladie : aphtes, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/aphte/que-faire-quand-consulter"
+  },
+  {
+   "nom": "Assurance maladie : traitement des aphtes",
+   "url": "https://www.ameli.fr/assure/sante/themes/aphte/traitement-medical"
+  },
+  {
+   "nom": "Vidal : que faire en cas d'aphtes",
+   "url": "https://www.vidal.fr/maladies/bouche-dents/aphtes/que-faire.html"
+  },
+  {
+   "nom": "Vidal : soigner les aphtes",
+   "url": "https://www.vidal.fr/maladies/bouche-dents/aphtes/traitements.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Dynexangival 1 %, crème buccale",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69589818/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Aftagel, gel buccal",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60007960/extrait"
+  },
+  {
+   "nom": "Vidal : Pyralvex",
+   "url": "https://www.vidal.fr/medicaments/gammes/pyralvex-8531.html"
+  },
+  {
+   "nom": "Vidal : Pansoral",
+   "url": "https://www.vidal.fr/medicaments/gammes/pansoral-7403.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Paroex 0,12 %, bain de bouche",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69798127/extrait"
+  },
+  {
+   "nom": "Vidal : Eludril",
+   "url": "https://www.vidal.fr/medicaments/gammes/eludril-3292.html"
+  },
+  {
+   "nom": "Vidal : causes et prévention de la sécheresse buccale",
+   "url": "https://www.vidal.fr/maladies/bouche-dents/bouche-seche/causes.html"
+  },
+  {
+   "nom": "Vidal : prise en charge de la sécheresse buccale",
+   "url": "https://www.vidal.fr/maladies/bouche-dents/bouche-seche/traitements.html"
+  },
+  {
+   "nom": "Assurance maladie : bouche sèche, que faire quand la salive manque",
+   "url": "https://www.ameli.fr/assure/sante/themes/secheresse-bouche/bons-reflexes-bouche-seche"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Artisial",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67563080/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Salagen 5 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67995282/extrait"
+  },
+  {
+   "nom": "HAS, novembre 2026 : évaluation des stratégies de prévention de la carie dentaire",
+   "url": "https://www.has-sante.fr/jcms/p_3737852/fr/evaluation-des-strategies-de-prevention-de-la-carie-dentaire"
+  },
+  {
+   "nom": "Assurance maladie : comment bien se brosser les dents",
+   "url": "https://www.ameli.fr/assure/sante/bons-gestes/quotidien/brosser-dents"
+  },
+  {
+   "nom": "Assurance maladie : prévenir les caries dentaires",
+   "url": "https://www.ameli.fr/assure/sante/themes/carie-dentaire/prevention"
+  },
+  {
+   "nom": "Assurance maladie : que faire en cas de gingivite",
+   "url": "https://www.ameli.fr/assure/sante/themes/maladie-gencives/bons-reflexes-gingivite"
+  },
+  {
+   "nom": "Assurance maladie : M'T dents tous les ans",
+   "url": "https://www.ameli.fr/assure/sante/themes/carie-dentaire/mt-dents-tous-les-ans"
+  },
+  {
+   "nom": "Assurance maladie : examen bucco-dentaire pendant la maternité",
+   "url": "https://www.ameli.fr/assure/sante/devenir-parent/grossesse/grossesse-en-bonne-sante/grossesse/femme-enceinte-soins-dentaire-mtdents"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Bouche : aphtes, bouche sèche, hygiène dentaire",
+  "a_retenir": "Aphte : filmogène d'abord ; gel à la lidocaïne dès 6 ans (Dynexangival) ou chez l'adulte (Aftagel), salicylés locaux réservés à l'adulte, 5 jours au plus. | Bouche sèche : chercher le médicament en cause dans l'historique, puis substitut salivaire ou Artisial, sans ordonnance. | Fluor (HAS 2026) : 1 000 ppm dès la première dent, grain de riz jusqu'à 2 ans, petit pois ensuite ; 1 450 ppm chez l'adulte.",
+  "orienter": "Médecin si l'aphte dépasse 1 cm, dure plus de 2 semaines, s'accompagne de fièvre ou revient plus de 4 fois par an ; dentiste dès que les gencives saignent.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
