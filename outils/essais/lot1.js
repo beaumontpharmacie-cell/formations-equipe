@@ -48,7 +48,8 @@ lancer([
     await repondre(p, true); await p.locator('[data-snext]').click();
     ok(/À revoir, vous l'aviez manquée/.test(await p.locator('.seance').innerText()), 'libellé « à revoir »');
     await repondre(p, true);
-    ok(Object.keys(await lire(p, 'winpilot_rev')).length === 0, 'question non retirée après réussite');
+    const rv = await lire(p, 'winpilot_rev'); // lot 1 : la question est retirée ; à partir du lot 2 : elle passe au palier suivant
+    ok(Object.keys(rv).length === 0 || rv['CC51:2'].b === 1, 'question à revoir non prise en compte après réussite');
     ok(!envois.length, 'aucun envoi sans prénom');
   } },
   { nom: 'Joker : deux jours manqués, série sauvée', ls: { winpilot_qdj: { jour: jour(3), choix: 0, serie: 4, id: 'CC50', i: 0, pts: 2 } }, async jouer(p, ok) {
