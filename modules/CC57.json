@@ -1,0 +1,450 @@
+{
+ "id": "CC57",
+ "titre": "Verrues et mycoses du pied et de l'ongle",
+ "duree": "12 min",
+ "maj": "15/12/2026",
+ "objectifs": [
+  "Repérer la verrue ou la mycose qui ne relève pas du conseil.",
+  "Délivrer un verrucide avec son mode d'emploi, ses limites d'âge et sa durée maximale.",
+  "Choisir l'antifongique du pied d'athlète selon l'âge, la lésion et les traitements en cours.",
+  "Connaître les limites du vernis antifongique en conseil et les durées réelles de traitement."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical avant tout traitement",
+     "ul": [
+      "Diabète, artérite ou autre trouble circulatoire, neuropathie, immunodépression, corticothérapie : ni verrucide ni antifongique en conseil, surtout au pied.",
+      "Verrue : enfant de moins de 4 ans ; visage, zone génitale ou bord d'un ongle ; verrue qui saigne, s'ulcère, se multiplie, change de forme ou de couleur ; échec après 6 semaines de traitement.",
+      "Mycose de la peau : enfant de moins de 12 ans ; cuir chevelu ; plante du pied atteinte, peau macérée ou malodorante, lésions étendues ou suintantes ; pas de mieux après 1 semaine de traitement local.",
+      "Ongle : base de l'ongle (matrice) atteinte, plus des deux tiers de l'ongle, plus de 2 ongles, ongle très épaissi ou décollé."
+     ]
+    },
+    {
+     "p": "Lésion de nature incertaine : ne rien délivrer. Un grain de beauté, une lésion poilue, à bords rouges ou de couleur inhabituelle ne reçoivent jamais de verrucide."
+    },
+    {
+     "cle": "Un ongle abîmé sur deux n'est pas une mycose (microtraumatismes, psoriasis). Avant un traitement oral, il faut un prélèvement, fait à distance de tout antifongique : 1 à 3 mois après un vernis ou une crème, 3 mois après un comprimé."
+    }
+   ]
+  },
+  {
+   "titre": "2. Verrues : traiter sans brûler",
+   "blocs": [
+    {
+     "ul": [
+      "Points noirs en surface et douleur à la pression : c'est une verrue, pas un cor. Au pied, deux formes : la myrmécie, unique, profonde et douloureuse ; la mosaïque, multiple et superficielle.",
+      "Guérison spontanée fréquente en quelques mois, parfois en plusieurs années : ne pas traiter est une option, surtout chez l'enfant.",
+      "Verrucide à l'acide salicylique : sur la seule verrue, après savonnage, séchage et ponçage léger à la lime en carton ; peau saine protégée par un vernis incolore ; pansement par-dessus au pied.",
+      "Mieux en 1 à 2 semaines, effet maximal en 4 à 6 semaines. Saignement : arrêt de 3 jours. Pas plus de 6 semaines sans avis médical.",
+      "Kit de cryothérapie (froid à -50 °C, 30 à 60 secondes) : adolescent et adulte, peu efficace sur une verrue épaisse. Chez l'enfant, la cryothérapie, très douloureuse, n'est pas justifiée.",
+      "Piscine et sport pieds nus restent possibles : verrue sous pansement étanche ou vernis incolore, sandales autour des bassins, ni serviette ni chaussures partagées."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Acide salicylique et acide lactique en solution filmogène",
+       "q": "Verrue plantaire ou verrue vulgaire de la main. Duofilm : 1 application par jour, au coucher. Kerafilm : matin et soir.",
+       "e": "Duofilm, Kerafilm"
+      },
+      {
+       "t": "Classique",
+       "n": "Acide salicylique à 50 % en pommade",
+       "q": "Verrue plantaire épaisse : fine couche au coton-tige le soir, sous pansement, lavage le matin.",
+       "e": "Pommade M.O. Cochon"
+      },
+      {
+       "t": "Matériel",
+       "n": "Kit de cryothérapie",
+       "q": "Adolescent ou adulte, verrue peu épaisse, pour qui ne tiendra pas une application quotidienne.",
+       "e": "Duofilm Cryo"
+      },
+      {
+       "t": "Matériel",
+       "n": "Limes en carton jetables, vernis incolore, pansements étanches",
+       "q": "À délivrer avec tout verrucide. La lime se jette après usage : elle porte le virus.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Avant 2 ans : acide salicylique contre-indiqué. Avant 4 ans (6 ans pour Kerafilm) : seulement après avis médical.",
+      "Grossesse : pas de verrucide salicylé, sauf cure unique et courte d'une petite verrue ; attendre l'accouchement est possible. Allaitement : non recommandé.",
+      "Jamais sur le visage, les muqueuses, une verrue génitale, une plaie ou une peau irritée. Surface traitée : 5 cm² au plus, la taille d'un timbre-poste.",
+      "Produits caustiques et inflammables (collodion) : loin d'une flamme, d'une cigarette ou d'un sèche-cheveux, hors de portée des enfants. Avalés, ils exposent à une intoxication salicylée grave.",
+      "Ni lame ni lime métallique : une verrue ne se coupe pas et ne se gratte pas (saignement, surinfection)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Pied d'athlète : l'antifongique selon la lésion",
+   "blocs": [
+    {
+     "ul": [
+      "Mycose la plus fréquente de l'adulte, due à un dermatophyte. Début entre les derniers orteils : rougeur, peau qui pèle, fissure blanchâtre, démangeaisons. Extension possible à la plante et aux ongles.",
+      "Conseil possible si l'atteinte reste entre les orteils, ongles sains, à partir de 12 ans et sans terrain à risque.",
+      "Forme : crème ou solution sur peau sèche ; poudre ou gel sur lésion suintante ou macérée.",
+      "Terbinafine 1 % crème : 1 application par jour pendant 1 semaine, dès 12 ans.",
+      "Terbinafine en solution filmogène monodose : adulte, une seule application sur les deux pieds, même si un seul semble atteint ; ni lavage ni eau pendant 24 heures ; pas de seconde application.",
+      "Éconazole : 2 applications par jour pendant 3 semaines entre les orteils, après toilette et séchage, jusqu'au terme prévu même si tout a disparu.",
+      "Sans mieux 1 semaine après la terbinafine : avis médical, le diagnostic est à revoir."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Terbinafine 1 % crème",
+       "q": "Dès 12 ans, lésion sèche entre les orteils : 7 jours de traitement. Aucune interaction connue par voie cutanée.",
+       "e": "Lamisilate"
+      },
+      {
+       "t": "Classique",
+       "n": "Terbinafine 1 % solution filmogène monodose",
+       "q": "Adulte qui ne tiendra pas un traitement de plusieurs jours.",
+       "e": "Lamisilate Monodose"
+      },
+      {
+       "t": "Classique",
+       "n": "Éconazole 1 % crème",
+       "q": "Lésion sèche, et peau autour d'un ongle mycosique. 2 fois par jour.",
+       "e": "Mycoapaisyl, Pevaryl"
+      },
+      {
+       "t": "Classique",
+       "n": "Éconazole 1 % poudre",
+       "q": "Lésion macérée entre les orteils : 2 à 3 applications par jour.",
+       "e": "Pevaryl poudre"
+      },
+      {
+       "t": "Matériel",
+       "n": "Spray assainissant pour chaussures",
+       "q": "Avant ou après la piscine et la salle de sport, pour limiter la recontamination.",
+       "e": "à base d'alcool, de propolis noire ou de terpinéol"
+      }
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Éconazole et antivitamine K (warfarine, fluindione, acénocoumarol) : même en crème ou en poudre, l'effet anticoagulant augmente. Ouvrir l'historique avant de le proposer ; INR à contrôler plus souvent pendant et après le traitement.",
+      "Grossesse et allaitement : terbinafine à éviter par précaution ; éconazole non utilisé au premier trimestre sans avis médical.",
+      "Solution monodose : non recommandée avant 18 ans, et pas sur une plante épaissie (pied « mocassin »).",
+      "Avant 12 ans, toute mycose de la peau relève d'un avis médical."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Mycose de l'ongle : le vernis et ses limites",
+   "blocs": [
+    {
+     "ul": [
+      "Ongle blanc ou jaune, épaissi, friable, qui se décolle depuis le bord. Dermatophytes aux pieds, Candida plutôt aux mains. Un pied d'athlète associé se traite en même temps.",
+      "Vernis en conseil : adulte, atteinte modérée du bord ou des côtés de l'ongle, 2 ongles au plus.",
+      "Amorolfine 5 % : 1 application par semaine. Limer l'ongle, le dégraisser, poser le vernis à la spatule sur tout l'ongle, laisser sécher 3 minutes. La lime ne sert plus jamais à un ongle sain.",
+      "Durée : 6 mois pour une main, 9 à 12 mois pour un pied, jusqu'à repousse complète. Sans amélioration à 3 mois : médecin.",
+      "Ciclopirox 8 % : 1 application par jour. La forme hydrosoluble se pose le soir, sans limage ni dissolvant ; ongle non lavé pendant 6 heures.",
+      "Ongle épais : l'urée à 40 % élimine la partie atteinte. Associée au bifonazole (Amycor Onychoset), sous pansement occlusif changé toutes les 24 heures, 1 à 3 semaines : c'est une liste I.",
+      "Entretien : couper les bords, limer l'ongle atteint une fois par semaine après 10 minutes de bain de pieds tiède."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Amorolfine 5 % vernis",
+       "q": "Adulte, 1 ou 2 ongles, atteinte limitée au bord ou aux côtés. Non remboursé.",
+       "e": "LocerylPro, Amorolfine Biogaran Conseil"
+      },
+      {
+       "t": "Classique",
+       "n": "Ciclopirox 8 % vernis hydrosoluble",
+       "q": "Adulte prêt à une application quotidienne. Non soumis à prescription, remboursable à 30 %.",
+       "e": "Onytec"
+      },
+      {
+       "t": "Matériel",
+       "n": "Solution filmogène acidifiante (dispositif médical)",
+       "q": "Atteinte débutante, dès 3 ans selon le fabricant : 1 application par jour au pinceau, sans limer, ongle non mouillé pendant 1 heure.",
+       "e": "Excilor 3 actions"
+      },
+      {
+       "t": "Classique",
+       "n": "Urée à 40 %",
+       "q": "Ongle épaissi, sans pansement occlusif.",
+       "e": "Xerial 40"
+      }
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Ni vernis cosmétique ni faux ongles pendant un traitement par amorolfine : c'est écrit dans les RCP.",
+      "Moins de 18 ans, grossesse, allaitement : pas de vernis antifongique en conseil.",
+      "Psoriasis ou ongle très abîmé : avis médical avant tout vernis.",
+      "Traitement oral envisagé : le prélèvement d'abord. Un vernis commencé avant le fausse.",
+      "Terbinafine orale : 250 mg par jour, 6 semaines pour les mains, 12 semaines pour les pieds, après un bilan hépatique."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Autres mycoses et récidives",
+   "blocs": [
+    {
+     "ul": [
+      "Pli rouge, suintant, fissuré au fond (aine, sous les seins, pli du ventre) : éconazole 2 fois par jour, 2 à 3 semaines ; poudre si le pli macère, crème s'il est sec.",
+      "Plaque ronde à bordure rouge et centre plus clair, qui s'étend : dermatophyte, parfois transmis par un animal, à faire examiner.",
+      "Taches claires du tronc qui ne bronzent pas l'été : pityriasis versicolor, rechutes fréquentes. Kétoconazole en gel moussant unidose chez l'adulte et après 12 ans, de la tête aux pieds sauf le visage.",
+      "Plaques sans cheveux chez l'enfant : teigne, toujours le médecin. Retour à l'école possible dès le début du traitement.",
+      "Récidive au pied : séchage entre les orteils par tamponnement, chaussettes en coton lavées à 60 °C, deux paires de chaussures en alternance, sandales en piscine et vestiaire, tapis de bain non partagé.",
+      "Mycose de l'ongle : poudre antifongique dans les chaussures 2 fois par semaine pendant 3 semaines."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une verrue se traite en semaines, un ongle en mois : c'est la régularité qui guérit, pas la force du produit. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Faire montrer la lésion ou une photo : points noirs (verrue), fissure entre les deux derniers orteils (mycose), ongle atteint par le bord ou par la base.",
+      "Pied d'athlète : toujours demander l'état des ongles. Ongle atteint : traiter les deux, ou orienter.",
+      "Vernis antifongique : noter la date de début et fixer le point à 3 mois.",
+      "Verrucide : annoncer 4 à 6 semaines, et la date à laquelle consulter si la verrue est toujours là."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Sparadrap étanche",
+       "q": "Une verrue gardée couverte d'un adhésif imperméable régresse à peu près aussi souvent qu'avec un traitement plus agressif : une option quand on préfère éviter l'acide salicylique.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande un verrucide pour la verrue plantaire de son fils de 3 ans, inscrit aux bébés nageurs.",
+   "reponse": "Avant 4 ans, pas de verrucide sans avis médical, et pas de cryothérapie chez l'enfant. La verrue régresse souvent seule en quelques mois. La couvrir d'un pansement étanche pour la piscine, sandales au bord du bassin, serviette personnelle. Médecin si elle fait mal, saigne ou se multiplie."
+  },
+  {
+   "situation": "Un homme de 68 ans sous warfarine décrit une fissure qui démange entre les deux derniers orteils. Il demande « la crème Pevaryl ».",
+   "reponse": "Vérifier d'abord : pas de diabète ni d'artérite, ongles sains. L'éconazole, même en crème, augmente l'effet de la warfarine : mieux vaut ne pas le proposer en conseil. Terbinafine 1 % crème, 1 fois par jour pendant 7 jours, ou solution monodose sur les deux pieds. Sans mieux une semaine après : médecin."
+  },
+  {
+   "situation": "Une femme de 45 ans a trois ongles de pied jaunes et épaissis, dont un atteint jusqu'à la base. Elle veut un vernis traitant et compte le recouvrir de vernis coloré.",
+   "reponse": "Hors du cadre du conseil : plus de 2 ongles et matrice atteinte. Orienter vers le médecin sans commencer de vernis, pour ne pas fausser le prélèvement. Lui dire dès maintenant que le traitement dure 9 à 12 mois et que le vernis cosmétique est exclu sous amorolfine."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Duofilm : en dessous de quel âge faut-il un avis médical avant de l'utiliser ?",
+   "choix": [
+    "Avant 2 ans",
+    "Avant 4 ans",
+    "Avant 8 ans",
+    "Avant 12 ans"
+   ],
+   "bon": 1,
+   "expl": "Avant 4 ans, le verrucide ne s'utilise qu'après avis médical. L'acide salicylique est contre-indiqué avant 2 ans ; pour Kerafilm, l'avis médical est demandé avant 6 ans."
+  },
+  {
+   "q": "Verrucide à l'acide salicylique : après combien de temps sans disparition faut-il orienter ?",
+   "choix": [
+    "Après 10 jours",
+    "Après 3 semaines",
+    "Après 6 semaines",
+    "Après 6 mois"
+   ],
+   "bon": 2,
+   "expl": "L'effet maximal est attendu en 4 à 6 semaines. Le traitement ne se poursuit pas au-delà de 6 semaines sans avis médical."
+  },
+  {
+   "q": "Un patient sous warfarine demande une crème pour un pied d'athlète. Quel est le point de vigilance ?",
+   "choix": [
+    "L'éconazole cutané augmente l'effet de l'antivitamine K",
+    "La terbinafine en crème est contre-indiquée sous warfarine",
+    "Aucun antifongique cutané n'interagit avec la warfarine",
+    "Seule la poudre d'éconazole interagit, pas la crème"
+   ],
+   "bon": 0,
+   "expl": "Quelle que soit la forme, l'éconazole augmente l'effet des antivitamines K et le risque de saignement. La terbinafine cutanée n'a pas d'interaction connue."
+  },
+  {
+   "q": "Comment s'utilise la terbinafine en solution filmogène monodose ?",
+   "choix": [
+    "Sur le seul pied atteint, à refaire après 7 jours",
+    "Sur les deux pieds, matin et soir pendant 7 jours",
+    "Sur le seul pied atteint, lavage après 1 heure",
+    "Sur les deux pieds, une fois, sans eau 24 heures"
+   ],
+   "bon": 3,
+   "expl": "Une seule application sur les deux pieds, même si un seul semble atteint, sans lavage pendant 24 heures. Elle est réservée à l'adulte."
+  },
+  {
+   "q": "Vernis à l'amorolfine en conseil : dans quelles limites ?",
+   "choix": [
+    "Dès 12 ans, 3 ongles au plus, base comprise",
+    "Adulte, 2 ongles au plus, atteinte du bord",
+    "Adulte, tous les ongles si la base est saine",
+    "Dès 6 ans, 1 seul ongle, quelle que soit l'étendue"
+   ],
+   "bon": 1,
+   "expl": "L'indication en conseil est l'atteinte modérée du bord ou des côtés de l'ongle, sur 2 ongles au plus, chez l'adulte. Au-delà, avis médical."
+  },
+  {
+   "q": "Amorolfine sur un ongle de pied : quelle durée de traitement annoncer ?",
+   "choix": [
+    "4 à 6 semaines",
+    "Environ 3 mois",
+    "9 à 12 mois",
+    "Environ 2 ans"
+   ],
+   "bon": 2,
+   "expl": "Le traitement se poursuit jusqu'à la repousse complète : 6 mois pour une main, 9 à 12 mois pour un pied. Sans amélioration à 3 mois, le patient consulte."
+  },
+  {
+   "q": "Peut-on poser un vernis coloré pendant un traitement par amorolfine ?",
+   "choix": [
+    "Oui, 10 minutes après le vernis traitant",
+    "Oui, s'il est retiré chaque semaine",
+    "Oui, mais seulement un vernis incolore",
+    "Non, ni vernis cosmétique ni faux ongles"
+   ],
+   "bon": 3,
+   "expl": "Les RCP de LocerylPro et des génériques d'amorolfine en conseil excluent le vernis cosmétique et les faux ongles pendant toute la durée du traitement."
+  },
+  {
+   "q": "Laquelle de ces situations relève du conseil à l'officine ?",
+   "choix": [
+    "Adulte de 30 ans, fissure entre deux orteils, ongles sains",
+    "Enfant de 8 ans, plaque ronde qui s'étend sur le bras",
+    "Patient diabétique, verrue plantaire devenue douloureuse",
+    "Adulte de 50 ans, quatre ongles épaissis jusqu'à la base"
+   ],
+   "bon": 0,
+   "expl": "Un pied d'athlète limité, chez un adulte sans terrain à risque, se traite en conseil. Avant 12 ans, chez le diabétique, ou au-delà de 2 ongles avec la base atteinte, l'avis médical s'impose."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : verrues sur la peau, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/verrues/que-faire-quand-consulter-verrues"
+  },
+  {
+   "nom": "Assurance maladie : verrues, la consultation et le traitement",
+   "url": "https://www.ameli.fr/assure/sante/themes/verrues/consultation-traitements-verrues"
+  },
+  {
+   "nom": "Assurance maladie : reconnaître une mycose de la peau",
+   "url": "https://www.ameli.fr/assure/sante/themes/mycose-cutanee-peau/reconnaitre-mycose-cutanee"
+  },
+  {
+   "nom": "Assurance maladie : mycose de la peau, que faire",
+   "url": "https://www.ameli.fr/assure/sante/themes/mycose-cutanee-peau/bons-reflexes-que-faire"
+  },
+  {
+   "nom": "Assurance maladie : prévenir les mycoses cutanées",
+   "url": "https://www.ameli.fr/assure/sante/themes/mycose-cutanee-peau/prevention"
+  },
+  {
+   "nom": "Vidal : le traitement des verrues plantaires",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/verrue/traitements.html"
+  },
+  {
+   "nom": "Vidal : comment réagir en cas de verrues",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/verrue/que-faire.html"
+  },
+  {
+   "nom": "Vidal Recommandations : verrue cutanée (partie en accès libre)",
+   "url": "https://www.vidal.fr/maladies/recommandations/verrue-cutanee-1575.html"
+  },
+  {
+   "nom": "Vidal : les traitements des mycoses cutanées",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/mycose-peau/traitements.html"
+  },
+  {
+   "nom": "Vidal : le traitement des mycoses des ongles",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/mycose-peau/que-faire-ongle.html"
+  },
+  {
+   "nom": "Vidal : onychomycose, confirmer le diagnostic avant tout traitement oral (06/10/2026)",
+   "url": "https://www.vidal.fr/actualites/38196-onychomycose-confirmer-le-diagnostic-avant-tout-traitement-oral.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Duofilm, solution pour application cutanée",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66684969/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Kerafilm, solution pour application locale",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69061176/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Pommade M.O. Cochon 50 %",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63985038/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Lamisilate 1 %, crème",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62128850/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Lamisilate Monodose 1 %",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67758027/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Mycoapaisyl 1 %, crème (éconazole)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65373901/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Pevaryl 1 %, poudre (éconazole)",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66977744/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : LocerylPro 5 %, vernis à ongles médicamenteux",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65581507/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Amorolfine Biogaran Conseil 5 %",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65413922/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Onytec 80 mg/g, vernis à ongles médicamenteux",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61794408/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Amycor Onychoset, pommade",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67886607/extrait"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Verrues et mycoses du pied et de l'ongle",
+  "a_retenir": "Verrucide à l'acide salicylique : avis médical avant 4 ans, jamais sur le visage, 6 semaines au plus ; ni diabétique ni artéritique, grossesse à éviter. | Pied d'athlète dès 12 ans : terbinafine crème 1 fois par jour 7 jours, ou monodose chez l'adulte ; l'éconazole, même cutané, augmente l'effet des antivitamines K. | Vernis à l'amorolfine : adulte, 2 ongles au plus, 1 fois par semaine, 6 mois (main) à 9-12 mois (pied), sans vernis cosmétique ; point à 3 mois.",
+  "orienter": "Médecin si diabète, artérite ou immunodépression, mycose avant 12 ans, base de l'ongle ou plus de 2 ongles atteints, verrue du visage, qui saigne ou change d'aspect.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
