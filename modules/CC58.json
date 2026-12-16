@@ -1,0 +1,456 @@
+{
+ "id": "CC58",
+ "titre": "Poux, impétigo et érythème fessier",
+ "duree": "12 min",
+ "maj": "16/12/2026",
+ "objectifs": [
+  "Ne traiter les poux que sur une tête infestée, avec un produit actif sur les poux et les lentes, en deux applications.",
+  "Reconnaître un impétigo et l'orienter, sans antiseptique ni crème « cicatrisante ».",
+  "Choisir le soin du siège selon que la rougeur est sèche ou suintante.",
+  "Repérer la candidose du siège et les limites d'âge des produits."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Impétigo (croûtes jaunâtres, bulles) : toujours. L'antibiotique local est sur liste I. Sans attendre si le nourrisson a de la fièvre ou un état général altéré.",
+      "Poux : doute sur le diagnostic, poux vivants après deux traitements bien conduits, lésions de grattage croûteuses, poux de corps ou du pubis (partenaires à traiter, autres IST à rechercher).",
+      "Fesses rouges : bébé de moins de 6 semaines ; fièvre, baisse de l'appétit ou du poids ; rougeur qui persiste ou s'étend après 3 jours de soins ; croûtes, bulles, pustules ou suintement ; dépôts blancs dans la bouche."
+     ]
+    },
+    {
+     "ul": [
+      "Lente ou pellicule : la lente est collée près de la racine et ne glisse qu'en la pinçant entre deux ongles. Au-delà de 5 à 6 mm du cuir chevelu, elle est vide.",
+      "Fesses rouges par irritation : rougeur en W sur les zones bombées au contact de la couche ; le fond des plis et l'anus sont épargnés.",
+      "Plis rouge vif, fissurés, enduit blanchâtre, petites pustules en bordure : candidose. L'antifongique se prescrit, il ne se conseille pas (voir le module « Verrues et mycoses » : avis médical avant 12 ans)."
+     ]
+    },
+    {
+     "cle": "Poux et impétigo peuvent aller ensemble : devant des croûtes sur la nuque ou derrière les oreilles, chercher les poux ; devant des poux très grattés, chercher les croûtes."
+    }
+   ]
+  },
+  {
+   "titre": "2. Poux : traiter la tête infestée, deux fois",
+   "blocs": [
+    {
+     "ul": [
+      "Jusqu'à 20 % des enfants scolarisés chaque année, sans lien avec l'hygiène. Dans 40 % des cas, aucune démangeaison ; quand elle existe, elle débute 2 à 6 semaines après la contamination.",
+      "On traite seulement si l'on voit un pou vivant ou une lente proche du cuir chevelu. Examiner tous ceux qui vivent sous le même toit, ne traiter que les têtes infestées, le même jour.",
+      "Première intention : la diméticone, qui étouffe poux et lentes sans créer de résistance. Les insecticides (pyréthrines, malathion) ne sont plus disponibles en France ; le malathion est sur liste I depuis 2018.",
+      "Les autres agents physiques (huile de coco, paraffine, myristate d'isopropyle, oxyphthirine) sont moins bien évalués. Une étude in vitro sur 27 antipoux vendus en pharmacie : 5 seulement tuaient tous les poux et toutes les lentes en une application, 14 étaient peu ou pas efficaces.",
+      "Critère de choix : des données sur les poux ET sur les lentes. C'est la formule complète qui compte, pas l'actif mis en avant.",
+      "Temps de pose : de 5 minutes à 8 heures selon le produit ; lotions sur cheveux secs. Puis shampoing doux et peigne fin, mèche par mèche.",
+      "Seconde application 7 à 10 jours plus tard, systématique : elle tue les poux sortis des lentes survivantes. Contrôle 2 jours après ; s'il reste des poux, refaire un cycle complet de deux applications.",
+      "Le peigne seul ne suffit qu'une fois sur deux. Les démangeaisons peuvent durer quelques jours après un traitement réussi.",
+      "Linge en contact avec la tête (taies, bonnets, écharpes) : machine à 60 °C, ou 3 jours en sac plastique fermé. Traiter la maison est inutile : le pou ne survit pas plus de 3 jours hors de la tête.",
+      "Pas d'éviction scolaire, sauf impétigo associé. Prévenir l'école."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Lotion à la diméticone",
+       "q": "Premier choix. Cheveux secs, 15 minutes de pose pour Pouxit XF, utilisable dès 6 mois.",
+       "e": "Pouxit XF"
+      },
+      {
+       "t": "Classique",
+       "n": "Shampoing asphyxiant (huile de coco, diméticone, cire d'abeille)",
+       "q": "Dès 6 mois, femme enceinte ou allaitante : 15 minutes, puis rinçage.",
+       "e": "Zecto shampoing"
+      },
+      {
+       "t": "Naturel",
+       "n": "Shampoing à la résine cristallisante (crystalysine)",
+       "q": "Dès 1 an et pendant la grossesse : cheveux humides, 10 à 15 minutes, rinçage.",
+       "e": "Déparaz Poux shampoing traitant"
+      },
+      {
+       "t": "Matériel",
+       "n": "Peigne fin en métal",
+       "q": "À délivrer avec tout antipoux : dents écartées de moins de 0,3 mm, plus solide que le plastique.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Décolleur de lentes",
+       "q": "Après le traitement, pour retirer les lentes mortes au peigne. Il ne tue pas les poux.",
+       "e": "Zecto décolleur de lentes (dès 6 mois)"
+      }
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Aucun antipoux ne protège : pas de traitement « au cas où ». Shampoings préventifs et répulsifs, huiles essentielles comprises, n'ont pas d'efficacité démontrée.",
+      "Produit « une seule application » : la seconde, 7 à 10 jours après, reste nécessaire.",
+      "Âge minimal à lire sur chaque boîte : 6 mois, 1 an ou 3 ans selon le produit. En dessous, peigne seul sur cheveux mouillés enduits de démêlant, tous les jours pendant 2 semaines.",
+      "Lotions aux huiles essentielles (Puressentiel Anti-poux, Zecto lotion biphase) : pas avant 3 ans, ni grossesse ni allaitement. L'Assurance maladie juge leur efficacité non démontrée, rappelle le risque d'allergie et les déconseille chez l'enfant.",
+      "Asthme : une lotion, pas un spray.",
+      "Diméticone inflammable : cheveux loin d'une flamme, d'une cigarette ou d'une forte chaleur jusqu'au rinçage."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Impétigo : reconnaître, orienter, accompagner l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Forme croûteuse, 70 % des cas : vésicules, suintement puis croûtes jaunâtres cerclées de rouge, autour du nez et de la bouche, sans fièvre. Forme bulleuse : avant 2 ans, bulles de 1 à 2 cm sur le tronc et les extrémités, plus contagieuse.",
+      "Staphylocoque doré le plus souvent, parfois streptocoque A. Pic avant 10 ans, surtout l'été. Il se greffe sur une peau grattée : eczéma, varicelle, piqûre, gale, poux.",
+      "Forme limitée (moins de 2 % de la surface du corps, 5 sites au plus, pas d'extension rapide) : mupirocine 2 à 3 fois par jour pendant 5 jours, sans antibiotique oral. La HAS la préfère à l'acide fusidique.",
+      "Forme étendue, bulleuse ou creusante : antibiotique oral 7 jours, sans antibiotique local, vaseline 2 fois par jour après la toilette. Enfant : amoxicilline-acide clavulanique 80 mg/kg/jour, 3 g au plus. Adulte : pristinamycine 1 g 3 fois par jour.",
+      "Toilette à l'eau et au savon 1 à 2 fois par jour, dans toutes les formes. Guérison en 2 semaines environ, sans cicatrice.",
+      "Collectivité : pas d'éviction si un pansement couvre les lésions ; sinon 72 heures après le début du traitement."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Savon surgras",
+       "q": "Toilette des lésions 2 fois par jour, rinçage soigneux, avant chaque application de pommade.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pansements couvrants",
+       "q": "Limitent l'extension par grattage et permettent le retour en classe.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vaseline",
+       "q": "Forme étendue traitée par voie orale : 2 fois par jour après la toilette.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Antiseptique local : non recommandé par la HAS en complément de la toilette. Ne pas le vendre « en attendant le médecin ».",
+      "Dexpanthénol et pommades à l'oxyde de zinc sont contre-indiqués sur une lésion infectée ou suintante : pas de crème réparatrice sur des croûtes d'impétigo.",
+      "Mupirocine pommade : ni dans le nez ni dans les yeux ; contre-indiquée en cas d'allergie au macrogol (polyéthylène glycol) ; prudence sur une grande plaie chez l'insuffisant rénal.",
+      "Son RCP indique 5 à 10 jours et exclut les dermatoses étendues et l'usage au long cours : risque de résistance.",
+      "Linge de toilette personnel, ongles coupés court : c'est par le grattage que l'enfant étend lui-même ses lésions."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Érythème fessier : protéger sans faire macérer",
+   "blocs": [
+    {
+     "ul": [
+      "Possible dès la 3e semaine de vie, pic entre 6 et 12 mois. En cause : selles acides (diarrhée), ammoniaque des urines, frottement, couche peu absorbante ou trop rarement changée, lingettes.",
+      "Change au moins 6 fois par jour et aussitôt après une selle, couche très absorbante et non serrée, fesses à l'air dès que possible.",
+      "Toilette à chaque change : eau et nettoyant sans savon, rinçage, séchage en tamponnant jusque dans les plis. Pendant l'épisode : ni lingettes, ni produit parfumé ou alcoolisé.",
+      "Rougeur sèche : pommade protectrice (dexpanthénol, oxyde de zinc) ou crème au cuivre et au zinc, au moins une fois par jour, avant la nuit.",
+      "Rougeur suintante ou macérée : lotion ou spray asséchant à l'oxyde de zinc. Pas de pommade grasse dessus.",
+      "Pâte à l'eau le soir, en prévention comme sur une rougeur débutante.",
+      "Guérison en quelques jours. Sans mieux après 3 jours de soins : médecin.",
+      "Liniment oléo-calcaire (eau de chaux et huile d'olive à parts égales) : absent des recommandations d'hygiène actuelles du nourrisson. Le mélange forme un savon : il se rince, quoi qu'en dise l'étiquette.",
+      "Diarrhée en cours : voir aussi le module « La diarrhée aiguë »."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Dexpanthénol 5 % pommade",
+       "q": "Rougeur sèche : une à plusieurs applications par jour. Contient de la lanoline.",
+       "e": "Bepanthen, Dexpanthénol Biogaran Conseil, Viatris"
+      },
+      {
+       "t": "Classique",
+       "n": "Oxyde de zinc en pommade",
+       "q": "Rougeur sèche : couche mince, 1 à 2 fois par jour. Contient de la lanoline.",
+       "e": "Oxyplastine"
+      },
+      {
+       "t": "Classique",
+       "n": "Crème réparatrice au cuivre et au zinc",
+       "q": "Au moins une fois par jour, avant la nuit.",
+       "e": "Avène Cicalfate, Cicaplast B5+, Dermalibour+ Cica, Bariéderm Cica"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray ou lotion asséchante à l'oxyde de zinc",
+       "q": "Rougeur suintante, plis qui macèrent : 2 à 3 fois par jour sur peau nettoyée.",
+       "e": "A-Derma Cytelium spray"
+      },
+      {
+       "t": "Classique",
+       "n": "Pâte à l'eau",
+       "q": "Barrière contre l'humidité, surtout en prévention : fine couche sur peau propre et sèche, après le change.",
+       "e": "Lutsine Eryplast"
+      },
+      {
+       "t": "Matériel",
+       "n": "Carrés de coton et nettoyant sans savon",
+       "q": "Remplacent les lingettes le temps de l'épisode. Une bande de coton glissée dans la couche isole la peau.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Pièges de délivrance",
+     "ul": [
+      "Talc : jamais. Il fait macérer et le nourrisson peut l'inhaler.",
+      "Dexpanthénol et pommade à l'oxyde de zinc : contre-indiqués sur une lésion infectée ou suintante. Sans mieux à 5 jours, la notice du dexpanthénol demande un avis médical.",
+      "Lanoline (Bepanthen, Oxyplastine) : eczéma de contact possible. Une rougeur qui s'aggrave sous pommade doit y faire penser.",
+      "Inotyol : non recommandé avant 6 ans, contre-indiqué en cas d'antécédent de convulsions (dérivés terpéniques). Pas sur le siège d'un nourrisson.",
+      "Lingettes et autres cosmétiques non rincés contenant du phénoxyéthanol : pas sur le siège jusqu'à 3 ans (décision ANSM de 2019, mention sur l'étiquette).",
+      "Aucun antifongique en conseil sur un siège de nourrisson."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « On ne traite que la tête où l'on a vu un pou vivant, et on recommence 7 à 10 jours plus tard, même si la boîte dit une seule fois. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Poux : montrer le contrôle. Cheveux mouillés, après-shampoing, peigne fin de la racine à la pointe, essuyé sur un papier blanc. Une fois par semaine pour toute la famille, davantage si l'école signale des cas.",
+      "Antipoux : écrire sur la boîte la date de la seconde application.",
+      "Mupirocine : savonner avant chaque application, tenir 5 jours même si les croûtes tombent avant, couvrir les lésions pour l'école.",
+      "Fesses rouges : deux questions avant tout produit. Le fond des plis est-il rouge ? Y a-t-il du blanc dans la bouche ? Un oui, et c'est le médecin."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Après-shampoing démêlant",
+       "q": "Sur cheveux mouillés, il laisse glisser le peigne fin de la racine à la pointe : le contrôle hebdomadaire devient supportable. Chez le bébé trop jeune pour un antipoux, peigne et démêlant sont tout le traitement.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "L'école signale des poux. Une mère veut un shampoing préventif pour sa fille de 5 ans et pour son bébé de 4 mois.",
+   "reponse": "Aucun produit ne prévient les poux. Contrôle au peigne fin de toute la famille une fois par semaine, cheveux attachés, pas d'échange de bonnets ni de brosses. On ne traite qu'en présence d'un pou vivant : lotion à la diméticone sur cheveux secs, à refaire 7 à 10 jours plus tard. Pour le bébé de 4 mois, aucun antipoux : peigne seul sur cheveux mouillés, tous les jours pendant 2 semaines s'il est atteint."
+  },
+  {
+   "situation": "Un père montre son fils de 3 ans : croûtes jaunâtres autour d'une narine et au menton depuis 2 jours. Il demande un antiseptique et une crème cicatrisante.",
+   "reponse": "Impétigo probable : médecin, car la mupirocine est sur liste I. Ni antiseptique (non recommandé par la HAS), ni dexpanthénol (contre-indiqué sur une lésion infectée). D'ici là : toilette à l'eau et au savon 2 fois par jour, ongles courts, linge de toilette personnel, lésions couvertes. École possible si un pansement couvre tout, sinon 72 heures après le début du traitement. Regarder aussi le cuir chevelu : des poux peuvent en être la porte d'entrée."
+  },
+  {
+   "situation": "Bébé de 5 mois, fesses rouges depuis hier. La rougeur est sèche, épargne les plis, pas de fièvre. Les parents utilisent des lingettes et demandent du talc.",
+   "reponse": "Forme irritative, du ressort du conseil. Ni talc ni lingettes : eau et nettoyant sans savon, séchage en tamponnant. Change au moins 6 fois par jour, fesses à l'air. Pommade au dexpanthénol ou à l'oxyde de zinc après la toilette, pâte à l'eau le soir. Médecin sans mieux à 3 jours, ou si les plis rougissent, si la peau suinte, si du blanc apparaît dans la bouche."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Antipoux à la diméticone : quand faire la seconde application ?",
+   "choix": [
+    "2 à 3 jours plus tard",
+    "7 à 10 jours plus tard",
+    "15 à 20 jours plus tard",
+    "Un mois plus tard"
+   ],
+   "bon": 1,
+   "expl": "Les lentes éclosent en 7 à 10 jours : la seconde application tue les poux nés des lentes qui ont survécu. Elle est systématique, même avec un produit annoncé en une application."
+  },
+  {
+   "q": "Le peigne fin utilisé seul vient à bout des poux dans quelle proportion des cas ?",
+   "choix": [
+    "Près de 100 % des cas",
+    "Environ 80 % des cas",
+    "Environ 50 % des cas",
+    "Environ 10 % des cas"
+   ],
+   "bon": 2,
+   "expl": "Seul, le peigne n'est efficace qu'environ une fois sur deux. Il complète le traitement ; il le remplace seulement chez le bébé trop jeune pour un antipoux."
+  },
+  {
+   "q": "Impétigo : quand l'enfant doit-il rester à la maison ?",
+   "choix": [
+    "72 heures si les lésions ne peuvent être couvertes",
+    "Toujours, pendant toute la durée du traitement",
+    "Jamais, même si les lésions sont étendues",
+    "Jusqu'à la chute complète de toutes les croûtes"
+   ],
+   "bon": 0,
+   "expl": "L'éviction n'est utile que si un pansement ne peut pas couvrir les lésions ; elle dure alors 72 heures après le début du traitement."
+  },
+  {
+   "q": "Impétigo limité : quel schéma de mupirocine la HAS retient-elle ?",
+   "choix": [
+    "1 fois par jour pendant 3 jours",
+    "2 fois par jour pendant 10 jours",
+    "4 fois par jour pendant 7 jours",
+    "2 à 3 fois par jour pendant 5 jours"
+   ],
+   "bon": 3,
+   "expl": "Forme limitée : mupirocine 2 à 3 fois par jour pendant 5 jours, après la toilette au savon, sans antibiotique oral."
+  },
+  {
+   "q": "Un parent demande un antiseptique pour des croûtes d'impétigo. Que dit la HAS ?",
+   "choix": [
+    "Il est recommandé avant chaque pommade",
+    "Il n'est pas recommandé en plus de la toilette",
+    "Il est réservé aux formes bulleuses",
+    "Il suffit seul dans les formes limitées"
+   ],
+   "bon": 1,
+   "expl": "La toilette à l'eau et au savon suffit ; les antiseptiques locaux en complément ne sont pas recommandés. La priorité est la consultation."
+  },
+  {
+   "q": "Fesses rouges du nourrisson : quel aspect évoque une candidose ?",
+   "choix": [
+    "Rougeur en W sur les zones bombées",
+    "Rougeur sèche limitée aux fesses",
+    "Fond des plis rouge vif à enduit blanchâtre",
+    "Rougeur au bord élastique de la couche"
+   ],
+   "bon": 2,
+   "expl": "L'irritation simple épargne le fond des plis. Des plis rouge vif, fissurés, avec un enduit blanchâtre et de petites pustules en bordure évoquent une candidose : avis médical."
+  },
+  {
+   "q": "Érythème fessier : après combien de jours de soins sans amélioration faut-il orienter ?",
+   "choix": [
+    "Après 3 jours",
+    "Après 7 jours",
+    "Après 10 jours",
+    "Après 15 jours"
+   ],
+   "bon": 0,
+   "expl": "L'érythème fessier guérit en quelques jours avec les soins. S'il persiste ou s'étend après 3 jours, un avis médical est nécessaire."
+  },
+  {
+   "q": "Dans quelle situation la pommade au dexpanthénol est-elle contre-indiquée ?",
+   "choix": [
+    "Chez le nourrisson avant 6 mois",
+    "Sous une couche très absorbante",
+    "En association à une pâte à l'eau",
+    "Sur une lésion infectée ou suintante"
+   ],
+   "bon": 3,
+   "expl": "Le dexpanthénol, comme la pommade à l'oxyde de zinc, ne s'applique pas sur une dermatose infectée ou suintante : ni sur un impétigo, ni sur un siège qui suinte."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : poux, comment s'en débarrasser",
+   "url": "https://www.ameli.fr/assure/sante/themes/poux/bons-reflexes"
+  },
+  {
+   "nom": "Assurance maladie : reconnaître la présence de poux",
+   "url": "https://www.ameli.fr/assure/sante/themes/poux/reconnaitre-presence-poux"
+  },
+  {
+   "nom": "Vidal : les traitements contre les poux",
+   "url": "https://www.vidal.fr/maladies/chez-les-enfants/poux/medicaments.html"
+  },
+  {
+   "nom": "Vidal Recommandations : pédiculoses (partie en accès libre)",
+   "url": "https://www.vidal.fr/recommandations/3397/pediculoses/prise_en_charge/"
+  },
+  {
+   "nom": "Vidal : malathion sur liste I et arrêt de Prioderm (2018)",
+   "url": "https://www.vidal.fr/actualites/22991/poux_de_tete_arret_de_commercialisation_de_prioderm_suite_a_l_inscription_du_malathion_sur_liste_i/"
+  },
+  {
+   "nom": "Vidal : Pouxit XF, lotion antipoux et lentes",
+   "url": "https://www.vidal.fr/actualites/2295-pouxit-xf-lotion-antipoux-et-lentes-nouvelle-presentation.html"
+  },
+  {
+   "nom": "Vidal : Puressentiel Anti-poux, lotion traitante",
+   "url": "https://www.vidal.fr/parapharmacie/puressentiel-anti-poux-lotion-traitante-106257.html"
+  },
+  {
+   "nom": "HAS : prise en charge de l'impétigo, choix et durées d'antibiothérapie",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2021-08/fiche_memo_impetigo_durees_antibiotherapies.pdf"
+  },
+  {
+   "nom": "Assurance maladie : reconnaître l'impétigo",
+   "url": "https://www.ameli.fr/assure/sante/themes/impetigo/reconnaitre-impetigo"
+  },
+  {
+   "nom": "Assurance maladie : impétigo, consultation, traitement et évolution",
+   "url": "https://www.ameli.fr/assure/sante/themes/impetigo/consultation-traitement-evolution"
+  },
+  {
+   "nom": "Assurance maladie : prévenir la survenue de l'impétigo",
+   "url": "https://www.ameli.fr/assure/sante/themes/impetigo/prevention"
+  },
+  {
+   "nom": "Base de données publique des médicaments : mupirocine 2 %, pommade",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62270981/extrait"
+  },
+  {
+   "nom": "Assurance maladie : érythème fessier du nourrisson, symptômes, causes et évolution",
+   "url": "https://www.ameli.fr/assure/sante/themes/erytheme-fessier-du-nourisson-fesses-rouges/reconnaitre-erytheme-fessier-nourrisson"
+  },
+  {
+   "nom": "Assurance maladie : que faire si votre nourrisson a les fesses rouges",
+   "url": "https://www.ameli.fr/assure/sante/themes/erytheme-fessier-du-nourisson-fesses-rouges/bons-reflexes-que-faire"
+  },
+  {
+   "nom": "Assurance maladie : consultation et traitement de l'érythème fessier",
+   "url": "https://www.ameli.fr/assure/sante/themes/erytheme-fessier-du-nourisson-fesses-rouges/consultation-traitement"
+  },
+  {
+   "nom": "Vidal : les traitements des fesses rouges",
+   "url": "https://www.vidal.fr/maladies/chez-les-enfants/fesses-rouges-nourrisson/traitements.html"
+  },
+  {
+   "nom": "Vidal : les causes et la prévention des fesses rouges",
+   "url": "https://www.vidal.fr/maladies/chez-les-enfants/fesses-rouges-nourrisson/causes.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Bepanthen 5 %, pommade",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64835212/extrait"
+  },
+  {
+   "nom": "Vidal : Oxyplastine, pommade",
+   "url": "https://www.vidal.fr/medicaments/gammes/oxyplastine-7328.html"
+  },
+  {
+   "nom": "Vidal : Lutsine Eryplast, pâte à l'eau",
+   "url": "https://www.vidal.fr/parapharmacie/lutsine-eryplast-pate-a-l-eau-erytheme-fessier-33470.html"
+  },
+  {
+   "nom": "Vidal : A-Derma Cytelium spray, lotion asséchante",
+   "url": "https://www.vidal.fr/parapharmacie/aderma-cytelium-spray-lotion-assechante-apaisante-136366.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Inotyol, pommade",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=60130386"
+  },
+  {
+   "nom": "ANSM : phénoxyéthanol et produits non rincés, siège des enfants de 3 ans ou moins",
+   "url": "https://ansm.sante.fr/actualites/les-produits-cosmetiques-non-rinces-contenant-du-phenoxyethanol-ne-doivent-pas-etre-utilises-sur-les-fesses-des-enfants-de-3-ans-ou-moins"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Poux, impétigo et érythème fessier",
+  "a_retenir": "Poux : traiter seulement la tête infestée, diméticone en premier, seconde application 7 à 10 jours après ; rien en prévention, âge minimal à vérifier (6 mois, 1 an ou 3 ans). | Impétigo : toujours le médecin (mupirocine liste I, 2 à 3 fois par jour 5 jours) ; ni antiseptique ni crème réparatrice ; éviction 72 heures seulement si les lésions ne peuvent être couvertes. | Fesses rouges : change 6 fois par jour, eau et nettoyant sans savon, ni lingettes ni talc ; pommade protectrice si sec, spray asséchant si suintant, jamais de pommade sur lésion infectée.",
+  "orienter": "Médecin si croûtes jaunâtres ou bulles, poux persistants après deux traitements, fesses rouges avant 6 semaines de vie, sans mieux à 3 jours, plis atteints ou blanc dans la bouche.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
