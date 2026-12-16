@@ -1,4 +1,5 @@
-// Crée la paire de clés du rappel du matin (une seule fois, au lancement du lot 1).
+// OUTIL DE SECOURS. Au lancement du lot 1, la paire de clés est créée par la fonction « rappel-matin » elle-même et gardée dans le coffre
+// de Supabase (appel avec ?cle=1) : la clé privée n'est alors jamais vue par personne. Ce script ne sert que pour créer une paire à la main.
 // Usage : node outils/cles_vapid.js
 //   - la clé publique va dans donnees/site.json : "cfg": { …, "vapid": "<clé publique>" } ;
 //   - la clé privée (JWK) va dans le secret VAPID_JWK de la fonction Supabase « rappel-matin ». Elle ne doit jamais être mise dans le dépôt.

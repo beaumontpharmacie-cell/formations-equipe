@@ -21,16 +21,17 @@ Points : la question du jour reste à 2 points + 0,5 par jour de série ; la que
 4. `git commit -am "Version" && git push` : le site est à jour.
 
 **Étape B, le rappel du matin et le code de reprise (projet Supabase « winpilot-suivi »)**
-1. Appliquer `supabase/lot1.sql` (deux tables, deux fonctions).
-2. `node outils/cles_vapid.js` : garder la clé privée pour l'étape 3, la clé publique pour l'étape 5.
-3. Déployer la fonction `supabase/functions/rappel-matin` (deux fichiers), sans vérification du jeton (`verify_jwt` à faux), avec les secrets `VAPID_JWK` (clé privée) et `RAPPEL_CLE` (longue chaîne au hasard).
-4. Appliquer `supabase/lot1_planification.sql` après y avoir mis la même `RAPPEL_CLE`.
+Les deux clés (celle qui lie la planification à la fonction, et la paire VAPID) restent dans le coffre de Supabase : on ne les voit ni ne les recopie.
+1. Appliquer `supabase/lot1.sql` : deux tables, les fonctions du code de reprise, les fonctions d'accès au coffre.
+2. Déployer la fonction `supabase/functions/rappel-matin` (deux fichiers), avec `verify_jwt` à faux (elle contrôle elle-même la clé reçue dans l'en-tête `x-rappel-cle`).
+3. Appliquer `supabase/lot1_planification.sql` : la clé de la planification est tirée au hasard dans le coffre, puis la fonction est appelée à 6 h 15 et 7 h 15 UTC du lundi au samedi.
+4. Appeler la fonction avec `?cle=1` (depuis la base : `net.http_post` avec l'en-tête lu dans le coffre). Au premier appel elle crée la paire VAPID, la range dans le coffre et renvoie la clé publique.
 5. Dans `donnees/site.json`, ajouter dans `cfg` : `"vapid": "<clé publique>"` et `"reprise": true`, puis publier. Tant que ces deux lignes sont absentes, la page ne propose ni rappel ni code.
-6. Essai réel : activer le rappel sur un iPhone (installé) et un Android, puis appeler la fonction avec `?forcer=1` et l'en-tête `x-rappel-cle`. La réponse indique le nombre d'envois.
+6. Essai réel : activer le rappel sur un iPhone (installé) et un Android, puis appeler la fonction avec `?forcer=1` : la réponse indique le nombre d'envois. Pour arrêter le rappel : `select cron.unschedule('winpilot-rappel-matin');`.
 
 ## Ce qui n'a pas pu être essayé avant le lancement
 - La réception d'une vraie notification sur un téléphone (iPhone surtout) : elle demande la fonction déployée et un appareil réel. Tout le reste est couvert par `outils/essais/lot1.js`.
-- La fonction d'envoi n'a jamais tourné chez Supabase ; sa signature (jeton VAPID) est vérifiée, pas son déploiement.
+- Aucun essai sur un vrai téléphone : l'envoi a été éprouvé de bout en bout chez Supabase avec une inscription factice (jeton signé, accepté par le service de notification, inscription morte retirée), pas avec un appareil réel.
 
 ## Indicateurs à regarder
 GoatCounter (événements) : `seance-terminee`, `question-du-jour`, `seance-revision-juste` / `-manquee`, `seance-phrase-juste` / `-manquee`, `joker-utilise`, `installation-proposee`, `application-installee`, `rappel-active`, `rappel-refuse`, `rappel-erreur`, `rappel-arrete`, `ouverture-depuis-rappel`, `reprise-code-demande`, `reprise-code-utilise`.
