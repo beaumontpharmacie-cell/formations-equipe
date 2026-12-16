@@ -315,7 +315,7 @@ main,#niveau,#qui{max-width:1040px!important}
 const D = {};
 const DEPUIS_RAPPEL = /[?&]src=rappel/.test(location.search);
 if (DEPUIS_RAPPEL) { try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {} }
-const VERSION = '12/12/2026 à 21h05'; // version du code de la page, identique à version.json (outils/version.py)
+const VERSION = '17/12/2026 à 00h11'; // version du code de la page, identique à version.json (outils/version.py)
 const CLE = 'winpilot_vus';
 let vus = {};
 try { vus = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) { vus = {}; }

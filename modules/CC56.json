@@ -1,0 +1,379 @@
+{
+ "id": "CC56",
+ "titre": "Les troubles du sommeil",
+ "duree": "11 min",
+ "maj": "14/12/2026",
+ "objectifs": [
+  "Repérer derrière une plainte de sommeil l'insomnie chronique, l'apnée et les jambes sans repos.",
+  "Conseiller la doxylamine, les plantes ou la mélatonine avec le bon âge, la bonne dose et une date de fin.",
+  "Écarter les terrains et les associations à risque avant de délivrer un sédatif.",
+  "Donner les repères chiffrés d'hygiène du sommeil et présenter la thérapie cognitive et comportementale."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Plus de 3 mauvaises nuits par semaine depuis plus de 3 mois : insomnie chronique, une maladie à part entière. Pas de produit conseil au long cours : médecin.",
+      "Sommeil perturbé depuis plusieurs semaines malgré l'automédication, ou retentissement net sur la journée : médecin.",
+      "Ronflement, pauses respiratoires vues par le conjoint, fatigue dès le réveil, maux de tête le matin, levers nocturnes pour uriner : apnées du sommeil possibles. Médecin, et aucun sédatif en conseil.",
+      "Besoin irrépressible de bouger les jambes le soir, calmé par le mouvement : syndrome des jambes sans repos. Médecin, pour un dosage de la ferritine.",
+      "Endormissements en journée sans manque de sommeil évident, score d'Epworth supérieur à 10 : médecin, prudence au volant. Narcolepsie : voir le module « La narcolepsie ».",
+      "Enfant et adolescent : pas de plante avant 12 ans, pas de doxylamine avant 15 ans, pas de mélatonine sans avis médical. Ronflement qui persiste chez l'enfant : consultation.",
+      "Grossesse, allaitement : plantes et mélatonine déconseillées. Orienter vers le médecin ou la sage-femme."
+     ]
+    },
+    {
+     "p": "Stress, anxiété et dépression sont en cause dans plus d'une insomnie sur deux : écouter ce qui se dit derrière « quelque chose pour dormir »."
+    },
+    {
+     "cle": "Avant tout produit, ouvrir l'historique : bêtabloquant, hormone thyroïdienne, certains antidépresseurs, et ce qui se prend déjà pour dormir. Demander aussi café, thé, boissons énergisantes, nicotine et alcool du soir."
+    }
+   ]
+  },
+  {
+   "titre": "2. Hygiène du sommeil et TCC : les chiffres à donner",
+   "blocs": [
+    {
+     "ul": [
+      "Excitants (café, thé, boissons énergisantes, cigarette) : plus rien après 14 heures. L'alcool endort mais multiplie les réveils.",
+      "Écrans coupés 1 heure avant le coucher. Lumière du jour le matin, au moins 1 heure.",
+      "Sieste : 5 à 20 minutes, entre 12 et 15 heures, réveil programmé. Jamais après 16 heures.",
+      "Chambre à 18-20 °C au plus. Pas de sport après 17 heures, pas de bain chaud au coucher.",
+      "Réveil nocturne : si le sommeil ne revient pas en quelques minutes, se lever pour une activité calme et se recoucher quand il revient.",
+      "Insomnie chronique : le traitement de première intention est la thérapie cognitive et comportementale (TCC), efficace chez 70 à 80 % des patients. En général 6 séances de 1 heure à 1 h 30, en cabinet ou en visioconférence ; prise en charge partielle possible avec Mon soutien psy.",
+      "Deux outils de la TCC : n'aller au lit que lorsque le sommeil vient et en sortir après 15 minutes sans dormir ; réduire le temps passé au lit, avec une heure de lever fixe, sans descendre sous 6 heures.",
+      "Nourrisson et changement d'heure : peu d'effet avant 3 à 6 mois. Ensuite, décaler coucher, repas et siestes de 10 à 15 minutes par jour, sur 3 à 5 jours."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Les produits à conseiller",
+   "blocs": [
+    {
+     "p": "Tous sont réservés à l'insomnie passagère. Donner la date de fin en même temps que la boîte."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Doxylamine 15 mg",
+       "q": "Insomnie occasionnelle de l'adulte : ½ à 1 comprimé 15 à 30 minutes avant le coucher (2 au plus), pendant 2 à 5 jours. Dose réduite chez la personne âgée, l'insuffisant rénal ou hépatique.",
+       "e": "Donormyl, Lidène, génériques"
+      },
+      {
+       "t": "Naturel",
+       "n": "Valériane et aubépine (médicament)",
+       "q": "Dès 12 ans. Adulte : 2 comprimés au dîner et 2 au coucher ; adolescent : 1 et 1. Un mois au plus, avis médical sans mieux après 2 semaines.",
+       "e": "Spasmine"
+      },
+      {
+       "t": "Naturel",
+       "n": "Valériane, passiflore, aubépine et ballote (médicament)",
+       "q": "Dès 12 ans. Adulte : 1 comprimé au dîner et 1 au coucher ; adolescent : 1 au dîner. Même durée.",
+       "e": "Euphytose"
+      },
+      {
+       "t": "Naturel",
+       "n": "Valériane en extrait sec",
+       "q": "450 à 600 mg, 30 minutes à 1 heure avant le coucher. Prévenir : une prise isolée ne fait rien, l'effet complet demande 2 à 4 semaines.",
+       "e": "Sedinax, Dormicalm"
+      },
+      {
+       "t": "Naturel",
+       "n": "Mélisse, passiflore, aubépine",
+       "q": "Mélisse quand le stress se porte sur le ventre, aubépine quand il donne des palpitations, passiflore en fond. Seules ou associées à la valériane.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Mélatonine en complément alimentaire (moins de 2 mg)",
+       "q": "Adulte, usage ponctuel. Endormissement : 1 mg, 30 minutes avant le coucher (forme prolongée : jusqu'à 1 heure avant). Décalage horaire : dès 0,5 mg.",
+       "e": "SpasmineNuit Nuit Complète LP 1,9 mg (avec valériane, passiflore, eschscholtzia)"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Lavande fine, camomille noble, petit grain bigaradier",
+       "q": "Stress du soir, endormissement difficile. En diffusion dès 3 ans, diluées sur la peau dès 6-7 ans, 1 à 2 semaines au plus.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Bandelettes nasales",
+       "q": "Ronflement par nez bouché, sans signe d'apnée. Avec un lavage de nez en cas de rhinite.",
+       "e": "Breathe Right, ZzzQuil, Quies"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges de délivrance",
+   "blocs": [
+    {
+     "alerte": "À vérifier avant de délivrer",
+     "ul": [
+      "Doxylamine, contre-indications : moins de 15 ans, antécédent personnel ou familial de glaucome par fermeture de l'angle, troubles de la prostate avec risque de rétention urinaire.",
+      "Doxylamine chez la personne âgée : confusion, sédation, chutes. À éviter.",
+      "Doxylamine : aggrave des apnées du sommeil existantes et, comme tout antihistaminique, peut aggraver des jambes sans repos. Ni alcool ni autre sédatif. Allaitement : déconseillée. Somnolence possible le lendemain au volant.",
+      "Demande répétée de doxylamine : au-delà de 5 jours, la situation se réévalue. C'est le moment de parler du médecin et de la TCC.",
+      "Mélatonine : l'Anses la déconseille aux femmes enceintes ou allaitantes, aux enfants et aux adolescents, en cas de maladie inflammatoire ou auto-immune, et avant une activité qui exige de la vigilance. Avis médical en cas d'épilepsie, d'asthme, de trouble de l'humeur ou de traitement en cours (anticoagulant, antiépileptique, psychotrope).",
+      "Valériane : pas avant 12 ans, ni grossesse ni allaitement, pas en cas de maladie du foie ou de traitement toxique pour le foie. À distance du fer. Avis médical avec un antidépresseur, un antiépileptique, un opioïde ou un anticoagulant.",
+      "Griffonia (5-HTP) : jamais avec un antidépresseur ni avec le tramadol, risque de syndrome sérotoninergique. Voir le module « Les antidépresseurs ».",
+      "Huiles essentielles : ni grossesse, ni allaitement, ni épilepsie. Lavande fine et camomille noble : à éviter chez l'asthmatique."
+     ]
+    },
+    {
+     "h": "Sur ordonnance"
+    },
+    {
+     "ul": [
+      "Benzodiazépines et apparentés (zolpidem, zopiclone, lormétazépam…) : réservés à l'insomnie aiguë, 28 jours de prescription au plus. Zolpidem : ordonnance sécurisée.",
+      "Prise au coucher seulement, jamais lors d'un réveil en milieu de nuit ; 7 à 8 heures avant de conduire. Arrêt toujours progressif, souvent sur 4 à 10 semaines, avec le médecin.",
+      "Mélatonine 2 mg à libération prolongée (Circadin et génériques) : liste II, à partir de 55 ans, non remboursée. 1 à 2 heures avant le coucher, après le repas.",
+      "Daridorexant (Quviviq) : insomnie chronique, en seconde intention. 50 mg, 30 minutes avant le coucher ; le médecin réévalue dans les 3 mois."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Ronflements, apnées, impatiences : les repérer",
+   "blocs": [
+    {
+     "ul": [
+      "Échelle d'Epworth : 8 situations de la vie courante notées de 0 à 3. Un score supérieur à 10 signe une somnolence anormale, à distinguer d'une simple fatigue.",
+      "Apnées du sommeil : le ronflement est présent dans 95 % des cas. Gravité selon le nombre d'apnées et d'hypopnées par heure : 5 à 15 légère, 16 à 30 modérée, plus de 30 sévère.",
+      "Diagnostic par polygraphie ventilatoire, d'au moins 6 heures, ou par polysomnographie. Examens indolores ; ni alcool ni somnifère non prescrit avant.",
+      "Traitement de référence : pression positive continue. Orthèse d'avancée mandibulaire dans les formes moins sévères, ou quand la machine n'est pas supportée. Alcool, tabac et hypnotiques majorent les apnées.",
+      "Ronfleur sans signe d'apnée : poids, alcool du soir, tabac, sommeil sur le côté, nez dégagé. Hypnotiques et anxiolytiques aggravent le ronflement : à faire réévaluer par le médecin.",
+      "Jambes sans repos : symptômes épisodiques chez 6 à 7 % des Français, et chez 20 à 30 % des femmes enceintes. Une carence en fer, même légère, les aggrave fortement.",
+      "Ce qui déclenche ou aggrave les impatiences : neuroleptiques, antidépresseurs, antihistaminiques, lithium ; café, thé, alcool, tabac.",
+      "Formes sévères : gabapentine ou prégabaline en première intention, hors AMM. Pramipexole, ropinirole et rotigotine ne sont plus remboursés dans cette indication."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le sommeil se règle le matin : même heure de lever tous les jours, et de la lumière. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Trois questions avant tout sédatif : « Depuis quand ? Ronflez-vous ? Vos jambes vous gênent-elles le soir ? » Elles séparent l'insomnie passagère de l'apnée et des impatiences.",
+      "Donner la date de fin avec la boîte : 5 jours pour la doxylamine, un point à 2 semaines pour les plantes.",
+      "Valériane : annoncer le délai de 2 à 4 semaines, sinon elle est abandonnée au troisième soir.",
+      "Somnifère renouvelé depuis des mois : glisser que l'arrêt progressif se prépare avec le médecin et que la TCC existe."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Lampe de luminothérapie",
+       "q": "Endormissement tardif : lampe marquée CE, de plus de 2 500 lux, le matin entre 7 et 9 heures, pendant 30 minutes à 1 h 30.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme de 72 ans, traité pour un adénome de la prostate, demande « le Donormyl que prend sa femme ». Il dort mal depuis dix jours, depuis un deuil.",
+   "reponse": "Doxylamine contre-indiquée (risque de rétention urinaire) et à éviter à son âge (confusion, chutes). Insomnie passagère dont la cause est connue : association de plantes comme Spasmine ou Euphytose, heure de lever fixe, lumière le matin. Point à 2 semaines : sans mieux, médecin."
+  },
+  {
+   "situation": "Une femme de 40 ans sous sertraline veut du griffonia « pour le moral et le sommeil », sur le conseil d'une amie.",
+   "reponse": "Non : le 5-HTP du griffonia associé à un antidépresseur expose à un syndrome sérotoninergique (tremblements, sueurs, tachycardie, diarrhée, confusion). Certains antidépresseurs perturbent le sommeil : en parler au prescripteur. Mélatonine et valériane : avis médical d'abord, puisqu'elle prend un psychotrope. Lui donner les repères d'horaires, d'écrans et d'excitants."
+  },
+  {
+   "situation": "Un homme de 50 ans, en surpoids, vient chercher sa troisième boîte de doxylamine du mois. Il se dit épuisé dès le lever ; sa femme se plaint de ses ronflements.",
+   "reponse": "Tableau évocateur d'apnées du sommeil : la doxylamine peut les aggraver et ne se prend pas plus de 5 jours. Ne pas renouveler. Proposer l'échelle d'Epworth et orienter vers le médecin pour un enregistrement du sommeil. En attendant : pas d'alcool le soir, sommeil sur le côté."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Doxylamine en conseil : quelle durée de traitement au plus ?",
+   "choix": [
+    "3 jours au plus",
+    "5 jours au plus",
+    "10 jours au plus",
+    "28 jours au plus"
+   ],
+   "bon": 1,
+   "expl": "Deux à cinq jours. Si l'insomnie persiste au-delà de cinq jours, la situation doit être réévaluée par un médecin."
+  },
+  {
+   "q": "Un patient ronfleur, épuisé dès le réveil, demande un sédatif. Que faire ?",
+   "choix": [
+    "Délivrer la doxylamine à demi-dose",
+    "Proposer la mélatonine à 1 mg",
+    "Ne délivrer aucun sédatif et orienter",
+    "Conseiller la valériane un mois"
+   ],
+   "bon": 2,
+   "expl": "Ronflement et fatigue au réveil font penser aux apnées du sommeil, que les sédatifs peuvent aggraver. Le médecin demandera un enregistrement."
+  },
+  {
+   "q": "Quel hypnotique exige une ordonnance sécurisée ?",
+   "choix": [
+    "La zopiclone",
+    "Le lormétazépam",
+    "Le daridorexant",
+    "Le zolpidem"
+   ],
+   "bon": 3,
+   "expl": "Le zolpidem se prescrit sur ordonnance sécurisée. Comme les autres hypnotiques de cette famille, 28 jours au plus."
+  },
+  {
+   "q": "Valériane : quel délai avant l'effet complet ?",
+   "choix": [
+    "2 à 4 semaines",
+    "Dès le premier soir",
+    "3 à 5 jours",
+    "2 à 3 mois"
+   ],
+   "bon": 0,
+   "expl": "Une prise isolée reste sans effet. Il faut l'annoncer, et faire le point à 2 semaines : sans mieux, avis médical."
+  },
+  {
+   "q": "À qui l'Anses déconseille-t-elle la mélatonine en complément alimentaire ?",
+   "choix": [
+    "Aux adultes de plus de 55 ans",
+    "Aux personnes hypertendues traitées",
+    "Aux femmes enceintes et aux adolescents",
+    "Aux voyageurs en décalage horaire"
+   ],
+   "bon": 2,
+   "expl": "Femmes enceintes ou allaitantes, enfants, adolescents, maladies inflammatoires ou auto-immunes, activités demandant de la vigilance."
+  },
+  {
+   "q": "Échelle d'Epworth : à partir de quel score la somnolence est-elle anormale ?",
+   "choix": [
+    "Supérieur à 5",
+    "Supérieur à 10",
+    "Supérieur à 15",
+    "Supérieur à 20"
+   ],
+   "bon": 1,
+   "expl": "Huit situations notées de 0 à 3. Au-dessus de 10, la somnolence est anormale : médecin et prudence au volant."
+  },
+  {
+   "q": "Griffonia associé à un antidépresseur : quel est le risque ?",
+   "choix": [
+    "Un syndrome sérotoninergique",
+    "Une atteinte du foie",
+    "Une rétention urinaire",
+    "Une chute de tension"
+   ],
+   "bon": 0,
+   "expl": "Le griffonia apporte du 5-HTP, précurseur de la sérotonine. Même risque avec le tramadol."
+  },
+  {
+   "q": "Quel est le traitement de première intention de l'insomnie chronique ?",
+   "choix": [
+    "Le zolpidem pendant 28 jours",
+    "La mélatonine à libération prolongée",
+    "La doxylamine en cures courtes",
+    "La thérapie cognitive et comportementale"
+   ],
+   "bon": 3,
+   "expl": "La TCC, en général 6 séances. Les benzodiazépines et apparentés ne sont pas indiqués dans l'insomnie chronique."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : insomnie de l'adulte, définition, facteurs favorisants et conséquences",
+   "url": "https://www.ameli.fr/assure/sante/themes/insomnie-adulte/definition-facteurs-favorisants"
+  },
+  {
+   "nom": "Assurance maladie : insomnie de l'adulte, consultation et bilan médical",
+   "url": "https://www.ameli.fr/assure/sante/themes/insomnie-adulte/diagnostic-evolution"
+  },
+  {
+   "nom": "Assurance maladie : comment mieux dormir à l'âge adulte",
+   "url": "https://www.ameli.fr/assure/sante/themes/insomnie-adulte/vivre-insomnie"
+  },
+  {
+   "nom": "Assurance maladie : traitement de l'insomnie",
+   "url": "https://www.ameli.fr/assure/sante/themes/insomnie-adulte/traitement-medical"
+  },
+  {
+   "nom": "Assurance maladie : apnée du sommeil, symptômes, diagnostic et évolution",
+   "url": "https://www.ameli.fr/assure/sante/themes/apnee-du-sommeil/symptomes-diagnostic-evolution"
+  },
+  {
+   "nom": "Assurance maladie : somnolence dans la journée, que faire (échelle d'Epworth)",
+   "url": "https://www.ameli.fr/assure/sante/themes/somnolence-diurne/que-faire-somnolence"
+  },
+  {
+   "nom": "Assurance maladie : jambes sans repos, définition et causes",
+   "url": "https://www.ameli.fr/assure/sante/themes/syndrome-jambes-sans-repos-impatiences/definition-causes"
+  },
+  {
+   "nom": "Vidal : les traitements de l'insomnie",
+   "url": "https://www.vidal.fr/maladies/psychisme/insomnie/medicaments.html"
+  },
+  {
+   "nom": "Vidal : la phytothérapie dans le traitement des insomnies",
+   "url": "https://www.vidal.fr/maladies/psychisme/insomnie/phytotherapie-plantes.html"
+  },
+  {
+   "nom": "Vidal : valériane",
+   "url": "https://www.vidal.fr/parapharmacie/phytotherapie-plantes/valeriane-valeriana-officinalis.html"
+  },
+  {
+   "nom": "Vidal : le traitement des jambes sans repos",
+   "url": "https://www.vidal.fr/maladies/psychisme/syndrome-jambes-sans-repos-impatiences/traitements.html"
+  },
+  {
+   "nom": "Vidal Recommandations : syndrome d'apnées obstructives du sommeil",
+   "url": "https://www.vidal.fr/maladies/recommandations/apnees-obstructives-du-sommeil-syndrome-d-3582.html"
+  },
+  {
+   "nom": "Anses, Vigil'Anses : compléments alimentaires contenant de la mélatonine",
+   "url": "https://vigilanses.anses.fr/sites/default/files/VigilAnsesN5_Melatonine_0.pdf"
+  },
+  {
+   "nom": "ANSM : choix d'une benzodiazépine dans les troubles du sommeil ou les troubles anxieux (2025)",
+   "url": "https://ansm.sante.fr/uploads/2025/03/28/2025007-memochoixbzd.pdf"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Donormyl 15 mg, résumé des caractéristiques du produit",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/affichageDoc.php?specid=62382724&typedoc=R"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Spasmine, comprimé enrobé",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/affichageDoc.php?specid=66085371&typedoc=R"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Euphytose, comprimé enrobé",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68171068/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Circadin 2 mg, comprimé à libération prolongée",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68578854/extrait"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Troubles du sommeil",
+  "a_retenir": "Doxylamine : adulte, ½ à 1 comprimé au coucher, 5 jours au plus ; jamais en cas de troubles de la prostate, de glaucome à angle fermé ou de suspicion d'apnées, à éviter chez la personne âgée. | Plantes, valériane en tête : dès 12 ans, effet en 2 à 4 semaines, point à 2 semaines. Mélatonine de moins de 2 mg : adulte, usage ponctuel, ni grossesse ni adolescent. | Insomnie chronique (plus de 3 nuits par semaine depuis plus de 3 mois) : TCC en première intention ; hypnotiques 28 jours au plus, zolpidem sur ordonnance sécurisée.",
+  "orienter": "Médecin si l'insomnie dure plusieurs semaines, si le patient ronfle et se réveille épuisé, ou si ses jambes l'obligent à bouger le soir.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
