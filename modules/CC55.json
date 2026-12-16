@@ -1,0 +1,404 @@
+{
+ "id": "CC55",
+ "titre": "Douleurs musculaires, entorse et lombalgie",
+ "duree": "12 min",
+ "maj": "13/12/2026",
+ "objectifs": [
+  "Repérer l'entorse, le claquage ou le mal de dos qui ne relèvent pas du conseil.",
+  "Choisir entre froid et chaud, repos et mouvement, selon la situation.",
+  "Délivrer un topique ou un antalgique avec le bon âge, la bonne durée et les bonnes contre-indications.",
+  "Tenir sur la lombalgie le discours qui évite le passage à la chronicité."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Entorse de cheville, médecin dans les 24 heures : appui impossible ou boiterie, craquement ou sensation de déchirure au moment du choc, gonflement qui gagne tout le pied en moins de 24 heures. Un kinésithérapeute en accès direct est une autre porte d'entrée là où il existe.",
+      "Enfant qui s'est tordu la cheville : médecin dans tous les cas. La radiographie est indispensable, une fracture du cartilage de croissance peut se cacher derrière une « entorse ».",
+      "Douleur musculaire brutale en plein effort, avec hématome ou marche difficile : claquage ou déchirure, avis médical rapide. Mollet devenu dur, qui ne ballotte plus : hématome compressif possible, urgence.",
+      "Coup : dans la journée si une poche de sang se forme, si le membre est déformé, si la zone devient rouge et chaude, ou si l'œil est touché. Bleus fréquents ou sans choc, surtout sous anticoagulant : médecin. Bosse sur la tête avec vomissements ou somnolence : urgences.",
+      "Mal de dos, médecin rapidement : fièvre, amaigrissement, antécédent de cancer, douleur après un traumatisme ou qui réveille la nuit. Urgence : difficulté à uriner ou fuites, perte de sensibilité du périnée, jambe qui perd sa force.",
+      "Courbatures avec fièvre, sans effort inhabituel, ou qui ne cèdent pas en quelques jours. Crampes répétées qui gênent le sommeil."
+     ]
+    },
+    {
+     "p": "Devant une douleur musculaire ou tendineuse sans cause évidente, ouvrir l'historique avant de proposer un baume."
+    },
+    {
+     "cle": "Statine : toute douleur ou faiblesse musculaire inexpliquée se signale vite au médecin, qui décide de la suite. Fluoroquinolone (ciprofloxacine, lévofloxacine, ofloxacine…) : douleur d'un tendon = arrêt du traitement et médecin, surtout chez la personne âgée, sous corticoïde, chez l'insuffisant rénal ou le greffé."
+    }
+   ]
+  },
+  {
+   "titre": "2. Entorse, coup, claquage : le froid d'abord",
+   "blocs": [
+    {
+     "cle": "Traumatisme récent : glace, repos, élévation, compression (GREC), aussitôt et pendant 3 à 5 jours."
+    },
+    {
+     "ul": [
+      "Glace : 20 minutes au plus, toujours avec un linge entre la poche et la peau, puis 20 minutes de pause. À refaire trois fois par jour pendant deux jours.",
+      "Compression : bande posée sans trop serrer, en attendant la consultation. Jambe surélevée, à 45° au moins.",
+      "Entorse : la rééducation précoce est le traitement de première intention, quel que soit l'âge. L'immobilisation prolongée n'est plus la règle ; l'appui est repris selon la douleur.",
+      "Chevillère élastique pour l'entorse bénigne. Strapping ou orthèse semi-rigide : sur prescription. L'orthèse se resserre quand l'œdème fond et se porte dans une chaussure adaptée ; retrait la nuit seulement sur avis médical.",
+      "Coup ou hématome : pas d'aspirine, qui entretient le saignement. Paracétamol en premier.",
+      "Sans amélioration au bout de 3 jours : médecin."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Contracture, courbatures, lumbago : chaleur et mouvement",
+   "blocs": [
+    {
+     "ul": [
+      "Courbatures et contractures : chaleur locale, massage, muscle gardé en mouvement (marche, vélo, étirement léger).",
+      "Lombalgie : 9 sur 10 guérissent en moins de 4 à 6 semaines. Elle est dite chronique après 3 mois.",
+      "Le repos au lit n'est pas recommandé : il entretient la douleur. Si elle l'impose, 2 jours au plus, puis reprise des activités sous le seuil douloureux.",
+      "L'intensité de la douleur ne dit rien de sa gravité. Sans signe d'alerte, aucune imagerie n'est utile pendant la poussée aiguë.",
+      "Médicaments (HAS) : paracétamol pour passer le cap, AINS à la dose la plus faible et sur la durée la plus courte. Myorelaxants : rapport bénéfice-risque jugé défavorable.",
+      "Ceinture lombaire : possible sur une courte durée, pour aider à reprendre l'activité. Mesures et réglages : voir le module « Orthopédie : haut du corps ».",
+      "Récidive ou douleur de plus de 4 semaines : kinésithérapie active. Application gratuite de l'Assurance maladie pour les exercices : Activ'Dos.",
+      "Crampes nocturnes : la quinine (Hexaquine, Okimus) est sur ordonnance, réservée à l'adulte, et s'arrête si elle n'a rien changé en 4 semaines.",
+      "Douleur d'arthrose : voir le module « L'arthrose »."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les produits à conseiller",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Première intention, y compris pendant la grossesse : 500 mg à 1 g par prise, 4 à 6 heures entre deux prises, 3 g par jour sans avis médical.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Diclofénac 1 % en gel",
+       "q": "Entorse, contusion, dès 15 ans : 2 à 3 applications par jour, 4 jours au plus sans avis médical.",
+       "e": "VoltarenActigo 1 %, VoltarenSpé, Diclofénac Conseil"
+      },
+      {
+       "t": "Classique",
+       "n": "Diclofénac en emplâtre",
+       "q": "Après 15 ans. Entorse, contusion : 1 par jour, 3 jours (7 au plus). Tendinite : 1 matin et soir, 7 jours. Pas de soleil sur la zone.",
+       "e": "FlectorTissugelEP 1 %"
+      },
+      {
+       "t": "Classique",
+       "n": "Baume révulsif aux salicylés et au camphre",
+       "q": "Douleur musculaire ou tendineuse de l'adulte : en massage, 1 à 2 fois par jour (jusqu'à 3 pour Lumbalgine), 5 jours au plus sans avis médical.",
+       "e": "Baume Saint-Bernard, Lumbalgine"
+      },
+      {
+       "t": "Classique",
+       "n": "Ibuprofène 400 mg par voie orale",
+       "q": "Si le terrain le permet et que le paracétamol ne suffit pas : 1 comprimé, à renouveler après 6 heures, 3 par jour au plus, 5 jours au plus.",
+       "e": "NurofenFlash, Advilmed, génériques"
+      },
+      {
+       "t": "Naturel",
+       "n": "Arnica en gel",
+       "q": "Bleus, bosses, fatigue musculaire, sans plaie. Arnigel : dès 1 an, 1 à 2 fois par jour. À éviter pendant la grossesse et en cas d'allergie aux astéracées.",
+       "e": "Arnigel, Arnican, Arnicagel"
+      },
+      {
+       "t": "Classique",
+       "n": "Héparinoïde en crème",
+       "q": "Bleus et coups dès 1 an : 2 à 4 fois par jour en massage très léger. Pas en cas d'allergie aux héparines.",
+       "e": "Hemoclar"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Gaulthérie et eucalyptus citronné, hélichryse italienne",
+       "q": "Adulte et enfant de plus de 7 ans. Gaulthérie et eucalyptus citronné dilués dans une huile d'arnica : contracture, tendinite, 1 à 4 semaines au plus. Hélichryse : bleus et œdème d'entorse. Sprays et gels prêts à l'emploi dès 7 ans.",
+       "e": "Nociceptol spray, Chondrostéo+ Fort Gel"
+      },
+      {
+       "t": "Matériel",
+       "n": "Poche de froid, spray froid",
+       "q": "Dans les premières minutes d'un traumatisme. Poche réutilisable ou pack instantané pour le sac de sport.",
+       "e": "Nexcare ColdHot, Actipoche, TheraPearl, UrgoSpray Froid, Tensocold"
+      },
+      {
+       "t": "Matériel",
+       "n": "Patch ou ceinture chauffants",
+       "q": "Contracture, lumbago : 8 à 12 heures de chaleur. En général pas avant 12 à 15 ans ; sur un vêtement chez la personne âgée ; ni peau lésée ni grossesse.",
+       "e": "ThermaCare, SyntholKiné, Actipoche"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Les pièges de délivrance",
+   "blocs": [
+    {
+     "alerte": "À vérifier avant de délivrer",
+     "ul": [
+      "Grossesse : tout AINS, y compris en gel ou en emplâtre, est contre-indiqué dès le début du 6e mois (24 semaines d'aménorrhée) et s'évite avant. Même règle pour le Baume Saint-Bernard.",
+      "Âge : gels et emplâtres d'AINS, pas avant 15 ans. Baume Saint-Bernard et Lumbalgine : adulte seulement. Synthol liquide : pas avant 7 ans.",
+      "Baume Saint-Bernard, Lumbalgine : contre-indiqués en cas d'allergie aux salicylés (aspirine) ou d'antécédent d'épilepsie ; le premier aussi chez l'asthmatique. Synthol : pas en cas d'antécédent de convulsions.",
+      "Un seul AINS local à la fois : jamais gel et emplâtre ensemble. Le RCP de l'emplâtre de diclofénac demande de ne pas l'associer à un autre AINS, même oral.",
+      "Aucun topique sous un pansement occlusif, un patch chauffant ou une poche chaude.",
+      "Ibuprofène oral : ouvrir l'historique. Anticoagulant, lithium, méthotrexate, ulcère, insuffisance rénale ou cardiaque sévère : non. IEC, sartan, diurétique, grand âge : prudence, paracétamol de préférence.",
+      "Gaulthérie (salicylate de méthyle) et autres huiles essentielles : pas en cas d'allergie à l'aspirine, de grossesse, d'allaitement, d'épilepsie ; grande prudence sous anticoagulant ; jamais sous un bas de compression.",
+      "Gel de kétoprofène (Ketum et génériques) : zone couverte, pas de soleil pendant le traitement et 15 jours après, mains lavées après l'application.",
+      "Thiocolchicoside : dès 16 ans, 16 mg par jour et 7 jours au plus par voie orale. Contre-indiqué pendant la grossesse et l'allaitement ; contraception efficace pendant le traitement, puis 1 mois chez la femme et 3 mois chez l'homme.",
+      "ATP (Atépadène), sans ordonnance, pour les dorsalgies : 2 à 3 gélules par jour, 1 mois au plus. Service médical rendu jugé insuffisant."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un coup ou une entorse, c'est du froid. Un dos bloqué, c'est du chaud et du mouvement. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Cheville tordue : deux questions avant tout produit. « Avez-vous pu reposer le pied tout de suite ? Avez-vous senti un craquement ? » Appui impossible ou craquement : médecin dans les 24 heures.",
+      "Gel anti-inflammatoire : demander l'âge, une grossesse, et donner la date d'arrêt. Quatre jours pour une entorse, pas « jusqu'à la fin du tube ».",
+      "Lumbago : dire que la douleur forte n'est pas un signe de gravité et que bouger fait partie du traitement. Sans mieux après 5 jours d'automédication : médecin.",
+      "Douleurs dans les deux cuisses ou les deux mollets sans effort : regarder si une statine figure à l'historique avant de vendre un baume."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Manchons et chaussettes de compression de récupération",
+       "q": "Sportif régulier qui se plaint de courbatures à chaque reprise. Avis médical d'abord en cas d'artérite, de diabète ou d'insuffisance veineuse.",
+       "e": "Thuasne UP Recovery, Sigvaris Recovery"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un joggeur de 30 ans s'est tordu la cheville il y a une heure. Il boite, le bord externe gonfle déjà. Il demande un gel et s'il lui faut une radio.",
+   "reponse": "Boiterie et gonflement précoce : consultation dans les 24 heures (médecin, ou kinésithérapeute en accès direct), qui décidera de la radio, utile seulement si une fracture est suspectée. En attendant : glace 20 minutes avec un linge, bande sans serrer, jambe surélevée, paracétamol. Le gel de diclofénac est possible, 2 à 3 fois par jour, 4 jours. Lui dire que la rééducation précoce évite la récidive."
+  },
+  {
+   "situation": "Une femme enceinte de 7 mois, le dos bloqué depuis hier, demande un gel anti-inflammatoire ou un patch chauffant.",
+   "reponse": "Ni l'un ni l'autre : les AINS, même en gel ou en emplâtre, sont contre-indiqués dès le début du 6e mois, le Baume Saint-Bernard aussi, et les patchs chauffants comme les huiles essentielles ne s'utilisent pas pendant la grossesse. Paracétamol et maintien des activités ; pour la ceinture lombaire de maternité, voir le module « Orthopédie : haut du corps ». Avis du médecin ou de la sage-femme si la douleur persiste."
+  },
+  {
+   "situation": "Un homme de 58 ans, sous statine depuis deux mois, veut un baume chauffant : les deux cuisses lui font mal depuis 15 jours, sans effort particulier.",
+   "reponse": "Pas de baume. Une douleur musculaire inexpliquée sous statine se signale rapidement au médecin, qui décidera d'un dosage des CPK et de la suite du traitement ; le patient n'arrête rien seul. Douleur très intense, brutale, avec difficulté à bouger : appel au médecin sans attendre."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Gel de diclofénac 1 % pour une entorse : quelle durée sans avis médical ?",
+   "choix": [
+    "2 jours au plus",
+    "4 jours au plus",
+    "10 jours au plus",
+    "15 jours au plus"
+   ],
+   "bon": 1,
+   "expl": "Quatre jours, à raison de 2 à 3 applications par jour, dès 15 ans. Au-delà, c'est le médecin qui décide."
+  },
+  {
+   "q": "À partir de quand un AINS, même en gel, est-il contre-indiqué pendant la grossesse ?",
+   "choix": [
+    "Dès le début du 6e mois",
+    "Dès le début du 3e mois",
+    "Pendant le 9e mois seulement",
+    "Il ne l'est pas en usage local"
+   ],
+   "bon": 0,
+   "expl": "Dès 24 semaines d'aménorrhée, quelle que soit la voie. Avant, il s'évite sauf nécessité absolue sur avis médical."
+  },
+  {
+   "q": "Poche de glace sur une entorse : quelle règle ?",
+   "choix": [
+    "5 minutes, directement sur la peau",
+    "1 heure, sans interruption",
+    "20 minutes au plus, avec un linge",
+    "Toute la nuit, sous la bande"
+   ],
+   "bon": 2,
+   "expl": "Vingt minutes au plus, jamais à même la peau, puis une pause de 20 minutes ; trois fois par jour pendant deux jours."
+  },
+  {
+   "q": "Un enfant de 9 ans s'est tordu la cheville au sport. Que dire aux parents ?",
+   "choix": [
+    "Gel de diclofénac 4 jours, puis on réévalue",
+    "Glace et chevillère, médecin si cela dure une semaine",
+    "Synthol en friction, reprise du sport à 48 heures",
+    "Médecin dans tous les cas : radio indispensable"
+   ],
+   "bon": 3,
+   "expl": "Chez l'enfant, la torsion peut cacher une fracture du cartilage de croissance. Le diclofénac en gel n'est pas autorisé avant 15 ans."
+  },
+  {
+   "q": "Lumbago sans signe d'alerte : quel message sur le repos ?",
+   "choix": [
+    "Pas de repos au lit, reprise rapide des activités",
+    "Repos au lit strict pendant une semaine entière",
+    "Alitement jusqu'à disparition de la douleur",
+    "Aucun mouvement avant d'avoir passé une radio"
+   ],
+   "bon": 0,
+   "expl": "Le repos au lit entretient la douleur. Neuf lombalgies sur dix guérissent en 4 à 6 semaines en restant actif, et l'imagerie est inutile en phase aiguë."
+  },
+  {
+   "q": "À qui peut-on conseiller le Baume Saint-Bernard ou la Lumbalgine ?",
+   "choix": [
+    "Dès 30 mois",
+    "Dès 7 ans",
+    "Dès 15 ans",
+    "À l'adulte seulement"
+   ],
+   "bon": 3,
+   "expl": "Les deux sont réservés à l'adulte, 5 jours au plus sans avis médical, et contre-indiqués en cas d'allergie aux salicylés ou d'antécédent d'épilepsie."
+  },
+  {
+   "q": "Thiocolchicoside par voie orale : quelle durée maximale de traitement ?",
+   "choix": [
+    "3 jours",
+    "7 jours",
+    "15 jours",
+    "1 mois"
+   ],
+   "bon": 1,
+   "expl": "Sept jours de suite au plus, dès 16 ans, avec une contraception efficace pendant le traitement et après : 1 mois chez la femme, 3 mois chez l'homme."
+  },
+  {
+   "q": "Un patient sous lévofloxacine décrit une douleur du tendon d'Achille. Que faire ?",
+   "choix": [
+    "Gel de diclofénac et talonnette, 4 jours",
+    "Poche de froid, puis finir l'antibiotique",
+    "Arrêt du traitement et médecin sans attendre",
+    "Baume chauffant et étirements matin et soir"
+   ],
+   "bon": 2,
+   "expl": "Les fluoroquinolones exposent à la tendinite et à la rupture de tendon. Aux premiers signes, le traitement s'arrête et le patient consulte."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : entorse de la cheville, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/entorse-cheville/bons-reflexes-que-faire"
+  },
+  {
+   "nom": "Assurance maladie : entorse de la cheville, consultation et traitement",
+   "url": "https://www.ameli.fr/assure/sante/themes/entorse-cheville/consultation-traitement"
+  },
+  {
+   "nom": "Assurance maladie : déchirure musculaire, que faire",
+   "url": "https://www.ameli.fr/assure/sante/themes/dechirure-musculaire/bons-reflexes-consultation-medicale"
+  },
+  {
+   "nom": "Assurance maladie : lombalgie, de quoi parle-t-on",
+   "url": "https://www.ameli.fr/assure/sante/themes/lombalgie-aigue/comprendre-lombalgie"
+  },
+  {
+   "nom": "Assurance maladie : mal de dos, le bon traitement c'est le mouvement",
+   "url": "https://www.ameli.fr/assure/sante/themes/lombalgie-aigue/traitement-prevention"
+  },
+  {
+   "nom": "Assurance maladie : mal de dos, éviter les douleurs chroniques",
+   "url": "https://www.ameli.fr/assure/sante/themes/lombalgie-aigue/lombalgie-subaigue-chronique"
+  },
+  {
+   "nom": "Assurance maladie : sciatique, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/sciatique/que-faire-quand-consulter"
+  },
+  {
+   "nom": "Haute Autorité de santé : prise en charge du patient présentant une lombalgie commune (2019)",
+   "url": "https://www.has-sante.fr/jcms/c_2961499/fr/prise-en-charge-du-patient-presentant-une-lombalgie-commune"
+  },
+  {
+   "nom": "Vidal : que faire en cas de courbatures ou de crampes",
+   "url": "https://www.vidal.fr/maladies/appareil-locomoteur/douleurs-musculaires-crampes-courbatures/que-faire.html"
+  },
+  {
+   "nom": "Vidal : traitements des courbatures et des crampes",
+   "url": "https://www.vidal.fr/maladies/appareil-locomoteur/douleurs-musculaires-crampes-courbatures/traitements.html"
+  },
+  {
+   "nom": "Vidal : contusion, que faire",
+   "url": "https://www.vidal.fr/maladies/appareil-locomoteur/contusion/que-faire.html"
+  },
+  {
+   "nom": "Vidal : traitement des contusions",
+   "url": "https://www.vidal.fr/maladies/appareil-locomoteur/contusion/traitements.html"
+  },
+  {
+   "nom": "ANSM : thiocolchicoside, guide destiné aux professionnels de santé (2025)",
+   "url": "https://ansm.sante.fr/uploads/2025/02/05/20250204-marr-thiocolchicoside-guide-professionnels.pdf"
+  },
+  {
+   "nom": "ANSM : quinolones et fluoroquinolones, lettre aux professionnels de santé (2019)",
+   "url": "https://ansm.sante.fr/uploads/2019/04/10/2602a91587f6966dfbb48f4e95e25d51.pdf"
+  },
+  {
+   "nom": "Afssaps : traitement par statines et risque musculaire (2002)",
+   "url": "https://archive.ansm.sante.fr/var/ansm_site/storage/original/application/46fc01d55cbdade1461394012ca15183.pdf"
+  },
+  {
+   "nom": "Base de données publique des médicaments : VoltarenActigo 1 %, gel",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60851678/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : FlectorTissugelEP 1 %, emplâtre",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66950512/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Baume Saint-Bernard, crème",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61878361/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Lumbalgine, crème",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/extrait.php?specid=64590108"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Synthol, solution pour application cutanée",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67679220/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Arnigel, gel",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60019350/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Hemoclar 0,5 %, crème",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69200761/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : NurofenFlash 400 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69543863/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Atépadène 30 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60453083/extrait"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Douleurs musculaires, entorse, lombalgie",
+  "a_retenir": "Traumatisme récent : glace 20 minutes avec un linge, compression, jambe surélevée ; gel de diclofénac dès 15 ans, 4 jours au plus sans avis. | Lombalgie : 9 sur 10 guérissent en 4 à 6 semaines ; pas de repos au lit, chaleur et reprise rapide des activités. | AINS, même en gel ou en emplâtre : contre-indiqués dès le début du 6e mois de grossesse ; baumes révulsifs réservés à l'adulte, 5 jours au plus.",
+  "orienter": "Médecin dans les 24 heures si l'appui est impossible après une entorse, et toujours chez l'enfant ; urgence si un mal de dos s'accompagne de troubles urinaires ou d'une jambe qui faiblit.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

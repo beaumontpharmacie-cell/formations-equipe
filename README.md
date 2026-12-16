@@ -39,7 +39,7 @@ Conséquences pratiques :
 ## Autres fichiers
 - `docs/` : PDF hébergés. `fiches/` : quelques fiches Winpharma en texte (historique, non lues par la page).
 - `suivi_cahiers.md` : cahiers du Moniteur intégrés (49 sur 49). `suivi_reserve.md` : réserve de fiches restant à exploiter et nouvelles formations validées.
-- `lancement/` : une fiche par lot d'évolution (contenu, étapes de lancement, indicateurs). `supabase/` : SQL et fonction du rappel du matin, à appliquer au lancement du lot 1. `outils/essais/` : essais en navigateur de chaque lot (`node outils/essais/lot1.js`, `lot2.js`).
+- `lancement/` : une fiche par lot d'évolution (contenu, étapes de lancement, indicateurs). `supabase/` : SQL et fonction du rappel du matin, à appliquer au lancement du lot 1. `outils/essais/` : essais de chaque lot, en navigateur (`node outils/essais/lot1.js`, `lot2.js`) et pour la fonction d'envoi du rappel (`node outils/essais/rappel.js`).
 - `.github/workflows/controle.yml` (s'il est présent) : relance les deux contrôles à chaque publication ; GitHub prévient par courriel si l'un échoue.
 
 ## Outils (à lancer depuis la racine)

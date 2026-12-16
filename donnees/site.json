@@ -1,7 +1,9 @@
 {
  "cfg": {
   "url": "https://maraptplajopdacnbilr.supabase.co",
-  "cle": "sb_publishable_F1-NJo92l8VWmA8_636pSw_O4uq6szi"
+  "cle": "sb_publishable_F1-NJo92l8VWmA8_636pSw_O4uq6szi",
+  "vapid": "BE__XYShogkZp_1mfyZukgSElrWO-_clSaWPhvbM1HguMZc9ShOjhWBHXdZee8UnjKKBwds50ZXWgMpsl9dvV04",
+  "reprise": true
  },
  "pdfs": [
   "Bilan-de-prevention-1.pdf",
