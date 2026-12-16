@@ -94,7 +94,7 @@ lancer([
       ok(await p.evaluate(() => window.desabonne) === 1 && await lire(p, 'winpilot_rappel') === 0, 'arrêt non pris en compte');
       ok(await p.locator('[data-rappel]').count() === 1, 'bouton d\'activation non revenu');
     } },
-  { nom: 'Rappel « plus tard » et site sans clé : rien d\'affiché', async jouer(p, ok) {
+  { nom: 'Rappel « plus tard » et site sans clé : rien d\'affiché', cfg: { vapid: undefined, reprise: undefined }, async jouer(p, ok) {
     ok(await p.locator('#zr').innerHTML() === '', 'carte affichée sans clé de rappel');
     await p.evaluate(() => aller('suivi'));
     ok(!/Rappel et appareil/.test(await p.locator('#vue').innerText()), 'bloc appareil affiché sans configuration');
