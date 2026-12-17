@@ -1,0 +1,479 @@
+{
+ "id": "CC59",
+ "titre": "Acné et chute de cheveux",
+ "duree": "12 min",
+ "maj": "17/12/2026",
+ "objectifs": [
+  "Construire la routine d'une acné légère et savoir ce qui se délivre sans ordonnance.",
+  "Accompagner une ordonnance d'antiacnéiques : délais, irritation, soleil, grossesse, écarts de prise du zinc et des cyclines.",
+  "Distinguer la chute de cheveux passagère de celles qui relèvent du médecin.",
+  "Sécuriser la délivrance du minoxidil et du finastéride : sexe, âge, dose, transfert, attestation."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Acné : nodules ou kystes, cicatrices, lésions qui s'étendent, aucun mieux après 2 à 3 mois de soins bien conduits, souffrance morale ou isolement.",
+      "Acné de la femme avec cycles irréguliers ou pilosité excessive : un bilan hormonal s'impose (ovaires polykystiques).",
+      "Rougeur chaude autour d'un bouton, avec ou sans fièvre : furoncle possible, surtout après manipulation.",
+      "Acné apparue sous médicament : corticoïdes, hormones (testostérone, contraceptifs), lithium, antiépileptiques, immunosuppresseurs, certains antidépresseurs. On n'arrête rien, on prévient le médecin.",
+      "Chute de cheveux en plaques, brutale, avec cuir chevelu rouge, douloureux ou qui démange ; avec fatigue et règles abondantes ; ou sous traitement (certains anticoagulants, lithium).",
+      "Minoxidil demandé par un patient cardiaque ou qui a un trouble du rythme : médecin avant de commencer."
+     ]
+    },
+    {
+     "ul": [
+      "Acné : environ 80 % des 12-20 ans, sévère dans 15 à 20 % des cas, et environ 25 % des femmes adultes. La gêne ressentie ne dépend pas du nombre de boutons.",
+      "Acné légère, champ du conseil : comédons et quelques boutons sur moins de la moitié du visage. Acné inflammatoire étendue ou nodule : médecin.",
+      "Cheveux : 50 à 100 perdus par jour, c'est normal. Plus de 100, ou une zone qui se dégarnit : chute anormale.",
+      "Chute diffuse passagère : elle arrive environ 3 mois après un déclencheur (accouchement, forte fièvre, opération, choc, régime, arrêt de pilule), dure 3 à 4 mois, puis tout repousse.",
+      "Alopécie androgénétique : golfes et sommet du crâne chez l'homme ; plus diffuse chez la femme, vers 40-50 ans.",
+      "Plaques sans cheveux : pelade (1 % de la population, la moitié des cas avant 20 ans) ou teigne chez l'enfant (voir le module « Verrues et mycoses »). Boutons du visage sous thérapie ciblée : voir le module « Oncologie »."
+     ]
+    },
+    {
+     "cle": "Ici, on conseille surtout de la patience : rien ne se juge avant 3 mois pour l'acné, 4 mois pour le minoxidil."
+    }
+   ]
+  },
+  {
+   "titre": "2. Acné : la routine et les produits à conseiller",
+   "blocs": [
+    {
+     "ul": [
+      "Trois temps : nettoyer, traiter, hydrater. Nettoyant doux sans savon (syndet) 1 à 2 fois par jour, sans frotter.",
+      "Hydratant non comédogène et sans parfum chaque matin : il conditionne la tolérance de tout traitement local.",
+      "Peroxyde de benzoyle : seul antiacnéique local sans ordonnance. Curaspot 5 % gel dès 12 ans, 1 à 2 fois par jour, posé 1 à 5 minutes puis rincé. Essai sur une petite zone une dizaine de jours. Sans mieux à 4-6 semaines : médecin.",
+      "Il se pose sur toute la zone atteinte, pas bouton par bouton. Cutacnyl 5 %, lui, est sur liste II (remboursable à 30 %).",
+      "Gluconate de zinc 15 mg (Rubozinc, sans ordonnance, remboursable à 30 %) : acné inflammatoire mineure à moyenne, 2 gélules en une prise pendant 3 mois, puis 1 par jour.",
+      "Actifs des soins ciblés : acide azélaïque (antibactérien, anti-inflammatoire, atténue les taches), niacinamide (barrière cutanée, taches, sébum), acide salicylique dans les nettoyants.",
+      "Soleil : faux ami. Il épaissit la peau, puis viennent la poussée et les taches pigmentées, surtout sur peau mate. Écran d'indice élevé non comédogène.",
+      "Maquillage permis : à base d'eau, non comédogène, sans poudre, retiré chaque soir."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Nettoyant doux sans savon (syndet)",
+       "q": "Matin et soir, sans frotter : la base, avec ou sans ordonnance.",
+       "e": "Effaclar, Cleanance, Sébium, Urgo Syndet purifiant"
+      },
+      {
+       "t": "Classique",
+       "n": "Gel au peroxyde de benzoyle 5 %, à rincer",
+       "q": "Acné légère à modérée dès 12 ans. Prévenir : linge et cheveux décolorés.",
+       "e": "Curaspot 5 %"
+      },
+      {
+       "t": "Classique",
+       "n": "Gluconate de zinc 15 mg",
+       "q": "Boutons rouges, acné inflammatoire mineure à moyenne : 2 gélules à jeun pendant 3 mois.",
+       "e": "Rubozinc, Effizinc"
+      },
+      {
+       "t": "Classique",
+       "n": "Soin ciblé à l'acide azélaïque ou à la niacinamide",
+       "q": "Imperfections et marques ; acné de la femme adulte rythmée par le cycle.",
+       "e": "Keracnyl sérum, Neutrogena Hydro Boost sérum niacinamide"
+      },
+      {
+       "t": "Matériel",
+       "n": "Concentré sébo-régulateur (dispositif médical)",
+       "q": "Acné légère à modérée dès 12 ans : couche fine matin et soir, par cycles de 4 semaines.",
+       "e": "Urgo"
+      },
+      {
+       "t": "Naturel",
+       "n": "Poudre de kaolin et propolis",
+       "q": "Zones grasses et plis : le kaolin absorbe le sébum.",
+       "e": "Ballot-Flurin"
+      },
+      {
+       "t": "Classique",
+       "n": "Correcteur de teint non comédogène",
+       "q": "Camoufle boutons et rougeurs : l'image de soi pèse sur l'observance.",
+       "e": "Avène Couvrance"
+      },
+      {
+       "t": "Classique",
+       "n": "Écran solaire non comédogène, indice élevé",
+       "q": "Avec tout traitement irritant ou photosensibilisant : peroxyde, rétinoïde, cycline, isotrétinoïne.",
+       "e": "Anthelios, Photoderm"
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller",
+     "ul": [
+      "Antiseptiques, lotions alcoolisées, gommages, masques : irritants et sans effet sur l'acné.",
+      "Bardane, ortie, levure de bière : aucune preuve d'efficacité. Aucun régime n'a fait ses preuves non plus.",
+      "Tout produit « vu sur les réseaux », et l'isotrétinoïne détournée à visée esthétique.",
+      "Vitamine A et bêta-carotène (compléments « bonne mine », préparateurs solaires) chez un patient sous isotrétinoïne."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Acné : pièges de délivrance de l'ordonnance",
+   "blocs": [
+    {
+     "ul": [
+      "Tout traitement est suspensif, sauf l'isotrétinoïne : premiers effets à 4-6 semaines, bilan à 3 mois, entretien 6 à 8 mois en moyenne. Arrêter dès l'amélioration fait rechuter.",
+      "Rétinoïdes locaux (adapalène, trétinoïne, trifarotène) et peroxyde de benzoyle : le soir, en couche fine, loin des yeux, des lèvres et des narines. Irritation et poussée au début : un soir sur deux ou sur trois avec un hydratant, sans arrêter.",
+      "Peroxyde de benzoyle : il décolore taies, serviettes, vêtements, cheveux et sourcils. Linge clair.",
+      "Rétinoïdes locaux : exclus pendant la grossesse et en cas de projet de grossesse.",
+      "Antibiotique local : jamais seul, et jamais en même temps qu'un antibiotique oral.",
+      "Cyclines (doxycycline 100 mg, lymécycline 300 mg) : 3 mois, toujours avec un traitement local, au repas du soir avec un grand verre d'eau. Soleil à éviter jusqu'à 2 semaines après l'arrêt. Contre-indiquées pendant la grossesse et avec l'isotrétinoïne orale.",
+      "Zinc : à jeun, à plus de 2 heures des repas, grand verre d'eau, sans s'allonger dans les 30 minutes. Pain complet, légumineuses, soja, maïs, aliments riches en calcium ou en fer freinent son absorption.",
+      "Zinc et cyclines, fluoroquinolones, fer ou calcium : plus de 2 heures d'écart. Zinc à éviter au premier trimestre de grossesse.",
+      "Diane 35 et génériques : contraceptifs de fait. Jamais avec une autre contraception hormonale ni avec l'isotrétinoïne ; carte patiente (thrombose, méningiome).",
+      "Isotrétinoïne orale : les règles de délivrance sont dans le module « Médicaments à dispensation particulière ». Pour tous : effet après 4 à 8 semaines, poussée possible au début, pas de don du sang pendant le traitement et 1 mois après, lentilles mal supportées, tout changement d'humeur signalé au médecin.",
+      "Grossesse : peroxyde de benzoyle possible si nécessaire (pas sur la poitrine pendant l'allaitement), zinc à partir du 2e trimestre."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Chute de cheveux : conseiller sans promettre",
+   "blocs": [
+    {
+     "ul": [
+      "Chute passagère : chercher le déclencheur 3 mois plus tôt et annoncer la repousse. Après un accouchement, elle est souvent liée à un manque de fer : fatigue, médecin.",
+      "Compléments (vitamines B, zinc, acides aminés soufrés) : cures de 2 à 3 mois, 2 à 3 fois par an, hors grossesse et allaitement. Leur efficacité n'est pas prouvée hors carence : on le dit.",
+      "Deux médicaments d'appoint sans ordonnance, déconseillés pendant la grossesse et l'allaitement : Biotine Bayer 5 mg (chute diffuse de l'adulte, 3 comprimés par jour, 6 semaines) et Cystine B6 Bailleul (cheveux et ongles fragiles, 4 comprimés par jour aux repas, 1 mois ; pas en cas de cystinurie).",
+      "Biotine : elle fausse certains dosages sanguins, à la hausse ou à la baisse. Prévenir le laboratoire avant toute prise de sang ; cela vaut pour les compléments « cheveux, peau, ongles » qui en contiennent.",
+      "Gestes qui comptent : séchoir à peine tiède et tenu à distance, pas de lisseur ; pas de chignon serré, de nattes ni d'élastiques qui tirent ; colorations, défrisages et permanentes espacés ; brosse souple.",
+      "Prothèse capillaire (pelade étendue, chimiothérapie) : sur prescription. Depuis le 1er janvier 2026, classe 1 à 350 € sans reste à charge, classe 2 à 700 € sans reste à charge avec un contrat responsable, classe 3 plafonnée à 1 000 €. Trois accessoires par an (turbans, foulards). Vente par des professionnels formés, avec essayage."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Biotine 5 mg",
+       "q": "Chute diffuse de l'adulte, en appoint : 3 comprimés par jour pendant 6 semaines.",
+       "e": "Biotine Bayer"
+      },
+      {
+       "t": "Classique",
+       "n": "Cystine et vitamine B6",
+       "q": "Cheveux et ongles fragiles : 4 comprimés par jour en 2 prises aux repas, 1 mois.",
+       "e": "Cystine B6 Bailleul"
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément cheveux et ongles",
+       "q": "Chute passagère (saison, fatigue, régime) : cure de 2 à 3 mois.",
+       "e": "Forcapil, Cystiphane, Anacaps, Phytophanère"
+      },
+      {
+       "t": "Classique",
+       "n": "Sérum sans rinçage",
+       "q": "Chute du post-partum ou après une chimiothérapie (sérum à la quinine) ; chute hormonale ou héréditaire.",
+       "e": "Klorane sérum à la quinine, René Furterer Triphasic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Minoxidil et finastéride : pièges de délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Minoxidil : sans ordonnance, non remboursable, de 18 à 65 ans. Le 2 % convient à l'homme et à la femme ; le 5 % est réservé à l'homme (chez la femme, poils à distance dans 37 % des cas).",
+      "Dose : 1 ml 2 fois par jour, 2 ml au plus quelle que soit la surface (6 ou 7 pulvérisations par ml selon la marque). Cuir chevelu parfaitement sec, étalement du bout des doigts, lavage des mains.",
+      "Plus de produit ne donne pas plus de cheveux, mais expose à l'hypotension et à la tachycardie.",
+      "Annoncer la chute accrue des 2 à 6 premières semaines. Résultat après 2 à 4 mois ; rien à 4 mois : on arrête. À l'arrêt, retour à l'état antérieur en 3 à 4 mois : c'est un traitement au long cours.",
+      "Hors indication : chute brutale, en plaques, après un accouchement, due à un médicament, cuir chevelu irrité. Aucun autre topique sur le cuir chevelu (corticoïde, trétinoïne).",
+      "Grossesse, allaitement, femme sans contraception : pas de minoxidil.",
+      "Transfert : poils en excès chez le nourrisson au contact de la zone traitée (réversible en quelques mois), pilosité sur d'autres zones par les doigts. Avalé par un enfant : danger cardiaque. Toxique pour chats et chiens : pas d'animal sur l'oreiller, pas de léchage.",
+      "Solution inflammable ; cuir chevelu traité à protéger du soleil (chapeau).",
+      "Finastéride 1 mg en comprimés (homme de 18 à 41 ans) : attestation d'information annuelle, cosignée par le médecin et le patient, exigée avec l'ordonnance à chaque délivrance (voir le module « Médicaments à dispensation particulière »). Humeur dépressive ou idées suicidaires : arrêt et médecin en urgence. Troubles sexuels parfois persistants après l'arrêt.",
+      "Fincrezo, finastéride en spray (liste I, non remboursable, sans attestation) : 1 à 4 pulvérisations une fois par jour, cône plaqué sur le cuir chevelu sec, jamais avec les doigts, 6 heures sans lavage. Effet attendu après 3 à 6 mois.",
+      "Une femme enceinte ou qui peut l'être ne touche ni les comprimés ni le spray de finastéride, ni le cuir chevelu traité par le spray."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Minoxidil 2 % solution",
+       "q": "Alopécie androgénétique modérée de l'homme et de la femme, de 18 à 65 ans.",
+       "e": "Alopexy 2 %, Alostil 2 %"
+      },
+      {
+       "t": "Classique",
+       "n": "Minoxidil 5 % solution ou mousse",
+       "q": "Homme seulement. Mousse : 1 g, soit un demi-bouchon, 2 fois par jour.",
+       "e": "Alopexy 5 %, Alostil 5 %, Minoxidil Bailleul 5 %"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Trois mois avant de juger : ni la peau ni les cheveux ne vont plus vite. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Donner une date de bilan dès la première boîte : 3 mois pour l'acné, 4 mois pour le minoxidil. Le patient prévenu de la poussée ou de la chute du début n'abandonne pas.",
+      "Devant une chute diffuse, remonter 3 mois en arrière : accouchement, fièvre, opération, régime, arrêt de pilule, nouveau médicament.",
+      "Zinc avec une cycline ou du fer : écrire le plan de prise sur la boîte, plus de 2 heures entre les deux.",
+      "Adolescent sous isotrétinoïne, homme sous finastéride : demander comment va le moral, à chaque passage."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Patch hydrocolloïde",
+       "q": "Pour le bouton que l'on ne peut pas s'empêcher de toucher : il absorbe l'exsudat et met la lésion à l'abri des doigts, donc des cicatrices. Pose d'environ 8 heures.",
+       "e": "Effaclar Duo+ M Patch, Urgo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un lycéen de 16 ans, comédons et quelques boutons rouges sur le front et le menton, veut « un traitement fort » vu sur les réseaux.",
+   "reponse": "Acné légère : champ du conseil. Nettoyant sans savon matin et soir, hydratant non comédogène, gel au peroxyde de benzoyle 5 % posé 1 à 5 minutes puis rincé, sur toute la zone. Prévenir : irritation possible au début, serviettes et taies décolorées, écran solaire. Patch hydrocolloïde sur le bouton qu'il triture. Bilan à 4-6 semaines : sans mieux, médecin. Aucun produit des réseaux, et l'isotrétinoïne reste un dernier recours prescrit par un dermatologue."
+  },
+  {
+   "situation": "Une femme de 31 ans perd ses cheveux par poignées, 3 mois après son accouchement. Elle allaite et demande du minoxidil.",
+   "reponse": "Chute passagère probable : elle dure 3 à 4 mois, puis tout repousse. Pas de minoxidil : la chute après un accouchement n'est pas une indication, et il est exclu pendant l'allaitement. Biotine et cystine-B6 sont déconseillées chez la femme qui allaite. Proposer un sérum sans rinçage et les gestes doux (séchoir tiède, pas de coiffure serrée). Fatigue ou chute qui dure au-delà de 4 mois : médecin, pour rechercher un manque de fer."
+  },
+  {
+   "situation": "Un homme de 28 ans vient renouveler son finastéride 1 mg, sans autre document que l'ordonnance, et prend un minoxidil 5 %. Sa compagne est enceinte.",
+   "reponse": "Sans attestation annuelle cosignée, pas de délivrance : on appelle un pharmacien, qui contacte le prescripteur. Sa compagne ne doit pas toucher les comprimés. Minoxidil : 1 ml matin et soir sans dépasser, mains lavées après chaque application, et aucun contact du futur nourrisson avec la zone traitée. Demander comment va le moral : une humeur dépressive impose l'arrêt et un avis médical urgent."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Gel au peroxyde de benzoyle 5 % sans ordonnance (Curaspot) : quel mode d'emploi ?",
+   "choix": [
+    "Laissé toute la nuit, dès 6 ans",
+    "Posé 1 à 5 minutes puis rincé, dès 12 ans",
+    "Posé 30 minutes puis rincé, dès 15 ans",
+    "Appliqué sans rinçage, dès 10 ans"
+   ],
+   "bon": 1,
+   "expl": "C'est un gel à rincer, utilisable à partir de 12 ans, 1 à 2 fois par jour. Sans amélioration après 4 à 6 semaines, on oriente vers le médecin."
+  },
+  {
+   "q": "Un adolescent sous peroxyde de benzoyle : quelle mise en garde est propre à ce produit ?",
+   "choix": [
+    "Il colore les dents en jaune",
+    "Il rend les urines orangées",
+    "Il décolore le linge et les cheveux",
+    "Il tache la peau en brun"
+   ],
+   "bon": 2,
+   "expl": "Taies, serviettes, vêtements, cheveux et sourcils peuvent blanchir : on conseille du linge clair."
+  },
+  {
+   "q": "Comment prendre le gluconate de zinc prescrit avec une cycline ?",
+   "choix": [
+    "Au milieu du repas, avec la cycline",
+    "Au coucher, avec un laitage",
+    "Le matin, avec du pain complet",
+    "À jeun, à plus de 2 heures de la cycline"
+   ],
+   "bon": 3,
+   "expl": "Le zinc se prend à jeun, loin des repas. Il diminue l'absorption des cyclines : plus de 2 heures d'écart, comme avec le fer et le calcium."
+  },
+  {
+   "q": "À quel moment juge-t-on l'efficacité d'un traitement de l'acné ?",
+   "choix": [
+    "Après 3 mois de traitement",
+    "Après 2 semaines de traitement",
+    "Après 12 mois de traitement",
+    "Après 5 jours de traitement"
+   ],
+   "bon": 0,
+   "expl": "Les premiers effets apparaissent vers 4 à 6 semaines et le bilan se fait à 3 mois. Le traitement d'entretien dure ensuite plusieurs mois."
+  },
+  {
+   "q": "À qui peut-on délivrer un minoxidil à 5 % ?",
+   "choix": [
+    "À une femme de 45 ans",
+    "À un adolescent de 16 ans",
+    "À un homme de 30 ans",
+    "À un homme de 70 ans"
+   ],
+   "bon": 2,
+   "expl": "Le 5 % est réservé à l'homme de 18 à 65 ans. Pour la femme adulte, c'est le 2 %, hors grossesse et allaitement."
+  },
+  {
+   "q": "Que faut-il annoncer au patient qui commence le minoxidil ?",
+   "choix": [
+    "Un résultat visible dès la 2e semaine",
+    "Une chute accrue les 2 à 6 premières semaines",
+    "Un arrêt possible après 3 mois sans rechute",
+    "Une dose à doubler si la zone est étendue"
+   ],
+   "bon": 1,
+   "expl": "La chute augmente transitoirement au début. Le résultat s'apprécie après 2 à 4 mois, la dose ne dépasse jamais 2 ml par jour, et l'arrêt ramène à l'état antérieur en 3 à 4 mois."
+  },
+  {
+   "q": "Finastéride 1 mg : que doit présenter le patient avec son ordonnance ?",
+   "choix": [
+    "Un bilan sanguin de moins de 3 mois",
+    "Un carnet de suivi tamponné chaque mois",
+    "Un accord de soins signé une seule fois",
+    "Une attestation d'information annuelle cosignée"
+   ],
+   "bon": 3,
+   "expl": "Depuis le 16 juin 2026, l'attestation d'information, cosignée par le médecin et le patient et valable un an, est exigée à chaque délivrance, en raison des risques psychiatriques et sexuels."
+  },
+  {
+   "q": "Une patiente sous biotine doit faire une prise de sang. Que lui dire ?",
+   "choix": [
+    "De prévenir le laboratoire, car le résultat peut être faussé",
+    "De doubler la dose la veille du prélèvement",
+    "De prendre ses comprimés juste avant le prélèvement",
+    "Rien, la biotine n'a aucun effet sur les analyses"
+   ],
+   "bon": 0,
+   "expl": "La biotine perturbe certains dosages, à la hausse ou à la baisse. Le médecin ou le laboratoire peut demander de l'arrêter avant le prélèvement."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : définition, symptômes et évolution de l'acné",
+   "url": "https://www.ameli.fr/assure/sante/themes/acne/definition-symptomes-evolution"
+  },
+  {
+   "nom": "Assurance maladie : acné, que faire et quand consulter",
+   "url": "https://www.ameli.fr/assure/sante/themes/acne/bons-reflexes-bons-gestes"
+  },
+  {
+   "nom": "Assurance maladie : acné, consultation et traitement",
+   "url": "https://www.ameli.fr/assure/sante/themes/acne/traitement"
+  },
+  {
+   "nom": "Vidal Recommandations : acné (partie en accès libre)",
+   "url": "https://www.vidal.fr/maladies/recommandations/acne-1504.html"
+  },
+  {
+   "nom": "Vidal : les traitements locaux de l'acné",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/acne/medicaments-locaux.html"
+  },
+  {
+   "nom": "Vidal : les traitements de l'acné par voie orale",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/acne/medicaments-oraux.html"
+  },
+  {
+   "nom": "Vidal : les causes de l'acné",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/acne/causes.html"
+  },
+  {
+   "nom": "Vidal : la phytothérapie dans la peau grasse et l'acné",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/acne/phytotherapie-plantes.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Curaspot 5 %, gel",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64401746/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Cutacnyl 5 %, gel",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64600787/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Rubozinc 15 mg, gélule",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63270308/extrait"
+  },
+  {
+   "nom": "ANSM : règles de bon usage de l'isotrétinoïne",
+   "url": "https://ansm.sante.fr/actualites/traitement-contre-lacne-regles-de-bon-usage-de-lisotretinoine-pour-limiter-les-risques"
+  },
+  {
+   "nom": "Vidal : chute de cheveux",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/chute-cheveux-alopecie.html"
+  },
+  {
+   "nom": "Vidal : les chutes de cheveux diffuses",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/chute-cheveux-alopecie/chute-diffuse.html"
+  },
+  {
+   "nom": "Vidal : les chutes de cheveux par plaques",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/chute-cheveux-alopecie/chute-plaques.html"
+  },
+  {
+   "nom": "Vidal : bien traiter ses cheveux pour éviter les chutes",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/chute-cheveux-alopecie/soin-cheveux.html"
+  },
+  {
+   "nom": "Vidal : compléments alimentaires et chute de cheveux",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/chute-cheveux-alopecie/complements-alimentaires.html"
+  },
+  {
+   "nom": "Vidal : les traitements de l'alopécie androgénétique",
+   "url": "https://www.vidal.fr/maladies/peau-cheveux-ongles/chute-cheveux-alopecie/traitements.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Alopexy 2 %, solution",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62725176/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Alopexy 50 mg/ml, solution",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69301899/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Minoxidil Bailleul 5 %, résumé des caractéristiques",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/affichageDoc.php?specid=62182563&typedoc=R"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Alostil 5 %, mousse",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69250554/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Biotine Bayer 5 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66001124/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Cystine B6 Bailleul",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68675328/extrait"
+  },
+  {
+   "nom": "ANSM : finastéride 1 mg, attestation d'information partagée",
+   "url": "https://ansm.sante.fr/actualites/finasteride-1-mg-une-attestation-dinformation-partagee-bientot-necessaire-pour-toute-dispensation"
+  },
+  {
+   "nom": "Ordre des pharmaciens : finastéride 1 mg, attestation nécessaire pour toute dispensation",
+   "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/finasteride-1-mg-une-attestation-d-information-partagee-necessaire-pour-toute-dispensation"
+  },
+  {
+   "nom": "Vidal : Fincrezo, finastéride en spray",
+   "url": "https://www.vidal.fr/actualites/31296-fincrezo-du-finasteride-en-spray-pour-traiter-la-calvitie-masculine.html"
+  },
+  {
+   "nom": "Assurance maladie : prise en charge des perruques et accessoires capillaires",
+   "url": "https://www.ameli.fr/assure/remboursements/rembourse/medicaments-vaccins-dispositifs-medicaux/remboursement-perruques"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Acné et chute de cheveux",
+  "a_retenir": "Acné légère : nettoyant sans savon, hydratant non comédogène, peroxyde de benzoyle 5 % à rincer dès 12 ans (linge décoloré) ou zinc à jeun ; bilan à 3 mois, ni antiseptique ni gommage. | Ordonnance : traitement local le soir, espacé si irritation ; cyclines 3 mois avec écran solaire ; zinc à plus de 2 heures des cyclines, du fer et des repas ; rétinoïdes et cyclines exclus pendant la grossesse. | Cheveux : chute diffuse 3 mois après un déclencheur, repousse en 3 à 4 mois ; minoxidil 1 ml 2 fois par jour (5 % homme seulement, 18 à 65 ans), chute accrue au début, arrêt si rien à 4 mois ; finastéride 1 mg : attestation annuelle.",
+  "orienter": "Médecin si nodules, cicatrices, acné sans mieux à 3 mois ou mal vécue, acné avec cycles irréguliers, chute de cheveux en plaques, brutale ou avec fatigue, patient cardiaque demandant du minoxidil.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
