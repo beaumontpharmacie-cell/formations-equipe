@@ -1,0 +1,241 @@
+{
+ "id": "PA11",
+ "titre": "Fiche huile essentielle : romarin à 1,8-cinéole",
+ "duree": "7 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Identifier le bon chémotype de romarin avant tout conseil : 1,8-cinéole, camphre ou verbénone.",
+  "Proposer le romarin à 1,8-cinéole dans trois situations : digestion et foie, jambes et muscles, bronches et ORL.",
+  "Connaître les précautions : épilepsie, asthme, enfant de moins de 7 ans, usage prolongé."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : chémotype et terrain",
+   "blocs": [
+    {
+     "p": "Le romarin est une plante dont l'huile change beaucoup selon le terroir, la récolte et la distillation. Avant tout conseil, on identifie le chémotype puis on vérifie le terrain."
+    },
+    {
+     "alerte": "Ne pas proposer le romarin",
+     "ul": [
+      "Femme enceinte ou allaitante, nourrisson de moins de 30 mois.",
+      "Patient épileptique ou ayant des antécédents de convulsions.",
+      "Personne allergique à un constituant de l'huile.",
+      "Enfant de moins de 7 ans."
+     ]
+    },
+    {
+     "ul": [
+      "Patient asthmatique : déconseillé.",
+      "Peau réactive : test cutané préalable.",
+      "Usage prolongé par voie orale et diffusion : à éviter."
+     ]
+    },
+    {
+     "cle": "Chémotype d'abord, puis épilepsie, asthme et âge."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les trois chémotypes à ne pas mélanger",
+   "blocs": [
+    {
+     "p": "Le nom accepté aujourd'hui est Salvia rosmarinus Spenn. ; l'ancien nom Rosmarinus officinalis reste souvent écrit sur les flacons. On distille les rameaux ou les parties aériennes fleuries."
+    },
+    {
+     "ul": [
+      "Romarin à 1,8-cinéole : il rend le plus de services et contient moins de cétones que ses deux cousins. C'est celui de cette fiche.",
+      "Romarin à camphre : on le garde pour le massage, et toujours dilué.",
+      "Romarin à verbénone, dit ABV ou romarin de Corse : voie orale possible chez l'adulte, sur une courte durée et avec prudence, jamais chez l'épileptique ou le patient à antécédents convulsifs.",
+      "Sur le bulletin d'analyse, vérifier la part de 1,8-cinéole et, en parallèle, celles du camphre, de la verbénone et de l'acétate de bornyle, ainsi que la charge en cétones."
+     ]
+    },
+    {
+     "cle": "Un romarin sans chémotype précis ne se vend pas."
+    }
+   ]
+  },
+  {
+   "titre": "3. Trois usages et les bonnes associations",
+   "blocs": [
+    {
+     "ul": [
+      "Foie et digestion : tonique hépatique et biliaire, après des excès alimentaires ou à la suite d'un traitement. Les données sont plus empiriques pour l'huile que pour les préparations de phytothérapie. L'associer à l'essence de citron ; pour un soutien hépatobiliaire plus marqué, au romarin à verbénone.",
+      "Jambes et muscles, par voie cutanée : jambes lourdes, inconfort veineux, hémorroïdes, préparation à l'effort, récupération. L'associer au cyprès pour la circulation ; chez le sportif, à la gaulthérie avant l'effort et à la lavande fine après.",
+      "Bronches et ORL : fluidifiant du mucus dans les toux grasses, bronchites, rhinites et sinusites. L'associer à l'eucalyptus radié, en tenant compte du terrain respiratoire.",
+      "Mémoire : une réputation ancienne, mais des données limitées ; ce n'est pas une indication officinale principale."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de romarin à 1,8-cinéole (Salvia rosmarinus)",
+       "q": "Digestion lente, excès alimentaires, jambes lourdes, toux grasse chez l'adulte.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Romarin à 1,8-cinéole et essence de citron",
+       "q": "Excès alimentaires et nausées : le citron digestif complète le romarin hépatobiliaire.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Romarin à 1,8-cinéole et cyprès, en voie cutanée",
+       "q": "Jambes lourdes et inconfort veineux.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Romarin à 1,8-cinéole et eucalyptus radié",
+       "q": "Toux grasse, bronchite, rhinite ou sinusite avec encombrement.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le romarin à 1,8-cinéole aide le foie, les jambes et les bronches, mais pas si vous êtes épileptique, enceinte ou asthmatique, et pas sur une longue durée par la bouche. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Lire le chémotype sur le flacon avant de conseiller.",
+      "Choisir l'association selon l'usage : citron pour la digestion, cyprès pour les jambes, eucalyptus radié pour les bronches.",
+      "Écarter l'épileptique, la femme enceinte ou allaitante et le petit enfant."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un adulte se sent lourd et nauséeux après un week-end de repas copieux, et cherche un coup de pouce naturel.",
+   "reponse": "Proposer le romarin à 1,8-cinéole avec l'essence de citron, courte association en voie orale ou selon la formule choisie, après avoir écarté épilepsie, grossesse et asthme. Rappeler que l'usage prolongé par voie orale est à éviter."
+  },
+  {
+   "situation": "Un patient épileptique voudrait du romarin parce qu'on lui a dit que cette plante aide la mémoire.",
+   "reponse": "Ne pas en proposer : l'épilepsie ou des antécédents de convulsions contre-indiquent l'huile de romarin. De plus, la mémoire n'est pas une indication officinale retenue, les données restent limitées."
+  },
+  {
+   "situation": "Un client apporte un flacon de romarin à camphre pour soulager sa toux grasse.",
+   "reponse": "Ce n'est pas le bon chémotype : le romarin à camphre est réservé au massage dilué. Lui conseiller le romarin à 1,8-cinéole, éventuellement avec l'eucalyptus radié, après les vérifications du terrain."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le nom botanique accepté aujourd'hui pour le romarin officinal ?",
+   "choix": [
+    "Rosmarinus officinalis seulement",
+    "Lavandula rosmarinus",
+    "Salvia rosmarinus Spenn.",
+    "Thymus rosmarinus"
+   ],
+   "bon": 2,
+   "expl": "Le romarin n'est plus classé dans le genre Rosmarinus mais dans Salvia ; l'ancien nom reste fréquent sur les flacons (Moniteur, 2026)."
+  },
+  {
+   "q": "Quel chémotype de romarin est le plus polyvalent ?",
+   "choix": [
+    "À camphre",
+    "À verbénone",
+    "À linalol",
+    "À 1,8-cinéole"
+   ],
+   "bon": 3,
+   "expl": "Le chémotype à 1,8-cinéole offre le plus d'usages et contient moins de cétones (Moniteur, 2026)."
+  },
+  {
+   "q": "Comment utilise-t-on l'huile de romarin à camphre ?",
+   "choix": [
+    "En massage, diluée",
+    "En boisson chaude",
+    "En diffusion longue",
+    "En collyre"
+   ],
+   "bon": 0,
+   "expl": "Le romarin à camphre se limite au massage, avec dilution (Moniteur, 2026)."
+  },
+  {
+   "q": "Que faut-il éviter avec le romarin à verbénone ?",
+   "choix": [
+    "La voie orale chez l'adulte",
+    "Les patients épileptiques ou à antécédents convulsifs",
+    "Le massage dilué",
+    "Les adultes qui font du sport"
+   ],
+   "bon": 1,
+   "expl": "Elle se prend par voie orale chez l'adulte, brièvement et avec précaution, en évitant l'épileptique ou le patient à antécédents convulsifs (Moniteur, 2026)."
+  },
+  {
+   "q": "Avec quelle huile associe-t-on le romarin pour la digestion ?",
+   "choix": [
+    "Le cyprès",
+    "La gaulthérie",
+    "L'eucalyptus radié",
+    "L'essence de citron"
+   ],
+   "bon": 3,
+   "expl": "L'essence de citron complète l'action du romarin, notamment par ses effets antinauséeux (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle huile s'associe au romarin pour les jambes lourdes ?",
+   "choix": [
+    "Le cyprès",
+    "La menthe poivrée",
+    "Le ravintsara",
+    "La lavande aspic"
+   ],
+   "bon": 0,
+   "expl": "Le cyprès soutient la circulation veineuse et allège les jambes lourdes (Moniteur, 2026)."
+  },
+  {
+   "q": "Que dit le Moniteur de l'usage du romarin pour la mémoire ?",
+   "choix": [
+    "C'est la première indication officinale",
+    "Il est prouvé chez tous les adultes",
+    "Il est réservé aux enfants",
+    "Les données sont limitées, ce n'est pas une indication principale"
+   ],
+   "bon": 3,
+   "expl": "Quelques travaux suggèrent un effet sur l'éveil, mais les données limitées ne permettent pas d'en faire une indication principale (Moniteur, 2026)."
+  },
+  {
+   "q": "Quel âge minimal faut-il respecter avec l'huile de romarin ?",
+   "choix": [
+    "Pas avant 7 ans",
+    "Pas avant 30 mois seulement",
+    "Pas avant 3 mois",
+    "Aucun âge minimal"
+   ],
+   "bon": 0,
+   "expl": "L'huile est à éviter chez l'enfant de moins de 7 ans, et contre-indiquée chez le nourrisson de moins de 30 mois (Moniteur, 2026)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Romarin à 1,8-cinéole, les vertus d'une huile essentielle polyvalente (28/11/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/aromatherapie/romarin-a-18-cineole-les-vertus-dune-huile-essentielle-polyvalente"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le romarin (01/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-romarin"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Fiche huile essentielle : romarin à 1,8-cinéole",
+  "a_retenir": "Vérifier le chémotype : 1,8-cinéole (polyvalent), camphre (massage dilué seulement), verbénone ou ABV (orale brève chez l'adulte). | Trois usages : foie et digestion (avec le citron), jambes et muscles (avec le cyprès), bronches et ORL (avec l'eucalyptus radié). | Jamais chez l'épileptique, la femme enceinte ou allaitante, le nourrisson de moins de 30 mois ; éviter avant 7 ans, chez l'asthmatique, et l'usage prolongé par voie orale.",
+  "orienter": "Symptômes digestifs, circulatoires ou respiratoires qui persistent ou s'aggravent : avis du médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

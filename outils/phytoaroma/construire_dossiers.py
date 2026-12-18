@@ -50,7 +50,7 @@ def construire(arts, mod):
     cand.sort(key=lambda x: x[1]['date'], reverse=True)
     sortie, total, retenus = [], 0, []
     for s, a in cand:
-        corps = a['corps'][:LIMITE_CORPS]
+        corps = a['corps'][:mod.get('limite_corps', LIMITE_CORPS)]
         bloc = '### %s\n- Date : %s%s\n- Lien : %s\n- Score : %d\n\n%s\n\n---\n' % (a['titre'], a['date'], '', a['lien'], s, corps)
         if total + len(bloc) > LIMITE_DOSSIER: break
         sortie.append(bloc); total += len(bloc); retenus.append((a['date'], a['titre'], a['lien'], False))

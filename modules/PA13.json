@@ -1,0 +1,251 @@
+{
+ "id": "PA13",
+ "titre": "Fiche huile essentielle : gaulthérie",
+ "duree": "7 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Expliquer pourquoi la gaulthérie agit comme une aspirine aromatique par voie cutanée, et pourquoi on évite la voie orale.",
+  "Proposer la gaulthérie dans les douleurs aiguës musculaires, tendineuses et articulaires, avec la bonne association.",
+  "Écarter les patients sous anticoagulant, allergiques aux salicylés ou à l'aspirine, et respecter la durée maximale."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : salicylés et anticoagulants",
+   "blocs": [
+    {
+     "p": "La gaulthérie contient surtout du salicylate de méthyle, un dérivé salicylé. Les contre-indications sont donc celles des salicylés."
+    },
+    {
+     "alerte": "Ne pas proposer la gaulthérie",
+     "ul": [
+      "Patient allergique aux dérivés salicylés ou à l'aspirine.",
+      "Patient avec un trouble de la coagulation ou sous traitement anticoagulant.",
+      "Femme enceinte ou allaitante, nourrisson de moins de 30 mois, patient épileptique.",
+      "Enfant de moins de 7 ans."
+     ]
+    },
+    {
+     "ul": [
+      "Patient asthmatique : déconseillé.",
+      "Peau réactive : test cutané au pli du coude, et dilution plus forte.",
+      "Pas sous un collant, un bas de contention ou un pansement occlusif.",
+      "Éviter la voie orale et la diffusion."
+     ]
+    },
+    {
+     "cle": "Allergie à l'aspirine, anticoagulant, grossesse : on ne propose pas la gaulthérie."
+    }
+   ]
+  },
+  {
+   "titre": "2. Pourquoi une aspirine aromatique",
+   "blocs": [
+    {
+     "p": "Deux huiles se rencontrent : la gaulthérie couchée, de Chine, et la gaulthérie odorante, du Népal. Leur composition et leurs propriétés sont les mêmes, avec plus de 98 % de salicylate de méthyle. L'écorce de bouleau (Betula lenta) est une équivalente, à plus de 90 %."
+    },
+    {
+     "ul": [
+      "Après absorption par la peau, le salicylate de méthyle devient de l'acide salicylique, responsable de l'effet antalgique, anti-inflammatoire et rubéfiant.",
+      "Comme l'aspirine, il bloque les enzymes COX, mais de façon réversible : l'action anticoagulante est moins marquée et la tolérance digestive meilleure.",
+      "Il dilate localement les vaisseaux et donne une sensation de chaleur qui soulage et facilite la circulation.",
+      "La voie orale à très faible dose reste marginale : le rapport efficacité-toxicité est moins favorable que par voie cutanée.",
+      "Dans de nombreux baumes et gels chauffants, le principe actif est en général synthétique."
+     ]
+    },
+    {
+     "cle": "Peau seulement : la gaulthérie se masse, elle ne s'avale pas."
+    }
+   ]
+  },
+  {
+   "titre": "3. Quand la proposer et avec quoi",
+   "blocs": [
+    {
+     "ul": [
+      "Douleur aiguë : entorse, tendinite, douleurs musculaires et articulaires, sciatique, lombalgie, canal carpien, hernie discale, épine calcanéenne.",
+      "Rubéfiant : préparation des muscles à l'effort et douleur musculotendineuse après l'effort.",
+      "En massage, mélangée à une huile végétale de calophylle ou d'arnica qui la dilue. Pure, elle est possible chez le sportif ou l'arthrosique si l'effet chauffant est bien toléré.",
+      "Durée : de 1 à 4 semaines au maximum en continu, en phase aiguë.",
+      "Association rapide : gaulthérie et eucalyptus citronné, très employée par les kinésithérapeutes et les sportifs.",
+      "Pour prolonger l'effet dans les poussées d'arthrose : un sesquiterpène comme le gingembre, l'ylang-ylang ou le chanvre.",
+      "Après l'effort : romarin à 1,8-cinéole avec la gaulthérie, dilués dans une cuillère à café d'huile d'arnica.",
+      "Après la phase aiguë : encens ou genévrier prennent le relais, pour entretenir."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de gaulthérie, à diluer dans l'huile de calophylle ou d'arnica",
+       "q": "Entorse, tendinite, douleurs aiguës musculaires et articulaires de l'adulte.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Gaulthérie associée à l'eucalyptus citronné",
+       "q": "Douleur musculaire, tendineuse ou ligamentaire qu'on veut calmer vite.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Gaulthérie associée au romarin à 1,8-cinéole, dans de l'huile d'arnica",
+       "q": "Muscles fatigués après un effort, récupération.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Gels articulaires aux huiles essentielles et aux plantes",
+       "q": "Confort des articulations : formules prêtes à l'emploi qui associent huiles essentielles et plantes.",
+       "e": "Chondrostéo+, Chondro-Aid Flash, VoltaNatura, Puressentiel Gel Pure Heat"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La gaulthérie est une aspirine à frictionner : elle soulage vite une douleur aiguë pendant quelques semaines au plus, mais pas si vous prenez un anticoagulant ou si vous êtes allergique à l'aspirine. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander les traitements en cours et l'allergie à l'aspirine avant tout.",
+      "Diluer dans de l'huile d'arnica ou de calophylle, faire un test au pli du coude, ne pas occlure.",
+      "Limiter la durée de 1 à 4 semaines, puis passer à un relais plus doux."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un sportif adulte s'est tordu la cheville récemment et veut une huile essentielle pour la douleur.",
+   "reponse": "Après avoir vérifié qu'il n'est pas sous anticoagulant ni allergique à l'aspirine, proposer la gaulthérie avec l'eucalyptus citronné, diluées dans l'huile d'arnica, en massage doux. Test cutané au pli du coude. La durée en phase aiguë reste de 1 à 4 semaines."
+  },
+  {
+   "situation": "Un patient sous anticoagulant souffre d'une tendinite à l'épaule et réclame la gaulthérie qu'il a vue chez un voisin.",
+   "reponse": "Ne pas la proposer : l'huile est contre-indiquée en cas de traitement anticoagulant. Orienter vers son médecin ou son kinésithérapeute et lui proposer une autre solution locale qui ne contient pas de salicylés."
+  },
+  {
+   "situation": "Une cliente allergique à l'aspirine souffre du dos et veut un gel naturel chauffant.",
+   "reponse": "Vérifier la composition : l'allergie aux salicylés et à l'aspirine contre-indique la gaulthérie. Lui demander de ne pas utiliser de gel qui en contient et de demander un conseil adapté à son médecin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel composé domine l'huile essentielle de gaulthérie ?",
+   "choix": [
+    "Le linalol",
+    "Le salicylate de méthyle",
+    "Le 1,8-cinéole",
+    "Le limonène"
+   ],
+   "bon": 1,
+   "expl": "Les deux gaulthéries contiennent plus de 98 % de salicylate de méthyle (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle voie d'administration privilégie-t-on avec la gaulthérie ?",
+   "choix": [
+    "La voie orale",
+    "La diffusion",
+    "La voie cutanée diluée, en massage",
+    "L'inhalation"
+   ],
+   "bon": 2,
+   "expl": "Elle se masse sur la peau, après dilution dans l'huile de calophylle ou d'arnica ; on évite la voie orale et la diffusion (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle durée d'usage continu maximale en phase aiguë ?",
+   "choix": [
+    "De 1 à 4 semaines",
+    "De 3 à 4 mois",
+    "1 jour seulement",
+    "Aucune limite"
+   ],
+   "bon": 0,
+   "expl": "En usage aigu, la gaulthérie s'emploie de 1 à 4 semaines au maximum en continu (Moniteur, 2025)."
+  },
+  {
+   "q": "Quel patient ne doit pas recevoir de gaulthérie ?",
+   "choix": [
+    "Un sportif sans traitement",
+    "Un patient sous anticoagulant",
+    "Un adulte qui a mal au dos",
+    "Un adulte qui a une tendinite"
+   ],
+   "bon": 1,
+   "expl": "L'huile est contre-indiquée en cas de trouble de la coagulation ou de traitement anticoagulant, et d'allergie aux salicylés (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle huile s'associe à la gaulthérie en massage pour une douleur aiguë ?",
+   "choix": [
+    "La lavande fine",
+    "L'essence de citron",
+    "Le ravintsara",
+    "L'eucalyptus citronné"
+   ],
+   "bon": 3,
+   "expl": "Gaulthérie et eucalyptus citronné, diluées dans l'huile de calophylle ou d'arnica, donnent des résultats rapides (Moniteur, 2025)."
+  },
+  {
+   "q": "Quel mode d'application faut-il éviter avec la gaulthérie ?",
+   "choix": [
+    "Un massage léger",
+    "Un massage avec de l'huile d'arnica",
+    "Un pansement occlusif ou un bas de contention",
+    "Un massage avant l'effort"
+   ],
+   "bon": 2,
+   "expl": "Ne pas l'utiliser sous des collants ou des bas de contention, ni sous un pansement occlusif (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle huile peut prendre le relais après la phase aiguë ?",
+   "choix": [
+    "Le genévrier ou l'encens",
+    "Le ravintsara",
+    "L'eucalyptus radié",
+    "La menthe poivrée"
+   ],
+   "bon": 0,
+   "expl": "Une huile antalgique douce comme l'encens ou le genévrier peut remplacer la gaulthérie en phase d'entretien (Moniteur, 2025)."
+  },
+  {
+   "q": "Que se passe-t-il quand le salicylate de méthyle traverse la peau ?",
+   "choix": [
+    "Il reste inchangé dans les vaisseaux",
+    "Il devient du limonène",
+    "Il se transforme en acide salicylique",
+    "Il se transforme en camphre"
+   ],
+   "bon": 2,
+   "expl": "Il est transformé en acide salicylique, responsable de l'effet antalgique, anti-inflammatoire et rubéfiant (Moniteur, 2025)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : L'huile essentielle de gaulthérie pour les douleurs aiguës (29/07/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/aromatherapie/lhuile-essentielle-de-gaultherie-pour-les-douleurs-aigues"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Cahier Conseil L'arthrose, 5/6 Phytothérapie et aromathérapie (09/02/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/formation/cahiers-formation/cahiers-conseil/larthrose/5-6-phytotherapie-et-aromatherapie-soulager-larthrose-par-les-plantes"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Douleurs musculaires, les solutions à l'officine (09/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/douleurs-musculaires-les-solutions-a-lofficine"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Fiche huile essentielle : gaulthérie",
+  "a_retenir": "Gaulthérie = salicylate de méthyle, une aspirine aromatique : en massage dilué dans l'huile d'arnica ou de calophylle, pas par voie orale, pas sous pansement occlusif. | Douleurs aiguës (entorse, tendinite, lombalgie, sciatique) pendant 1 à 4 semaines au maximum ; avec l'eucalyptus citronné pour aller vite, encens ou genévrier ensuite. | Jamais chez le patient sous anticoagulant, allergique aux salicylés ou à l'aspirine, la femme enceinte ou allaitante, l'épileptique, le nourrisson de moins de 30 mois ; pas avant 7 ans.",
+  "orienter": "Douleur qui persiste au-delà de 4 semaines, gonflement important ou patient dans une situation contre-indiquée : avis du médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

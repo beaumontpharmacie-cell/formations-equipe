@@ -1,0 +1,244 @@
+{
+ "id": "PA10",
+ "titre": "Fiche huile essentielle : cyprès",
+ "duree": "7 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Proposer le cyprès comme alternative naturelle dans la toux sèche et irritative, seul ou en synergie.",
+  "Respecter la précaution hormonale : antécédents de cancer hormonodépendant, et savoir proposer le pin sylvestre à la place.",
+  "Adapter la voie d'administration à l'âge et au terrain du patient."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : terrain et âge",
+   "blocs": [
+    {
+     "p": "Le cyprès toujours vert est efficace sur la toux sèche, mais trois points l'excluent chez certains patients."
+    },
+    {
+     "alerte": "Ne pas proposer le cyprès",
+     "ul": [
+      "Femme enceinte ou allaitante, nourrisson de moins de 30 mois, patient épileptique.",
+      "Femme ayant des antécédents personnels ou familiaux de cancers hormonodépendants, du sein notamment : par précaution, le Synadiet conseille de l'éviter. En cas de doute, le pin sylvestre est l'alternative.",
+      "Patient asthmatique : déconseillé."
+     ]
+    },
+    {
+     "ul": [
+      "Enfant de moins de 7 ans : éviter la voie orale ; voie cutanée ou diffusion possibles dès 30 mois.",
+      "Peau réactive : test cutané préalable."
+     ]
+    },
+    {
+     "cle": "Hormonal, asthme, âge : trois questions avant de proposer le cyprès."
+    }
+   ]
+  },
+  {
+   "titre": "2. Pourquoi le cyprès soulage la toux sèche",
+   "blocs": [
+    {
+     "p": "Cupressus sempervirens, le cyprès toujours vert, est un arbre du bassin méditerranéen. L'huile est distillée à partir des rameaux, et non des cônes."
+    },
+    {
+     "ul": [
+      "Effet antitussif marqué : la fréquence et l'intensité de la toux diminuent progressivement.",
+      "Effet sur les muqueuses bronchiques : il les décongestionne et favorise leur réparation.",
+      "Indiqué dans la toux sèche d'irritation, la toux du fumeur, la toux coqueluchoïde, la toux résiduelle après une grippe ou un Covid-19, et la congestion nasale en inhalation.",
+      "Tonique veineux : jambes lourdes, hémorroïdes, varicosités.",
+      "Le pin sylvestre est très proche ; le sapin baumier et le sapin de Sibérie lui ressemblent, avec des esters antispasmodiques en plus."
+     ]
+    },
+    {
+     "p": "Sur le flacon : cyprès, Cupressus sempervirens, rameaux, France ou Espagne, riche en α-pinène, δ3-carène et cédrol."
+    },
+    {
+     "cle": "Cyprès pour la toux sèche : calmer la toux, protéger la muqueuse."
+    }
+   ]
+  },
+  {
+   "titre": "3. Quelle association pour quelle toux",
+   "blocs": [
+    {
+     "ul": [
+      "Toux quinteuse ou qui traîne après une infection : cyprès et épinette noire en parts égales, ou sapin baumier de Sibérie, pour l'action antispasmodique.",
+      "Toux mixte ou grasse en plus : ajouter l'eucalyptus radié ou globuleux, ou le myrte rouge.",
+      "Toux d'origine infectieuse : ajouter le ravintsara ou le niaouli, ou l'arbre à thé ou le thym à linalol.",
+      "Voie orale : 1 goutte de cyprès et 1 goutte d'épinette noire sur un comprimé neutre, 4 fois par jour pendant 7 jours.",
+      "Voie cutanée : mélanger 5 gouttes de chaque huile à 20 gouttes d'huile végétale de macadamia, ou à du gel d'aloe vera ; appliquer 4 fois par jour pendant 7 jours."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de cyprès toujours vert (rameaux)",
+       "q": "Toux sèche et irritative de l'adulte ; jambes lourdes par voie cutanée.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Cyprès associé à l'épinette noire ou au sapin baumier de Sibérie",
+       "q": "Toux quinteuse ou résiduelle qui persiste après une infection.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de pin sylvestre",
+       "q": "Alternative au cyprès en cas d'antécédent hormonodépendant ou de doute.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle d'eucalyptus radié",
+       "q": "À ajouter quand la toux est grasse ou mixte.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le cyprès calme la toux sèche qui irrite, pendant 7 jours au plus, sauf si vous avez un antécédent de cancer hormonodépendant : dans ce cas, on prend le pin sylvestre. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Poser la question hormonale avant de vendre du cyprès.",
+      "Associer l'épinette noire à parts égales quand la toux est quinteuse ou résiduelle.",
+      "Ne pas dépasser la durée de 7 jours sans réévaluation."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un fumeur adulte tousse sans cracher depuis la fin d'une grippe et réclame quelque chose de naturel qui calme la toux.",
+   "reponse": "Après les questions de terrain, proposer le cyprès avec l'épinette noire à parts égales, sur un comprimé neutre, 4 fois par jour pendant 7 jours. Si la toux persiste après ce délai, il faut un avis médical."
+  },
+  {
+   "situation": "Une femme dont la mère a eu un cancer du sein demande une huile essentielle pour sa toux sèche.",
+   "reponse": "Éviter le cyprès, par précaution devant un antécédent familial de cancer hormonodépendant. Proposer le pin sylvestre, très proche, et lui conseiller de montrer l'ordonnance habituelle à son médecin si la toux dure."
+  },
+  {
+   "situation": "Le père d'un enfant de moins de 7 ans voudrait lui donner du cyprès sur un sucre contre la toux sèche.",
+   "reponse": "Pas de voie orale avant 7 ans. Le cyprès peut s'employer par voie cutanée diluée ou en diffusion dès 30 mois, si l'enfant n'est ni épileptique ni asthmatique. En dessous de 30 mois, ne rien proposer et orienter."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Pour quelle toux l'huile essentielle de cyprès est-elle surtout indiquée ?",
+   "choix": [
+    "La toux grasse du matin",
+    "La toux sèche et d'irritation",
+    "La toux avec fièvre élevée",
+    "La toux des allergiques"
+   ],
+   "bon": 1,
+   "expl": "Son effet antitussif en fait un bon choix pour les toux sèches d'irritation (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle partie de l'arbre fournit l'huile essentielle de cyprès ?",
+   "choix": [
+    "Les cônes",
+    "Les racines",
+    "Les fleurs",
+    "Les rameaux"
+   ],
+   "bon": 3,
+   "expl": "L'huile est extraite des rameaux, et non des cônes (Moniteur, 2025)."
+  },
+  {
+   "q": "Quel patient doit éviter le cyprès par précaution ?",
+   "choix": [
+    "Une femme avec un antécédent personnel ou familial de cancer hormonodépendant",
+    "Un adulte enrhumé sans autre maladie",
+    "Un fumeur sans antécédent",
+    "Un adulte qui tousse la nuit"
+   ],
+   "bon": 0,
+   "expl": "Le Synadiet recommande d'éviter le cyprès devant un antécédent personnel ou familial de cancer hormonodépendant (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle huile propose-t-on en cas de doute sur le terrain hormonal ?",
+   "choix": [
+    "L'eucalyptus radié",
+    "Le pin sylvestre",
+    "Le citron",
+    "La menthe poivrée"
+   ],
+   "bon": 1,
+   "expl": "Le pin sylvestre, très proche, est une alternative pertinente en cas de doute (Moniteur, 2025)."
+  },
+  {
+   "q": "Avec quelle huile associe-t-on le cyprès pour une toux résiduelle ?",
+   "choix": [
+    "Le citron",
+    "La lavande fine",
+    "L'épinette noire",
+    "Le romarin"
+   ],
+   "bon": 2,
+   "expl": "L'épinette noire, riche en acétate de bornyle, apporte l'action antispasmodique pour les toux quinteuses ou résiduelles (Moniteur, 2025)."
+  },
+  {
+   "q": "Pendant combien de jours applique-t-on la synergie cyprès et épinette noire ?",
+   "choix": [
+    "7 jours",
+    "7 semaines",
+    "3 mois",
+    "1 jour"
+   ],
+   "bon": 0,
+   "expl": "La synergie s'utilise pendant 7 jours, 4 fois par jour (Moniteur, 2025)."
+  },
+  {
+   "q": "Avant quel âge évite-t-on la voie orale avec le cyprès ?",
+   "choix": [
+    "Avant 30 mois",
+    "Avant 12 ans",
+    "Avant 7 ans",
+    "Avant 3 ans"
+   ],
+   "bon": 2,
+   "expl": "La voie orale est à éviter chez l'enfant de moins de 7 ans ; la voie cutanée ou la diffusion sont possibles dès 30 mois (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle autre indication le cyprès a-t-il par voie cutanée ?",
+   "choix": [
+    "Les jambes lourdes",
+    "Les migraines",
+    "Les aphtes",
+    "L'eczéma"
+   ],
+   "bon": 0,
+   "expl": "Tonique veineux, il est aussi indiqué dans les jambes lourdes, les hémorroïdes et les varicosités (Moniteur, 2025)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de cyprès, très efficace sur la toux sèche (06/04/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/huile-essentielle-de-cypres-tres-efficace-sur-la-toux-seche"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'Aromathérapie de l'hiver (04/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/aromatherapie/laromatherapie-de-lhiver"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Fiche huile essentielle : cyprès",
+  "a_retenir": "Toux sèche et d'irritation (fumeur, résiduelle après grippe) : cyprès seul ou en parts égales avec l'épinette noire, 4 fois par jour pendant 7 jours. | Antécédent personnel ou familial de cancer hormonodépendant : éviter le cyprès, proposer le pin sylvestre. | Pas de voie orale avant 7 ans ; jamais chez la femme enceinte ou allaitante, le nourrisson de moins de 30 mois, l'épileptique ; déconseillé à l'asthmatique.",
+  "orienter": "Toux qui persiste au-delà de 7 jours ou qui s'aggrave : avis du médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

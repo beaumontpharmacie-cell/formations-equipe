@@ -1,0 +1,247 @@
+{
+ "id": "PA14",
+ "titre": "Fiche huile essentielle : camomille noble",
+ "duree": "7 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Ne pas confondre la camomille noble (camomille romaine) avec la matricaire, qui a un niveau de preuve plus élevé.",
+  "Proposer la camomille noble dans le stress, l'agitation, le sommeil et les spasmes digestifs fonctionnels, en rappelant ses preuves limitées.",
+  "Connaître les associations utiles et les précautions d'emploi."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : âge, terrain et allergies",
+   "blocs": [
+    {
+     "p": "La camomille noble est douce, mais elle reste une huile essentielle : on vérifie le terrain avant de la proposer."
+    },
+    {
+     "alerte": "Ne pas proposer la camomille noble",
+     "ul": [
+      "Femme enceinte ou allaitante.",
+      "Nourrisson de moins de 30 mois.",
+      "Patient épileptique.",
+      "Patient allergique à un constituant de l'huile."
+     ]
+    },
+    {
+     "ul": [
+      "Enfant de moins de 7 ans : à éviter.",
+      "Patient asthmatique : déconseillé.",
+      "Peau réactive ou terrain atopique : test cutané ou de tolérance préalable."
+     ]
+    },
+    {
+     "cle": "Âge, grossesse, épilepsie, allergie : quatre vérifications avant tout."
+    }
+   ]
+  },
+  {
+   "titre": "2. Camomille noble ou matricaire",
+   "blocs": [
+    {
+     "p": "La camomille noble, Chamaemelum nobile, aussi appelée camomille romaine, appartient aux astéracées. L'ancien nom Anthemis nobilis se rencontre encore. On distille les sommités fleuries."
+    },
+    {
+     "ul": [
+      "Composition dominée par des esters, en particulier des angélates, rares parmi les huiles essentielles. Quelques travaux expérimentaux suggèrent une action sur le système nerveux central, sans preuve clinique claire.",
+      "La matricaire, Chamomilla recutita, est une autre camomille. Elle contient surtout de l'α-bisabolol et du chamazulène, a un profil anti-inflammatoire et allergique, et un niveau de preuve nettement plus élevé, avec des monographies officielles et des essais cliniques.",
+      "Les effets anxiolytiques étudiés en phytothérapie concernent surtout les flavonoïdes des infusions et extraits, documentés pour la matricaire, et pas seulement l'huile.",
+      "Une norme ISO propre à l'huile de camomille noble, la 24600:2025, contrôle son authenticité ; le bulletin d'analyse du fournisseur précise la composition."
+     ]
+    },
+    {
+     "cle": "Camomille noble pour le stress et les spasmes ; matricaire pour l'inflammation et l'allergie."
+    }
+   ]
+  },
+  {
+   "titre": "3. Quand la proposer et avec quoi",
+   "blocs": [
+    {
+     "p": "Son évaluation est limitée, mais l'huile garde une grande réputation d'usage chez les praticiens. À présenter honnêtement : un soutien traditionnel, pas un traitement prouvé."
+    },
+    {
+     "ul": [
+      "Système nerveux : nervosité, anxiété, agitation, hypersensibilité émotionnelle, difficultés d'endormissement et réveils nocturnes, stress lié à certains sevrages.",
+      "Digestion : spasmes et inconforts abdominaux fonctionnels, par une action sur les fibres musculaires lisses.",
+      "Peau : démangeaisons, urticaire, peaux réactives, eczéma, inconforts allergiques comme le rhume des foins.",
+      "Pour renforcer l'effet calmant et le sommeil : le petit grain bigaradier ou la lavande fine, dont l'acétate de linalyle est un ester voisin.",
+      "Pour l'agitation nerveuse : le basilic tropical.",
+      "Pour les spasmes digestifs et douleurs de cycle : l'estragon.",
+      "Pour un terrain allergique ou cutané : la matricaire, par voie cutanée diluée ou par voie orale."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de camomille noble (Chamaemelum nobile)",
+       "q": "Nervosité, difficultés d'endormissement, spasmes digestifs fonctionnels chez l'adulte.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Camomille noble associée au petit grain bigaradier ou à la lavande fine",
+       "q": "Pour renforcer l'effet calmant et favoriser le sommeil.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Camomille noble associée à l'estragon",
+       "q": "Spasmes digestifs, douleurs abdominales fonctionnelles.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de matricaire",
+       "q": "Terrain allergique, peau réactive ou inflammation cutanée, avec un profil mieux documenté.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La camomille noble est une huile douce pour calmer la nervosité et le ventre, qui repose sur l'usage plus que sur des preuves solides : on fait un test sur la peau, et pas si vous êtes enceinte, épileptique ou asthmatique. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Ne pas la confondre avec la matricaire : les preuves ne sont pas les mêmes.",
+      "Associer lavande fine ou petit grain pour le sommeil, estragon pour les spasmes.",
+      "Dire clairement que le niveau de preuve est limité."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente adulte, tendue par le travail, s'endort mal et se réveille la nuit. Elle voudrait essayer la camomille noble.",
+   "reponse": "Écarter grossesse, épilepsie et asthme, puis proposer la camomille noble avec la lavande fine ou le petit grain bigaradier, en précisant que son efficacité repose surtout sur l'usage traditionnel. Si l'insomnie persiste, orienter vers le médecin."
+  },
+  {
+   "situation": "Un patient demande si l'huile de camomille noble vaut l'huile de matricaire pour son eczéma allergique.",
+   "reponse": "Non : la matricaire, riche en α-bisabolol et chamazulène, a un profil anti-inflammatoire et allergique mieux documenté. Pour une peau atopique, proposer d'abord la matricaire, avec test cutané, et orienter si l'eczéma s'étend."
+  },
+  {
+   "situation": "Un parent voudrait donner de la camomille noble à son enfant de moins de 7 ans, très agité le soir.",
+   "reponse": "Pas d'huile essentielle de camomille noble avant 7 ans. Proposer des gestes simples pour le coucher et, si le problème dure, l'avis du médecin ou du pédiatre."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le nom latin de la camomille noble ?",
+   "choix": [
+    "Chamomilla recutita",
+    "Matricaria chamomilla",
+    "Anthemis arvensis",
+    "Chamaemelum nobile"
+   ],
+   "bon": 3,
+   "expl": "La camomille noble est Chamaemelum nobile ; l'ancien nom Anthemis nobilis se rencontre encore (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle famille de molécules domine l'huile de camomille noble ?",
+   "choix": [
+    "Les esters, dont les angélates",
+    "Les cétones",
+    "Les phénols",
+    "Les coumarines"
+   ],
+   "bon": 0,
+   "expl": "Son profil est dominé par les esters, en particulier les angélates (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle camomille a le niveau de preuve le plus élevé ?",
+   "choix": [
+    "La camomille noble",
+    "La matricaire",
+    "Les deux, de façon égale",
+    "Aucune des deux"
+   ],
+   "bon": 1,
+   "expl": "La matricaire fait l'objet de monographies officielles et d'études cliniques ; la camomille noble reste peu étudiée (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle est l'orientation principale de la camomille noble ?",
+   "choix": [
+    "Les infections de la gorge",
+    "Les jambes lourdes",
+    "Le stress et les spasmes fonctionnels",
+    "Les nausées de la route"
+   ],
+   "bon": 2,
+   "expl": "Son tropisme clinique est centré sur le stress, le sommeil et les spasmes fonctionnels (Moniteur, 2026)."
+  },
+  {
+   "q": "Avec quelle huile renforce-t-on l'effet calmant ?",
+   "choix": [
+    "Le romarin",
+    "Le cyprès",
+    "La gaulthérie",
+    "La lavande fine"
+   ],
+   "bon": 3,
+   "expl": "Le petit grain bigaradier et la lavande fine apportent de l'acétate de linalyle, qui renforce l'effet calmant (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle huile s'associe à la camomille noble dans les spasmes digestifs ?",
+   "choix": [
+    "L'estragon",
+    "L'eucalyptus radié",
+    "Le citron",
+    "Le ravintsara"
+   ],
+   "bon": 0,
+   "expl": "L'estragon est un complément classique dans les spasmes digestifs et douleurs abdominales fonctionnelles (Moniteur, 2026)."
+  },
+  {
+   "q": "À partir de quel âge peut-on proposer la camomille noble ?",
+   "choix": [
+    "Dès 12 mois",
+    "Dès 30 mois seulement",
+    "Pas avant 7 ans",
+    "Dès la naissance"
+   ],
+   "bon": 2,
+   "expl": "À éviter avant 7 ans, et contre-indiquée chez les nourrissons de moins de 30 mois (Moniteur, 2026)."
+  },
+  {
+   "q": "Que faire sur un terrain atopique ?",
+   "choix": [
+    "Un test de tolérance cutanée",
+    "Appliquer sans test",
+    "Doubler la dose",
+    "Faire une cure prolongée"
+   ],
+   "bon": 0,
+   "expl": "Chez les sujets allergiques ou à terrain atopique, on réalise un test de tolérance cutanée (Moniteur, 2026)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de camomille noble, une référence pour les troubles nerveux (23/08/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/aromatherapie/huile-essentielle-de-camomille-noble-une-reference-pour-les-troubles-nerveux"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les camomilles (19/01/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-camomilles"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Fiche huile essentielle : camomille noble",
+  "a_retenir": "Camomille noble (Chamaemelum nobile, esters) pour le stress, le sommeil et les spasmes digestifs ; preuves limitées, à dire clairement ; matricaire pour l'inflammation et l'allergie. | Associations : lavande fine ou petit grain bigaradier pour renforcer l'effet calmant, estragon pour les spasmes digestifs. | Jamais chez la femme enceinte ou allaitante, le nourrisson de moins de 30 mois, l'épileptique, l'allergique à un constituant ; à éviter avant 7 ans ; déconseillé à l'asthmatique.",
+  "orienter": "Insomnie, anxiété ou douleurs abdominales qui persistent ou s'aggravent : avis du médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

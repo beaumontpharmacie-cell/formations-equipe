@@ -240,6 +240,86 @@
    "requete": "grippe|fievre|sureau|cypres|saule|reine-des-pres|toux de l.enfant|nourrisson|pelargonium|antitussif|ravintsara|niaouli|eucalyptus|enfant",
    "maxi_articles": 9,
    "statut": "fait (PA07, 18/12/2026)"
+  },
+  {
+   "slug": "he-ravintsara",
+   "rang": 31,
+   "titre": "Fiche huile essentielle : ravintsara",
+   "type": "fiche",
+   "requete": "ravintsara|camphrier|eucalyptus radie|antiviral",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA08, 18/12/2026)"
+  },
+  {
+   "slug": "he-niaouli",
+   "rang": 32,
+   "titre": "Fiche huile essentielle : niaouli",
+   "type": "fiche",
+   "requete": "niaouli|gomenol|antiviral|cicatris",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA09, 18/12/2026)"
+  },
+  {
+   "slug": "he-cypres",
+   "rang": 33,
+   "titre": "Fiche huile essentielle : cyprès",
+   "type": "fiche",
+   "requete": "cypres|toux seche|antitussif|irritative",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA10, 18/12/2026)"
+  },
+  {
+   "slug": "he-romarin-cineole",
+   "rang": 34,
+   "titre": "Fiche huile essentielle : romarin à 1,8-cinéole",
+   "type": "fiche",
+   "requete": "romarin|digestion|hepat|biliaire",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA11, 18/12/2026)"
+  },
+  {
+   "slug": "he-citron",
+   "rang": 35,
+   "titre": "Fiche huile essentielle : essence de citron",
+   "type": "fiche",
+   "requete": "essence de citron|citron\\b|nausee|vomissement|mal des transports",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA12, 18/12/2026)"
+  },
+  {
+   "slug": "he-gaultherie",
+   "rang": 36,
+   "titre": "Fiche huile essentielle : gaulthérie",
+   "type": "fiche",
+   "requete": "gaultheri|salicyl|douleur musculaire|douleur articulaire|massage",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA13, 18/12/2026)"
+  },
+  {
+   "slug": "he-camomille-noble",
+   "rang": 37,
+   "titre": "Fiche huile essentielle : camomille noble",
+   "type": "fiche",
+   "requete": "camomille noble|camomille romaine|anthemis|nervosit|anxi",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA14, 18/12/2026)"
+  },
+  {
+   "slug": "he-helichryse",
+   "rang": 38,
+   "titre": "Fiche huile essentielle : hélichryse italienne",
+   "type": "fiche",
+   "requete": "helichryse|hematome|ecchymose|contusion|traumatolog|cicatri",
+   "maxi_articles": 5,
+   "limite_corps": 24000,
+   "statut": "fait (PA15, 18/12/2026)"
   }
  ]
 }
