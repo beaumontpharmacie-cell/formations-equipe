@@ -122,10 +122,13 @@
       "Douleur du mamelon, crevasse : corriger d'abord la prise du sein (bouche grande ouverte sur une large part de l'aréole) et la position. Pour interrompre une tétée, glisser le petit doigt au coin de la bouche du bébé.",
       "Lanoline : Vidal (décembre 2026) la déconseille. Elle fait écran au lait et à la salive du bébé, qui protègent le mamelon. À ne plus proposer par réflexe.",
       "Bout de sein en silicone : pas une réponse de première intention. La prise du sein se corrige avec une sage-femme ou une consultante.",
+      "Crevasse installée, le temps que la prise du sein soit corrigée : compresse hydrogel (effet frais) ou coquillage d'allaitement entre deux tétées. Ils soulagent, ils ne remplacent pas la correction.",
+      "Fuites de lait : coussinets changés dès qu'ils sont humides. Un mamelon qui macère cicatrise mal ; Vidal demande d'éviter cette humidité prolongée.",
       "Engorgement : sein chaud, tendu, douloureux, parfois un peu de fièvre, après des tétées sautées ou espacées, un sevrage, une reprise du travail, un soutien-gorge serré.",
       "Engorgement, la règle : vider le sein. Tétées à la demande, expression manuelle ou tire-lait. Chaud juste avant ou pendant, froid entre deux.",
       "Cataplasme d'argile ou feuille de chou froide : 20 à 30 minutes, 3 à 4 fois par jour. Paracétamol si besoin.",
       "Mastite : on n'arrête pas l'allaitement, on draine le sein et on consulte tôt.",
+      "Tisanes et compléments « allaitement » (fenouil, anis vert, fenugrec) : demande fréquente, à ne pas mettre en avant. L'Agence européenne du médicament ne recommande pas le fenouil pendant l'allaitement, et l'Anses déconseille les compléments au fenugrec (avis de novembre 2025). Ce qui augmente le lait : des tétées ou des tirages plus fréquents.",
       "Bébé allaité : vitamine D et vitamine K en solution buvable, prescrites par le médecin."
      ]
     },
@@ -141,7 +144,7 @@
        "t": "Naturel",
        "n": "Argile verte en cataplasme froid",
        "q": "Engorgement : 20 à 30 minutes, 3 à 4 fois par jour, en dehors des tétées.",
-       "e": ""
+       "e": "Argiletz (cataplasme à découper, pâte)"
       },
       {
        "t": "Classique",
@@ -153,7 +156,25 @@
        "t": "Matériel",
        "n": "Tire-lait électrique en location",
        "q": "Engorgement, reprise du travail, relance de la lactation : sur ordonnance d'un médecin ou d'une sage-femme.",
-       "e": ""
+       "e": "Medela Symphony, Lansinoh"
+      },
+      {
+       "t": "Matériel",
+       "n": "Compresses hydrogel pour mamelons",
+       "q": "Crevasse douloureuse : effet frais entre deux tétées, en attendant que la prise du sein soit corrigée.",
+       "e": "Medela, Lansinoh Soothies"
+      },
+      {
+       "t": "Matériel",
+       "n": "Coquillages d'allaitement, coupelles recueil-lait",
+       "q": "Mamelon irrité par le frottement du soutien-gorge : portés entre les tétées, ils l'isolent du tissu.",
+       "e": "Irreversible, Medela"
+      },
+      {
+       "t": "Matériel",
+       "n": "Coussinets d'allaitement, jetables ou lavables",
+       "q": "Fuites de lait : à changer dès qu'ils sont humides, pour éviter la macération.",
+       "e": "Lansinoh, Medela Safe & Dry"
       }
      ]
     }
@@ -174,6 +195,16 @@
       "Congélateur à -18 °C : 4 mois. Pas dans le compartiment à glaçons ; récipient rempli aux trois quarts, daté.",
       "Décongélation au réfrigérateur, au moins 6 heures avant. Lait décongelé : à utiliser dans les 24 heures, jamais recongelé. On n'ajoute pas de lait frais à un lait congelé.",
       "Réchauffage au bain-marie ou au chauffe-biberon, jamais au micro-ondes ; à boire dans la demi-heure. Transport : sac isotherme avec pack de froid, 1 heure au plus."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Sachets de conservation et sacoche isotherme",
+       "q": "Mère qui tire son lait : un sachet daté par recueil, transport au froid 1 heure au plus.",
+       "e": "Medela, Lansinoh"
+      }
      ]
     },
     {
@@ -229,7 +260,7 @@
        "t": "Matériel",
        "n": "Kit de téterelles à la bonne taille",
        "q": "Douleur ou crevasse chez une mère qui tire son lait : la taille dépend du mamelon et change en cours d'allaitement. Pris en charge à l'achat une fois tous les 6 mois.",
-       "e": ""
+       "e": "Medela PersonalFit, Lansinoh"
       }
      ]
     }
@@ -416,6 +447,18 @@
   {
    "nom": "Anses : recueil, conservation et transport du lait maternel (guide du ministère de la Santé et de la Société française de pédiatrie)",
    "url": "https://www.anses.fr/system/files/NUT-fi-GuideLaitBebe.pdf"
+  },
+  {
+   "nom": "Anses : avis du 6 novembre 2025 sur les compléments alimentaires au fenugrec et l'allaitement",
+   "url": "https://www.anses.fr/system/files/NUT2025-SA-0064.pdf"
+  },
+  {
+   "nom": "Agence européenne du médicament : monographie du fruit de fenouil amer (révision 1, 2024)",
+   "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-foeniculum-vulgare-miller-subsp-vulgare-var-vulgare-fructus-revision-1_en.pdf"
+  },
+  {
+   "nom": "Vidal : fenouil (phytothérapie)",
+   "url": "https://www.vidal.fr/parapharmacie/phytotherapie-plantes/fenouil-foeniculum-vulgare.html"
   }
  ],
  "carte": {
