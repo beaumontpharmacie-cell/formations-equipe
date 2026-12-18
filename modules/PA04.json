@@ -1,0 +1,330 @@
+{
+ "id": "PA04",
+ "titre": "Défenses naturelles et hiver",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller un produit pour les défenses ou un début de rhume.",
+  "Dire honnêtement ce que valent l'échinacée, le zinc, l'ail et la gelée royale.",
+  "Donner la dose, la durée de cure et le moment pour chacun.",
+  "Repérer les interactions : immunosuppresseurs, anticoagulants, ritonavir, cyclines.",
+  "Alerter sur la confusion entre ail des ours et colchique."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "À l'arrivée de l'hiver, la demande est large et les produits très différents. Trois questions avant de choisir."
+    },
+    {
+     "ol": [
+      "Le terrain immunitaire : l'échinacée n'est pas recommandée en cas de maladie auto-immune ou de greffe, car son effet immunostimulant probable peut réduire l'efficacité des immunosuppresseurs.",
+      "Les médicaments : l'ail demande de la prudence avec les anticoagulants oraux et les antiagrégants, et il est contre-indiqué avec le ritonavir. Les sels de zinc diminuent l'absorption des cyclines, des fluoroquinolones, du calcium et du fer.",
+      "L'âge et la situation : l'ail est déconseillé pendant la grossesse et l'allaitement, et avant 12 ans pour le rhume. L'échinacée, elle, n'a pas de contre-indication de grossesse ou d'allaitement, mais elle est contre-indiquée avant 12 mois et sans posologie établie avant 12 ans."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Rhume qui persiste au-delà de 10 jours avec l'échinacée.",
+      "Rhume sous ail qui ne s'améliore pas après 1 semaine.",
+      "Usage cutané de l'échinacée sans amélioration après 1 semaine, ou signes d'infection."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : le terrain immunitaire, les médicaments, l'âge."
+    }
+   ]
+  },
+  {
+   "titre": "2. Ce que valent les preuves : à dire honnêtement",
+   "blocs": [
+    {
+     "p": "Aucun de ces produits ne prévient à coup sûr le rhume. Le niveau de preuve diffère selon le produit."
+    },
+    {
+     "ul": [
+      "Échinacée : l'Agence européenne des médicaments reconnaît l'intérêt du jus des parties aériennes d'échinacée pourpre, en prévention à court terme et dans le traitement des refroidissements. Les études cliniques se contredisent, en partie parce que les préparations diffèrent (espèce, partie de la plante, extrait, dosage).",
+      "Zinc : une analyse Cochrane de 34 essais contre placebo conclut qu'il pourrait raccourcir un rhume, avec un faible niveau de preuve, mais qu'il ne prévient pas le rhume.",
+      "Ail : les études sur le rhume sont peu concluantes, entre absence d'effet et symptômes moins sévères. Son usage reste traditionnel dans cette indication.",
+      "Gelée royale : proposée en cas de fatigue ou de convalescence, mais aucune étude clinique ne soutient ses propriétés et aucune allégation ne lui est reconnue."
+     ]
+    },
+    {
+     "alerte": "La phrase à éviter",
+     "ul": [
+      "« Ça empêche d'attraper un rhume » : faux pour le zinc, et incertain pour les autres.",
+      "Mieux vaut annoncer : un coup de pouce, avec un essai court et un arrêt si aucun effet."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Quel produit pour quel profil",
+   "blocs": [
+    {
+     "ul": [
+      "Rhume qui démarre chez un adolescent, un adulte ou une personne âgée : échinacée dès les premiers symptômes, éventuellement avec du zinc.",
+      "Prévention de saison chez un adulte sans trouble immunitaire : échinacée, sans dépasser 8 semaines d'utilisation continue.",
+      "Fatigue avec convalescence : gelée royale en cure, en vérifiant l'absence d'allergie aux produits de la ruche.",
+      "Terrain à risque de carence en zinc (alimentation pauvre en produits animaux, grossesse, maladie inflammatoire de l'intestin, surpoids, âge, diabète, alcoolisme chronique) : un apport en zinc a du sens ; les signes d'un déficit sont peu spécifiques (infections plus fréquentes, fatigue, chute de cheveux).",
+      "Tout public : sommeil, activité physique modérée et régulière. Le sport soutient l'immunité à raison de 3 à 5 séances par semaine, mais un effort long et intense augmente le risque d'infections ORL dans les heures ou jours suivants."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Doses et durée : ce qu'il faut préciser",
+   "blocs": [
+    {
+     "ul": [
+      "Échinacée pourpre, jus frais stabilisé des parties aériennes : de 1,5 à 4,5 ml, deux prises par jour, pour la prévention à court terme et le rhume.",
+      "Échinacée à feuilles étroites, racines : tisane à 1 g de racines pour 150 ml d'eau, infusée 10 minutes, 3 fois par jour ; ou poudre à 500 mg jusqu'à 3 fois par jour. Dès les premiers symptômes.",
+      "Zinc : à distance des repas pour une meilleure biodisponibilité. La dose maximale autorisée dans les compléments est de 15 mg par jour ; pour l'adulte, les apports recommandés sont de 9,4 à 14 mg pour un homme, de 7,5 à 11 mg pour une femme.",
+      "Ail, extrait sec, pour un rhume dès 12 ans : de 100 à 200 mg par prise, à raison d'une ou deux prises quotidiennes, pendant 1 semaine au maximum.",
+      "Gelée royale fraîche : de 0,5 à 1 g par jour chez l'adulte (150 à 500 mg si lyophilisée), cure de 2 à 4 semaines en général, sans dépasser 2 g par jour ; pas avant 6 ans."
+     ]
+    },
+    {
+     "alerte": "Zinc : ne pas cumuler",
+     "ul": [
+      "Déconseiller la prise de plusieurs compléments qui contiennent du zinc ou d'autres antioxydants.",
+      "À fortes doses et sans déficit, les antioxydants pourraient avoir une action pro-oxydante."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Jus frais stabilisé d'échinacée pourpre",
+       "q": "Rhume débutant et prévention à court terme, dès l'adolescence ; vérifier l'allergie aux astéracées et le terrain immunitaire.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Racine d'échinacée à feuilles étroites (tisane ou poudre)",
+       "q": "Alternative pour le rhume dès les premiers symptômes ; même vérifications.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément de zinc, 15 mg par jour au maximum",
+       "q": "Terrain à risque de carence ; espacer des repas et des cyclines, du calcium et du fer.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Gelée royale française fraîche, en pot ou en ampoules",
+       "q": "Fatigue de saison ou convalescence ; à conserver au réfrigérateur.",
+       "e": "Ballot-Flurin, Propolia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Ail : un usage encadré et une alerte de saison",
+   "blocs": [
+    {
+     "p": "L'ail comme plante médicinale n'a rien d'anodin, et sa cueillette sauvage peut tuer."
+    },
+    {
+     "ul": [
+      "Ail en complément (Allium sativum) : odeur marquée de l'haleine et de la peau, possibles douleurs abdominales, ballonnements, vertiges, maux de tête. Allergie parfois sévère, croisée avec l'oignon et la tulipe.",
+      "Risque de saignement : interrompre l'ail 7 jours avant une opération ; prudence avec les anticoagulants et les antiagrégants.",
+      "Ail des ours : entre 2020 et 2022, 28 intoxications ont été recensées, avec un pic en avril ; deux personnes sont décédées. La cause : la confusion avec les feuilles de colchique, que l'on mange en pesto, en salade ou en quiche."
+     ]
+    },
+    {
+     "alerte": "Ail des ours ou colchique",
+     "ul": [
+      "L'ail des ours exhale une odeur d'ail caractéristique quand on froisse la feuille. Celle de la colchique est plus rigide, charnue, à bout arrondi, et semble sortir directement du sol.",
+      "Photographier la cueillette ; arrêter de manger si le goût est amer ou désagréable.",
+      "Des symptômes digestifs dans les heures qui suivent : contacter un centre antipoison ou un médecin sans attendre.",
+      "Les antivitamines K et les macrolides augmentent fortement le risque d'intoxication grave."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Les produits de défense donnent un coup de pouce, ils ne protègent pas : on vérifie les médicaments, on fait une cure courte, et un rhume qui traîne plus de 10 jours se montre au médecin. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Choisir une préparation précise d'échinacée (espèce, partie de la plante, forme) plutôt qu'un nom générique.",
+      "Vérifier les interactions avant de vendre ail, zinc ou échinacée.",
+      "Rappeler l'hygiène de vie : sommeil et activité physique modérée, régulière."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient greffé, sous immunosuppresseur, demande de l'échinacée pour éviter les rhumes cet hiver.",
+   "reponse": "À ne pas délivrer : les échinacées ne sont pas recommandées en cas de greffe ou de maladie auto-immune, car leur effet immunostimulant probable peut réduire l'efficacité des immunosuppresseurs. Proposer l'avis du médecin et les mesures d'hygiène de vie."
+  },
+  {
+   "situation": "Une femme enceinte, enrhumée depuis peu, veut de l'ail en extrait pour soigner son rhume.",
+   "reponse": "L'ail est déconseillé pendant la grossesse et l'allaitement. L'échinacée n'a pas de contre-indication de grossesse : jus frais stabilisé d'échinacée pourpre, de 1,5 à 4,5 ml, deux prises par jour, après avoir vérifié l'absence d'allergie aux astéracées. Avis médical si le rhume dure plus de 10 jours."
+  },
+  {
+   "situation": "Un patient sous anticoagulant oral, opéré prochainement, réclame de l'ail en complément pour ses défenses.",
+   "reponse": "Prudence : l'ail augmente le temps de saignement et doit être interrompu 7 jours avant une opération. Avec un anticoagulant oral, mieux vaut ne pas le proposer. Orienter vers le médecin ou le pharmacien référent, et proposer des mesures d'hygiène de vie."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Chez quel patient l'échinacée n'est-elle pas recommandée ?",
+   "choix": [
+    "Un adulte enrhumé sans traitement",
+    "Une femme qui allaite",
+    "Un adolescent en bonne santé",
+    "Un patient greffé sous immunosuppresseur"
+   ],
+   "bon": 3,
+   "expl": "Les échinacées ne sont pas recommandées en cas de maladie auto-immune ou de greffe : elles peuvent diminuer l'efficacité des immunosuppresseurs (Moniteur, 2023). Pas de contre-indication pendant la grossesse ni l'allaitement."
+  },
+  {
+   "q": "Quelle durée maximale d'utilisation continue de l'échinacée en prévention des pathologies saisonnières ?",
+   "choix": [
+    "8 semaines",
+    "3 jours",
+    "4 mois",
+    "1 an"
+   ],
+   "bon": 0,
+   "expl": "En prévention, on ne dépasse pas 8 semaines d'utilisation continue (Moniteur, 2023)."
+  },
+  {
+   "q": "À partir de quel âge l'ail est-il proposé pour le rhume ?",
+   "choix": [
+    "3 ans",
+    "6 ans",
+    "12 ans",
+    "18 ans"
+   ],
+   "bon": 2,
+   "expl": "L'extrait sec d'ail est proposé pour le rhume à partir de 12 ans (Moniteur, 2023). Il est déconseillé pendant la grossesse et l'allaitement."
+  },
+  {
+   "q": "Combien de jours avant une opération faut-il interrompre l'ail ?",
+   "choix": [
+    "2 jours",
+    "15 jours",
+    "7 jours",
+    "30 jours"
+   ],
+   "bon": 2,
+   "expl": "L'ail doit être interrompu 7 jours avant une opération, en raison d'un risque augmenté de saignement postopératoire (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle est la dose maximale de zinc autorisée dans les compléments alimentaires ?",
+   "choix": [
+    "5 mg par jour",
+    "30 mg par jour",
+    "15 mg par jour",
+    "50 mg par jour"
+   ],
+   "bon": 2,
+   "expl": "La dose journalière maximale autorisée dans les compléments est de 15 mg (Moniteur, 2024)."
+  },
+  {
+   "q": "Un patient prend une cycline et veut du zinc. Que retenir ?",
+   "choix": [
+    "Aucune précaution n'est nécessaire",
+    "Les sels de zinc peuvent diminuer l'absorption de la cycline",
+    "Le zinc renforce l'effet de la cycline",
+    "Le zinc est interdit avec tout antibiotique"
+   ],
+   "bon": 1,
+   "expl": "Les sels de zinc peuvent diminuer l'absorption des cyclines, des fluoroquinolones, du calcium et du fer : espacer les prises (Moniteur, 2024)."
+  },
+  {
+   "q": "Que conclut l'analyse Cochrane de 34 études sur le zinc et le rhume ?",
+   "choix": [
+    "Il prévient le rhume de façon fiable",
+    "Il pourrait raccourcir un rhume, sans prévenir le rhume",
+    "Il est inefficace dans tous les cas",
+    "Il aggrave les symptômes du rhume"
+   ],
+   "bon": 1,
+   "expl": "Le zinc pourrait réduire la durée du rhume, avec un faible niveau de preuve, mais n'a pas d'effet sur sa prévention (Moniteur, 2024)."
+  },
+  {
+   "q": "Que dire sur le sport et l'immunité ?",
+   "choix": [
+    "Un effort long et intense protège le mieux",
+    "Il faut s'arrêter dès l'automne",
+    "Seule la compétition stimule l'immunité",
+    "Un effort modéré et régulier aide, un effort long et intense expose aux infections"
+   ],
+   "bon": 3,
+   "expl": "Un exercice modéré et régulier (3 à 5 séances par semaine) aide l'immunité ; l'effort long et intense accroît le risque d'infections ORL dans les heures ou jours suivants (Moniteur, 2025)."
+  },
+  {
+   "q": "Comment distinguer l'ail des ours de la colchique à la cueillette ?",
+   "choix": [
+    "Par la couleur du bulbe",
+    "Par la hauteur de la plante",
+    "Par l'odeur d'ail au froissement des feuilles",
+    "Par le goût sucré des feuilles"
+   ],
+   "bon": 2,
+   "expl": "Les feuilles d'ail des ours exhalent une odeur d'ail au froissage, pas celles de la colchique. Un goût amer ou désagréable impose d'arrêter (Moniteur, 2023)."
+  },
+  {
+   "q": "Au-delà de combien de jours de rhume sous échinacée un avis médical est-il nécessaire ?",
+   "choix": [
+    "10 jours",
+    "2 jours",
+    "3 jours",
+    "4 jours"
+   ],
+   "bon": 0,
+   "expl": "Un rhume qui persiste au-delà de 10 jours sous échinacée impose un avis médical (Moniteur, 2023)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Le sport renforce-t-il vraiment l'immunité ? (28/02/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-sport-renforce-t-il-vraiment-limmunite"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le zinc (21/09/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-zinc-3"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La gelée royale (29/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-gelee-royale"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les échinacées (27/09/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-echinacees"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'ail (09/09/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lail"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Cueillette d'ail des ours, confusions à risque mortel (20/04/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cueillette-dail-des-ours-confusions-a-risque-mortel"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Défenses naturelles et hiver",
+  "a_retenir": "Échinacée : pas en cas de greffe ou de maladie auto-immune ; 8 semaines maximum en prévention ; avis médical si le rhume dépasse 10 jours. | Zinc : 15 mg par jour au maximum dans les compléments, à distance des repas et des cyclines ; il peut raccourcir un rhume, sans le prévenir. | Ail : dès 12 ans pour le rhume, arrêt 7 jours avant une opération ; ail des ours et colchique : l'odeur d'ail au froissage les distingue.",
+  "orienter": "Rhume qui dure plus de 10 jours, ou terrain immunitaire fragile : avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
