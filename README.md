@@ -61,6 +61,8 @@ Conséquences pratiques :
 
 ## Phytoaroma (modules PA01, PA02…)
 
+Affichage : les modules PAxx ont leur propre encart « Phytoaroma » sur l'accueil (progression, « Continuer », liste filtrée sur la rubrique Phytoaroma). Ils restent hors du décompte « Conseils comptoir » ; une recherche (par exemple « valériane ») les retrouve. Le code est dans `index.html` (fonction `estPA`).
+
 Modules de phytothérapie, d'aromathérapie et de produits naturels, rangés dans le groupe « Phytoaroma » de `modules/ordre.json` (en dernier, pour ne pas changer les coefficients de points des autres groupes). Même format que les Conseils comptoir, avec en plus une section « Avant de conseiller » (bloc alerte obligatoire).
 
 La matière vient du Moniteur des pharmacies (onglet Santé naturelle). Le texte des articles est protégé : il reste sur le PC du titulaire et n'est jamais publié ici. Ce dépôt ne contient que les outils et le plan.

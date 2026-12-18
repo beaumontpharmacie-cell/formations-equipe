@@ -297,7 +297,7 @@ main,#niveau,#qui{max-width:1040px!important}
 const D = {};
 const DEPUIS_RAPPEL = /[?&]src=rappel/.test(location.search);
 if (DEPUIS_RAPPEL) { try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {} }
-const VERSION = '17/12/2026 à 00h07'; // version du code de la page, identique à version.json (outils/version.py)
+const VERSION = '18/12/2026 à 10h28'; // version du code de la page, identique à version.json (outils/version.py)
 const CLE = 'winpilot_vus';
 let vus = {};
 try { vus = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) { vus = {}; }
@@ -745,10 +745,11 @@ function carteFormation(f, rang) {
 // Carte « Prochaine étape » : la première formation pas encore faite, dans l'ordre du parcours.
 function vueAccueil() {
   let p = ''; try { p = localStorage.getItem('winpilot_prenom') || ''; } catch (e) {}
-  const nW = D.formations.filter(f => vus[f.id]).length, nC = Object.keys(D.modules).filter(reussi).length, nA = D.actus.filter(a => !vus[a.id] && recent(a)).length;
-  const tW = D.formations.length, tC = Object.keys(D.modules).length;
+  const idsC = Object.keys(D.modules).filter(i => !estPA(i)), idsP = Object.keys(D.modules).filter(estPA);
+  const nW = D.formations.filter(f => vus[f.id]).length, nC = idsC.filter(reussi).length, nP = idsP.filter(reussi).length, nA = D.actus.filter(a => !vus[a.id] && recent(a)).length;
+  const tW = D.formations.length, tC = idsC.length, tP = idsP.length;
   const sW = D.formations.filter(f => !REJETS.includes(f.id) && !vus[f.id]).sort((a, b) => a.priorite - b.priorite || rangDe(a.id) - rangDe(b.id))[0];
-  const sC = CC_ORDRE.find(i => D.modules[i] && !reussi(i));
+  const sC = CC_ORDRE.find(i => D.modules[i] && !estPA(i) && !reussi(i)), sP = CC_ORDRE.find(i => D.modules[i] && estPA(i) && !reussi(i));
   const titreW = f => { const t = D.tutos[f.id]; return t ? t.texte.split('\n')[0].replace(/^#\s*/, '').replace(/^\S+\s+[–-]\s+/, '') : f.ressource; };
   const barre = (n, t) => '<div class="barre"><div style="width:' + Math.round(100 * n / t) + '%"></div></div>';
   vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2></div><div id="zj">' + blocJour(false) + '</div><div id="zr">' + blocRappel() + '</div>' +
@@ -759,7 +760,11 @@ function vueAccueil() {
     '<div class="acc"><span class="et">Santé</span><h3>Conseils comptoir</h3><p>Bien conseiller le patient : ' + tC + ' formations avec quiz, des plus courantes aux plus rares.</p>' + barre(nC, tC) +
       '<p class="mini">' + nC + ' quiz réussi' + (nC > 1 ? 's' : '') + ' sur ' + tC + '</p>' +
       (sC ? '<button class="btn" data-suitec="' + esc(sC) + '">Continuer : ' + esc(D.modules[sC].titre) + '</button>' : '') +
-      '<button class="btn clair" data-onglet="conseils">Tous les conseils comptoir</button></div>' +
+      '<button class="btn clair" data-cc="1">Tous les conseils comptoir</button></div>' +
+    (tP ? '<div class="acc"><span class="et">Naturel</span><h3>Phytoaroma</h3><p>Phytothérapie, aromathérapie et produits naturels : ' + tP + ' formation' + (tP > 1 ? 's' : '') + ' avec quiz, pour le bon conseil au comptoir.</p>' + barre(nP, tP) +
+      '<p class="mini">' + nP + ' quiz réussi' + (nP > 1 ? 's' : '') + ' sur ' + tP + '</p>' +
+      (sP ? '<button class="btn" data-suitec="' + esc(sP) + '">Continuer : ' + esc(D.modules[sP].titre) + '</button>' : '') +
+      '<button class="btn clair" data-phyto="1">Toutes les formations Phytoaroma</button></div>' : '') +
     '<div class="tuiles"><button class="tuile" data-onglet="actus"><b>' + nA + '</b><span>nouveauté' + (nA > 1 ? 's' : '') + ' cette semaine</span></button>' +
       '<button class="tuile" data-onglet="videos"><b>' + (D.videos.length + D.resumes.length) + '</b><span>vidéos et résumés</span></button></div>';
 }
@@ -844,12 +849,12 @@ function listerActus() {
   }).join('') || '<p class="note">Aucune information ne correspond.</p>';
 }
 function suiteConseils() {
-  const id = CC_ORDRE.find(i => D.modules[i] && !reussi(i));
+  const id = CC_ORDRE.find(i => D.modules[i] && !reussi(i) && (etatC.rub === 'Phytoaroma') === estPA(i));
   return id ? carteSuite(D.modules[id].titre, 'Formation de ' + D.modules[id].duree + ' avec quiz', 'data-suitec', id) : '';
 }
 function vueConseils() {
   const rubs = [...new Set(D.conseils.map(c => c.rubrique))];
-  vue.innerHTML = '<div class="intro"><h2>Conseils comptoir</h2><p>' + Object.keys(D.modules).length + ' formations santé avec quiz : bien conseiller le patient au comptoir. Elles ne remplacent ni l\'avis d\'un pharmacien ni les recommandations officielles.</p><p class="aut">Pour apprendre à utiliser le logiciel, voir l\'onglet <span class="lien" data-onglet="formations">Winpharma</span>.</p></div>' +
+  vue.innerHTML = '<div class="intro"><h2>Conseils comptoir</h2><p>' + Object.keys(D.modules).filter(i => !estPA(i)).length + ' formations santé avec quiz : bien conseiller le patient au comptoir. Elles ne remplacent ni l\'avis d\'un pharmacien ni les recommandations officielles.</p><p class="aut">Pour apprendre à utiliser le logiciel, voir l\'onglet <span class="lien" data-onglet="formations">Winpharma</span>.' + (Object.keys(D.modules).some(estPA) ? ' Les conseils sur les plantes et les huiles essentielles sont dans <span class="lien" data-phyto="1">Phytoaroma</span>.' : '') + '</p></div>' +
     suiteConseils() + '<div id="zj">' + blocJour(true) + '</div><input type="search" id="qc" placeholder="Chercher : otite, pilule, zona…" value="' + esc(etatC.q) + '">' +
     '<div class="filtres"><select id="rubc"><option value="">Toutes les rubriques</option>' +
     rubs.map(c => '<option' + (c === etatC.rub ? ' selected' : '') + '>' + esc(c) + '</option>').join('') + '</select></div>' +
@@ -867,6 +872,7 @@ function vueConseils() {
 }
 // Ordre d'apparition : du plus courant au comptoir au plus rare (l'intervention pharmaceutique est un cas à part, en dernier).
 let CC_ORDRE = [], CC_GROUPES = []; // remplis par installer() à partir de modules/ordre.json
+const estPA = id => /^PA\d+$/.test(id); // modules Phytoaroma : leur propre encart sur l'accueil, listés par la rubrique « Phytoaroma »
 // Texte cherchable d'une formation : la fiche, puis tout le module (sections, produits, cas au comptoir).
 const INDEX_C = {};
 function texteConseil(c) {
@@ -879,7 +885,7 @@ function texteConseil(c) {
 function listerConseils() {
   const mots = norm(etatC.q).split(/\s+/).filter(Boolean);
   const tete = c => mots.every(m => texteConseil(c)[0].includes(m));
-  const r = D.conseils.filter(c => (!etatC.rub || c.rubrique === etatC.rub) &&
+  const r = D.conseils.filter(c => (!etatC.rub || c.rubrique === etatC.rub) && (etatC.rub || mots.length || !estPA(c.id)) &&
     mots.every(m => texteConseil(c)[0].includes(m) || texteConseil(c)[1].includes(m)));
   document.getElementById('comptec').textContent = r.length + ' formation' + (r.length > 1 ? 's' : '');
   const rk = id => { const i = CC_ORDRE.indexOf(id); return i < 0 ? 999 : i; };
@@ -1017,11 +1023,13 @@ function vueSuivi() {
   const p1 = D.formations.filter(f => f.priorite === 1 && !REJETS.includes(f.id)).sort((a, b) => rangDe(a.id) - rangDe(b.id));
   const n1 = p1.filter(f => vus[f.id]).length, n = D.formations.filter(f => vus[f.id]).length;
   const pc = x => Math.round(100 * x);
-  const nm = Object.keys(D.modules).filter(reussi).length, tm = Object.keys(D.modules).length, r = rangAff(), dp = detailPoints();
+  const idC = Object.keys(D.modules).filter(i => !estPA(i)), idP = Object.keys(D.modules).filter(estPA);
+  const nm = idC.filter(reussi).length, tm = idC.length, nph = idP.filter(reussi).length, tph = idP.length, r = rangAff(), dp = detailPoints();
   vue.innerHTML = '<h3>Mon niveau</h3><div class="badges">' + NIV.map((x, k) => '<div class="badge' + (k <= r ? ' on' : '') + '">' + med(k) + x[2] + '<br>' + x[0] + ' points et +</div>').join('') + '</div>' +
-    '<p><b>' + Math.round(points()) + ' points</b> : ' + Math.round(dp.f) + ' en formations Winpharma, ' + Math.round(dp.q) + ' en quiz Conseils comptoir, ' + Math.round(dp.j) + ' avec la séance du jour.</p>' +
+    '<p><b>' + Math.round(points()) + ' points</b> : ' + Math.round(dp.f) + ' en formations Winpharma, ' + Math.round(dp.q) + ' en quiz santé, ' + Math.round(dp.j) + ' avec la séance du jour.</p>' +
     '<details><summary>Comment sont comptés les points ?</summary><ul class="note"><li>Plus une formation est importante et complexe, plus elle rapporte : le nombre de points est indiqué sur chaque formation.</li><li>Un quiz rapporte selon votre note, pas en tout ou rien : sous 50 % de bonnes réponses, rien ; à 100 %, le maximum.</li><li>Chaque nouvelle tentative rapporte un peu moins, et des réponses données en quelques secondes seulement comptent pour moitié.</li><li>Votre meilleur score est toujours conservé.</li><li>Dans la séance du jour, la question du jour juste rapporte 2 points, plus 0,5 par jour de série consécutif (4 au maximum) ; la question à revoir et la phrase du jour rapportent 1 point chacune.</li><li>Un joker par semaine sauve votre série après un ou deux jours sans séance.</li><li>Votre niveau ne redescend jamais. Ce niveau est personnel : il n\'y a aucun classement.</li></ul></details>' +
     '<h3>Quiz Conseils comptoir réussis</h3><div class="barre"><div style="width:' + pc(nm / (tm || 1)) + '%"></div></div><p>' + nm + ' sur ' + tm + '</p>' +
+    (tph ? '<h3>Quiz Phytoaroma réussis</h3><div class="barre"><div style="width:' + pc(nph / tph) + '%"></div></div><p>' + nph + ' sur ' + tph + '</p>' : '') +
     '<h3>Formations prioritaires</h3><div class="barre"><div style="width:' + pc(n1 / (p1.length || 1)) + '%"></div></div><p>' + n1 + ' vues sur ' + p1.length + '</p>' +
     '<h3>Toutes les formations</h3><div class="barre"><div style="width:' + pc(n / (D.formations.length || 1)) + '%"></div></div><p>' + n + ' vues sur ' + D.formations.length + '</p>' +
     '<p class="note">' + (D.cfg && D.cfg.url ? 'Suivi enregistré sous le prénom : ' + esc(prenom || '(non renseigné)') : 'Ce suivi est enregistré sur cet appareil uniquement.') + '</p>' + (D.cfg && D.cfg.url ? '<button class="btn clair" data-prenom="1">' + (prenom ? 'Modifier mon prénom' : 'Renseigner mon prénom') + '</button>' : '') + blocAppareil() +
@@ -1133,6 +1141,12 @@ window.addEventListener('popstate', e => {
   });
 });
 document.addEventListener('click', e => { const l = e.target.closest('[data-onglet]'); if (l) { aller(l.dataset.onglet); window.scrollTo(0, 0); } });
+// Accueil : « Conseils comptoir » repart d'une liste complète, « Phytoaroma » ouvre la liste filtrée sur sa rubrique.
+document.addEventListener('click', e => {
+  const l = e.target.closest('[data-cc], [data-phyto]'); if (!l) return;
+  etatC.q = ''; etatC.rub = l.hasAttribute('data-phyto') ? 'Phytoaroma' : '';
+  aller('conseils'); window.scrollTo(0, 0);
+});
 document.querySelector('nav').onclick = e => { const b = e.target.closest('button[data-v]'); if (b) aller(b.dataset.v); };
 const prog = document.createElement('div'); prog.id = 'prog'; document.body.appendChild(prog);
 const haut = document.createElement('button'); haut.id = 'haut'; haut.innerHTML = IC.haut; haut.setAttribute('aria-label', 'Remonter en haut de la page'); document.body.appendChild(haut);
