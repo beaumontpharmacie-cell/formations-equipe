@@ -1,0 +1,430 @@
+{
+ "id": "CC60",
+ "titre": "Nausées de grossesse et allaitement",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Trier en deux questions la nausée de grossesse du comptoir et l'hyperémèse à adresser.",
+  "Composer un panier sans médicament : gingembre, acupression, acide folique seul, granules.",
+  "Sécuriser la délivrance de doxylamine-pyridoxine et écarter l'automédication de la femme enceinte.",
+  "Accompagner l'allaitement : engorgement, taille de téterelle, tire-lait, lait tiré, médicaments."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Médecin ou sage-femme sans attendre",
+     "ul": [
+      "Femme enceinte qui a perdu 5 % ou plus de son poids d'avant la grossesse, ou qui n'arrive plus à boire : hyperémèse gravidique.",
+      "Signes de déshydratation : bouche sèche, soif intense, urines foncées.",
+      "Vomissements répétés qui empêchent de travailler ou de s'occuper des siens, grande fatigue, fièvre.",
+      "Moral qui s'effondre : anxiété et dépression accompagnent les formes sévères. On pose la question.",
+      "Allaitement : sein douloureux avec forte fièvre, frissons, courbatures, épuisement : mastite possible. Abcès : urgence.",
+      "Muguet du bébé ou du mamelon : médecin. Ni automédication ni violet de gentiane, toxique pour le bébé.",
+      "Engorgements qui se répètent, douleur persistante aux tétées, doute sur la prise de poids du bébé : sage-femme ou consultante en lactation (IBCLC)."
+     ]
+    },
+    {
+     "ul": [
+      "Nausées de grossesse : 50 à 90 % des femmes enceintes, invalidantes pour 35 % d'entre elles. Début vers 6 semaines d'aménorrhée (SA), pic vers 9 SA, fin vers 12 SA ; rarement au-delà de 20 SA.",
+      "Hyperémèse gravidique : moins de 4 % des grossesses, première cause d'hospitalisation au premier trimestre.",
+      "Champ du conseil : perte de poids inférieure à 5 %, aucun signe de déshydratation, score PUQE de 6 ou moins.",
+      "Score PUQE, sur les dernières 24 heures : durée des nausées, nombre de vomissements, nombre de haut-le-cœur, chacun noté de 1 à 5. Total de 3 à 15 : léger jusqu'à 6, modéré de 7 à 12, sévère à partir de 13.",
+      "Allaitement : une tétée qui fait mal n'est pas normale. Le plus souvent, c'est la prise du sein qui est à corriger."
+     ]
+    },
+    {
+     "cle": "Deux questions trient la nausée de grossesse : « Avez-vous perdu du poids ? Arrivez-vous à boire ? »"
+    }
+   ]
+  },
+  {
+   "titre": "2. Nausées de grossesse : le panier sans médicament",
+   "blocs": [
+    {
+     "ul": [
+      "Premier réflexe : demander ce qu'elle prend. Le fer et les complexes vitaminés « grossesse » aggravent les nausées. On les suspend au premier trimestre, en prévenant la sage-femme ou le médecin, et on garde l'acide folique seul.",
+      "Acide folique : 0,4 mg par jour, jusqu'à 8 semaines après la conception (5 mg en cas d'antécédent d'anomalie du tube neural ou sous certains antiépileptiques).",
+      "Gingembre : admis par l'OMS et le Collège des gynécologues-obstétriciens (CNGOF). 250 mg de rhizome sec 4 fois par jour, soit 1 g par jour au plus, en essai court : 4 jours pour l'Assurance maladie. Efficacité non démontrée, d'autres instances restent réservées.",
+      "Gingembre : pas sous anticoagulant ni en cas de calculs biliaires. Les teneurs varient d'une marque à l'autre : lire la dose par prise sur la boîte.",
+      "Bracelet d'acupression au point P6 : seulement pour une forme légère, bénéfice non démontré.",
+      "Granules homéopathiques possibles (Nux vomica, Sepia, Ignatia, Ipeca, Tabacum). Ni teinture mère ni gouttes alcoolisées.",
+      "Vitamine B6 seule : pourrait soulager, sans preuve.",
+      "Repas : petits, fréquents, froids et peu odorants, peu gras ; un en-cas avant de se lever. En cas de vomissements, viser 2 litres d'eau par jour, par petites gorgées entre les repas.",
+      "Brûlures d'estomac associées : voir le module « Le reflux gastro-œsophagien » (alginate). Dents après un vomissement : voir le module « La bouche »."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gingembre en gélules ou en solution buvable",
+       "q": "Nausées légères : 250 mg de rhizome sec 4 fois par jour, quelques jours. Pas sous anticoagulant ni en cas de calculs biliaires.",
+       "e": "Antimetil, Arkogélules Gingembre, Nausélib, Nauzia"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bracelets d'acupression (point P6)",
+       "q": "Forme légère, en complément du gingembre : une réponse sans médicament, à présenter sans promesse.",
+       "e": "Sea-Band, Pharmavoyage"
+      },
+      {
+       "t": "Classique",
+       "n": "Acide folique seul, 0,4 mg",
+       "q": "Remplace le complexe « grossesse » quand il aggrave les nausées : la vitamine B9, elle, ne s'interrompt pas.",
+       "e": "Spéciafoldine 0,4 mg, Acide folique CCD 0,4 mg"
+      },
+      {
+       "t": "Naturel",
+       "n": "Homéopathie en granules",
+       "q": "Demande d'une solution douce : Nux vomica, Sepia, Ignatia, Ipeca ou Tabacum, sans alcool.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller à une femme enceinte",
+     "ul": [
+      "Huiles essentielles, sous toutes leurs formes : roll-on « anti-nausées », inhalation, voie orale. Menthe poivrée et essence de citron comprises.",
+      "Doxylamine seule (Donormyl, génériques) : sans ordonnance, elle n'est prévue que pour l'insomnie. Pas d'automédication contre les nausées.",
+      "Antinauséeux de conseil (diménhydrinate : Nausicalm ; métopimazine : Vogalib) : possibles pendant la grossesse, mais seulement sur avis médical.",
+      "Plusieurs compléments « grossesse » à la fois : l'Anses déconseille de cumuler les sources de vitamines et de minéraux."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Nausées de grossesse : pièges de délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Doxylamine 10 mg + pyridoxine 10 mg : Cariban (gélules à libération modifiée) et Xonvea (comprimés gastro-résistants). Liste I, non remboursés, prix libre : on annonce le prix.",
+      "Indication : nausées et vomissements de grossesse qui résistent aux mesures simples. Association non étudiée dans l'hyperémèse.",
+      "Cariban : 2 gélules au coucher. Si les nausées durent dans la journée : 1 le matin et 2 au coucher. Au plus 4 par jour : 1 le matin, 1 en milieu d'après-midi, 2 au coucher.",
+      "Prise à jeun, gélule avalée entière avec un verre d'eau. Tous les jours, pas « à la demande ». Arrêt progressif.",
+      "Somnolence et vision floue, surtout les premiers jours : conduite déconseillée, ni alcool ni autre sédatif. Bouche sèche et constipation possibles.",
+      "Efficacité jugée après 48 à 72 heures. Sans mieux : retour vers le prescripteur.",
+      "Fin de grossesse : doxylamine, diménhydrinate et métopimazine sont atropiniques. À éviter au troisième trimestre ; sinon, nouveau-né surveillé.",
+      "Ondansétron : réservé aux échecs des autres traitements, et jamais pendant les trois premiers mois.",
+      "Après la naissance : doxylamine déconseillée chez la femme qui allaite (sédation du nourrisson)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Allaitement : engorgement, douleur et repères",
+   "blocs": [
+    {
+     "ul": [
+      "La lactation suit l'offre et la demande. Des tétées plus rapprochées ne signent pas un manque de lait : avant tout complément, on regarde le poids et les couches.",
+      "Bébé qui boit assez, passé les premiers jours : 8 à 12 tétées par jour, au moins 6 couches mouillées, au moins 3 selles par jour le premier mois (plus rares ensuite, c'est normal), courbe de poids régulière.",
+      "Douleur du mamelon, crevasse : corriger d'abord la prise du sein (bouche grande ouverte sur une large part de l'aréole) et la position. Pour interrompre une tétée, glisser le petit doigt au coin de la bouche du bébé.",
+      "Lanoline : Vidal (décembre 2026) la déconseille. Elle fait écran au lait et à la salive du bébé, qui protègent le mamelon. À ne plus proposer par réflexe.",
+      "Bout de sein en silicone : pas une réponse de première intention. La prise du sein se corrige avec une sage-femme ou une consultante.",
+      "Engorgement : sein chaud, tendu, douloureux, parfois un peu de fièvre, après des tétées sautées ou espacées, un sevrage, une reprise du travail, un soutien-gorge serré.",
+      "Engorgement, la règle : vider le sein. Tétées à la demande, expression manuelle ou tire-lait. Chaud juste avant ou pendant, froid entre deux.",
+      "Cataplasme d'argile ou feuille de chou froide : 20 à 30 minutes, 3 à 4 fois par jour. Paracétamol si besoin.",
+      "Mastite : on n'arrête pas l'allaitement, on draine le sein et on consulte tôt.",
+      "Bébé allaité : vitamine D et vitamine K en solution buvable, prescrites par le médecin."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Poche chaud-froid réutilisable",
+       "q": "Engorgement : chaude juste avant ou pendant la tétée ou le tirage, froide entre deux.",
+       "e": "Nexcare ColdHot, Actipoche, TheraPearl"
+      },
+      {
+       "t": "Naturel",
+       "n": "Argile verte en cataplasme froid",
+       "q": "Engorgement : 20 à 30 minutes, 3 à 4 fois par jour, en dehors des tétées.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Paracétamol",
+       "q": "Douleur de l'engorgement : compatible avec l'allaitement, à la dose efficace la plus faible.",
+       "e": "Doliprane, Dafalgan, génériques"
+      },
+      {
+       "t": "Matériel",
+       "n": "Tire-lait électrique en location",
+       "q": "Engorgement, reprise du travail, relance de la lactation : sur ordonnance d'un médecin ou d'une sage-femme.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Tire-lait, lait tiré, médicaments : pièges de délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Location du tire-lait : ordonnance d'un médecin ou d'une sage-femme, séparée de toute autre prescription. Première prescription : 10 semaines au plus. Renouvellements : 3 mois chacun, sans limite de nombre.",
+      "Base de remboursement de la location : 7,50 € par semaine. Prise en charge à 100 % au titre de la maternité jusqu'au 12e jour après l'accouchement ; ensuite, reste à charge possible, selon la complémentaire.",
+      "Kit de téterelles, simple ou double pompage : pris en charge à l'achat, une fois tous les 6 mois.",
+      "Taille de la téterelle : diamètre de la base du mamelon, aréole exclue. Rien à voir avec la taille du sein. On mesure les deux côtés, après une tétée ou un tirage ; mesure prise avant : ajouter 2 mm.",
+      "Tailles courantes : 21 à 30 mm (gammes de 10 à 36 mm). La taille peut différer d'un sein à l'autre et changer au fil des semaines.",
+      "Téterelle inadaptée : mamelon qui frotte la paroi, aréole largement aspirée, lait qui coule mal, sein encore tendu après le tirage, crevasse, mamelon qui change de couleur.",
+      "Lait tiré : au réfrigérateur à 4 °C aussitôt, jamais dans la porte, 48 heures au plus après le premier recueil.",
+      "Congélateur à -18 °C : 4 mois. Pas dans le compartiment à glaçons ; récipient rempli aux trois quarts, daté.",
+      "Décongélation au réfrigérateur, au moins 6 heures avant. Lait décongelé : à utiliser dans les 24 heures, jamais recongelé. On n'ajoute pas de lait frais à un lait congelé.",
+      "Réchauffage au bain-marie ou au chauffe-biberon, jamais au micro-ondes ; à boire dans la demi-heure. Transport : sac isotherme avec pack de froid, 1 heure au plus."
+     ]
+    },
+    {
+     "h": "Médicaments et allaitement"
+    },
+    {
+     "ul": [
+      "Toujours vérifier avant de conseiller : site du CRAT ou centre régional de pharmacovigilance.",
+      "Médicament compatible à élimination rapide : le prendre juste après une tétée.",
+      "Signes à faire surveiller chez le bébé : somnolence, baisse de tonus, irritabilité, diarrhée, succion moins efficace.",
+      "AINS : ils passent dans le lait. Évités par précaution, sauf avis médical. Paracétamol possible.",
+      "Doxylamine : déconseillée. Huiles essentielles : roll-on « anti-nausées » et essence de citron exclus. Gingembre en complément : s'abstenir.",
+      "Tabac : l'arrêt reste le mieux. Sinon, environ 2 heures entre la cigarette et la tétée ; substituts nicotiniques sur avis médical.",
+      "Traitement court incompatible : le tire-lait entretient la lactation pendant l'interruption."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un sein qui fait mal se vide, il ne se met pas au repos. Une nausée qui fait maigrir se montre au médecin. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Nausées : proposer trois niveaux. Essentiel : gingembre. Confort : plus le bracelet P6 et l'acide folique seul à la place du complexe. Complet : plus les granules, et un point dans 4 jours ; sans mieux, sage-femme.",
+      "Cariban ou Xonvea : annoncer avant de facturer le prix non remboursé, la somnolence des premiers jours et la prise quotidienne.",
+      "Tire-lait : mesurer le mamelon avant de sortir le kit, et redemander au passage suivant si le tirage fait mal.",
+      "Proposer un coin calme à la mère qui doit allaiter ou tirer son lait, et remettre le guide de l'allaitement maternel du Cespharm."
+     ]
+    },
+    {
+     "h": "Répondre aux objections"
+    },
+    {
+     "ul": [
+      "« Le gingembre, c'est naturel, je peux en prendre autant que je veux » : 1 g par jour au plus, quelques jours, et pas avec un anticoagulant.",
+      "« Donnez-moi du Donormyl, ma sœur en a pris » : sans ordonnance, il ne sert qu'à l'insomnie. Contre les nausées, l'association avec la vitamine B6 se prescrit.",
+      "« Je n'ai plus assez de lait » : un bébé qui réclame plus souvent stimule la lactation. On compte les couches mouillées (6 par jour) avant de parler de complément.",
+      "« J'ai une mastite, j'arrête d'allaiter » : c'est l'inverse. On continue de vider le sein, et on voit le médecin ou la sage-femme."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Kit de téterelles à la bonne taille",
+       "q": "Douleur ou crevasse chez une mère qui tire son lait : la taille dépend du mamelon et change en cours d'allaitement. Pris en charge à l'achat une fois tous les 6 mois.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme enceinte de 8 semaines, 60 kg avant la grossesse, a des nausées chaque matin. Elle a perdu 1 kg, boit normalement, prend un complexe vitaminé « grossesse » avec du fer et demande un roll-on aux huiles essentielles.",
+   "reponse": "Perte de poids inférieure à 5 %, pas de déshydratation : champ du conseil. Pas de roll-on, les huiles essentielles sont exclues pendant la grossesse. Suspendre le complexe et le fer en prévenant sa sage-femme, garder l'acide folique seul 0,4 mg. Gingembre 250 mg 4 fois par jour pendant 4 jours, bracelets P6 en complément, en-cas avant le lever, repas petits et froids. Revenir si elle maigrit, n'arrive plus à boire ou sans mieux à 4 jours."
+  },
+  {
+   "situation": "Une femme enceinte de 10 semaines, 62 kg avant la grossesse, vomit plusieurs fois par jour. Elle a perdu 4 kg, a la bouche sèche et demande du Vogalib.",
+   "reponse": "Perte de plus de 5 % du poids et signe de déshydratation : hyperémèse gravidique, médecin ou sage-femme aujourd'hui. Aucun antinauséeux de conseil. Lui dire ce qui l'attend : bilan sanguin, traitement prescrit (souvent doxylamine et vitamine B6), hospitalisation si la perte atteint 10 % ou si le bilan est perturbé. Demander comment va le moral."
+  },
+  {
+   "situation": "Une mère qui allaite un bébé de 3 semaines a le sein gauche tendu, chaud et douloureux depuis ce matin, après une nuit sans tétée. Elle a 37,8 °C. Elle loue un tire-lait et dit que le tirage lui fait mal.",
+   "reponse": "Engorgement : vider le sein, par des tétées à la demande ou le tire-lait. Poche chaude juste avant, froide entre deux, cataplasme d'argile 20 à 30 minutes 3 à 4 fois par jour, paracétamol si besoin. Mesurer la base du mamelon et vérifier la téterelle : une taille inadaptée blesse et vide mal le sein. Forte fièvre, frissons ou courbatures : mastite possible, médecin ou sage-femme, sans arrêter l'allaitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Nausées de grossesse : quels critères les laissent dans le champ du conseil ?",
+   "choix": [
+    "Perte de poids sous 10 %, PUQE à 12 ou moins",
+    "Perte de poids sous 5 %, pas de déshydratation, PUQE à 6 ou moins",
+    "Aucune perte de poids, PUQE à 3 exactement",
+    "Perte de poids sous 5 %, quel que soit le score PUQE"
+   ],
+   "bon": 1,
+   "expl": "Dès qu'un critère manque (perte de 5 % ou plus, déshydratation, score de 7 ou plus), il s'agit d'une hyperémèse gravidique : médecin ou sage-femme."
+  },
+  {
+   "q": "Quelle dose de gingembre peut-on proposer à une femme enceinte ?",
+   "choix": [
+    "250 mg 4 fois par jour, en essai court",
+    "1 g 3 fois par jour pendant un mois",
+    "500 mg 4 fois par jour, sans limite",
+    "2 g le matin à jeun pendant 10 jours"
+   ],
+   "bon": 0,
+   "expl": "L'OMS admet 1 g de rhizome sec par jour au plus, en 4 prises. L'Assurance maladie parle de 4 jours. Pas sous anticoagulant ni en cas de calculs biliaires."
+  },
+  {
+   "q": "Une femme enceinte nauséeuse prend un complexe vitaminé avec du fer. Que proposer ?",
+   "choix": [
+    "Doubler la dose pour compenser les vomissements",
+    "Le prendre le soir avec une tisane de menthe",
+    "Tout arrêter jusqu'au deuxième trimestre",
+    "Le suspendre et garder l'acide folique seul"
+   ],
+   "bon": 3,
+   "expl": "Le fer et les vitamines prénatales aggravent les nausées. On les suspend en prévenant la sage-femme ou le médecin, mais la vitamine B9 continue."
+  },
+  {
+   "q": "Cariban et Xonvea (doxylamine et pyridoxine) : quel est leur statut ?",
+   "choix": [
+    "Sans ordonnance, non remboursés",
+    "Liste II, remboursés à 30 %",
+    "Liste I, non remboursés, prix libre",
+    "Liste I, remboursés à 65 %"
+   ],
+   "bon": 2,
+   "expl": "Ils se délivrent sur ordonnance et ne sont pas remboursés : on annonce le prix, la somnolence des premiers jours et la prise quotidienne."
+  },
+  {
+   "q": "Quel antinauséeux ne se prend jamais pendant les trois premiers mois de grossesse ?",
+   "choix": [
+    "La doxylamine associée à la vitamine B6",
+    "Le métoclopramide",
+    "Le diménhydrinate",
+    "L'ondansétron"
+   ],
+   "bon": 3,
+   "expl": "L'ANSM réserve l'ondansétron aux échecs des autres traitements, et l'exclut au premier trimestre."
+  },
+  {
+   "q": "Location d'un tire-lait : que prévoit la prise en charge ?",
+   "choix": [
+    "Première ordonnance de 10 semaines, renouvellements de 3 mois",
+    "Première ordonnance de 6 mois, non renouvelable",
+    "Ordonnance d'un an, sur avis du pédiatre",
+    "Première ordonnance de 4 semaines, un seul renouvellement"
+   ],
+   "bon": 0,
+   "expl": "Le médecin ou la sage-femme prescrit sur une ordonnance séparée. Les renouvellements, de 3 mois chacun, ne sont pas limités en nombre."
+  },
+  {
+   "q": "De quoi dépend la taille d'une téterelle ?",
+   "choix": [
+    "Du tour de poitrine de la mère",
+    "Du diamètre de l'aréole",
+    "Du diamètre de la base du mamelon",
+    "De la quantité de lait tirée"
+   ],
+   "bon": 2,
+   "expl": "On mesure la base du mamelon, aréole exclue, des deux côtés, après une tétée ou un tirage. Mesure prise avant : ajouter 2 mm."
+  },
+  {
+   "q": "Combien de temps se conserve le lait maternel tiré ?",
+   "choix": [
+    "24 heures à 4 °C, 1 mois à -18 °C",
+    "48 heures à 4 °C, 4 mois à -18 °C",
+    "72 heures à 4 °C, 6 mois à -18 °C",
+    "5 jours à 4 °C, 12 mois à -18 °C"
+   ],
+   "bon": 1,
+   "expl": "Au réfrigérateur, jamais dans la porte. Une fois décongelé, le lait s'utilise dans les 24 heures et ne se recongèle pas. Pas de micro-ondes."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Assurance maladie : nausées et vomissements pendant la grossesse, symptômes et causes",
+   "url": "https://www.ameli.fr/assure/sante/themes/nausees-et-vomissements-pendant-la-grossesse/nausees-vomissements-grossesse"
+  },
+  {
+   "nom": "Assurance maladie : nausées et vomissements au cours de la grossesse, que faire",
+   "url": "https://www.ameli.fr/assure/sante/themes/nausees-et-vomissements-pendant-la-grossesse/nausees-vomissements-que-faire"
+  },
+  {
+   "nom": "Assurance maladie : nausées et vomissements pendant la grossesse, consultation et traitement",
+   "url": "https://www.ameli.fr/assure/sante/themes/nausees-et-vomissements-pendant-la-grossesse/nauses-vomissements-grossesse-consultation-traitement"
+  },
+  {
+   "nom": "ANSM : traitement des nausées et vomissements durant la grossesse",
+   "url": "https://ansm.sante.fr/dossiers-thematiques/medicaments-et-grossesse/traitement-des-nausees-durant-la-grossesse"
+  },
+  {
+   "nom": "Vidal : les nausées pendant la grossesse",
+   "url": "https://www.vidal.fr/maladies/estomac-intestins/nausees-vomissement-adulte/grossesse.html"
+  },
+  {
+   "nom": "Vidal : gingembre (phytothérapie)",
+   "url": "https://www.vidal.fr/parapharmacie/phytotherapie-plantes/gingembre-zingiber-officinalis.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Cariban 10 mg/10 mg, gélule à libération modifiée",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61447165/extrait"
+  },
+  {
+   "nom": "Vidal : Xonvea 10 mg/10 mg, comprimé gastro-résistant",
+   "url": "https://www.vidal.fr/medicaments/xonvea-10-mg-10-mg-cp-gastroresis-232183.html"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Donormyl 15 mg, comprimé pelliculé sécable",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62382724/extrait"
+  },
+  {
+   "nom": "Vidal : Spéciafoldine 0,4 mg, comprimé",
+   "url": "https://www.vidal.fr/medicaments/speciafoldine-0-4-mg-cp-20240.html"
+  },
+  {
+   "nom": "Assurance maladie : les premiers mois de votre bébé, du lait uniquement (allaitement)",
+   "url": "https://www.ameli.fr/assure/sante/themes/alimentation/alimentation-0-3-ans/premiers-mois-lait-uniquement"
+  },
+  {
+   "nom": "Santé publique France, 1000 premiers jours : les conseils pour bien débuter l'allaitement",
+   "url": "https://www.1000-premiers-jours.fr/fr/les-conseils-pour-bien-debuter-lallaitement"
+  },
+  {
+   "nom": "Vidal : allaitement maternel, l'accompagnement (17/12/2026)",
+   "url": "https://www.vidal.fr/actualites/38608-allaitement-maternel-ne-soyez-plus-le-maillon-faible-de-l-accompagnement.html"
+  },
+  {
+   "nom": "Vidal : la prescription de médicaments pendant l'allaitement",
+   "url": "https://www.vidal.fr/medicaments/utilisation/medicaments-grossesse/choix-traitement-grossesse-allaitement/medicaments-allaitement.html"
+  },
+  {
+   "nom": "ANSM : traitement de la douleur durant la grossesse (paracétamol, AINS, allaitement)",
+   "url": "https://ansm.sante.fr/dossiers-thematiques/medicaments-et-grossesse/traitement-de-la-douleur-durant-la-grossesse"
+  },
+  {
+   "nom": "HAS : avis de la CNEDiMTS du 15 janvier 2019 sur les tire-laits",
+   "url": "https://www.has-sante.fr/upload/docs/application/pdf/2019-01/tire-lait_15_janvier_2019_dm_eval_203.pdf"
+  },
+  {
+   "nom": "Assurance maladie (forum des assurés, réponse d'un expert ameli) : conditions de prise en charge de la location d'un tire-lait",
+   "url": "https://forum-assures.ameli.fr/questions/3393860-conditions-location-tire-lait-remboursee-100"
+  },
+  {
+   "nom": "Assurance maladie (forum des assurés, réponse d'un expert ameli) : durée de prise en charge de la location d'un tire-lait",
+   "url": "https://forum-assures.ameli.fr/questions/3511270-duree-prise-charge-location-tire-lait"
+  },
+  {
+   "nom": "Anses : recueil, conservation et transport du lait maternel (guide du ministère de la Santé et de la Société française de pédiatrie)",
+   "url": "https://www.anses.fr/system/files/NUT-fi-GuideLaitBebe.pdf"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Nausées de grossesse et allaitement",
+  "a_retenir": "Nausées de grossesse : conseil si perte de poids sous 5 % et hydratation possible ; gingembre 250 mg 4 fois par jour en essai court, bracelet P6, acide folique seul à la place du complexe avec fer ; ni huile essentielle ni antinauséeux sans avis médical. | Cariban et Xonvea : liste I, non remboursés ; 2 au coucher, 4 par jour au plus, tous les jours, à jeun ; somnolence les premiers jours ; ondansétron jamais au premier trimestre. | Allaitement : un sein engorgé se vide (chaud avant, froid après, paracétamol) ; téterelle à la taille du mamelon ; tire-lait sur ordonnance séparée, 10 semaines puis 3 mois ; lait tiré 48 heures à 4 °C, 4 mois à -18 °C.",
+  "orienter": "Médecin ou sage-femme si la femme enceinte a perdu 5 % de son poids, n'arrive plus à boire ou vomit sans répit ; si la mère qui allaite a un sein douloureux avec forte fièvre, frissons ou courbatures.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
