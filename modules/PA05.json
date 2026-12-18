@@ -1,0 +1,370 @@
+{
+ "id": "PA05",
+ "titre": "Digestion, ballonnements et spasmes au naturel",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller une plante ou une huile essentielle pour la digestion.",
+  "Choisir selon le symptôme dominant : digestion lente, spasmes ou ballonnements.",
+  "Donner la forme, la dose et le moment de prise de chaque plante.",
+  "Connaître les limites de l'huile essentielle de menthe poivrée et les précautions du fenouil.",
+  "Savoir présenter les avis divergents sur le gingembre chez la femme enceinte."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Les plantes digestives se vendent sans ordonnance et la demande est constante. Trois questions évitent la plupart des erreurs."
+    },
+    {
+     "ol": [
+      "Les signaux d'alerte : des troubles qui se répètent, un amaigrissement ou des douleurs abdominales importantes relèvent du médecin, pas d'une plante.",
+      "Les voies biliaires : plusieurs plantes digestives, dont l'artichaut et la bardane, sont contre-indiquées si les voies biliaires sont obstruées ou en cas d'insuffisance hépato-biliaire. L'artichaut l'est aussi avec des calculs biliaires.",
+      "Le terrain : grossesse (plantes et huiles essentielles digestives déconseillées), allergie aux astéracées (camomilles, artichaut), traitement anticoagulant (gingembre) ou antivitamine K (fenouil)."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Troubles digestifs qui se répètent.",
+      "Troubles associés à un amaigrissement.",
+      "Douleurs abdominales importantes.",
+      "Huile essentielle par voie orale sans amélioration au bout de 1 semaine."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : signaux d'alerte, voies biliaires, terrain."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quel symptôme, quelle plante",
+   "blocs": [
+    {
+     "p": "Le choix dépend du symptôme dominant, pas du nom de la plante."
+    },
+    {
+     "ul": [
+      "Digestion lente après un repas riche : artichaut, mélisse, menthe poivrée, pissenlit, fenouil ou romarin. Ces plantes facilitent la vidange ou la sécrétion biliaire.",
+      "Spasmes : la mélisse d'abord ; boldo, angélique, artichaut, fenouil et menthe poivrée ont aussi une action antispasmodique sur le tube digestif. La camomille matricaire soulage les spasmes intestinaux.",
+      "Ballonnements gênants : coriandre, carvi, gingembre ou angélique. Le fenouil aide à évacuer les gaz.",
+      "Si les plantes ne suffisent pas : charbon végétal, pris à distance des autres traitements car il peut en diminuer l'absorption, ou siméticone.",
+      "Spasmes intenses, à la demande : un antispasmodique musculotrope (phloroglucinol, alvérine), parfois associé à la siméticone.",
+      "Les plantes peuvent aussi s'associer à des probiotiques, qui agissent sur la digestion et la fermentation des aliments.",
+      "Hygiène de vie : manger assis et lentement, mâcher longuement, éviter boissons gazeuses, chewing-gums et aliments gras, bouger régulièrement."
+     ]
+    },
+    {
+     "p": "Une étude observationnelle sur 63 participants, avec une association de mélisse, d'angélique et de camomille matricaire, rapporte un soulagement des maux de ventre chez environ 80 % des personnes, perçu en moins de 45 minutes."
+    }
+   ]
+  },
+  {
+   "titre": "3. Formes, doses et moments de prise",
+   "blocs": [
+    {
+     "ul": [
+      "Camomille matricaire : tasse de 150 mL infusée 10 minutes avec 1,5 à 4 g de capitules, à renouveler 3 à 4 fois par jour.",
+      "Camomille romaine : infusion de 10 minutes, avec 1 à 4 g de capitules dans 150 mL, 3 fois par jour ; son amertume incite à ne pas charger la tasse.",
+      "Feuille d'artichaut : tisane de 3 g de feuilles pour 150 ml, 1 à 2 fois par jour, 15 à 20 minutes avant un repas riche. Très amère : il faut prévenir le patient.",
+      "Artichaut en extrait sec : 200 mg par prise, 3 à 5 fois par jour, plutôt avant les repas principaux.",
+      "Mélisse : à partir de 12 ans, pas pendant la grossesse ; aucun effet indésirable ni précaution particulière relevés.",
+      "Huiles essentielles digestives : prises le plus souvent avant le repas ou dès la gêne, pendant 1 semaine au maximum.",
+      "Colpermin, à base d'huile essentielle de menthe poivrée : prise 30 minutes avant ou après le repas."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Tisane de camomille matricaire (capitules)",
+       "q": "Spasmes intestinaux et ballonnements ; vérifier l'allergie aux astéracées. Possible dès 6 mois avec une posologie adaptée.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Feuille d'artichaut (tisane ou extrait sec)",
+       "q": "Digestion lente après un repas riche ; exclure calculs biliaires, insuffisance hépatique grave et voies biliaires obstruées.",
+       "e": "Phytostandard Artichaut/Radis noir"
+      },
+      {
+       "t": "Naturel",
+       "n": "Mélisse, seule ou associée à d'autres plantes digestives",
+       "q": "Spasmes digestifs, flatulences et éructations ; dès 12 ans, pas pendant la grossesse.",
+       "e": "Arkogélules Bio Mélisse, Naturactive Maux de ventre Flash"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de menthe poivrée (spécialité ou capsule entérosoluble)",
+       "q": "Spasmes et côlon irritable ; adulte et enfant de plus de 7 ans, jamais pendant la grossesse.",
+       "e": "Colpermin"
+      },
+      {
+       "t": "Classique",
+       "n": "Charbon végétal ou siméticone",
+       "q": "Ballonnements que les plantes ne suffisent pas à calmer ; charbon à distance des autres traitements.",
+       "e": "Acticarbine 70 mg, Siligaz"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Huile essentielle de menthe poivrée : puissante, à encadrer",
+   "blocs": [
+    {
+     "p": "Elle améliore le confort digestif, mais elle demande de bien connaître ses limites."
+    },
+    {
+     "ul": [
+      "Preuves : des essais cliniques dans le côlon irritable (capsules entérosolubles, 0,6 ml par jour) et dans la dyspepsie non ulcéreuse (essai de 45 patients avec une association à l'huile essentielle de carvi).",
+      "Doses usuelles par voie orale : de 6 à 12 gouttes par jour ; le plus souvent, 1 à 3 gouttes dans la journée donnent déjà l'effet attendu.",
+      "Pas le soir : une prise tardive peut empêcher l'endormissement. Choisir la fin d'après-midi.",
+      "Associations : avec l'huile essentielle de citron zeste en cas de nausées, avec celle de romarin à cinéole pour la sécrétion biliaire et les ballonnements."
+     ]
+    },
+    {
+     "alerte": "Quand ne pas la proposer",
+     "ul": [
+      "Contre-indiquée : grossesse, allaitement, nourrisson de moins de 30 mois, épilepsie.",
+      "Réservée à l'adulte et à l'enfant de plus de 7 ans.",
+      "Déconseillée chez l'asthmatique ; à éviter en cas de terrain convulsif.",
+      "Par voie orale, 1 semaine au maximum ; pas de diffusion.",
+      "Ne pas la confondre avec la menthe pouliot, riche en pulégone, neurotoxique et hépatotoxique ; les menthes verte et bergamote n'ont pas de menthol."
+     ]
+    },
+    {
+     "cle": "Sur le flacon : Mentha piperita, parties aériennes fleuries, menthol et menthone dans la composition."
+    }
+   ]
+  },
+  {
+   "titre": "5. Enfant, nourrisson et fenouil",
+   "blocs": [
+    {
+     "ul": [
+      "Camomille matricaire en tisane dès 6 mois, très bien tolérée, avec des doses adaptées.",
+      "De 6 à 24 mois : 0,5 à 1 g de capitules, 2 à 4 fois par jour.",
+      "Pour un enfant de 2 à 6 ans, prévoir 1 à 1,5 g de capitules, 2 à 4 fois par jour.",
+      "Entre 6 et 12 ans, compter 1,5 à 3 g de capitules, 2 à 4 fois par jour.",
+      "Camomille romaine : déconseillée pendant la grossesse (effet tonique utérin) et non recommandée chez l'enfant de moins de 12 ans.",
+      "Fenouil : l'Agence européenne des médicaments reconnaît les infusions de fruits séchés dès 3 mois, pour de courtes durées de 1 semaine au maximum. Des études cliniques montrent son intérêt et sa bonne tolérance dans les coliques du nourrisson."
+     ]
+    },
+    {
+     "alerte": "Fenouil : quatre précautions",
+     "ul": [
+      "Contre-indiqué en cas de cancer hormonodépendant, présent ou passé (sein, ovaires, utérus), surtout sous forme d'huile essentielle.",
+      "À éviter avec un antivitamine K : riche en vitamine K, il diminue l'effet du médicament.",
+      "Les médicaments photosensibilisants, par exemple l'amiodarone, le diltiazem, les anti-inflammatoires non stéroïdiens ou les fluoroquinolones, rendent le fenouil déconseillé.",
+      "Huile essentielle de fenouil : absolument contre-indiquée pendant la grossesse, déconseillée en cas d'hypothyroïdie."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Gingembre chez la femme enceinte : des avis divergents",
+   "blocs": [
+    {
+     "p": "Le gingembre revient souvent au comptoir chez la femme enceinte qui a des nausées. Les autorités de santé ne sont pas d'accord entre elles."
+    },
+    {
+     "ul": [
+      "OMS : efficacité reconnue en prévention des vomissements de la grossesse, à 250 mg 4 fois par jour, en première intention avant les médicaments.",
+      "France : la Haute Autorité de santé le cite dès 2005 comme méthode naturelle efficace ; l'Assurance maladie le mentionne pour les symptômes modérés, à la même posologie.",
+      "Agence européenne des médicaments : données insuffisantes, notamment sur le risque de mutagenèse ; usage déconseillé par précaution.",
+      "Anses : aucune mise en garde particulière pour un complément alimentaire pris sur une courte durée, soit 1 semaine."
+     ]
+    },
+    {
+     "alerte": "Dans tous les cas",
+     "ul": [
+      "Pas d'association avec un anticoagulant, dont l'action peut être perturbée.",
+      "Pas en cas de calculs biliaires, à cause de son effet cholagogue.",
+      "Surveiller les effets indésirables, en particulier les maux d'estomac."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Les plantes digestives soulagent, mais un trouble qui se répète, un amaigrissement ou une douleur importante se montrent au médecin ; on les prend avant le repas, et pas plus de 1 semaine pour les huiles essentielles. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Chercher les signaux d'alerte avant de proposer quoi que ce soit.",
+      "Choisir la plante selon le symptôme dominant : digestion lente, spasmes ou ballonnements.",
+      "Rappeler les gestes du quotidien : manger assis et lentement, bien mâcher, rester actif."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient qui a des calculs biliaires connus veut une tisane d'artichaut avant le repas des fêtes.",
+   "reponse": "Ne pas la proposer : la feuille d'artichaut est contre-indiquée avec des calculs biliaires. Rester sur les gestes d'hygiène de vie (manger lentement, mâcher longuement) et conseiller un avis médical si les troubles se répètent."
+  },
+  {
+   "situation": "Une mère demande une tisane pour les coliques de son nourrisson, qui a plus de 6 mois.",
+   "reponse": "Camomille matricaire en tisane dès 6 mois : de 6 à 24 mois, 0,5 à 1 g de capitules, 2 à 4 fois par jour. Le fenouil en infusion de fruits séchés est reconnu dès 3 mois, pour 1 semaine au maximum. La camomille est déconseillée en cas d'allergie à la plante ou aux astéracées."
+  },
+  {
+   "situation": "Un patient sous antivitamine K, gêné par des ballonnements après les repas, demande du fenouil en tisane.",
+   "reponse": "À éviter : le fenouil est riche en vitamine K et peut diminuer l'effet de l'antivitamine K. Le gingembre ne doit pas non plus être associé à un anticoagulant. Orienter vers le médecin ou le pharmacien référent pour choisir un produit adapté, et rappeler les gestes du quotidien."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Chez qui l'huile essentielle de menthe poivrée est-elle contre-indiquée ?",
+   "choix": [
+    "Un adulte après un repas copieux",
+    "Un enfant de plus de 7 ans",
+    "Un adulte gêné par des ballonnements",
+    "Une femme enceinte ou allaitante"
+   ],
+   "bon": 3,
+   "expl": "Contre-indications de l'huile essentielle de menthe poivrée : grossesse, allaitement, nourrisson de moins de 30 mois, épilepsie (Moniteur, 2025). Elle reste possible chez l'adulte et l'enfant de plus de 7 ans."
+  },
+  {
+   "q": "À partir de quel âge donner une tisane de camomille matricaire à un enfant ?",
+   "choix": [
+    "3 mois",
+    "6 mois",
+    "2 ans",
+    "12 ans"
+   ],
+   "bon": 1,
+   "expl": "Très bien tolérée, la camomille matricaire s'emploie en tisane dès 6 mois, avec une posologie adaptée à l'âge (Moniteur, 2024)."
+  },
+  {
+   "q": "Quelle précaution pour le fenouil chez un patient sous antivitamine K ?",
+   "choix": [
+    "Aucune précaution n'est nécessaire",
+    "Il suffit de le prendre à jeun",
+    "Le fenouil, riche en vitamine K, est à éviter",
+    "Il faut doubler la dose de fenouil"
+   ],
+   "bon": 2,
+   "expl": "Riche en vitamine K, le fenouil réduit l'effet des antivitamines K : mieux vaut l'éviter (Moniteur, 2024)."
+  },
+  {
+   "q": "Dans quel cas la feuille d'artichaut est-elle contre-indiquée ?",
+   "choix": [
+    "Des calculs biliaires",
+    "Un repas de fêtes trop riche",
+    "Des ballonnements après le repas",
+    "Une digestion un peu lente"
+   ],
+   "bon": 0,
+   "expl": "La feuille d'artichaut est contre-indiquée avec des calculs biliaires, une insuffisance hépatique grave ou des voies biliaires enflammées ou obstruées (Moniteur, 2023)."
+  },
+  {
+   "q": "Combien de temps au maximum prendre par voie orale une huile essentielle digestive ?",
+   "choix": [
+    "3 jours",
+    "2 semaines",
+    "1 semaine",
+    "1 mois"
+   ],
+   "bon": 2,
+   "expl": "Les huiles essentielles à visée digestive se prennent pendant 1 semaine au maximum par voie orale (Moniteur, 2026)."
+  },
+  {
+   "q": "À quel moment boire la tisane d'artichaut avant un repas riche ?",
+   "choix": [
+    "Juste après le dessert",
+    "Au moment du coucher",
+    "En même temps que le café",
+    "15 à 20 minutes avant le repas"
+   ],
+   "bon": 3,
+   "expl": "Elle se boit 15 à 20 minutes avant un repas riche. Très amère, elle demande de prévenir le patient (Moniteur, 2023)."
+  },
+  {
+   "q": "Que dit l'OMS sur le gingembre chez la femme enceinte ?",
+   "choix": [
+    "Il est interdit pendant toute la grossesse",
+    "Il aide à prévenir les vomissements de la grossesse",
+    "Il doit remplacer tout autre traitement",
+    "Il n'a aucune efficacité démontrée"
+   ],
+   "bon": 1,
+   "expl": "L'OMS reconnaît son efficacité contre les vomissements de la grossesse, à 250 mg 4 fois par jour, en première intention avant les médicaments ; l'Agence européenne des médicaments le déconseille par précaution (Moniteur, 2026)."
+  },
+  {
+   "q": "Que pense l'Anses du gingembre en complément chez la femme enceinte ?",
+   "choix": [
+    "Aucune mise en garde sur une courte durée",
+    "Il faut l'interdire dès le premier mois",
+    "Il doit être pris en cure continue",
+    "Il faut le réserver à l'huile essentielle"
+   ],
+   "bon": 0,
+   "expl": "Pour l'Anses, aucune mise en garde n'est nécessaire sur une courte durée, soit 1 semaine (Moniteur, 2026)."
+  },
+  {
+   "q": "Pourquoi ne pas confondre menthe poivrée et menthe pouliot ?",
+   "choix": [
+    "La pouliot a un parfum plus faible",
+    "La pouliot est plus chère à produire",
+    "La pouliot est riche en menthol seul",
+    "La pouliot contient de la pulégone toxique"
+   ],
+   "bon": 3,
+   "expl": "La menthe pouliot est riche en pulégone, neurotoxique et hépatotoxique : on l'évite en usage thérapeutique. Les menthes verte et bergamote n'ont pas de menthol (Moniteur, 2025)."
+  },
+  {
+   "q": "Quels signes imposent un avis médical devant des troubles digestifs ?",
+   "choix": [
+    "Un ballonnement après un repas rapide",
+    "Une digestion lente après un repas de fêtes",
+    "Un trouble qui revient ou s'accompagne d'un amaigrissement",
+    "Un inconfort qui passe en une heure"
+   ],
+   "bon": 2,
+   "expl": "Un avis médical s'impose si les troubles se répètent, s'accompagnent d'un amaigrissement ou de douleurs abdominales importantes (Moniteur, 2026)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Peut-on conseiller sans risque des compléments alimentaires à base de gingembre durant la grossesse ? (13/12/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/peut-on-conseiller-sans-risque-des-complements-alimentaires-a-base-de-gingembre-durant-la-grossesse"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Confort digestif, comment faciliter la digestion (05/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/confort-digestif-comment-faciliter-la-digestion"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de menthe poivrée, digestion, migraine et fatigue (26/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-menthe-poivree-digestion-migraine-et-fatigue"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le fenouil doux (21/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-fenouil-doux-la-plante-aux-multiples-vertus"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les camomilles (19/01/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-camomilles"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'artichaut (29/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lartichaut"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Digestion, ballonnements et spasmes au naturel",
+  "a_retenir": "Avant tout : troubles qui se répètent, amaigrissement ou douleurs importantes = avis médical ; artichaut exclu avec des calculs biliaires ou des voies biliaires obstruées. | Spasmes : mélisse (dès 12 ans) ou camomille matricaire (tisane dès 6 mois) ; ballonnements : coriandre, carvi, gingembre, angélique ; huiles essentielles digestives : 1 semaine au maximum. | Menthe poivrée en huile essentielle : adulte et enfant de plus de 7 ans, jamais pendant la grossesse ni l'allaitement, pas le soir ; fenouil à éviter sous antivitamine K.",
+  "orienter": "Troubles qui se répètent, amaigrissement ou douleurs abdominales importantes : avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
