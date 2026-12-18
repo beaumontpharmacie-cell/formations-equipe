@@ -1,0 +1,380 @@
+{
+ "id": "PA02",
+ "titre": "Humeur, fatigue et tonus au naturel",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller une plante pour le moral ou la fatigue.",
+  "Distinguer ce qui se conseille au comptoir de ce qui impose l'avis du médecin.",
+  "Choisir entre safran, millepertuis, griffonia, ginseng, rhodiole et gelée royale selon le profil.",
+  "Donner la bonne dose, le bon moment de prise et la durée d'essai.",
+  "Utiliser l'huile essentielle de menthe poivrée sans risque."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Ces plantes agissent sur les neurotransmetteurs ou sur le métabolisme des médicaments. Trois questions avant de choisir."
+    },
+    {
+     "ol": [
+      "L'âge et la situation : millepertuis, ginseng et rhodiole ne sont pas recommandés avant 18 ans ; le griffonia est déconseillé chez l'enfant. Tous les quatre sont à écarter pendant la grossesse et l'allaitement, tout comme le safran, jugé abortif.",
+      "Les médicaments : millepertuis et griffonia exposent à un syndrome sérotoninergique (nausées, tremblements, diarrhées, tachycardie, sueurs, confusion) avec les antidépresseurs et le tramadol. Le millepertuis est en plus contre-indiqué avec les antivitamines K, les contraceptifs, les anticonvulsivants, la digoxine et les immunosuppresseurs. Le safran est à éviter sous anticoagulant, antidépresseur ou antihypertenseur. Rhodiole : prudence avec un antidépresseur, et signaler la warfarine.",
+      "L'intensité : une baisse de moral légère peut passer par une plante, une dépression clinique relève du médecin."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Dépression clinique ou baisse de moral qui s'installe : prise en charge médicale.",
+      "Symptômes qui persistent plus de 2 semaines avec le ginseng, la rhodiole ou le millepertuis pris pour un épuisement passager.",
+      "Millepertuis : la prescription de compléments qui en contiennent est toujours supervisée par un médecin."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : l'âge, les médicaments, l'intensité."
+    }
+   ]
+  },
+  {
+   "titre": "2. Humeur : trois options, des preuves inégales",
+   "blocs": [
+    {
+     "p": "Pour une baisse de moral légère à modérée, trois produits reviennent au comptoir. Leur niveau de preuve diffère nettement."
+    },
+    {
+     "ul": [
+      "Safran : le mieux documenté. Plusieurs méta-analyses le jugent supérieur au placebo et d'efficacité proche de la fluoxétine ou de la sertraline, avec toutefois des études de qualité modérée. Les essais utilisent 30 mg d'extrait par jour.",
+      "Millepertuis : supérieur au placebo et proche des antidépresseurs classiques dans la dépression légère à modérée. L'effet se juge après 4 semaines. Ses interactions sont nombreuses : c'est le plus délicat des trois.",
+      "Griffonia (5-HTP) : précurseur de la sérotonine. Les études sur l'humeur, l'anxiété et le sommeil sont contradictoires ou de faible qualité ; on ne l'associe pas à un antidépresseur."
+     ]
+    },
+    {
+     "alerte": "Ce que disent les preuves",
+     "ul": [
+      "Safran et millepertuis standardisés ont leur place dans une prise en charge globale, pour des symptômes légers à modérés.",
+      "Chez un patient déjà sous antidépresseur, les oméga 3 en complément ont la recommandation la plus forte des lignes directrices de 2022 ; méthylfolate et zinc restent provisoires. Les nutriments laissent plus de latitude que les extraits de plantes.",
+      "Les allégations de santé sur la dépression sont interdites : on parle de baisse de moral ou de déprime."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Fatigue : quelle plante pour quel profil",
+   "blocs": [
+    {
+     "p": "Le choix se fait sur le contexte de la fatigue, pas sur la plante la plus connue."
+    },
+    {
+     "ul": [
+      "Fatigue physique ou intellectuelle, surmenage, convalescence : ginseng, adaptogène d'usage traditionnel. Les essais cliniques sont de faible qualité méthodologique, il faut rester mesuré sur la promesse.",
+      "Fatigue liée au stress avec baisse de concentration : rhodiole. Un extrait à 576 mg par jour pendant 4 semaines a amélioré la concentration et fait baisser le cortisol chez des adultes concernés.",
+      "Fatigue importante ou convalescence, chez quelqu'un qui préfère un produit de la ruche : gelée royale. Elle n'a aucune allégation reconnue et aucune étude clinique ne soutient ses effets.",
+      "Coup de fatigue ponctuel ou somnolence après le repas : huile essentielle de menthe poivrée, tonique psychique."
+     ]
+    },
+    {
+     "alerte": "Le piège du soir",
+     "ul": [
+      "Ginseng et rhodiole stimulent : à prendre le matin ou à midi.",
+      "Le ginseng peut provoquer des insomnies ; la rhodiole aussi, à partir de 2 g par jour.",
+      "La menthe poivrée prise le soir peut gêner l'endormissement."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Doses et durée : ce qu'il faut préciser",
+   "blocs": [
+    {
+     "ul": [
+      "Safran : de 30 à 60 mg d'extrait hydroalcoolique par jour, ou 200 mg de poudre de stigmates. Au-delà de 400 mg par jour, risque d'hypotension orthostatique ; il freine l'agrégation plaquettaire.",
+      "Millepertuis : extraits secs de 300 à 1 800 mg par jour selon l'extrait. Protéger la peau du soleil pendant la cure (photosensibilisation).",
+      "Griffonia : de 50 à 400 mg de 5-HTP par jour ; lire la quantité de 5-HTP sur l'étiquette, pas celle de graines.",
+      "Ginseng blanc en poudre : de 600 à 2 000 mg par jour ; ginseng rouge en poudre : de 600 à 1 200 mg. Extrait sec à 4 % de ginsénosides : de 40 à 200 mg. Cure de 3 mois au maximum.",
+      "Rhodiole, extrait sec hydroalcoolique : entre 144 et 400 mg quotidiens, répartis sur une ou deux prises, jamais le soir.",
+      "Gelée royale fraîche : de 0,5 à 1 g par jour chez l'adulte (150 à 500 mg si lyophilisée), cure de 2 à 4 semaines en général, 2 g par jour au plus. Commencer par 500 mg par jour si le patient ne l'a jamais testée, en raison du risque allergique."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Extrait standardisé de safran",
+       "q": "Baisse de moral légère. Vérifier l'absence de grossesse, d'anticoagulant, d'antidépresseur et d'antihypertenseur.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Extrait sec de rhodiole",
+       "q": "Fatigue liée au stress, adulte uniquement ; le matin ou à midi.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Ginseng rouge ou blanc, poudre ou extrait sec",
+       "q": "Fatigue physique ou intellectuelle, convalescence ; matin ou midi, cure de 3 mois au maximum.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Gelée royale française fraîche, en pot ou en ampoules",
+       "q": "Fatigue importante ou convalescence ; conserver au réfrigérateur. Pas de forme lyophilisée d'origine française.",
+       "e": "Ballot-Flurin, Propolia, Dietaroma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Gelée royale : choisir et conseiller le bon produit",
+   "blocs": [
+    {
+     "p": "C'est le produit de la ruche le plus demandé pour la fatigue. Le prix et la qualité varient beaucoup selon l'origine."
+    },
+    {
+     "ul": [
+      "Origine française : produite par des apiculteurs aux cahiers des charges stricts, jamais congelée, le plus souvent en pot. Elle coûte de 2 à 3 fois plus cher que l'asiatique, qui représente 98 % du marché.",
+      "Origine asiatique : forcément congelée puis décongelée pour être vendue en pot ou en ampoules. La lyophilisation, elle, peut avoir été faite juste après la récolte.",
+      "Conservation au réfrigérateur : quelques mois avant ouverture, puis 3 à 4 semaines au plus quand le pot est entamé. Gummies et sirops sont chauffés, ce qui peut altérer certains composants.",
+      "Prise : le matin à jeun, de préférence pure et sous la langue si elle est fraîche ; elle se mélange aussi au miel ou à la confiture.",
+      "Enfant : pas avant 6 ans, avec des doses réduites de moitié par rapport à l'adulte. Attention aux gummies et sirops qui l'associent à l'échinacée, déconseillée avant 12 ans."
+     ]
+    },
+    {
+     "alerte": "Contre-indications",
+     "ul": [
+      "Allergie à un produit de la ruche ou à une piqûre d'abeille.",
+      "Terrain allergique avec asthme, dermatite atopique ou rhinite allergique.",
+      "Signes d'alerte : urticaire, rhinite, dyspnée, crise d'asthme : arrêt immédiat."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Huile essentielle de menthe poivrée : le bon flacon et les limites",
+   "blocs": [
+    {
+     "p": "Active sur la fatigue, la digestion et les céphalées, elle est puissante : elle exige une vraie lecture du flacon."
+    },
+    {
+     "ul": [
+      "À lire sur le flacon : nom latin Mentha piperita, organe producteur (parties aériennes fleuries), composition riche en menthol et en menthone.",
+      "Ne pas la confondre : la menthe verte et la menthe bergamote n'ont pas de menthol. La menthe pouliot, riche en pulégone, est neurotoxique et hépatotoxique : à proscrire en thérapeutique.",
+      "Dose par voie orale : dans la plupart des cas, 1 à 3 gouttes par jour donnent l'effet recherché. Durée limitée à 1 semaine au maximum. Pas de prise le soir.",
+      "Réservée à l'adulte et à l'enfant de plus de 7 ans. Test cutané préalable sur peau réactive ; éviter l'application sur une grande surface (effet froid). Diffusion non préconisée."
+     ]
+    },
+    {
+     "alerte": "Contre-indications",
+     "ul": [
+      "Grossesse, allaitement, nourrisson de moins de 30 mois, épilepsie.",
+      "Déconseillée aux asthmatiques ; à éviter en cas de terrain convulsif ou d'allergie."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de menthe poivrée (Mentha piperita)",
+       "q": "Coup de fatigue, somnolence après le repas ; 1 à 3 gouttes par jour, jamais le soir, adulte seulement. Vérifier le nom latin avant de vendre.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Pour le moral ou la fatigue, on vérifie d'abord les médicaments, on essaie quelques semaines, et sans progrès on consulte. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander l'ordonnance avant de choisir : millepertuis et griffonia sont les plantes à risque avec les antidépresseurs.",
+      "Donner le moment de prise (matin ou midi pour les stimulants) et la durée d'essai.",
+      "Choisir un produit lisible : extrait standardisé, quantité de 5-HTP indiquée, origine de la gelée royale connue."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un patient sous antivitamine K, déprimé depuis plusieurs semaines, demande du millepertuis qu'un ami lui a conseillé.",
+   "reponse": "Millepertuis contre-indiqué : inducteur enzymatique, il fait perdre de l'efficacité à l'antivitamine K. Le safran est aussi à éviter sous anticoagulant, car il freine l'agrégation plaquettaire. Une baisse de moral qui dure relève du médecin : orienter, sans proposer de plante."
+  },
+  {
+   "situation": "Une femme sous pilule contraceptive veut un produit naturel pour remonter son moral, sans être suivie pour une dépression.",
+   "reponse": "Pas de millepertuis : il est contre-indiqué avec les contraceptifs et peut en réduire l'efficacité. Le safran est envisageable si elle n'est pas enceinte et ne prend ni anticoagulant, ni antidépresseur, ni antihypertenseur : de 30 à 60 mg d'extrait par jour. Avis médical si le moral ne remonte pas."
+  },
+  {
+   "situation": "Un adulte allergique aux piqûres d'abeille, épuisé après une longue maladie, réclame de la gelée royale pour retrouver de l'énergie.",
+   "reponse": "Gelée royale à écarter : elle est déconseillée à une personne allergique aux piqûres d'abeille, comme à toute personne sensible aux produits apicoles. Alternative : ginseng, le matin ou à midi, en cure de 3 mois au maximum, après vérification de l'absence de contre-indication. Avis médical si la fatigue dure plus de 2 semaines."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Un patient sous antivitamine K demande une plante pour son moral. Laquelle est contre-indiquée par induction enzymatique ?",
+   "choix": [
+    "Gelée royale fraîche",
+    "Ginseng blanc",
+    "Millepertuis",
+    "Huile essentielle de menthe poivrée"
+   ],
+   "bon": 2,
+   "expl": "Le millepertuis induit le cytochrome P450 et la glycoprotéine P : il est contre-indiqué avec les antivitamines K, les contraceptifs, les anticonvulsivants, la digoxine et les immunosuppresseurs (Moniteur, 2025)."
+  },
+  {
+   "q": "Quel risque associe le griffonia à un antidépresseur ?",
+   "choix": [
+    "Un syndrome sérotoninergique",
+    "Une hypotension orthostatique",
+    "Une photosensibilisation",
+    "Une hépatite aiguë"
+   ],
+   "bon": 0,
+   "expl": "Le 5-HTP du griffonia expose à un syndrome sérotoninergique avec les inhibiteurs de la recapture de la sérotonine, les IMAO et le tramadol (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle quantité quotidienne de gelée royale ne faut-il pas dépasser ?",
+   "choix": [
+    "1 g",
+    "500 mg",
+    "5 g",
+    "2 g"
+   ],
+   "bon": 3,
+   "expl": "Les doses vont de 0,5 à 1 g de gelée fraîche par jour chez l'adulte, sans dépasser 2 g par jour (Moniteur, 2023)."
+  },
+  {
+   "q": "Comment conseiller la prise du ginseng ?",
+   "choix": [
+    "Le soir au coucher, en cure de 3 mois au maximum",
+    "Le matin ou à midi, sans limite de durée",
+    "Le soir au coucher, sans limite de durée",
+    "Le matin ou à midi, en cure de 3 mois au maximum"
+   ],
+   "bon": 3,
+   "expl": "On privilégie le matin et/ou le midi, car il stimule et peut provoquer des insomnies, et on limite le traitement à 3 mois (Moniteur, 2025)."
+  },
+  {
+   "q": "Avant quel âge l'usage de la gelée royale n'est-il pas préconisé ?",
+   "choix": [
+    "3 ans",
+    "6 ans",
+    "12 ans",
+    "18 ans"
+   ],
+   "bon": 1,
+   "expl": "Pas avant 6 ans, avec des doses réduites de moitié par rapport à l'adulte (Moniteur, 2023)."
+  },
+  {
+   "q": "À quel patient faut-il déconseiller la gelée royale ?",
+   "choix": [
+    "À une personne de plus de 65 ans sans traitement",
+    "À une personne qui consomme du miel chaque matin",
+    "À une personne allergique aux piqûres d'abeille",
+    "À une personne qui boit peu de café par jour"
+   ],
+   "bon": 2,
+   "expl": "Elle est déconseillée en cas d'allergie à un produit de la ruche ou à une piqûre d'abeille, et chez les sujets à terrain allergique (asthme, dermatite atopique, rhinite) (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle menthe ne doit jamais servir en thérapeutique ?",
+   "choix": [
+    "Menthe pouliot",
+    "Menthe poivrée",
+    "Menthe des champs",
+    "Menthe canadienne"
+   ],
+   "bon": 0,
+   "expl": "La menthe pouliot, riche en pulégone, est neurotoxique et hépatotoxique. Les menthes des champs et canadienne ont une composition proche de celle de la poivrée (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle durée maximale pour l'huile essentielle de menthe poivrée par voie orale ?",
+   "choix": [
+    "3 jours",
+    "3 mois",
+    "1 mois",
+    "1 semaine"
+   ],
+   "bon": 3,
+   "expl": "Un usage prolongé en voie orale est à éviter : 1 semaine au maximum (Moniteur, 2025)."
+  },
+  {
+   "q": "Dans la dépression, quel complément a la recommandation d'utilisation la plus forte en complément d'un antidépresseur selon les lignes directrices de 2022 ?",
+   "choix": [
+    "Le zinc",
+    "Les oméga 3",
+    "Le méthylfolate",
+    "La curcumine"
+   ],
+   "bon": 1,
+   "expl": "Les oméga 3 en adjonction des antidépresseurs obtiennent le plus haut niveau ; méthylfolate et zinc font l'objet de recommandations provisoires (Moniteur, 2026)."
+  },
+  {
+   "q": "Que préciser à un patient qui commence une cure de millepertuis ?",
+   "choix": [
+    "Éviter l'exposition solaire sans protection de la peau",
+    "Le prendre uniquement à jeun avec un jus d'agrumes",
+    "L'associer à un antidépresseur pour renforcer l'effet",
+    "Le prendre le soir pour éviter la somnolence"
+   ],
+   "bon": 0,
+   "expl": "L'hypéricine expose à une photosensibilisation : pas d'exposition solaire sans protection de la peau pendant le traitement (Moniteur, 2025)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Dépression, anxiété, insomnies et compléments alimentaires (09/05/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/depression-anxiete-insomnies-les-complements-alimentaires-peuvent-ils-soigner-la-sante-mentale"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de menthe poivrée : digestion, migraine et fatigue (26/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-menthe-poivree-digestion-migraine-et-fatigue"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le griffonia dans les troubles de l'humeur (23/11/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-griffonia-dans-les-troubles-de-lhumeur"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le millepertuis pour chasser la dépression légère à modérée (11/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-millepertuis-pour-chasser-la-depression-legere-a-moderee"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le ginseng traite la fatigue à la racine (23/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-ginseng-traite-la-fatigue-a-la-racine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Phytothérapie, zoom sur la rhodiole (05/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/phytotherapie-zoom-sur-la-rhodiole"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le safran, une épice et un remède précieux (19/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-safran-une-epice-et-un-remede-precieux"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La gelée royale (29/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-gelee-royale"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Gelée royale, la bonne dose (06/09/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/gelee-royale-la-bonne-dose"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Humeur, fatigue et tonus au naturel",
+  "a_retenir": "Millepertuis, ginseng et rhodiole : pas avant 18 ans ni pendant la grossesse et l'allaitement ; millepertuis et griffonia exposent à un syndrome sérotoninergique avec les antidépresseurs. | Safran : de 30 à 60 mg d'extrait par jour, à éviter sous anticoagulant, antidépresseur ou antihypertenseur. | Ginseng et rhodiole se prennent le matin ou à midi ; gelée royale : 2 g par jour au plus, jamais en cas d'allergie à un produit de la ruche.",
+  "orienter": "Baisse de moral qui s'installe ou symptômes persistant plus de 2 semaines : avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

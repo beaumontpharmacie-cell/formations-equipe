@@ -18,7 +18,8 @@ RX_M = re.compile(r'(?<![\w.])(' + NUM + r')(?:\s*(?:a|-|–|ou|et|/)\s*(' + NUM
 
 def norm(s):
     s = ''.join(c for c in unicodedata.normalize('NFD', s) if unicodedata.category(c) != 'Mn').lower()
-    s = s.replace('\u2019', "'").replace('\u00a0', ' ').replace('\u202f', ' ')
+    s = s.replace('\u2019', "'")
+    s = re.sub('[\u00a0\u1680\u2000-\u200b\u202f\u205f\u3000]', ' ', s)   # toutes les espaces typographiques (le Moniteur écrit « 1 800 mg » avec une fine)
     s = re.sub(r'(\d),(\d)', r'\1.\2', s)
     s = re.sub(r'(\d) (\d{3})(?!\d)', r'\1\2', s)
     s = re.sub(r'\b(' + '|'.join(NOMBRES) + r')\b', lambda m: str(NOMBRES[m.group(1)]), s)
