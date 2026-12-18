@@ -61,7 +61,7 @@ Conséquences pratiques :
 
 ## Phytoaroma (modules PA01, PA02…)
 
-Affichage : les modules PAxx ont leur propre encart « Phytoaroma » sur l'accueil (progression, « Continuer », liste filtrée sur la rubrique Phytoaroma). Ils restent hors du décompte « Conseils comptoir » ; une recherche (par exemple « valériane ») les retrouve. Le code est dans `index.html` (fonction `estPA`).
+Affichage : les modules PAxx ont leur propre onglet « Phytoaroma » dans la barre (à côté de « Conseils »), avec liste, recherche et « Continuer », et un encart sur l'accueil. Ils restent hors du décompte et de la liste « Conseils comptoir », sauf par une recherche (par exemple « valériane »). Dans la barre du téléphone, l'onglet Winpharma s'affiche « Win » pour gagner de la place. Le code est dans `index.html` (fonction `estPA`, vue `phyto`).
 
 Modules de phytothérapie, d'aromathérapie et de produits naturels, rangés dans le groupe « Phytoaroma » de `modules/ordre.json` (en dernier, pour ne pas changer les coefficients de points des autres groupes). Même format que les Conseils comptoir, avec en plus une section « Avant de conseiller » (bloc alerte obligatoire).
 
