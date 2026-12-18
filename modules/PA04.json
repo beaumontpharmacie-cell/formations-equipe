@@ -1,11 +1,11 @@
 {
  "id": "PA04",
  "titre": "Défenses naturelles et hiver",
- "duree": "12 min",
+ "duree": "14 min",
  "maj": "18/12/2026",
  "objectifs": [
   "Poser les vérifications avant de conseiller un produit pour les défenses ou un début de rhume.",
-  "Dire honnêtement ce que valent l'échinacée, le zinc, l'ail et la gelée royale.",
+  "Dire honnêtement ce que valent l'échinacée, le zinc, l'ail, la gelée royale et les plantes adaptogènes (ginseng, éleuthérocoque, astragale, andrographis).",
   "Donner la dose, la durée de cure et le moment pour chacun.",
   "Repérer les interactions : immunosuppresseurs, anticoagulants, ritonavir, cyclines.",
   "Alerter sur la confusion entre ail des ours et colchique."
@@ -75,7 +75,66 @@
    ]
   },
   {
-   "titre": "4. Doses et durée : ce qu'il faut préciser",
+   "titre": "4. Adaptogènes, andrographis et autres plantes : avec nuance",
+   "blocs": [
+    {
+     "p": "En prévention, ces plantes se proposent le plus souvent en cure de 10 à 15 jours par mois pendant la période à risque. Elles complètent les gestes barrières, l'alimentation et le sommeil ; elles ne les remplacent pas."
+    },
+    {
+     "ul": [
+      "Adaptogènes (ginseng, éleuthérocoque, astragale) : elles aident l'organisme à s'adapter au stress et ont des effets immunomodulateurs. Elles sont réservées à l'adulte, sauf l'éleuthérocoque, utilisable dès 12 ans. Leur intérêt tient surtout à une fatigue associée.",
+      "Ginseng (racine) : une étude clinique suggère un intérêt pour prévenir le rhume chez l'adulte en bonne santé. Infusion : 1 à 2 g par tasse, laissée 5 à 10 minutes, 2 à 3 fois par jour. Hypersensibilité, insomnies et troubles gastro-intestinaux sont possibles.",
+      "Éleuthérocoque (racine) : de 0,5 à 4 g de racine par jour, soit 1 à 3 prises, en décoction de 15 minutes. Il peut provoquer insomnie, irritabilité, tachycardie et maux de tête.",
+      "Astragale (racine) : proposée en cas de rhumes qui reviennent, à raison de 2 à 4,8 g par jour en gélules ou en décoction. Contre-indiquée au début d'une furonculose ; avis médical en cas de maladie auto-immune.",
+      "Andrographis (parties aériennes) : plante très amère, 1,5 à 3 g par jour en gélules, après les repas et au coucher. Troubles digestifs et hypersensibilité possibles ; elle peut renforcer l'effet de l'isoniazide.",
+      "Champignons (reishi, shiitaké) : leurs effets immunostimulants sont démontrés surtout in vitro et chez l'animal, avec quelques études chez l'homme. Le shiitaké, en gélules de 300 mg, 2 fois par jour, est déconseillé en cas d'hyperéosinophilie.",
+      "Plantes riches en vitamine C (cynorrhodon, acérola, argousier) : sans allégation sur les défenses. Éviter la prise après 16 heures, qui gênerait le sommeil. Cynorrhodon : 2 à 2,5 g par tasse, laissés 10 minutes en infusion, 2 à 3 fois par jour."
+     ]
+    },
+    {
+     "alerte": "Avant de proposer un adaptogène",
+     "ul": [
+      "Réservé à l'adulte, sauf l'éleuthérocoque dès 12 ans.",
+      "Éviter la prise du soir : elle gêne l'endormissement.",
+      "Maladie auto-immune : avis médical, surtout pour l'astragale.",
+      "Traitement par isoniazide : pas d'andrographis."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Ginseng (infusion de racine ou complément)",
+       "q": "Adulte fatigué en période à risque ; pas le soir.",
+       "e": "Activ 4 Renfort, Dynabiane"
+      },
+      {
+       "t": "Naturel",
+       "n": "Éleuthérocoque (dès 12 ans)",
+       "q": "Fatigue et infections respiratoires répétées ; surveiller l'insomnie.",
+       "e": "Chrono Phyto Immunité, Ristabil"
+      },
+      {
+       "t": "Naturel",
+       "n": "Andrographis (adulte)",
+       "q": "Prévention ou traitement du rhume ; goût très amer.",
+       "e": "Actirub, Propex Coup de froid"
+      },
+      {
+       "t": "Naturel",
+       "n": "Champignons immunostimulants (reishi, shiitaké)",
+       "q": "Complément de saison de l'adulte ; vérifier l'hyperéosinophilie pour le shiitaké.",
+       "e": "Ergystimyl, MyVeggie Défense"
+      }
+     ]
+    },
+    {
+     "cle": "Adaptogènes : adulte, jamais le soir, en cure de 10 à 15 jours par mois."
+    }
+   ]
+  },
+  {
+   "titre": "5. Doses et durée : ce qu'il faut préciser",
    "blocs": [
     {
      "ul": [
@@ -124,7 +183,7 @@
    ]
   },
   {
-   "titre": "5. Ail : un usage encadré et une alerte de saison",
+   "titre": "6. Ail : un usage encadré et une alerte de saison",
    "blocs": [
     {
      "p": "L'ail comme plante médicinale n'a rien d'anodin, et sa cueillette sauvage peut tuer."
@@ -148,7 +207,7 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Les produits de défense donnent un coup de pouce, ils ne protègent pas : on vérifie les médicaments, on fait une cure courte, et un rhume qui traîne plus de 10 jours se montre au médecin. »"
@@ -178,6 +237,10 @@
   {
    "situation": "Un patient sous anticoagulant oral, opéré prochainement, réclame de l'ail en complément pour ses défenses.",
    "reponse": "Prudence : l'ail augmente le temps de saignement et doit être interrompu 7 jours avant une opération. Avec un anticoagulant oral, mieux vaut ne pas le proposer. Orienter vers le médecin ou le pharmacien référent, et proposer des mesures d'hygiène de vie."
+  },
+  {
+   "situation": "Un adulte fatigué veut du ginseng en gélules, qu'il prendrait le soir avant de se coucher.",
+   "reponse": "À déconseiller le soir : les adaptogènes sont à éviter en fin de journée car ils gênent l'endormissement. Proposer une prise le matin, en cure de 10 à 15 jours par mois, après avoir écarté les troubles du sommeil et l'hypersensibilité."
   }
  ],
  "quiz": [
@@ -290,6 +353,28 @@
    ],
    "bon": 0,
    "expl": "Un rhume qui persiste au-delà de 10 jours sous échinacée impose un avis médical (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle précaution commune aux plantes adaptogènes ?",
+   "choix": [
+    "Les prendre à jeun et en grande quantité",
+    "Les réserver aux enfants de moins de 6 ans",
+    "Éviter la prise en fin de journée",
+    "Les associer à un antibiotique"
+   ],
+   "bon": 2,
+   "expl": "Les adaptogènes sont à éviter le soir car elles gênent l'endormissement ; elles sont réservées à l'adulte, sauf l'éleuthérocoque (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle plante adaptogène est utilisable dès 12 ans ?",
+   "choix": [
+    "Le ginseng",
+    "L'éleuthérocoque",
+    "L'astragale",
+    "L'andrographis"
+   ],
+   "bon": 1,
+   "expl": "Les adaptogènes sont réservés à l'adulte, sauf l'éleuthérocoque, utilisable dès 12 ans (Moniteur, 2023)."
   }
  ],
  "sources": [
@@ -316,12 +401,16 @@
   {
    "nom": "Le Moniteur des pharmacies : Cueillette d'ail des ours, confusions à risque mortel (20/04/2023)",
    "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cueillette-dail-des-ours-confusions-a-risque-mortel"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Phytothérapie, aromathérapie et maux de l'hiver (18/02/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/dietetique/phytotherapie-aromatherapie-et-maux-de-lhiver"
   }
  ],
  "carte": {
   "rubrique": "Phytoaroma",
   "sujet": "Défenses naturelles et hiver",
-  "a_retenir": "Échinacée : pas en cas de greffe ou de maladie auto-immune ; 8 semaines maximum en prévention ; avis médical si le rhume dépasse 10 jours. | Zinc : 15 mg par jour au maximum dans les compléments, à distance des repas et des cyclines ; il peut raccourcir un rhume, sans le prévenir. | Ail : dès 12 ans pour le rhume, arrêt 7 jours avant une opération ; ail des ours et colchique : l'odeur d'ail au froissage les distingue.",
+  "a_retenir": "Échinacée : pas en cas de greffe ou de maladie auto-immune ; 8 semaines maximum en prévention ; avis médical si le rhume dépasse 10 jours. | Zinc : 15 mg par jour au maximum dans les compléments, à distance des repas et des cyclines ; il peut raccourcir un rhume, sans le prévenir. | Ail : dès 12 ans pour le rhume, arrêt 7 jours avant une opération ; ail des ours et colchique : l'odeur d'ail au froissage les distingue ; adaptogènes : adulte, jamais le soir.",
   "orienter": "Rhume qui dure plus de 10 jours, ou terrain immunitaire fragile : avis médical.",
   "lien_cahier": "",
   "date_cahier": "",
