@@ -1,0 +1,352 @@
+{
+ "id": "PA03",
+ "titre": "Toux et rhume au naturel",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller une huile essentielle ou une plante pour la toux.",
+  "Choisir selon le type de toux : grasse, sèche, spasmodique ou mixte.",
+  "Reconnaître le bon flacon : nom latin, chémotype, faux amis.",
+  "Donner la voie, la dose et la durée sans sortir des limites de sécurité.",
+  "Situer la sarriette vivace : une huile essentielle puissante, réservée à l'adulte et à un cadre strict."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Les huiles essentielles de la toux sont efficaces, mais leurs limites d'âge et de terrain sont strictes. Trois questions avant de sortir un flacon."
+    },
+    {
+     "ol": [
+      "L'âge : eucalyptus radié et myrte rouge sont contre-indiqués avant 30 mois. Entre 30 mois et 7 ans, voie cutanée ou diffusion seulement ; la voie orale commence à 7 ans. La sarriette, elle, est contre-indiquée chez l'enfant de moins de 7 ans.",
+      "Le terrain : grossesse, allaitement, épilepsie sont des contre-indications communes à ces huiles essentielles. L'asthme les fait déconseiller (eucalyptus radié, myrte rouge) ou éviter (sarriette).",
+      "La nature de la toux : grasse, sèche, quinteuse ou mixte ? Et y a-t-il un foyer infectieux suspecté ? La réponse oriente le choix, et parfois vers le médecin."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Suspicion d'infection bactérienne ORL ou bronchique (angine, sinusite, bronchite débutante) : l'aromathérapie se place en complément d'une prise en charge médicale, elle ne la remplace pas.",
+      "Ingestion massive d'huile essentielle : intoxication grave possible, avis médical immédiat."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : l'âge, le terrain, le type de toux."
+    }
+   ]
+  },
+  {
+   "titre": "2. Choisir selon la toux",
+   "blocs": [
+    {
+     "p": "Une huile dominée par une seule famille moléculaire agit plus fort sur une toux bien identifiée. Une huile équilibrée convient quand la toux est mal caractérisée ou change d'une journée à l'autre."
+    },
+    {
+     "ul": [
+      "Toux grasse, encombrement bronchique : eucalyptus radié (fluidifiant et expectorant) ou radis noir (mucolytique, expectorant), surtout en sirop.",
+      "Toux mal caractérisée, mixte, quinteuse ou allergique : myrte rouge, qui agit à la fois sur le mucus, l'irritation et les spasmes.",
+      "Toux sèche irritative : myrte rouge, ou une huile spécialisée comme le pin sylvestre. Toux spasmodique : épinette noire.",
+      "Rhume, nez bouché, sinus encombrés : myrte rouge ou eucalyptus radié, en diffusion ou par voie cutanée selon l'âge.",
+      "Irritation des voies respiratoires, terrain allergique saisonnier : tisane ou extrait de feuille de plantain."
+     ]
+    },
+    {
+     "alerte": "Associations utiles",
+     "ul": [
+      "Ravintsara avec le myrte rouge ou l'eucalyptus radié, pour son action antivirale dans le rhume et la rhinopharyngite.",
+      "Arbre à thé à ajouter quand on soupçonne une surinfection bactérienne (rhinite, sinusite, bronchite débutante), car il complète le spectre anti-infectieux.",
+      "Avec l'eucalyptus radié, une huile de toux sèche (cyprès, pin sylvestre, sapin de Sibérie, épinette noire) couvre tous les types de toux."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Le bon flacon : ne pas se tromper d'huile",
+   "blocs": [
+    {
+     "p": "Plusieurs huiles portent des noms voisins. La lecture du nom latin et du chémotype évite l'erreur."
+    },
+    {
+     "ul": [
+      "Eucalyptus radié (Eucalyptus radiata Sieber, feuilles) : riche en 1,8-cinéole, ou eucalyptol, à raison de 60 à 70 % environ. L'eucalyptus smithii est son équivalent thérapeutique.",
+      "Eucalyptus globuleux : composition proche, mais à éviter en diffusion et chez l'enfant en dessous de 7 ans, avec une odeur moins agréable.",
+      "Eucalyptus citronné : riche en citronellal, il n'a ni les indications ni le mode d'emploi de l'eucalyptus radié ; il sert surtout comme répulsif.",
+      "Myrte rouge (Myrtus communis, chémotype cinéole, Maroc ou Tunisie) : action polyvalente sur la toux. Myrte vert (chémotype acétate de myrtényle, Corse) : plutôt pour une toux spasmodique ou nerveuse.",
+      "Les faux myrtes (genre Backhousia, Australie) n'ont aucun lien thérapeutique : le myrte anisé, très riche en anéthole, est digestif ; le myrte citronné est irritant pour la peau."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle d'eucalyptus radié (Eucalyptus radiata)",
+       "q": "Toux grasse, rhume, sinusite ; toutes les voies selon l'âge. Vérifier le nom latin avant de vendre.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de myrte rouge (Myrtus communis, chémotype cinéole)",
+       "q": "Toux mal caractérisée, mixte ou quinteuse, nez bouché. Contrôler le chémotype et l'origine.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Doses, voies et durée : ce qu'il faut préciser",
+   "blocs": [
+    {
+     "ul": [
+      "Eucalyptus radié par voie orale : chez l'adulte, la fourchette recommandée est de 9 à 18 gouttes par jour, mais moins suffit : 8 gouttes par jour pour lui et 4 gouttes par jour pour l'enfant dès 7 ans. Avant 7 ans, voie cutanée ou diffusion.",
+      "Myrte rouge : voie cutanée et diffusion dès 30 mois, voie orale dès 7 ans. L'article de référence ne fixe pas de posologie : suivre celle du fabricant.",
+      "Radis noir, alcoolature : de 20 à 30 gouttes par prise, en 2 à 3 prises quotidiennes. Sirop maison, conservé au réfrigérateur : 2 à 4 cuillers à café quotidiennes pour un adulte, 1 à 2 pour un enfant.",
+      "Radis noir en complément alimentaire : préférer un extrait ou un jus stabilisé à la poudre, et suivre les conseils du fabricant.",
+      "Plantain, tisane : 150 mL d'eau et 2 à 4 g de feuilles, infusion de 10 minutes, à répéter 2 à 3 fois par jour. Mieux vaut la plante fraîche ou un extrait que la plante sèche, car les iridoïdes se dégradent au séchage."
+     ]
+    },
+    {
+     "alerte": "Pourquoi ces doses prudentes",
+     "ul": [
+      "De nombreux cas d'intoxication grave par voie orale à l'eucalyptus ont été recensés en France dans les années 1980 et 1990, avec des surdosages massifs de 150 à 900 gouttes, voire plus.",
+      "Les patients très jeunes étaient souvent concernés : avant 30 mois, aucune huile essentielle ; avant 7 ans, jamais par voie orale."
+     ]
+    },
+    {
+     "alerte": "Radis noir : les précautions",
+     "ul": [
+      "Hypothyroïdie ou trouble thyroïdien : ses glucosinolates, dégradés en thiocyanates, peuvent capter l'iode.",
+      "Gastrite, ulcère, reflux : le piquant des glucosinolates irrite la muqueuse.",
+      "Calculs biliaires ou obstruction des voies biliaires : contre-indiqué, car la bile stimulée expose à la colique hépatique."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Radis noir en alcoolature, extrait ou jus stabilisé",
+       "q": "Toux grasse et encombrement bronchique ; vérifier thyroïde, estomac et vésicule avant de conseiller.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Feuille de plantain en tisane ou en extrait",
+       "q": "Irritation des voies respiratoires légère, terrain allergique ; aucune contre-indication particulière.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Spécialités à base d'eucalyptol (pastilles, sirops, crème pectorale, inhalation)",
+       "q": "Choix pratique pour le patient qui préfère une forme prête à l'emploi à une huile essentielle.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. La sarriette vivace : l'exception à manier avec méthode",
+   "blocs": [
+    {
+     "p": "Riche en carvacrol, c'est l'une des huiles essentielles anti-infectieuses les plus puissantes. Elle ne se conseille pas comme l'eucalyptus."
+    },
+    {
+     "ul": [
+      "Identité : Satureja montana L., sarriette des montagnes, parties aériennes fleuries ; carvacrol à 40 à 55 % environ. À ne pas réduire à la sarriette d'été, plante voisine mais différente.",
+      "Indications : infections bactériennes de l'adulte, en situation aiguë et en complément d'une prise en charge médicale si besoin : angine, rhinopharyngite, sinusite, mais aussi cystite et infections digestives.",
+      "Durée : une cure courte d'environ 7 jours, puis un relais par une huile plus douce, arbre à thé ou thym à thuyanol. Un probiotique peut s'y associer.",
+      "Association : l'essence de citron permet de réduire la dose de sarriette sans perdre l'efficacité ; ce n'est pas une preuve clinique de protection du foie, mais une pratique répandue."
+     ]
+    },
+    {
+     "alerte": "Précautions et contre-indications",
+     "ul": [
+      "Voie orale déconseillée en cas de gastrite, d'ulcère ou de trouble digestif inflammatoire ; prudence en cas d'atteinte hépatique sévère.",
+      "À éviter chez l'asthmatique ; diffusion déconseillée, car irritante pour les voies respiratoires.",
+      "Voie cutanée uniquement très localisée (verrues), diluée, en protégeant la peau saine : son potentiel dermocaustique est réel.",
+      "Contre-indiquée chez la femme enceinte ou allaitante, l'enfant de moins de 7 ans, l'épileptique et la personne allergique à un constituant."
+     ]
+    },
+    {
+     "p": "Deux idées reçues sont fausses : aux doses usuelles et sur une cure courte, aucune hépatotoxicité aiguë n'a été mise en évidence, et la flore urinaire n'est pas altérée de façon majeure."
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une toux se soigne selon son type : grasse, on fluidifie ; sèche ou quinteuse, on calme ; et une huile essentielle se compte en gouttes, jamais au jugé. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Identifier le type de toux, puis lire le nom latin et le chémotype sur le flacon.",
+      "Annoncer la voie, la dose en gouttes et la durée, avec l'âge et le terrain vérifiés.",
+      "Garder la sarriette pour l'adulte, en complément d'une prise en charge médicale, et jamais en diffusion."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande de l'huile essentielle d'eucalyptus à avaler pour la toux grasse de son enfant de moins de 7 ans.",
+   "reponse": "Pas de voie orale avant 7 ans. Pour un enfant de plus de 30 mois, voie cutanée ou diffusion, avec test cutané si la peau est réactive ; avant 30 mois, aucune huile essentielle. Rappeler que l'excès de dose a causé des intoxications graves, et proposer un avis médical si la toux persiste."
+  },
+  {
+   "situation": "Un patient asthmatique veut diffuser de l'huile essentielle d'eucalyptus radié contre une toux grasse qui l'encombre.",
+   "reponse": "L'eucalyptus radié comme le myrte rouge sont déconseillés chez l'asthmatique. Alternative : sirop de radis noir (2 à 4 cuillers à café quotidiennes pour un adulte), après avoir écarté trouble thyroïdien, gastrite, ulcère, reflux et calculs biliaires. Si la toux dure, avis médical."
+  },
+  {
+   "situation": "Un adulte avec une angine confirmée par son médecin demande de la sarriette pour compléter son traitement.",
+   "reponse": "Possible en complément du traitement médical, sur une cure courte d'environ 7 jours. Vérifier avant : pas de gastrite ni d'ulcère pour la voie orale, pas d'asthme, pas de grossesse ni d'allaitement, pas d'épilepsie. Pas de diffusion. Après la cure, un relais par l'arbre à thé ou le thym à thuyanol."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À partir de quel âge la voie orale est-elle possible pour l'huile essentielle de myrte rouge ?",
+   "choix": [
+    "30 mois",
+    "7 ans",
+    "12 ans",
+    "18 ans"
+   ],
+   "bon": 1,
+   "expl": "Voie cutanée et diffusion dès 30 mois, voie orale dès 7 ans (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle huile de myrte agit à la fois sur le mucus, l'irritation et les spasmes de la toux ?",
+   "choix": [
+    "Myrte vert, chémotype acétate de myrtényle",
+    "Myrte anisé, Backhousia anisata",
+    "Myrte citronné, Backhousia citriodora",
+    "Myrte rouge, chémotype cinéole"
+   ],
+   "bon": 3,
+   "expl": "Le myrte rouge associe cinéole (mucus), α-pinène (irritation) et acétate de myrtényle (spasmes). Les myrtes anisé et citronné sont de faux myrtes (Moniteur, 2026)."
+  },
+  {
+   "q": "Pourquoi ne pas utiliser l'eucalyptus citronné pour une toux grasse ?",
+   "choix": [
+    "Il est riche en citronellal : sa composition et ses usages sont différents",
+    "Il est toxique pour le foie à toute dose",
+    "Il est interdit en France depuis les années 1990",
+    "Il ne contient aucune molécule aromatique active"
+   ],
+   "bon": 0,
+   "expl": "L'eucalyptus citronné (Eucalyptus citriodora) est composé surtout de citronellal : anti-inflammatoire et répulsif, très éloigné de l'eucalyptus radié (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle dose orale suffit en pratique chez l'enfant dès 7 ans pour l'huile essentielle d'eucalyptus ?",
+   "choix": [
+    "18 gouttes par jour",
+    "30 gouttes par jour",
+    "9 gouttes par jour",
+    "4 gouttes par jour"
+   ],
+   "bon": 3,
+   "expl": "En pratique, 4 gouttes par jour chez l'enfant dès 7 ans et 8 gouttes chez l'adulte suffisent, bien en dessous de la fourchette recommandée de 9 à 18 gouttes par jour (Moniteur, 2025)."
+  },
+  {
+   "q": "Dans quelle situation faut-il déconseiller le radis noir ?",
+   "choix": [
+    "Rhume avec nez bouché",
+    "Toux grasse chez un adulte",
+    "Calculs biliaires ou obstruction des voies biliaires",
+    "Repas très riche en graisses"
+   ],
+   "bon": 2,
+   "expl": "Comme toutes les plantes cholagogues et cholérétiques, il est contre-indiqué en cas de calculs ou d'obstruction des voies biliaires, car la bile stimulée expose à la colique hépatique (Moniteur, 2024)."
+  },
+  {
+   "q": "Pourquoi être prudent avec le radis noir en cas d'hypothyroïdie ?",
+   "choix": [
+    "Il augmente la production d'hormones thyroïdiennes",
+    "Ses glucosinolates dégradés en thiocyanates captent l'iode",
+    "Il provoque une chute de la tension artérielle",
+    "Il interagit avec la lévothyroxine par le foie"
+   ],
+   "bon": 1,
+   "expl": "Les thiocyanates issus des glucosinolates peuvent empêcher la fixation de l'iode par la thyroïde (Moniteur, 2024)."
+  },
+  {
+   "q": "Quelle durée pour une cure courte d'huile essentielle de sarriette vivace avant un relais plus doux ?",
+   "choix": [
+    "Environ 7 jours",
+    "Environ 3 semaines",
+    "Environ 2 mois",
+    "Environ 6 mois"
+   ],
+   "bon": 0,
+   "expl": "Après une phase curative courte d'environ 7 jours, un relais par arbre à thé ou thym à thuyanol est recommandé (Moniteur, 2026)."
+  },
+  {
+   "q": "Que dire sur la diffusion de la sarriette vivace ?",
+   "choix": [
+    "Elle est recommandée pour assainir l'air",
+    "Elle est possible chez l'enfant dès 30 mois",
+    "Elle est sans danger chez l'asthmatique",
+    "Elle est déconseillée car irritante pour les voies respiratoires"
+   ],
+   "bon": 3,
+   "expl": "L'huile essentielle de sarriette vivace est irritante : la diffusion n'est pas adaptée, surtout chez les sujets sensibles ou asthmatiques (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle dose de feuilles de plantain pour une tasse de 150 mL de tisane ?",
+   "choix": [
+    "10 à 15 g infusés 5 minutes",
+    "2 à 4 g infusés 10 minutes",
+    "1 g infusé 30 minutes",
+    "20 g infusés 2 minutes"
+   ],
+   "bon": 1,
+   "expl": "Une tasse de 150 mL reçoit 2 à 4 g de feuilles, infusion de 10 minutes, 2 à 3 prises par jour (Moniteur, 2024)."
+  },
+  {
+   "q": "Avant quel âge aucune huile essentielle n'est-elle recommandée, y compris l'eucalyptus radié ?",
+   "choix": [
+    "18 ans",
+    "7 ans",
+    "12 ans",
+    "30 mois"
+   ],
+   "bon": 3,
+   "expl": "L'eucalyptus radié est contre-indiqué chez le nourrisson de moins de 30 mois ; la voie orale est de plus à éviter avant 7 ans (Moniteur, 2025)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de sarriette vivace, l'anti-infectieux majeur (24/02/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-sarriette-vivace-lanti-infectieux-majeur-a-utiliser-avec-methode"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de myrte rouge, le couteau suisse de la toux (20/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-myrte-rouge-le-couteau-suisse-de-la-toux"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle d'eucalyptus radié, idéale pour la toux grasse (07/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-deucalyptus-radie-ideale-pour-la-toux-grasse"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les plantains (26/03/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-plantains"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le radis noir (23/02/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-radis-noir"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Toux et rhume au naturel",
+  "a_retenir": "Eucalyptus radié et myrte rouge : contre-indiqués avant 30 mois, voie orale à partir de 7 ans, déconseillés chez l'asthmatique. | Eucalyptus radié par voie orale : 8 gouttes par jour chez l'adulte et 4 gouttes chez l'enfant dès 7 ans suffisent. | Sarriette vivace : adulte seulement, cure d'environ 7 jours, jamais en diffusion.",
+  "orienter": "Suspicion d'infection bactérienne (angine, sinusite, bronchite) ou toux qui persiste : avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
