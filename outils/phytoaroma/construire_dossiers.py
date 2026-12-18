@@ -1,11 +1,11 @@
 # Rassemble, pour chaque module du plan Phytoaroma, un dossier source tiré de la base privée « Santé naturelle » du Moniteur.
 # La base (texte des articles) reste sur le PC de Romain : elle n'est JAMAIS copiée dans le dépôt, qui est public.
 # Usage :  python3 outils/phytoaroma/construire_dossiers.py BASE.md SORTIE [slug ...]
-#   BASE.md = Moniteur_sante_naturelle_base_AAAA-MM-JJ.md ; SORTIE = dossier de travail HORS du dépôt ; sans slug : tous les modules « à faire ».
+#   BASE.md = Moniteur_sante_naturelle_base_AAAA-MM-JJ.md (les fichiers Moniteur_aroma_phyto_hors_base*.md rangés à côté sont lus aussi) ; SORTIE = dossier de travail HORS du dépôt ; sans slug : tous les modules « à faire ».
 # Règle de Romain (18/12/2026) : aucun article antérieur à 2023, ni dans les dossiers ni dans les modules.
 # Écrit SORTIE/<slug>.md (articles retenus depuis 2023, du plus récent au plus ancien, avec date et lien)
 # et SORTIE/_rapport.md (nombre d'articles, taille, titres retenus par module).
-import re, sys, os, json, unicodedata
+import re, sys, os, json, glob, unicodedata
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 SEUIL = 8            # score minimal pour retenir un article
@@ -28,7 +28,7 @@ def lire_base(chemin):
             m = re.search(r'^- ' + nom + r' : (.*)$', b, re.M)
             return m.group(1).strip() if m else ''
         corps = b.split('\n\n', 1)[1] if '\n\n' in b else ''
-        corps = corps.replace('\n---\n', '').strip()
+        corps = corps.replace('\n---\n', '').replace('=====ART=====', '').strip()
         arts.append({'titre': titre, 'date': champ('Date').split(' ')[0], 'lien': champ('Lien'), 'cat': champ('Catégorie auto'), 'corps': corps})
     return arts
 
@@ -63,6 +63,10 @@ if __name__ == '__main__':
     os.makedirs(sortie, exist_ok=True)
     plan = json.load(open(os.path.join(ICI, 'plan_phytoaroma.json'), encoding='utf-8'))
     arts = lire_base(base)
+    # Fichiers complémentaires rangés à côté de la base (articles hors rubrique Santé naturelle : aromathérapie, phytothérapie)
+    for lot in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(base)), 'Moniteur_aroma_phyto_hors_base*.md'))):
+        deja = {a['lien'] for a in arts}
+        arts += [a for a in lire_base(lot) if a['lien'] and a['lien'] not in deja]
     mods = [m for m in plan['modules'] if (m['slug'] in slugs if slugs else m['statut'] == 'à faire')]
     rap = ['# Rapport des dossiers (%d articles dans la base)\n' % len(arts)]
     for m in mods:
