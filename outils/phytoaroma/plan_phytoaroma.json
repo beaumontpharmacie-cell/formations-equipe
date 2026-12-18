@@ -224,6 +224,22 @@
    "requete": "propolis|gelee royale|miel|pollen|ruche|apitherapie",
    "maxi_articles": 14,
    "statut": "à faire"
+  },
+  {
+   "slug": "mal-de-gorge",
+   "rang": 29,
+   "titre": "Mal de gorge au naturel",
+   "requete": "mal de gorge|gorge|angine|pharyng|enrouement|aphon|sauge|propolis|erysimum|guimauve|mauve|reglisse|bouillon-blanc|plantain|thym|tea tree|arbre a the|menthe poivree",
+   "maxi_articles": 9,
+   "statut": "fait (PA06, 18/12/2026)"
+  },
+  {
+   "slug": "grippe-fievre-enfant",
+   "rang": 30,
+   "titre": "Grippe, fièvre et toux de l'enfant au naturel",
+   "requete": "grippe|fievre|sureau|cypres|saule|reine-des-pres|toux de l.enfant|nourrisson|pelargonium|antitussif|ravintsara|niaouli|eucalyptus|enfant",
+   "maxi_articles": 9,
+   "statut": "à faire"
   }
  ]
 }

@@ -1,0 +1,368 @@
+{
+ "id": "PA06",
+ "titre": "Mal de gorge au naturel",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Repérer le mal de gorge qui doit passer par un test rapide ou un avis médical avant toute plante.",
+  "Proposer d'abord les gestes simples, puis choisir la famille de plantes : astringentes, anti-inflammatoires ou émollientes.",
+  "Donner pour chaque plante l'âge minimal, la forme et la fréquence de prise.",
+  "Encadrer les huiles essentielles de la gorge, dont la menthe poivrée et l'eucalyptus citronné.",
+  "Mettre en garde contre la réglisse et savoir ce que la propolis et les dispositifs médicaux peuvent promettre."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Le mal de gorge est le plus souvent viral. Mais une angine bactérienne, qui demande un antibiotique, ne se soigne pas avec une tisane. Trois questions avant de choisir un produit."
+    },
+    {
+     "ol": [
+      "L'angine bactérienne : elle est plausible en l'absence de toux, avec des ganglions sensibles au cou ou une fièvre au-dessus de 38 °C (score de Mac Isaac). Le test rapide d'orientation diagnostique concerne les enfants de 10 à 14 ans et, dès 15 ans, les adolescents et les adultes.",
+      "La durée : si la fièvre ou de fortes douleurs persistent après 2 à 3 jours, il faut un avis médical.",
+      "Le terrain : pendant la grossesse et l'allaitement, on évite plantes et huiles essentielles ; la sauge est déconseillée en cas de cancer hormonodépendant, présent ou passé ; la réglisse l'est en cas d'hypertension."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin ou le test rapide",
+     "ul": [
+      "Pas de toux, ganglions sensibles au cou, fièvre au-dessus de 38 °C.",
+      "Fièvre ou fortes douleurs qui persistent après 2 à 3 jours.",
+      "Dès 10 ans, avec ce tableau : proposer le test rapide."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : angine bactérienne possible, durée des signes, terrain."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les gestes d'abord, puis la plante",
+   "blocs": [
+    {
+     "p": "Les gestes simples apportent déjà un soulagement et se donnent avant tout produit."
+    },
+    {
+     "ul": [
+      "Privilégier boissons et aliments tièdes ou froids, et bien boire pour humidifier les muqueuses du pharynx.",
+      "Sucer des bonbons sans sucre : la salive produite calme l'inflammation.",
+      "Désobstruer le nez si nécessaire, car les sécrétions qui coulent dans l'arrière-gorge entretiennent l'irritation.",
+      "Durée : l'emploi des plantes est limité à 1 semaine."
+     ]
+    },
+    {
+     "cle": "Aucune plante au-delà de 1 semaine : passé ce délai, le mal de gorge se montre au médecin."
+    }
+   ]
+  },
+  {
+   "titre": "3. Quelle plante pour quel effet",
+   "blocs": [
+    {
+     "p": "Trois familles, trois effets. Le choix dépend de la douleur, de l'âge et du terrain."
+    },
+    {
+     "ul": [
+      "Plantes astringentes, riches en tanins : elles protègent les muqueuses de la bouche et de la gorge et favorisent leur régénération. Elles s'emploient en gargarisme ou en bain de bouche, jusqu'à 3 fois par jour. Dès 12 ans : rose (1 à 2 g de pétales dans 200 ml d'eau, infusée 15 minutes) ou hamamélis. Chez l'adulte : ronce ou écorce de chêne.",
+      "Plantes anti-inflammatoires : la sauge en infusion de 10 minutes, réservée à l'adulte, 2,5 g/100 ml, 3 fois par jour. La matricaire et le souci dès 12 ans, en infusion de 5 à 10 minutes, plusieurs fois par jour.",
+      "Plantes émollientes, riches en mucilage : elles couvrent la muqueuse d'un film protecteur, utile aussi dans la toux sèche. À boire lentement ou à sucer en pastilles.",
+      "Guimauve : utilisable dès 3 ans ; laisser macérer à froid pendant 1 à 2 heures et la boire à distance des autres médicaments, qu'elle risque de ralentir.",
+      "Plantain lancéolé et mauve : dès 12 ans, en infusion, 2 à 3 fois par jour pour le plantain et 3 fois par jour pour la mauve.",
+      "Bouillon-blanc : dès 12 ans, en infusion de 10 minutes, 3 à 4 fois par jour ; bien filtrer pour retirer les poils irritants des fleurs.",
+      "Érysimum : pour l'irritation pharyngée avec enrouement passager, en pastilles à sucer ou en sprays buccaux."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gargarisme ou bain de bouche de plantes astringentes (rose, hamamélis, ronce)",
+       "q": "Inflammation mineure de la bouche et de la gorge ; rose et hamamélis dès 12 ans, ronce chez l'adulte.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Pastilles ou spray à l'érysimum",
+       "q": "Irritation de la gorge avec enrouement passager.",
+       "e": "Euphon, Vocadys, Activox Pastilles, VoxylTabs"
+      },
+      {
+       "t": "Naturel",
+       "n": "Pastilles ou sirop aux plantes émollientes (guimauve, plantain, mauve)",
+       "q": "Gorge irritée avec toux sèche ; guimauve utilisable dès 3 ans.",
+       "e": "Almavox Pastilles, Léro Nez & Gorge sirop"
+      },
+      {
+       "t": "Naturel",
+       "n": "Sauge en pastilles ou en spray (adulte)",
+       "q": "Gorge enflammée de l'adulte ; exclure les antécédents de cancer hormonodépendant.",
+       "e": "Azéol Comprimés à sucer, Echinaforce Spray Maux de Gorge"
+      },
+      {
+       "t": "Classique",
+       "n": "Dispositif médical à film protecteur",
+       "q": "Quand on veut une action revendiquée sur la gorge ou la toux : film qui protège la muqueuse.",
+       "e": "Les Elémentaires Maux de gorge, Salvigorge 2 Act, Clariver Spray buccal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Huiles essentielles de la gorge : dosage et limites",
+   "blocs": [
+    {
+     "p": "Les huiles essentielles sont puissantes. Pour la gorge, on les réserve à l'adulte et on respecte la voie, la dilution et la durée."
+    },
+    {
+     "ul": [
+      "Mélange anti-infectieux : thym à thujanol, arbre à thé, sarriette ou origan compact, associés à une huile anti-inflammatoire (menthe poivrée, eucalyptus citronné, lemongrass).",
+      "Voie orale muqueuse : déposer 1 à 2 gouttes du mélange sur un sucre à laisser fondre en bouche, 3 fois par jour. Ou application sur le cou, diluée dans une huile végétale (à 20 % chez l'adulte), pendant 2 à 4 jours.",
+      "Menthe poivrée seule : dès 12 ans, en pastilles ou en sprays, de 3 à 4 prises par jour, chacune équivalant à 2 à 3 gouttes. Pas d'autre produit à la menthe en même temps. Elle expose à des maux de tête et à une bradycardie.",
+      "Eucalyptus citronné : riche en citronellal, indiqué pour les maux de gorge, les angines et l'aphonie. Ne pas le confondre avec l'eucalyptus radié ou globuleux, dont les propriétés diffèrent.",
+      "En hiver, pour une laryngite ou une pharyngite virale : l'eucalyptus citronné peut s'associer à une huile antivirale comme le ravintsara, dans une cuillère à café de miel."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Spray ou pastilles aux huiles essentielles pour la gorge (adulte)",
+       "q": "Gorge enflammée : mélange anti-infectieux et anti-inflammatoire prêt à l'emploi.",
+       "e": "Le comptoir Aroma Spray gorge, Aromaforce, Pastilles Gorge Phytosun arôms"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de menthe poivrée en pastilles ou en spray (dès 12 ans)",
+       "q": "Gorge irritée : action antiseptique, antalgique et anti-inflammatoire reconnue par l'Agence européenne des médicaments.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle d'eucalyptus citronné, diluée",
+       "q": "Aphonie et maux de gorge de l'adulte ; test cutané préalable pour les peaux réactives.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "alerte": "Quand ne pas proposer ces huiles essentielles",
+     "ul": [
+      "Menthe poivrée : prudence en cas d'ulcère gastro-intestinal, de calculs biliaires ou de brûlures d'estomac, qui imposent d'arrêter.",
+      "Eucalyptus citronné : contre-indiqué chez la femme enceinte ou allaitante, le nourrisson de moins de 30 mois et le patient épileptique ; déconseillé chez l'asthmatique.",
+      "Eucalyptus citronné par voie orale : à éviter chez l'enfant de moins de 7 ans.",
+      "Toujours diluer : pour une peau réactive, prévoir par goutte d'huile essentielle 4 à 8 gouttes d'huile végétale en plus."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Réglisse : le piège des pastilles",
+   "blocs": [
+    {
+     "p": "La réglisse adoucit la gorge, mais elle est plus risquée qu'on ne le croit. Une étude de l'Anses a analysé 64 personnes intoxiquées par des aliments ou des boissons à base de réglisse : 42 % présentaient des symptômes graves, avec hypertension et troubles cardiaques."
+    },
+    {
+     "ul": [
+      "Plante réservée à l'adulte.",
+      "À éviter avec une hypertension, une maladie rénale, un manque de potassium ou des troubles du cœur et du foie.",
+      "L'Anses recommande de ne pas dépasser 10 mg par jour de glycyrrhizine, en comptant toutes les sources : confiseries, chewing-gums, boissons à la réglisse, pastis, certaines pastilles.",
+      "Ne pas l'associer à un diurétique, un cardiotonique, un corticostéroïde ou un laxatif stimulant, qui exposent à un déséquilibre des électrolytes. Elle peut aussi contrarier un antihypertenseur."
+     ]
+    },
+    {
+     "alerte": "Avant de vendre une pastille à la réglisse",
+     "ul": [
+      "Demander si le patient est hypertendu ou suit un de ces traitements.",
+      "Demander s'il consomme déjà de la réglisse en confiserie ou en boisson.",
+      "En cas de doute, choisir une pastille émolliente sans réglisse."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Propolis et dispositifs médicaux : ce qu'on peut promettre",
+   "blocs": [
+    {
+     "ul": [
+      "Propolis : propriétés anti-infectieuses et anti-inflammatoires étayées par quelques études cliniques, proposée dans les affections respiratoires hautes virales. Elle ne dispose d'aucune allégation santé ; l'associer au miel atténue son goût.",
+      "Propolis à éviter chez un patient allergique aux produits de la ruche ou aux pollens, ou prédisposé aux allergies et à l'asthme.",
+      "Complément alimentaire : pas d'allégation de santé dans le mal de gorge ni la toux.",
+      "Dispositif médical à base de plantes riches en mucilage ou en tanins : mécanisme physique, un film qui protège la muqueuse. C'est ce qui permet de revendiquer une action sur le mal de gorge."
+     ]
+    },
+    {
+     "cle": "On promet une action sur la gorge avec un dispositif médical, pas avec un complément alimentaire."
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un mal de gorge se soulage d'abord par des gestes simples puis par une plante, pendant 1 semaine au maximum ; si la fièvre ou la douleur dure plus de 2 à 3 jours, on consulte, et la réglisse est à éviter si vous êtes hypertendu. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Chercher d'abord l'angine bactérienne : pas de toux, ganglions sensibles, fièvre, puis test rapide.",
+      "Choisir la famille de plantes selon l'effet : astringente, anti-inflammatoire ou émolliente, avec l'âge minimal de chaque plante.",
+      "Vérifier le terrain avant la réglisse, la sauge et les huiles essentielles."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un adulte a très mal à la gorge depuis la veille, sans toux, avec une fièvre au-dessus de 38 °C et des ganglions sensibles au cou. Il réclame des pastilles à base de plantes.",
+   "reponse": "Ne pas partir sur une plante : ce tableau fait penser à une angine bactérienne. Proposer un test rapide d'orientation diagnostique, et orienter vers le médecin s'il est positif. Les pastilles émollientes peuvent soulager en attendant."
+  },
+  {
+   "situation": "Un patient hypertendu suce toute la journée des pastilles à la réglisse et en mange en confiserie.",
+   "reponse": "Les arrêter : la réglisse est déconseillée en cas d'hypertension et l'Anses limite la glycyrrhizine à 10 mg par jour, toutes sources confondues. Proposer une pastille émolliente (guimauve, plantain) ou à l'érysimum, et signaler son hypertension au médecin si la gorge n'est pas soulagée."
+  },
+  {
+   "situation": "Une patiente suivie pour un cancer du sein hormonodépendant voudrait faire des gargarismes à la sauge.",
+   "reponse": "À éviter : la sauge ne convient pas à une patiente qui a ou a eu un cancer hormonodépendant. Proposer des gestes simples et, à partir de 12 ans, une plante émolliente ou astringente adaptée, après avis du médecin si le traitement est en cours."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Combien de temps au maximum emploie-t-on les plantes dans le mal de gorge ?",
+   "choix": [
+    "3 jours",
+    "10 jours",
+    "1 semaine",
+    "1 mois"
+   ],
+   "bon": 2,
+   "expl": "L'emploi des plantes dans le mal de gorge est limité à 1 semaine (Moniteur, 2023)."
+  },
+  {
+   "q": "Quel tableau doit faire proposer un test rapide de l'angine ?",
+   "choix": [
+    "Toux grasse avec nez qui coule et fièvre légère",
+    "Enrouement avec nez bouché et sans fièvre",
+    "Gorge irritée au réveil qui passe en buvant",
+    "Pas de toux, ganglions sensibles et fièvre au-dessus de 38 °C"
+   ],
+   "bon": 3,
+   "expl": "L'absence de toux, des ganglions sensibles au cou et une fièvre au-dessus de 38 °C évoquent une angine bactérienne : test rapide d'orientation diagnostique (Moniteur, 2023)."
+  },
+  {
+   "q": "Au bout de combien de temps une fièvre ou de fortes douleurs de gorge imposent-elles un avis médical ?",
+   "choix": [
+    "Après 2 à 3 jours",
+    "Après 3 semaines",
+    "Après 1 mois",
+    "Dès la première heure"
+   ],
+   "bon": 0,
+   "expl": "Si la fièvre ou de fortes douleurs pharyngées persistent après 2 à 3 jours, un avis médical est nécessaire (Moniteur, 2023)."
+  },
+  {
+   "q": "Pour qui la sauge est-elle déconseillée en gargarisme ou en infusion ?",
+   "choix": [
+    "Un adulte enrhumé",
+    "Une personne avec un cancer hormonodépendant",
+    "Un adulte fatigué",
+    "Un patient qui a soif"
+   ],
+   "bon": 1,
+   "expl": "La sauge est réservée à l'adulte, et à éviter chez un patient qui a ou a eu un cancer hormonodépendant (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle quantité maximale de glycyrrhizine par jour recommande l'Anses ?",
+   "choix": [
+    "10 mg par jour",
+    "1 g par jour",
+    "100 mg par jour",
+    "50 g par jour"
+   ],
+   "bon": 0,
+   "expl": "L'Anses recommande de ne pas dépasser 10 mg par jour de glycyrrhizine, en comptant toutes les sources de réglisse (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle plante émolliente est utilisable dès l'âge de 3 ans ?",
+   "choix": [
+    "Le plantain lancéolé",
+    "Le bouillon-blanc",
+    "La mauve",
+    "La guimauve"
+   ],
+   "bon": 3,
+   "expl": "La racine de guimauve s'emploie dès 3 ans en macération à froid ; plantain, mauve et bouillon-blanc sont utilisables dès 12 ans (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle précaution pour une infusion de bouillon-blanc ?",
+   "choix": [
+    "La servir très chaude",
+    "L'additionner de miel",
+    "La boire une fois par semaine",
+    "Bien la filtrer pour retirer les poils irritants"
+   ],
+   "bon": 3,
+   "expl": "Les fleurs portent des poils irritants : bien filtrer l'infusion (Moniteur, 2023)."
+  },
+  {
+   "q": "Que faut-il respecter avec l'huile essentielle de menthe poivrée seule dans la gorge ?",
+   "choix": [
+    "L'associer à un autre produit à la menthe",
+    "La prendre pendant 3 semaines",
+    "La proposer dès 12 ans, sans autre produit à la menthe",
+    "La réserver aux nourrissons"
+   ],
+   "bon": 2,
+   "expl": "Elle s'emploie dès 12 ans en pastilles ou en sprays, sans association à d'autres produits contenant de la menthe (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle huile essentielle est riche en citronellal et indiquée pour l'aphonie ?",
+   "choix": [
+    "L'eucalyptus radié",
+    "L'eucalyptus citronné",
+    "L'eucalyptus globuleux",
+    "Le ravintsara"
+   ],
+   "bon": 1,
+   "expl": "L'eucalyptus citronné est riche en citronellal ; il ne faut pas le confondre avec l'eucalyptus radié ou globuleux (Moniteur, 2025)."
+  },
+  {
+   "q": "Pour qui la propolis est-elle déconseillée ?",
+   "choix": [
+    "Un adulte sans allergie",
+    "Un patient enrhumé",
+    "Une personne allergique aux produits de la ruche",
+    "Un patient qui aime le miel"
+   ],
+   "bon": 2,
+   "expl": "Pas de propolis pour un patient allergique aux produits de la ruche ou aux pollens, ni pour un terrain allergique ou asthmatique (Moniteur, 2023)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Phytothérapie, aromathérapie et maux de l'hiver (18/02/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/dietetique/phytotherapie-aromatherapie-et-maux-de-lhiver"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Réglisse, le goût du risque (30/03/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/reglisse-le-gout-du-risque"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle d'eucalyptus citronné, pour les douleurs et les inflammations aiguës (27/04/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-deucalyptus-citronne-utile-pour-les-douleurs-et-les-inflammations-aigues"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Mal de gorge au naturel",
+  "a_retenir": "D'abord l'angine bactérienne : pas de toux, ganglions sensibles, fièvre au-dessus de 38 °C = test rapide ; fièvre ou douleurs après 2 à 3 jours = médecin. | Plantes : astringentes, anti-inflammatoires ou émollientes, 1 semaine au maximum ; guimauve dès 3 ans, la plupart des autres dès 12 ans ; sauge réservée à l'adulte, déconseillée avec un cancer hormonodépendant. | Réglisse à éviter si hypertension, et pas plus de 10 mg par jour de glycyrrhizine ; huiles essentielles de la gorge réservées à l'adulte, toujours diluées.",
+  "orienter": "Fièvre ou fortes douleurs de gorge après 2 à 3 jours, ou tableau d'angine bactérienne : test rapide puis avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
