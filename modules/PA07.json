@@ -1,0 +1,369 @@
+{
+ "id": "PA07",
+ "titre": "Grippe, fièvre et toux de l'enfant au naturel",
+ "duree": "12 min",
+ "maj": "18/12/2026",
+ "objectifs": [
+  "Poser les vérifications d'âge, de signes d'alerte et de terrain avant de conseiller.",
+  "Distinguer la grippe de l'adulte et la toux de l'enfant, qui n'obéissent pas aux mêmes règles.",
+  "Respecter la fièvre et savoir quand proposer le saule, avec ses contre-indications.",
+  "Appliquer les limites d'âge des plantes et des huiles essentielles chez l'enfant.",
+  "Connaître les antitussifs encore disponibles en conseil et leurs précautions."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Grippe, fièvre et toux se présentent souvent ensemble au comptoir. Chez l'enfant, l'âge fixe les règles. Trois questions avant de proposer quoi que ce soit."
+    },
+    {
+     "ol": [
+      "L'âge : avant 2 ans, tous les antitussifs et fluidifiants sont contre-indiqués, et aucune huile essentielle ne se donne avant 30 mois. Seules les mesures simples sont recommandées.",
+      "Les signes d'alerte de l'encadré ci-dessous : ils priment sur tout produit.",
+      "Le terrain : antécédents de convulsions ou d'épilepsie, asthme, hypersensibilité aux salicylés, anticoagulant, grossesse ou allaitement."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Toux chez un nourrisson, une personne âgée ou un patient atteint d'une maladie chronique grave.",
+      "Toux qui dure depuis plus de 3 semaines, ou fièvre au-dessus de 38 °C pendant plus de 3 jours.",
+      "Difficultés à respirer, essoufflement au repos ou troubles de la conscience.",
+      "Fièvre mal supportée, ou grippe chez une personne à risque que la vaccination cible."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : l'âge, les signes d'alerte, le terrain."
+    }
+   ]
+  },
+  {
+   "titre": "2. Grippe : gestes, plantes antivirales, huiles essentielles",
+   "blocs": [
+    {
+     "p": "La grippe débute par une fièvre brutale d'environ 39 °C, des courbatures et des maux de tête. La fatigue peut durer 3 à 4 semaines."
+    },
+    {
+     "ul": [
+      "Gestes : boire pour éviter la déshydratation, aérer sans surchauffer, ne pas trop se couvrir.",
+      "Les gestes barrières et la vaccination antigrippale ou anti-Covid 19 restent la meilleure protection contre les formes graves.",
+      "Cyprès (noix) : ses proanthocyanes gênent l'adhésion des virus. En extrait de plante standardisé : 1 cuillère à café dans un verre d'eau, en cure de 5 à 7 jours, à raison de 3 prises par jour.",
+      "Sureau (fruits) : usage traditionnel dans la grippe et le rhume, chez l'adulte, dès les premiers symptômes.",
+      "Huiles essentielles antivirales (arbre à thé, eucalyptus radié, niaouli, ravintsara) : diluées et appliquées sur le thorax, le haut du dos ou sous les pieds, de 2 à 4 applications par jour pendant 3 à 5 jours.",
+      "Saro : 45 à 55 % de 1,8-cinéole ; elle se dilue, à raison de 1 à 5 gouttes pour une demi-cuillère à café d'huile végétale.",
+      "On peut associer 2 à 4 huiles en synergie."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Extrait de plante standardisé de cyprès (adulte)",
+       "q": "Grippe : action antivirale ; 3 fois par jour pendant 5 à 7 jours.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Sureau en fruits (adulte)",
+       "q": "Grippe et rhume dès les premiers symptômes.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de ravintsara ou d'eucalyptus radié, diluée en application cutanée",
+       "q": "Grippe de l'adulte : thorax, haut du dos ou plante des pieds ; jamais près du visage.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Fièvre : respecter, puis soulager si besoin",
+   "blocs": [
+    {
+     "ul": [
+      "La fièvre est un moyen de défense de l'organisme : on la respecte, sauf si elle est mal supportée.",
+      "Saule (écorce) : usage traditionnel dans la fièvre qui accompagne un refroidissement. Il est réservé à l'adulte.",
+      "Préparation : 4 g pour 250 ml d'eau, décoction de 15 minutes à couvert, puis infusion de 15 minutes ; boisson chaude à prendre après les repas, 3 fois par jour, pendant 3 jours.",
+      "Plantes sudorifiques (tilleul, sureau en fleurs) : infusions chaudes dès les premiers signes d'un rhume avec fièvre légère. Tilleul dès 4 ans, à 1 g/150 ml de 4 à 12 ans ; sureau en fleurs dès 12 ans."
+     ]
+    },
+    {
+     "alerte": "Saule : quand l'écarter",
+     "ul": [
+      "Hypersensibilité aux salicylés ou aux anti-inflammatoires non stéroïdiens, asthme provoqué par les salicylés.",
+      "Par précaution : ulcère gastrique, déficit en G6PD, troubles de la coagulation, atteinte hépatique ou rénale sévère.",
+      "Il peut renforcer l'effet d'un anticoagulant.",
+      "Ne pas l'ajouter à d'autres salicylés ou à des anti-inflammatoires sans l'avis d'un médecin."
+     ]
+    },
+    {
+     "cle": "Respecter la fièvre ; le saule est réservé à l'adulte, après vérification des salicylés et des anticoagulants."
+    }
+   ]
+  },
+  {
+   "titre": "4. Toux de l'enfant : respecter la toux",
+   "blocs": [
+    {
+     "p": "La toux est un réflexe de défense. Chez le nourrisson, chercher à la freiner ou à la fluidifier fait plus de mal que de bien."
+    },
+    {
+     "ul": [
+      "Avant 2 ans : ni antitussif ni fluidifiant. Désobstruer le nez aussi souvent que nécessaire, hydrater régulièrement, garder la chambre entre 19 et 20 °C, éviter toute exposition au tabac.",
+      "Le lavage du nez compte aussi pour l'enfant plus grand : il évacue les sécrétions et soutient les défenses locales.",
+      "Guimauve : utilisable dès 3 ans.",
+      "Fenouil : entre 4 et 12 ans, 1 g pour 100 ml, 3 fois par jour, pendant 1 semaine au maximum, à cause de l'estragole auquel le jeune enfant pourrait être plus sensible.",
+      "Pélargonium : extrait hydroalcoolique dès 6 ans dans le rhume, pris dans les 48 heures et pendant 1 semaine au maximum ; arrêter en cas de trouble digestif ou de toxicité hépatique.",
+      "Thym, anis, primevère, marrube, eucalyptus globuleux : à partir de 12 ans seulement."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Infusion de tilleul (dès 4 ans) ou de guimauve (dès 3 ans)",
+       "q": "Rhume avec fièvre légère ou toux sèche d'irritation chez l'enfant.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Extrait hydroalcoolique de pélargonium (dès 6 ans)",
+       "q": "Rhume : à prendre dans les 48 heures, 1 semaine au maximum.",
+       "e": "Efirub Coups de froid"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Huiles essentielles de l'enfant : règles d'âge",
+   "blocs": [
+    {
+     "ul": [
+      "Avant 30 mois : aucune huile essentielle. Les huiles à cinéole peuvent provoquer un spasme laryngé.",
+      "Myrte, eucalyptus radié : voie cutanée ou diffusion dès 30 mois ; voie orale à éviter avant 7 ans.",
+      "Le dossier de 2023, plus prudent, déconseille les huiles à 1,8-cinéole entre 30 mois et 4 ans : en cas de doute chez le petit, mieux vaut s'abstenir.",
+      "Toux sèche : associer 2 ou 3 huiles, pendant 3 à 4 jours. Application sur le thorax et la gorge, diluée à 15 % dans une huile végétale, 2 à 3 fois par jour.",
+      "Voie orale possible : pas plus de 6 gouttes par jour, mélangées à du miel ou à de l'huile alimentaire, sur 1 cuillère à café, chez l'enfant de plus de 7 ans.",
+      "Ne jamais appliquer sur le visage de l'enfant ni près de lui."
+     ]
+    },
+    {
+     "alerte": "Pas d'huile essentielle à cinéole ni de myrte dans ces cas",
+     "ul": [
+      "Antécédents de convulsions ou d'épilepsie.",
+      "Nourrisson de moins de 30 mois.",
+      "Asthme : ces huiles sont déconseillées.",
+      "Grossesse ou allaitement."
+     ]
+    },
+    {
+     "cle": "Avant 30 mois : aucune huile essentielle ; de 30 mois à 7 ans : voie cutanée diluée ; dès 7 ans : voie orale possible."
+    }
+   ]
+  },
+  {
+   "titre": "6. Antitussifs hors plantes : ce qui reste en conseil",
+   "blocs": [
+    {
+     "p": "Depuis 2017, les spécialités à base de dérivés opioïdes sont listées : l'offre sans ordonnance s'est beaucoup réduite."
+    },
+    {
+     "ul": [
+      "Oxomémazine : le seul antihistaminique antitussif en conseil, pour les toux sèches gênantes surtout la nuit, dès 2 ans. Effets anticholinergiques (constipation, rétention urinaire, somnolence) ; contre-indiquée en cas de glaucome par fermeture de l'angle.",
+      "Pentoxyvérine : forme enfant dès 6 ans ; contre-indiquée en cas d'insuffisance respiratoire, d'asthme ou de risque de rétention urinaire.",
+      "Oxéladine : dès 30 mois ; risque d'hypersensibilité.",
+      "Hélicidine : dès 2 ans ; risque d'allergie. Seule utilisable avec prudence pendant la grossesse.",
+      "Associer un antitussif et un expectorant n'a pas de logique."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Oxomémazine (toux sèche nocturne, dès 2 ans)",
+       "q": "Toux sèche gênante la nuit ; vérifier rétention urinaire et glaucome.",
+       "e": "Toplexil"
+      },
+      {
+       "t": "Classique",
+       "n": "Hélicidine, pentoxyvérine ou oxéladine",
+       "q": "Toux non productive : hélicidine dès 2 ans, oxéladine dès 30 mois, pentoxyvérine forme enfant dès 6 ans.",
+       "e": "Hélicidine, Paxeladine, Clarix Pentoxyvérine"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Avant 2 ans, la toux se respecte, on désobstrue le nez et on ne donne ni sirop ni huile essentielle avant 30 mois ; et la fièvre se laisse tant qu'elle est bien supportée. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander l'âge de l'enfant avant tout produit : 2 ans pour les antitussifs, 30 mois pour les huiles essentielles, 7 ans pour la voie orale.",
+      "Chercher les signes d'alerte : toux du nourrisson, fièvre qui dure, essoufflement.",
+      "Vérifier salicylés, anticoagulants et convulsions avant le saule ou les huiles essentielles."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère demande un sirop et une huile essentielle pour la toux de son bébé de moins de 2 ans.",
+   "reponse": "Ni antitussif ni fluidifiant avant 2 ans, ni huile essentielle avant 30 mois. Désobstruer le nez, hydrater, garder la chambre entre 19 et 20 °C, éviter le tabac. Une toux chez un nourrisson doit être montrée au médecin."
+  },
+  {
+   "situation": "Un adulte grippé, qui prend un anticoagulant et supporte mal sa fièvre, veut une tisane d'écorce de saule.",
+   "reponse": "À éviter : le saule peut renforcer l'effet de l'anticoagulant et ne s'ajoute pas à d'autres salicylés ou anti-inflammatoires. Une fièvre mal supportée relève du médecin. Rappeler boire, aérer, ne pas trop se couvrir."
+  },
+  {
+   "situation": "Une mère veut une huile essentielle pour la toux sèche nocturne de son fils de plus de 7 ans, sans antécédent de convulsions.",
+   "reponse": "Possible : associer 2 ou 3 huiles diluées à 15 % dans une huile végétale, sur le thorax et la gorge, 2 à 3 fois par jour pendant 3 à 4 jours. Voie orale possible à cet âge : 6 gouttes par jour au maximum dans du miel. Jamais près du visage ; l'asthme ou les convulsions l'excluent."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Avant quel âge les antitussifs et fluidifiants sont-ils tous contre-indiqués ?",
+   "choix": [
+    "6 mois",
+    "1 an",
+    "2 ans",
+    "5 ans"
+   ],
+   "bon": 2,
+   "expl": "Avant 2 ans, seules des mesures hygiénodiététiques simples sont recommandées (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle température garder dans la chambre d'un enfant qui tousse ?",
+   "choix": [
+    "Entre 19 et 20 °C",
+    "Entre 22 et 24 °C",
+    "Entre 25 et 26 °C",
+    "Entre 15 et 16 °C"
+   ],
+   "bon": 0,
+   "expl": "La température de la chambre est limitée entre 19 et 20 °C (Moniteur, 2023)."
+  },
+  {
+   "q": "Que faire d'une fièvre bien supportée chez un patient grippé ?",
+   "choix": [
+    "La couper par tous les moyens",
+    "La respecter : c'est un moyen de défense",
+    "La traiter avec une huile essentielle",
+    "L'ignorer et sortir se couvrir"
+   ],
+   "bon": 1,
+   "expl": "On respecte la fièvre, qui participe aux défenses de l'organisme, sauf si elle est mal supportée (Moniteur, 2023)."
+  },
+  {
+   "q": "Pour qui l'écorce de saule est-elle contre-indiquée ?",
+   "choix": [
+    "Un adulte enrhumé sans fièvre",
+    "Un enfant de 4 ans",
+    "Une personne qui boit peu",
+    "Une personne sensible aux salicylés"
+   ],
+   "bon": 3,
+   "expl": "Réservé à l'adulte, le saule ne convient pas à une personne hypersensible aux salicylés ou aux anti-inflammatoires (Moniteur, 2023)."
+  },
+  {
+   "q": "Combien de temps prend-on l'extrait standardisé de cyprès dans la grippe ?",
+   "choix": [
+    "1 jour",
+    "5 à 7 jours",
+    "3 semaines",
+    "2 mois"
+   ],
+   "bon": 1,
+   "expl": "Le cyprès en extrait de plante standardisé se prend 3 fois par jour pendant 5 à 7 jours (Moniteur, 2023)."
+  },
+  {
+   "q": "À partir de quel âge la voie orale des huiles essentielles de myrte ou d'eucalyptus radié est-elle possible ?",
+   "choix": [
+    "3 mois",
+    "30 mois",
+    "7 ans",
+    "12 ans"
+   ],
+   "bon": 2,
+   "expl": "La voie cutanée est possible dès 30 mois ; la voie orale est à éviter avant 7 ans (Moniteur, 2025 et 2026)."
+  },
+  {
+   "q": "Quelle limite pour le fenouil chez l'enfant de 4 à 12 ans ?",
+   "choix": [
+    "Il est interdit avant 12 ans",
+    "Il se donne pendant 1 mois",
+    "Il remplace tout traitement",
+    "Il se limite à 1 semaine"
+   ],
+   "bon": 3,
+   "expl": "Entre 4 et 12 ans, le fenouil se limite à 1 semaine au maximum, à cause de l'estragole (Moniteur, 2023)."
+  },
+  {
+   "q": "À partir de quel âge le pélargonium est-il indiqué dans le rhume ?",
+   "choix": [
+    "6 ans",
+    "2 ans",
+    "12 ans",
+    "18 ans"
+   ],
+   "bon": 0,
+   "expl": "L'extrait hydroalcoolique de pélargonium s'emploie dès 6 ans, pour 1 semaine au maximum (Moniteur, 2023)."
+  },
+  {
+   "q": "Quel signe impose une consultation en cas de grippe ?",
+   "choix": [
+    "Une fatigue qui dure quelques jours",
+    "Un nez qui coule",
+    "Un essoufflement au repos",
+    "Un mal de tête léger"
+   ],
+   "bon": 2,
+   "expl": "Une gêne respiratoire au repos, ou une confusion, impose de consulter (Moniteur, 2023)."
+  },
+  {
+   "q": "Que faire quand un nourrisson de moins de 2 ans tousse ?",
+   "choix": [
+    "Lui donner un sirop fluidifiant",
+    "Désobstruer le nez et orienter vers le médecin",
+    "Appliquer une huile essentielle diluée",
+    "Lui proposer une tisane de thym"
+   ],
+   "bon": 1,
+   "expl": "Pas de sirop ni d'huile essentielle à cet âge : désobstruction du nez, hydratation, et avis médical devant une toux du nourrisson (Moniteur, 2023)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Phytothérapie, aromathérapie et maux de l'hiver (18/02/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/dietetique/phytotherapie-aromatherapie-et-maux-de-lhiver"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de myrte rouge, le couteau suisse de la toux (20/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-myrte-rouge-le-couteau-suisse-de-la-toux"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle d'eucalyptus radié, idéale pour la toux grasse (07/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-deucalyptus-radie-ideale-pour-la-toux-grasse"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Grippe, fièvre et toux de l'enfant au naturel",
+  "a_retenir": "Avant 2 ans : ni antitussif ni fluidifiant ; aucune huile essentielle avant 30 mois ; voie orale des huiles essentielles à éviter avant 7 ans. | Fièvre : on la respecte tant qu'elle est bien supportée ; le saule est réservé à l'adulte, exclu avec salicylés, anti-inflammatoires ou anticoagulants. | Grippe de l'adulte : cyprès en extrait standardisé 5 à 7 jours, huiles essentielles diluées 3 à 5 jours ; toux du nourrisson, essoufflement ou fièvre qui dure : médecin.",
+  "orienter": "Toux chez un nourrisson, toux de plus de 3 semaines, fièvre au-dessus de 38 °C plus de 3 jours ou essoufflement au repos : avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
