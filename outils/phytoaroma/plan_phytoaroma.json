@@ -55,7 +55,7 @@
    "titre": "Transit : constipation et diarrhée au naturel",
    "requete": "constipation|transit|laxati|psyllium|ispaghul|sene\\b|bourdaine|aloes|graines de lin|diarrhe|mucilage",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "nausees-transports",
@@ -63,7 +63,7 @@
    "titre": "Nausées, mal des transports et grossesse",
    "requete": "nausee|vomissement|mal des transports|gingembre|mal de mer|cinetose",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "urinaire",
@@ -87,7 +87,7 @@
    "titre": "Jambes lourdes, circulation et hémorroïdes",
    "requete": "jambes lourdes|veineu|circulation|hemorroid|vigne rouge|marronnier|hamamelis|petit houx|melilot|cypres|ginkgo",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "menopause-cycle",
@@ -95,7 +95,7 @@
    "titre": "Ménopause, règles et confort féminin",
    "requete": "menopause|bouffees|regles|menstru|premenstruel|sauge|houblon|soja|isoflavone|gattilier|achillee|alchemille|onagre|bourrache|dysmenorrhee|vaginal",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "peau-bobos",
@@ -151,7 +151,7 @@
    "titre": "Bouche, gencives et dents au naturel",
    "requete": "gencive|dentaire|\\bdent|aphte|bouche|clou de girofle|propolis|myrrhe|bain de bouche",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "he-securite",
@@ -207,7 +207,7 @@
    "titre": "Peau, cheveux, ongles : micronutrition",
    "requete": "cheveu|ongle|chute|beaute|micronutrition|silicium|biotine|collagene|levure de biere",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "vitamines-mineraux",

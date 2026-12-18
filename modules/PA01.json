@@ -1,11 +1,11 @@
 {
  "id": "PA01",
  "titre": "Sommeil, stress et nervosité au naturel",
- "duree": "12 min",
+ "duree": "11 min",
  "maj": "18/12/2026",
  "objectifs": [
-  "Poser les trois vérifications avant de conseiller une plante calmante.",
-  "Choisir la plante selon le symptôme dominant : endormissement, stress, palpitations nerveuses.",
+  "Poser les vérifications avant de conseiller une plante calmante.",
+  "Choisir entre valériane, houblon, camomille et rhodiole selon le symptôme.",
   "Donner la bonne forme, la dose, l'heure de prise et la durée d'essai.",
   "Choisir le bon flacon d'huile essentielle de lavande et connaître ses contre-indications.",
   "Annoncer honnêtement ce que valent les preuves."
@@ -19,21 +19,20 @@
     },
     {
      "ol": [
-      "L'âge et la situation : valériane, passiflore, houblon et aubépine ne sont pas recommandées avant 12 ans. Valériane, passiflore et aubépine sont à éviter pendant la grossesse et l'allaitement ; le houblon est contre-indiqué pendant la grossesse, et la camomille romaine est déconseillée à la femme enceinte.",
-      "Les médicaments et les antécédents : avec la valériane, méfiance pour les sédatifs, l'alcool et le paracétamol. Le houblon est à éviter après un cancer hormonodépendant (personnel ou familial) et peut interagir avec le diazépam, l'imipramine, le propranolol ou l'oméprazole.",
-      "Le foie et le cœur : valériane à éviter en cas d'atteinte hépatique ; aubépine seulement si tout trouble cardiaque grave est écarté."
+      "L'âge et la situation : valériane, houblon et camomille romaine ne sont pas recommandées avant 12 ans ; la rhodiole, avant 18 ans. Valériane et rhodiole sont à éviter pendant la grossesse et l'allaitement ; le houblon est contre-indiqué pendant la grossesse, et la camomille romaine déconseillée à la femme enceinte.",
+      "Les médicaments et les antécédents : valériane, prudence avec les sédatifs, l'alcool et le paracétamol (dont elle pourrait augmenter l'absorption). Houblon, à éviter après un cancer hormonodépendant (personnel ou familial) ; il peut interférer avec le diazépam, l'imipramine, le propranolol, le paracétamol ou l'oméprazole. Rhodiole, prudence avec les antidépresseurs ; effet modéré sur le CYP2C9, à signaler pour la warfarine, dont la marge thérapeutique est étroite.",
+      "Le foie : valériane à éviter en cas d'atteinte hépatique, car quelques cas d'hépatotoxicité ont été rapportés."
      ]
     },
     {
      "alerte": "Orienter vers le médecin",
      "ul": [
-      "Pas d'amélioration après 2 semaines de prise (valériane, passiflore).",
-      "Palpitations, essoufflement ou oppression dans la poitrine : avis médical avant toute aubépine.",
-      "Symptômes dépressifs marqués : une dépression clinique relève d'une prise en charge médicale. Le millepertuis, lui, doit toujours être supervisé par un médecin."
+      "Pas d'amélioration après 2 semaines de valériane ou de rhodiole.",
+      "Symptômes dépressifs marqués : une dépression clinique relève d'une prise en charge médicale. Le millepertuis doit toujours être supervisé par un médecin."
      ]
     },
     {
-     "cle": "Trois questions suffisent : l'âge, les médicaments, le cœur et le foie."
+     "cle": "Trois questions suffisent : l'âge, les médicaments, le foie."
     }
    ]
   },
@@ -45,17 +44,17 @@
     },
     {
      "ul": [
-      "Difficulté à s'endormir : valériane (usage bien établi), houblon, passiflore.",
-      "Stress ou nervosité légère dans la journée : valériane, passiflore, houblon.",
-      "Anxiété ou sommeil perturbé avec palpitations : aubépine, chez un patient dont le cœur est sain.",
-      "Sommeil léger et ventre tendu : camomille romaine (calmante, digestive) ; la matricaire pour l'aspect digestif.",
+      "Difficulté à s'endormir : valériane (usage bien établi) ou houblon.",
+      "Stress et nervosité légère : valériane ou houblon, ce dernier en mélange avec la lavande ou la mélisse.",
+      "Stress de journée avec fatigue : rhodiole, le matin ou à midi, jamais le soir.",
+      "Sommeil léger et ventre tendu : camomille romaine, à la fois calmante et digestive.",
       "Bouffées de chaleur la nuit à la ménopause : houblon, grâce à son action phyto-œstrogène."
      ]
     },
     {
      "alerte": "Ce que disent les preuves",
      "ul": [
-      "Insomnie, anxiété, stress chronique : plusieurs essais contre placebo vont dans le bon sens, mais aucune méta-analyse ne conclut à un effet significatif pour la rhodiole, la valériane, la mélisse, le pavot de Californie, la passiflore ou le houblon.",
+      "Aucune méta-analyse ne conclut à ce jour à un effet significatif : ni pour la rhodiole et la valériane, ni pour la mélisse, le pavot de Californie, la passiflore ou le houblon. Plusieurs essais contre placebo vont pourtant dans le bon sens.",
       "À dire au patient : un essai de 2 à 4 semaines, pas une promesse.",
       "Ashwagandha : quelques méta-analyses valident son intérêt dans l'anxiété transitoire légère à modérée, mais ses contre-indications hépatiques et thyroïdiennes imposent un interrogatoire approfondi."
      ]
@@ -71,10 +70,9 @@
     {
      "ul": [
       "Valériane, extrait sec : 450 à 600 mg, 4 fois par jour au maximum. Pour dormir : 30 minutes à 1 heure avant le coucher, plus une prise en début de soirée si besoin. L'effet optimal peut demander 2 à 4 semaines.",
-      "Valériane, tisane : 1 à 3 g de racine séchée, infusée 10 minutes, 30 minutes avant le coucher. L'odeur marquée nuit à l'observance : proposer plutôt l'extrait ou un mélange.",
-      "Passiflore (dès 12 ans) : infusion de 10 minutes, 1 à 2 g par tasse, 1 à 4 fois par jour. Pour dormir : une prise au dîner et une 30 minutes avant le coucher.",
+      "Valériane, poudre de plante (usage traditionnel) : entre 760 mg et 2 g par prise, avec 3 prises au maximum par jour.",
       "Houblon : tisane de 0,5 g de cônes pour une tasse de 150 mL, jusqu'à 4 fois par jour contre le stress ; 0,5 à 1 g, 30 à 60 minutes avant le coucher pour dormir. Très amer : le proposer en mélange avec valériane, passiflore, mélisse ou lavande.",
-      "Aubépine : sommités fleuries, 1 à 2 g par tasse de 150 mL, infusées 10 à 15 minutes, jusqu'à 4 fois par jour ; pour dormir, après le repas ou 30 à 45 minutes avant le coucher.",
+      "Rhodiole, extrait sec hydroalcoolique : de 144 à 400 mg quotidiens, répartis en une ou deux prises, sans jamais en prendre le soir. Avis médical si les symptômes durent plus de 2 semaines.",
       "Camomille matricaire : capitules, de 1,5 à 4 g par tasse de 150 mL, infusés 10 minutes, 3 à 4 fois par jour. Camomille romaine : 1 à 4 g par tasse, 3 fois par jour, sans dépasser un capitule par tasse tant elle est amère."
      ]
     },
@@ -83,26 +81,26 @@
       {
        "t": "Naturel",
        "n": "Gélules de valériane dosées (poudre de racine ou extrait sec)",
-       "q": "Préférer un dosage proche de celui des médicaments à base de plantes ; plus fiable que la tisane quand l'odeur gêne.",
-       "e": "Arkogélules valériane, Elusanes valériane"
-      },
-      {
-       "t": "Classique",
-       "n": "Médicaments à base de plantes (valériane, passiflore, aubépine, mélisse)",
-       "q": "Plusieurs plantes sédatives en une prise ; posologies, contrôles et standardisation mieux encadrés qu'un complément.",
-       "e": "Tranquital, Dormicalm, Euphytose, Spasmine"
+       "q": "Contrôler la dose d'extrait sec sur l'étiquette ; plus pratique que la tisane, dont l'odeur du rhizome est très marquée.",
+       "e": ""
       },
       {
        "t": "Naturel",
-       "n": "Tisane composée du soir",
-       "q": "Mélange qui masque l'amertume du houblon et l'odeur de la valériane : meilleure observance.",
-       "e": "Santane"
+       "n": "Tisane composée du soir (houblon, valériane, mélisse, lavande)",
+       "q": "Le mélange masque l'amertume du houblon ; à boire 30 à 60 minutes avant le coucher.",
+       "e": ""
       },
       {
        "t": "Naturel",
-       "n": "Aubépine pour palpitations nerveuses",
-       "q": "Sommeil ou anxiété avec palpitations, uniquement chez un patient au cœur sain.",
-       "e": "Cardiocalm, Sympathyl"
+       "n": "Extrait sec de rhodiole",
+       "q": "Stress de journée avec fatigue ; adultes seulement, le matin ou à midi.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane de camomille romaine ou matricaire",
+       "q": "Sommeil léger avec ventre tendu ; à éviter en cas d'allergie aux astéracées.",
+       "e": ""
       }
      ]
     }
@@ -119,7 +117,7 @@
       "À lire sur le flacon : nom latin, organe producteur (fleurs), composition (acétate de linalyle, linalol).",
       "Camphre : lavandin environ 8 %, lavande aspic environ 15 %, lavande stoechade de 16 à 50 % (à éviter).",
       "Alternative proche : le petit grain bigaradier, riche lui aussi en acétate de linalyle et en linalol.",
-      "Usage : diffusion ou voie cutanée diluée ; chez l'adulte en application locale, 2 à 5 gouttes, pures ou diluées, 3 fois par jour. Test cutané préalable sur peau réactive ; voie orale à éviter avant 7 ans."
+      "Usage : diffusion ou voie cutanée diluée. Test cutané préalable sur peau réactive ; voie orale à éviter avant 7 ans."
      ]
     },
     {
@@ -184,7 +182,7 @@
     },
     {
      "ul": [
-      "Poser les trois questions (âge, médicaments, cœur et foie) avant de choisir la plante.",
+      "Poser les trois questions (âge, médicaments, foie) avant de choisir la plante.",
       "Donner l'heure de prise et la durée d'essai.",
       "Proposer un produit dosé plutôt qu'une tisane dont l'odeur ou l'amertume fera arrêter."
      ]
@@ -195,15 +193,15 @@
  "cas": [
   {
    "situation": "Une cliente ménopausée se réveille la nuit en sueur et s'endort difficilement. Elle demande une tisane naturelle.",
-   "reponse": "Le houblon répond aux deux symptômes (bouffées de chaleur, insomnie d'endormissement), sous réserve de vérifier qu'il n'y a aucun antécédent personnel ou familial de cancer hormonodépendant. Il est très amer : le proposer en mélange avec valériane ou passiflore, 30 à 60 minutes avant le coucher. Sans amélioration après 2 semaines, avis médical."
+   "reponse": "Le houblon répond aux deux symptômes (bouffées de chaleur, insomnie d'endormissement), sous réserve de vérifier qu'il n'y a aucun antécédent personnel ou familial de cancer hormonodépendant. Il est très amer : le proposer en mélange avec valériane ou lavande, 30 à 60 minutes avant le coucher. Sans amélioration après 2 semaines, avis médical."
   },
   {
-   "situation": "Un homme stressé demande de l'aubépine pour des palpitations qui le gênent la nuit.",
-   "reponse": "Interrogatoire d'abord : l'aubépine ne se conseille que si tout trouble cardiaque grave est écarté. Palpitations répétées, essoufflement ou oppression dans la poitrine : avis médical avant tout produit. Si le cœur est sain, tisane ou extrait selon la posologie, et avis médical si les symptômes s'aggravent ou persistent."
+   "situation": "Une étudiante adulte, stressée par ses examens et fatiguée, demande un produit naturel pour tenir. Elle prend déjà un antidépresseur.",
+   "reponse": "La rhodiole est justement indiquée pour le stress avec fatigue, mais la prudence s'impose avec un antidépresseur : demander l'avis du médecin ou du pharmacien référent avant de la délivrer. Si elle est possible, extrait sec dosé entre 144 et 400 mg par jour, en une ou deux prises, jamais le soir, avec avis médical si les symptômes durent plus de 2 semaines."
   },
   {
    "situation": "Une mère demande une plante pour calmer son jeune enfant avant le coucher.",
-   "reponse": "Valériane, passiflore, houblon et aubépine ne sont pas recommandées avant 12 ans. La camomille matricaire s'emploie en tisane dès 6 mois, à doses adaptées : de 6 à 24 mois, compter 0,5 à 1 g par prise, de 2 à 4 prises par jour. Si les troubles du sommeil durent, avis du médecin."
+   "reponse": "Valériane, houblon et camomille romaine ne sont pas recommandées avant 12 ans. La camomille matricaire s'emploie en tisane dès 6 mois, à doses adaptées : de 6 à 24 mois, compter 0,5 à 1 g par prise, de 2 à 4 prises par jour. Si les troubles du sommeil durent, avis du médecin."
   }
  ],
  "quiz": [
@@ -212,54 +210,54 @@
    "choix": [
     "6 mois",
     "2 ans",
-    "12 ans",
-    "18 ans"
+    "18 ans",
+    "12 ans"
    ],
-   "bon": 2,
+   "bon": 3,
    "expl": "Pas avant 12 ans, ni pendant la grossesse ou l'allaitement, car les données de sécurité manquent (Moniteur, 2026)."
   },
   {
    "q": "Un patient prend du paracétamol et demande de la valériane. Que retenir ?",
    "choix": [
-    "Aucune précaution",
-    "Prudence : la valériane pourrait augmenter l'absorption du paracétamol",
+    "Aucune précaution n'est nécessaire",
     "Elle est formellement contre-indiquée",
-    "Elle annule l'effet du paracétamol"
+    "Elle annule l'effet du paracétamol",
+    "Prudence : la valériane pourrait augmenter l'absorption du paracétamol"
    ],
-   "bon": 1,
+   "bon": 3,
    "expl": "Le Moniteur (2026) recommande la prudence avec le paracétamol, dont la valériane pourrait augmenter l'absorption. Ce n'est pas une contre-indication."
   },
   {
-   "q": "Quelle plante ne se conseille que si le cœur est sain ?",
+   "q": "Quelle plante n'est pas recommandée avant 18 ans ?",
    "choix": [
-    "Camomille matricaire",
-    "Aubépine",
-    "Passiflore",
-    "Houblon"
+    "Valériane",
+    "Houblon",
+    "Rhodiole",
+    "Camomille matricaire"
    ],
-   "bon": 1,
-   "expl": "Les sommités fleuries d'aubépine agissent sur la fonction cardiaque : tout trouble cardiaque grave doit être écarté, par l'interrogatoire et au besoin par un avis médical."
+   "bon": 2,
+   "expl": "La rhodiole n'est pas recommandée avant 18 ans, ni pendant la grossesse et l'allaitement. Valériane et houblon : pas avant 12 ans."
   },
   {
-   "q": "Au bout de combien de temps sans amélioration faut-il un avis médical avec la valériane ou la passiflore ?",
+   "q": "Au bout de combien de temps sans amélioration faut-il un avis médical avec la valériane ?",
    "choix": [
-    "3 jours",
     "2 semaines",
+    "3 jours",
     "3 mois",
     "6 mois"
    ],
-   "bon": 1,
-   "expl": "Au-delà de 2 semaines sans amélioration, avis médical. L'effet optimal de la valériane peut demander 2 à 4 semaines de prise."
+   "bon": 0,
+   "expl": "Au-delà de 2 semaines sans amélioration, avis médical. L'effet optimal de la valériane peut pourtant demander 2 à 4 semaines de prise."
   },
   {
    "q": "Quelle vérification s'impose avant de proposer du houblon à une femme ménopausée ?",
    "choix": [
     "Son groupe sanguin",
-    "Un antécédent personnel ou familial de cancer hormonodépendant",
     "Sa consommation de café",
+    "Un antécédent personnel ou familial de cancer hormonodépendant",
     "Son poids"
    ],
-   "bon": 1,
+   "bon": 2,
    "expl": "Le houblon a une action phyto-œstrogène : il est contre-indiqué pendant la grossesse et à éviter en cas d'antécédent personnel ou familial de cancer hormonodépendant."
   },
   {
@@ -267,54 +265,54 @@
    "choix": [
     "Lavandin",
     "Lavande aspic",
-    "Lavande fine",
-    "Lavande stoechade"
+    "Lavande stoechade",
+    "Lavande fine"
    ],
-   "bon": 2,
+   "bon": 3,
    "expl": "Lavande fine : moins de 1 %. Lavandin : environ 8 %. Lavande aspic : environ 15 %. Lavande stoechade : de 16 à 50 %, à éviter."
   },
   {
    "q": "Pourquoi proposer le houblon en mélange plutôt qu'en tisane seule ?",
    "choix": [
     "Il est toxique seul",
-    "Son amertume nuit à l'observance",
     "Il n'agit pas seul",
-    "Il est interdit en tisane"
+    "Il est interdit en tisane",
+    "Son amertume nuit à l'observance"
    ],
-   "bon": 1,
+   "bon": 3,
    "expl": "Son amertume marquée nuit à l'observance. On l'associe à la valériane, la passiflore, la mélisse ou la lavande pour la masquer."
   },
   {
    "q": "Quelles sont les contre-indications de l'huile essentielle de lavande fine ?",
    "choix": [
-    "Aucune",
-    "Grossesse et allaitement, nourrissons de moins de 30 mois, épilepsie",
+    "Grossesse, allaitement, nourrisson de moins de 30 mois, épilepsie",
+    "Aucune, elle convient à tous",
     "Patients de plus de 65 ans",
-    "Diabétiques"
+    "Diabète et hypertension"
    ],
-   "bon": 1,
-   "expl": "Elle est contre-indiquée pendant la grossesse et l'allaitement, avant l'âge de 30 mois et en cas d'épilepsie ; on la déconseille aux asthmatiques."
+   "bon": 0,
+   "expl": "Elle est contre-indiquée pendant la grossesse et l'allaitement, avant 30 mois et en cas d'épilepsie ; on la déconseille aux asthmatiques."
   },
   {
-   "q": "Pourquoi préférer un médicament à base de plantes à un complément alimentaire ?",
+   "q": "À quel moment de la journée éviter la rhodiole ?",
    "choix": [
-    "Il est toujours moins cher",
-    "Posologies, contrôles et standardisation sont mieux encadrés",
-    "Il n'a aucun effet indésirable",
-    "Il est réservé à l'enfant"
+    "Le matin au réveil",
+    "À midi avec le déjeuner",
+    "Au goûter de l'après-midi",
+    "Le soir avant de se coucher"
    ],
-   "bon": 1,
-   "expl": "Le Moniteur (2021) conseille de privilégier les médicaments à base de plantes en vente libre : meilleur encadrement des posologies, des contrôles et de la standardisation."
+   "bon": 3,
+   "expl": "L'extrait sec se prend en 1 ou 2 prises en évitant la prise du soir : la rhodiole est stimulante."
   },
   {
    "q": "Un client demande du millepertuis pour une baisse de moral. Que répondre ?",
    "choix": [
     "Il se conseille librement",
-    "Sa prise doit toujours être supervisée par un médecin",
     "Il est réservé aux enfants",
+    "Sa prise doit toujours être supervisée par un médecin",
     "Il se prend avec la lavande"
    ],
-   "bon": 1,
+   "bon": 2,
    "expl": "La prescription de compléments à base de millepertuis doit toujours être supervisée par un médecin (Moniteur, 2026)."
   }
  ],
@@ -332,35 +330,27 @@
    "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lhuile-essentielle-de-lavande-fine-reine-de-laromatherapie"
   },
   {
-   "nom": "Le Moniteur des pharmacies : Les camomilles (19/01/2024)",
-   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-camomilles"
+   "nom": "Le Moniteur des pharmacies : Phytothérapie, zoom sur la rhodiole (05/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/phytotherapie-zoom-sur-la-rhodiole"
   },
   {
-   "nom": "Le Moniteur des pharmacies : Le houblon (20/01/2023)",
-   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-houblon"
+   "nom": "Le Moniteur des pharmacies : Les camomilles (19/01/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-camomilles"
   },
   {
    "nom": "Le Moniteur des pharmacies : Stress, que vaut la L-tyrosine ? (07/11/2023)",
    "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/stress-que-vaut-la-l-tyrosine"
   },
   {
-   "nom": "Le Moniteur des pharmacies : La passiflore (18/12/2021)",
-   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-passiflore"
-  },
-  {
-   "nom": "Le Moniteur des pharmacies : La valériane (27/10/2021)",
-   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-valeriane"
-  },
-  {
-   "nom": "Le Moniteur des pharmacies : L'aubépine (24/03/2021)",
-   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/laubepine"
+   "nom": "Le Moniteur des pharmacies : Le houblon (20/01/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-houblon"
   }
  ],
  "carte": {
   "rubrique": "Phytoaroma",
   "sujet": "Sommeil, stress et nervosité au naturel",
-  "a_retenir": "Valériane, passiflore, houblon, aubépine : pas avant 12 ans, pas pendant la grossesse ni l'allaitement. | Valériane en extrait sec : 450 à 600 mg, 4 fois par jour au maximum ; avis médical sans amélioration après 2 semaines. | Aubépine seulement si le cœur est sain ; houblon écarté après un cancer hormonodépendant.",
-  "orienter": "Pas d'amélioration après 2 semaines, palpitations, oppression dans la poitrine ou symptômes dépressifs marqués : avis médical.",
+  "a_retenir": "Valériane et houblon : pas avant 12 ans ; rhodiole : pas avant 18 ans ; pas pendant la grossesse ni l'allaitement. | Valériane en extrait sec : 450 à 600 mg, 4 fois par jour au maximum ; avis médical sans amélioration après 2 semaines. | Houblon écarté après un cancer hormonodépendant ; rhodiole jamais le soir.",
+  "orienter": "Pas d'amélioration après 2 semaines ou symptômes dépressifs marqués : avis médical.",
   "lien_cahier": "",
   "date_cahier": "",
   "equipe": "oui"

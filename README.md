@@ -67,7 +67,7 @@ La matière vient du Moniteur des pharmacies (onglet Santé naturelle). Le texte
 
 - `outils/phytoaroma/plan_phytoaroma.json` : les 28 modules prévus (thème, requête, statut `à faire` ou `fait (PAxx)`).
 - `outils/phytoaroma/construire_dossiers.py BASE.md SORTIE [slug…]` : construit un dossier source par thème (articles les plus récents d'abord).
-- `outils/phytoaroma/verifier_fidelite.py` : chaque dose, âge, durée ou pourcentage doit figurer dans un article récent (depuis 2018) du dossier ; chaque marque aussi ; pas de recopie (10 mots identiques) ; pas de substance retirée du marché ; sources = articles du Moniteur.
+- `outils/phytoaroma/verifier_fidelite.py` : chaque dose, âge, durée ou pourcentage doit figurer dans un article récent du dossier (tous datent de 2023 ou après) ; chaque marque aussi ; pas de recopie (10 mots identiques) ; pas de substance retirée du marché ; sources = articles du Moniteur.
 - `outils/phytoaroma/ajouter_pa.py SLUG module.json DOSSIER.md` : contrôle de structure, contrôle Phytoaroma, contrôle de fidélité, puis écriture du module, du groupe et du plan. Rien n'est écrit si une erreur subsiste.
 
-Règle de date : en cas de désaccord entre deux articles, le plus récent l'emporte ; un article d'avant 2018 ne sert que s'il n'existe rien de plus récent.
+Règle de Romain (18/12/2026) : aucun article antérieur à 2023, ni dans les dossiers ni dans les sources ; en cas de désaccord entre deux articles, le plus récent l'emporte.

@@ -1,8 +1,9 @@
 # Contrôle de fidélité d'un module Phytoaroma à son dossier source (articles du Moniteur). Bloquant : aucune publication si une erreur.
+# Règle de Romain (18/12/2026) : aucun article antérieur à 2023, ni dans les dossiers ni dans les sources.
 # Règles : (1) chaque dose, âge, durée, fréquence ou pourcentage écrit dans le module (hors mauvaises réponses du quiz) se retrouve
-# dans un article récent (depuis 2018) du dossier ; un chiffre qu'on ne trouve que dans un article ANCIEN est refusé ;
+# dans un article du dossier (tous datent d'au moins 2023) ;
 # (2) chaque marque citée figure dans le dossier ; (3) aucune suite de 10 mots identique à un article (pas de recopie) ;
-# (4) aucune substance retirée du marché ; (5) chaque source citée est un article du dossier, avec sa date.
+# (4) aucune substance retirée du marché ; (5) chaque source citée est un article du dossier, daté de 2023 ou après, avec sa date.
 # Usage : python3 outils/phytoaroma/verifier_fidelite.py module.json DOSSIER.md     (module.json = {"module": {...}, "carte": {...}})
 import re, sys, json, unicodedata
 
@@ -81,9 +82,10 @@ def verifier(mod, carte, dossier):
     tout = norm(json.dumps([mod, carte], ensure_ascii=False))
     for r in RETIRES:
         if r in tout: err.append('substance retirée du marché citée : ' + r)
-    urls = set(re.findall(r'^- Lien : (\S+)', dossier, re.M))
+    dates = {u: d for d, u in re.findall(r'^- Date : (\S+)[^\n]*\n- Lien : (\S+)', dossier, re.M)}
     for s in mod['sources']:
-        if s['url'] not in urls: err.append('source hors dossier : ' + s['url'])
+        if s['url'] not in dates: err.append('source hors dossier : ' + s['url'])
+        elif dates[s['url']] < '2023': err.append('source antérieure à 2023, interdite : ' + s['url'])
         if not re.search(r'(19|20)\d\d', s['nom']): err.append('la source doit porter sa date dans son nom : ' + s['nom'][:60])
     return err
 
