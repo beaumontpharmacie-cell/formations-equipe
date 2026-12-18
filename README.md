@@ -58,3 +58,16 @@ Conséquences pratiques :
 
 ## Hors connexion
 `sw.js` garde une copie de la page et des fichiers pour l'ouvrir sans réseau après une première visite. Il demande toujours le réseau d'abord (copie utilisée seulement si le réseau est absent ou plus lent que 5 secondes) : une nouvelle version publiée est donc toujours vue en ligne. Pour forcer le renouvellement de toutes les copies, changer le nom `CACHE` dans `sw.js`.
+
+## Phytoaroma (modules PA01, PA02…)
+
+Modules de phytothérapie, d'aromathérapie et de produits naturels, rangés dans le groupe « Phytoaroma » de `modules/ordre.json` (en dernier, pour ne pas changer les coefficients de points des autres groupes). Même format que les Conseils comptoir, avec en plus une section « Avant de conseiller » (bloc alerte obligatoire).
+
+La matière vient du Moniteur des pharmacies (onglet Santé naturelle). Le texte des articles est protégé : il reste sur le PC du titulaire et n'est jamais publié ici. Ce dépôt ne contient que les outils et le plan.
+
+- `outils/phytoaroma/plan_phytoaroma.json` : les 28 modules prévus (thème, requête, statut `à faire` ou `fait (PAxx)`).
+- `outils/phytoaroma/construire_dossiers.py BASE.md SORTIE [slug…]` : construit un dossier source par thème (articles les plus récents d'abord).
+- `outils/phytoaroma/verifier_fidelite.py` : chaque dose, âge, durée ou pourcentage doit figurer dans un article récent (depuis 2018) du dossier ; chaque marque aussi ; pas de recopie (10 mots identiques) ; pas de substance retirée du marché ; sources = articles du Moniteur.
+- `outils/phytoaroma/ajouter_pa.py SLUG module.json DOSSIER.md` : contrôle de structure, contrôle Phytoaroma, contrôle de fidélité, puis écriture du module, du groupe et du plan. Rien n'est écrit si une erreur subsiste.
+
+Règle de date : en cas de désaccord entre deux articles, le plus récent l'emporte ; un article d'avant 2018 ne sert que s'il n'existe rien de plus récent.

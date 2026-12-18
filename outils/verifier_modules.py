@@ -3,7 +3,7 @@
 import json,glob,os,sys
 R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')
 err=[]; ids=[]
-for f in sorted(glob.glob(os.path.join(R,'modules','CC*.json'))):
+for f in sorted(glob.glob(os.path.join(R,'modules','CC*.json'))+glob.glob(os.path.join(R,'modules','PA*.json'))):
     m=os.path.basename(f)[:-5]; ids.append(m)
     try: d=json.load(open(f,encoding='utf-8'))
     except Exception as e: err.append((m,'JSON invalide',str(e))); continue

@@ -27,7 +27,7 @@ srv.listen(0, '127.0.0.1', async () => {
     for (const v of ['formations', 'conseils', 'actus', 'videos', 'suivi', 'accueil']) aller(v);
     return o;
   }).catch(e => { errs.push('erreur pendant le parcours des onglets : ' + e); return { modules: [], ordre: [] }; });
-  const fichiers = fs.readdirSync(path.join(R, 'modules')).filter(f => /^CC\d+\.json$/.test(f)).map(f => f.slice(0, -5));
+  const fichiers = fs.readdirSync(path.join(R, 'modules')).filter(f => /^(CC|PA)\d+\.json$/.test(f)).map(f => f.slice(0, -5));
   for (const m of fichiers) { if (!d.modules.includes(m)) errs.push('module non affiché (illisible, sans carte ou absent de modules/ordre.json) : ' + m); }
   if (!d.formations) errs.push('aucune formation Winpharma chargée');
   try { const v = JSON.parse(fs.readFileSync(path.join(R, 'version.json'), 'utf8')).v; if (v !== d.version) errs.push('version.json ne correspond pas à index.html : lancer python3 outils/version.py'); } catch (e) { errs.push('version.json absent : lancer python3 outils/version.py'); }

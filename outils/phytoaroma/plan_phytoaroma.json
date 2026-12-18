@@ -1,0 +1,229 @@
+{
+ "_mode_emploi": "Plan des modules Phytoaroma. Un module = une entrée. statut : 'à faire' | 'fait (PAxx)'. Les requêtes (sans accents) servent à rassembler le dossier source dans la base privée du Moniteur (outils/phytoaroma/construire_dossiers.py). Ne contient aucun texte du Moniteur.",
+ "modules": [
+  {
+   "slug": "sommeil-stress",
+   "rang": 1,
+   "titre": "Sommeil, stress et nervosité",
+   "requete": "sommeil|insomni|stress|nervosit|anxi|valeriane|passiflore|aubepine|melisse|eschscholtzia|escholtzia|houblon|lavande|camomille|tilleul|verveine|tisane",
+   "maxi_articles": 14,
+   "statut": "fait (PA01, 18/12/2026)"
+  },
+  {
+   "slug": "humeur-fatigue",
+   "rang": 2,
+   "titre": "Humeur, fatigue et tonus",
+   "requete": "humeur|depress|fatigue|tonus|asthenie|millepertuis|griffonia|rhodiol|ginseng|safran|guarana|gelee royale|eleuthero|moral|vitalit",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "toux-gorge",
+   "rang": 3,
+   "titre": "Toux, rhume et mal de gorge",
+   "requete": "toux|rhume|mal de gorge|pharyng|rhinopharyng|myrte|eucalyptus radie|thym|plantain|propolis|ravintsara|niaouli|sureau|erysimum|bronch",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "defenses-hiver",
+   "rang": 4,
+   "titre": "Défenses naturelles et hiver",
+   "requete": "immunit|defenses|hiver|echinac|propolis|gelee royale|sureau|\\bail\\b|cystus|shiitake|vitamine c|zinc|ravintsara",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "digestion",
+   "rang": 5,
+   "titre": "Digestion lente, ballonnements, spasmes",
+   "requete": "digest|ballonnement|spasm|flatulen|colopathie|intestin irritable|menthe poivree|fenouil|\\banis\\b|carvi|gingembre|camomille|charbon|reflux",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "foie-drainage",
+   "rang": 6,
+   "titre": "Foie, drainage et lendemains difficiles",
+   "requete": "foie|hepat|drainage|detox|depurat|artichaut|radis noir|desmodium|chardon|pissenlit|romarin|boldo|bouleau",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "transit",
+   "rang": 7,
+   "titre": "Transit : constipation et diarrhée au naturel",
+   "requete": "constipation|transit|laxati|psyllium|ispaghul|sene\\b|bourdaine|aloes|graines de lin|diarrhe|mucilage",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "nausees-transports",
+   "rang": 8,
+   "titre": "Nausées, mal des transports et grossesse",
+   "requete": "nausee|vomissement|mal des transports|gingembre|mal de mer|cinetose",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "urinaire",
+   "rang": 9,
+   "titre": "Confort urinaire et cystite",
+   "requete": "urinaire|cystite|canneberge|cranberry|busserole|bruyere|piloselle|orthosiphon|prostate|sabal|palmier nain|courge",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "articulations-muscles",
+   "rang": 10,
+   "titre": "Articulations, muscles et tendons",
+   "requete": "articul|arthrose|muscul|tendin|crampe|courbature|harpagophytum|curcuma|cassis|reine.des.pres|saule|boswellia|arnica|gaultherie|collagene|glucosamine",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "jambes-circulation",
+   "rang": 11,
+   "titre": "Jambes lourdes, circulation et hémorroïdes",
+   "requete": "jambes lourdes|veineu|circulation|hemorroid|vigne rouge|marronnier|hamamelis|petit houx|melilot|cypres|ginkgo",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "menopause-cycle",
+   "rang": 12,
+   "titre": "Ménopause, règles et confort féminin",
+   "requete": "menopause|bouffees|regles|menstru|premenstruel|sauge|houblon|soja|isoflavone|gattilier|achillee|alchemille|onagre|bourrache|dysmenorrhee|vaginal",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "peau-bobos",
+   "rang": 13,
+   "titre": "Peau, plaies, piqûres et petits bobos",
+   "requete": "cicatri|plaie|brulure|piqure|hematome|calendula|aloe|arnica|tea tree|arbre a the|herpes|bouton de fievre|verrue|mycose|aphte|eczema|demangeaison",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "moustiques-voyage",
+   "rang": 14,
+   "titre": "Moustiques, tiques, poux et voyage",
+   "requete": "moustique|tique|poux|repulsif|citronnelle|voyage|artemisia|paludisme|insecte",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "poids-minceur",
+   "rang": 15,
+   "titre": "Poids, minceur et coupe-faim",
+   "requete": "minceur|poids|obesite|coupe-faim|konjac|garcinia|the vert|berberis|fucus|algue|cafeine|satiete",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "cholesterol-glycemie",
+   "rang": 16,
+   "titre": "Cholestérol, glycémie et cœur",
+   "requete": "cholesterol|glycemie|diabete|cardiovasculaire|levure de riz|berberine|chrome|\\bail\\b|omega|coenzyme|lycopene|tension|hypertension",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "memoire-concentration",
+   "rang": 17,
+   "titre": "Mémoire, concentration et examens",
+   "requete": "memoire|concentration|cognitif|ginkgo|bacopa|ginseng|tyrosine|examen|luteine",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "allergies-saisonnieres",
+   "rang": 18,
+   "titre": "Allergies saisonnières et rhume des foins au naturel",
+   "requete": "allergi|rhume des foins|pollen|desensibilis|matricaire|plantain|cassis|quercetine",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "bouche-dents",
+   "rang": 19,
+   "titre": "Bouche, gencives et dents au naturel",
+   "requete": "gencive|dentaire|\\bdent|aphte|bouche|clou de girofle|propolis|myrrhe|bain de bouche",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "he-securite",
+   "rang": 20,
+   "titre": "Huiles essentielles : règles de sécurité",
+   "requete": "huile essentielle|aromatherapie|toxicite|neurotox|cetone|phenol|photosensib|voie orale|diffusion|epilep",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "interactions",
+   "rang": 21,
+   "titre": "Plantes et médicaments : interactions",
+   "requete": "interaction|anticoagul|antiagreg|millepertuis|pamplemousse|reglisse|inducteur|cytochrome|contracepti|antivitamine|ciclosporine|chimiotherapie",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "enfant-grossesse",
+   "rang": 22,
+   "titre": "Phytothérapie et aromathérapie : enfant, femme enceinte, allaitement",
+   "requete": "enfant|nourrisson|bebe|pediatri|grossesse|enceinte|allaitement|allaitante",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "cbd",
+   "rang": 23,
+   "titre": "CBD et cannabidiol au comptoir",
+   "requete": "\\bcbd\\b|cannabidiol|cannabis|chanvre",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "complements-etiquette",
+   "rang": 24,
+   "titre": "Compléments alimentaires : conseiller et lire l'étiquette",
+   "requete": "complement|etiquette|nutrivigilance|forme galenique|allegation|extrait sec|titrage|qualite",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "probiotiques",
+   "rang": 25,
+   "titre": "Probiotiques : bien choisir",
+   "requete": "probiotique|prebiotique|microbiote|flore|ferment|lactobacill|bifidobact|saccharomyces",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "beaute-micronutrition",
+   "rang": 26,
+   "titre": "Peau, cheveux, ongles : micronutrition",
+   "requete": "cheveu|ongle|chute|beaute|micronutrition|silicium|biotine|collagene|levure de biere",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "vitamines-mineraux",
+   "rang": 27,
+   "titre": "Vitamines et minéraux : magnésium, vitamine D, fer, zinc",
+   "requete": "vitamine|magnesium|\\bfer\\b|zinc|oligo|selenium|calcium|carence|chrome",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  },
+  {
+   "slug": "produits-ruche",
+   "rang": 28,
+   "titre": "Produits de la ruche : propolis, gelée royale, miel",
+   "requete": "propolis|gelee royale|miel|pollen|ruche|apitherapie",
+   "maxi_articles": 14,
+   "statut": "à faire"
+  }
+ ]
+}
