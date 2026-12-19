@@ -1,0 +1,517 @@
+{
+ "id": "CC61",
+ "titre": "Mal des transports, voyage et piqûres",
+ "duree": "12 min",
+ "maj": "19/12/2026",
+ "objectifs": [
+  "Composer un panier contre le mal des transports selon l'âge, la grossesse et la conduite.",
+  "Choisir un répulsif par substance et concentration : nourrisson, enfant, femme enceinte, zone tropicale.",
+  "Traiter au comptoir une piqûre, une tique, une méduse, et repérer ce qui part aux urgences.",
+  "Préparer un départ : trousse, vaccins du voyageur, traitement chronique, décalage horaire."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "15 ou 112 sans attendre",
+     "ul": [
+      "Piqûre dans la bouche ou la gorge, gêne pour respirer, lèvres ou visage qui gonflent, œdème qui s'étend.",
+      "Piqûres multiples, ou allergie connue au venin de guêpe ou d'abeille.",
+      "Morsure de serpent."
+     ]
+    },
+    {
+     "alerte": "Médecin",
+     "ul": [
+      "Morsure, griffure ou léchage d'une plaie par un animal à l'étranger, Europe de l'Est comprise : laver 15 minutes à l'eau et au savon, désinfecter, consulter au plus vite. Le traitement contre la rage ne se fait qu'en centre antirabique, même chez un vacciné.",
+      "Tique : plaque rouge qui s'élargit autour de la morsure dans les jours ou semaines qui suivent (érythème migrant), croûte noire, fièvre ou état grippal.",
+      "Fièvre avec douleurs des articulations ou des muscles après des piqûres de moustiques, surtout au retour d'une zone d'épidémie. Ni aspirine ni AINS tant que la dengue n'est pas écartée.",
+      "En urgence : fièvre avec maux de tête intenses, nuque raide ou confusion après des piqûres de moustiques.",
+      "Piqûre encore très rouge, gonflée et douloureuse après 24 heures. Morsure profonde, plaie qui coule, douleur qui augmente, fièvre.",
+      "Nausées ou vomissements avec fièvre ou maux de tête, après un choc ou une chute, ou qui durent plus de 48 heures : ce n'est pas un mal des transports."
+     ]
+    },
+    {
+     "ul": [
+      "Tétanos : la date du dernier rappel se demande à chaque piqûre, morsure ou plaie.",
+      "Tique : le risque de transmission après une morsure est faible (1 à 4 %). Environ 50 000 nouveaux cas de maladie de Lyme par an en France.",
+      "Moustique tigre : installé dans 96 départements en 2025, il pique le jour. Les Culex (virus Usutu) piquent au crépuscule et la nuit.",
+      "Diarrhée de l'enfant au retour de voyage : consultation (module « La diarrhée aiguë »). Voyageur sous insuline : module « Le voyageur diabétique »."
+     ]
+    },
+    {
+     "cle": "Trois questions ouvrent le conseil voyage : « Où partez-vous ? Quel âge a le plus jeune ? Quelqu'un est-il enceinte ou sous traitement ? »"
+    }
+   ]
+  },
+  {
+   "titre": "2. Mal des transports : le panier",
+   "blocs": [
+    {
+     "ul": [
+      "Tout se prend avant : 30 minutes avant le départ, pas quand la nausée est installée.",
+      "Gingembre : efficacité établie. Adulte : 1 à 2 g par jour. En général pas avant 6 ans, sauf formes pour enfants : Pediakid dès la diversification, Petit Chêne ou Vagaline dès 3 ans. Pas sous anticoagulant ni en cas de calculs biliaires.",
+      "Bracelets d'acupression : ni médicament ni somnolence, utiles au conducteur.",
+      "Homéopathie : Cocculine ou Famenpax, dès 18 mois.",
+      "Huiles essentielles (menthe poivrée, essence de citron, gingembre), en roll-on, en inhalation ou par voie orale chez l'adulte : pas avant 7 à 12 ans selon les produits, jamais pendant la grossesse ni l'allaitement, pas chez l'épileptique, déconseillées chez l'asthmatique.",
+      "Essence de citron : photosensibilisante, jamais sur la peau avant le soleil. Menthe poivrée par voie orale : 1 à 3 gouttes par jour suffisent, pas avant 7 ans.",
+      "Femme enceinte : gingembre limité à 1 g par jour, antihistaminiques sur avis médical seulement (module « Nausées de grossesse et allaitement »).",
+      "Pendant le trajet : place à l'avant ou au centre de la banquette, regard sur l'horizon, ni lecture ni écran, air frais. Ne pas partir à jeun : repas léger, froid, peu odorant."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Antihistaminique H1 sédatif (diménhydrinate, diphénhydramine, méclozine)",
+       "q": "Mal des transports marqué ou long trajet : 30 minutes avant le départ, à renouveler si besoin. Pour le passager, jamais pour le conducteur.",
+       "e": "Nausicalm, Mercalm, Nautamine, Navidoxine"
+      },
+      {
+       "t": "Naturel",
+       "n": "Gingembre en gélules, comprimés ou sirop",
+       "q": "Conducteur, personne qui refuse la somnolence, enfant avec une forme adaptée. Pas sous anticoagulant ni en cas de calculs biliaires.",
+       "e": "Antimetil, Nausélib, Nauzia, Arkogélules Gingembre, Granions Gingembre, Alvityl ; enfant : Pediakid, Petit Chêne, Vagaline"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bracelets d'acupression",
+       "q": "En complément, ou seuls quand aucun médicament n'est souhaité.",
+       "e": "Sea-Band, Transway, Pharmavoyage"
+      },
+      {
+       "t": "Naturel",
+       "n": "Homéopathie",
+       "q": "Jeune enfant dès 18 mois, demande d'une solution douce, complément du gingembre.",
+       "e": "Cocculine, Famenpax"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Roll-on ou inhalation à la menthe poivrée et à l'essence de citron",
+       "q": "Adulte et grand enfant, pour le trajet lui-même. Ni grossesse, ni allaitement, ni épilepsie.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Mal des transports : pièges de délivrance",
+   "blocs": [
+    {
+     "ul": [
+      "Âges : Nausicalm sirop dès 2 ans, sachets dès 6 ans, gélules dès 15 ans. Nautamine dès 2 ans (demi-comprimé écrasé). Mercalm, qui contient de la caféine, dès 6 ans. Méclozine (Navidoxine) : adulte.",
+      "Ces antihistaminiques sont sédatifs et atropiniques : somnolence majorée par l'alcool, bouche sèche, hypotension. Pas de conduite.",
+      "Contre-indiqués en cas de risque de glaucome par fermeture de l'angle ou de troubles de la prostate. Pas plus de 48 heures sans avis médical.",
+      "Métopimazine (Vogalib) : ce n'est pas le produit du mal des transports. La HAS la réserve aux vomissements à risque de complication, car des effets cardiaques graves ont été rapportés.",
+      "Si elle est délivrée : dès 6 ans, vomissements sans fièvre, 2 à 4 prises par jour espacées de 4 heures, 15 minutes avant le repas, 48 heures au plus. Prudence chez la personne âgée, l'insuffisant rénal ou hépatique."
+     ]
+    },
+    {
+     "h": "Sur ordonnance : le patch de scopolamine"
+    },
+    {
+     "ul": [
+      "Scopoderm TTS 1 mg/72 heures : liste I, non remboursé, prix libre. On annonce le prix avant de facturer.",
+      "Pose derrière l'oreille, sur une peau sèche et sans cheveux, la veille au soir ou 6 à 12 heures avant le départ. Un patch couvre 72 heures et se retire à l'arrivée.",
+      "Se laver les mains après la pose et après le retrait : le produit ne doit pas toucher les yeux.",
+      "Contre-indiqué avant 15 ans, en cas de glaucome par fermeture de l'angle ou de troubles urétroprostatiques. Personne âgée plus sensible : confusion possible.",
+      "Bouche sèche, somnolence, vertiges, vision de près troublée : ni conduite ni alcool. Les effets peuvent durer plus de 12 heures après le retrait. À retirer avant une IRM ou un scanner."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Avant le départ : répulsifs, trousse et vaccins",
+   "blocs": [
+    {
+     "ul": [
+      "Trois substances ont une AMM : DEET (20 à 50 %), IR3535 (10 à 30 %), icaridine (20 à 30 %). Le nombre d'applications par jour dépend de l'âge : on le lit sur la notice avec le patient.",
+      "Enfant : IR3535 à 10 % dès 6 mois et jusqu'à 2 ans, 20 % ensuite. Icaridine à 20 % dès 12 mois. DEET à 20 % dès 2 ans. Les formules à 30 % (DEET, IR3535) seulement à partir de 12 ans.",
+      "Femme enceinte : IR3535 ou icaridine, 20 % au plus. DEET : seulement en zone à haut risque et à 30 % au plus pour Vidal ; l'Assurance maladie l'écarte pendant la grossesse.",
+      "Enfant qui a déjà convulsé : répulsifs contre-indiqués par précaution. Nourrisson avant l'âge du répulsif : moustiquaire imprégnée sur le berceau, bien bordée.",
+      "Application : lotion ou crème plutôt que spray. Un spray se dépose d'abord dans les mains. Peau découverte seulement, chevilles comprises même sous les chaussettes.",
+      "Jamais sur une peau lésée, près des yeux ou de la bouche, sur les mains et le visage avant 12 ans, sur les mains et les seins d'une femme qui allaite.",
+      "Répulsif 20 minutes après la crème solaire. Nouvelle couche après la baignade, dans la limite de la notice. Lavage au savon quand le risque est passé."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Répulsif à l'IR3535 (10 à 30 %)",
+       "q": "Enfant dès 6 mois (10 % avant 2 ans, 20 % ensuite), femme enceinte (20 % au plus).",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Répulsif à l'icaridine (20 à 30 %)",
+       "q": "Enfant dès 12 mois à 20 %, femme enceinte à 20 % au plus, adulte.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Répulsif au DEET (20 à 50 %)",
+       "q": "Dès 2 ans à 20 %, dès 12 ans à 30 %. Pas le premier choix de la femme enceinte. Abîme les plastiques (bracelets de montre).",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Moustiquaire imprégnée pour lit ou berceau",
+       "q": "Nourrisson, nuits en zone à risque. Sans trou, bordée sous le lit ; l'enfant ne doit pas la porter à la bouche.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Tire-tique",
+       "q": "Camping, randonnée, jardin : dans la trousse avec l'antiseptique.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pack de froid instantané",
+       "q": "Piqûre ou coup loin d'un congélateur : le froid est le premier geste.",
+       "e": "Nexcare, Tensocold"
+      }
+     ]
+    },
+    {
+     "alerte": "À ne pas conseiller comme protection",
+     "ul": [
+      "Huiles essentielles (citronnelle, eucalyptus citronné, géranium) : protection de moins de 20 minutes. L'huile d'eucalyptus citriodora (PMD) n'a pas d'AMM : aucune recommandation possible.",
+      "Bracelets anti-insectes, vitamine B1, homéopathie, appareils à ultrasons.",
+      "Vêtements imprégnés de perméthrine et serpentins fumigènes : plus recommandés. Diffuseur électrique d'insecticide : pas chez la femme enceinte ni l'enfant de moins de 3 ans."
+     ]
+    },
+    {
+     "h": "Tiques, vaccins, papiers : les repères"
+    },
+    {
+     "ul": [
+      "Forêt, hautes herbes : vêtements longs et clairs, bas du pantalon dans les chaussettes, répulsif. Au retour, inspection du corps entier (aisselles, plis des genoux, organes génitaux, cuir chevelu de l'enfant), à refaire le lendemain.",
+      "Vaccins : consultation 2 à 3 mois avant le départ. Fièvre jaune obligatoire dans certains pays.",
+      "Chikungunya (dès 12 ans) et dengue (dès 6 ans) : vaccin recommandé pour tout séjour en zone d'épidémie, ou de plus d'un mois en zone d'endémie.",
+      "Chikungunya : Vimkunya dans la plupart des cas, une dose au moins 14 jours avant le départ. Ixchiq, vivant atténué, jamais à partir de 65 ans ni chez l'immunodéprimé.",
+      "Dengue : Qdenga, 2 doses à 3 mois d'intervalle, la première au moins 2 semaines avant le départ. Aucun de ces vaccins pendant la grossesse ou l'allaitement.",
+      "Rage : vaccin avant un séjour long, rural ou isolé en Afrique, en Asie ou dans certaines zones d'Amérique du Sud. Deux doses à J0 et J7 (Vaccin rabique Pasteur ou Rabipur, interchangeables).",
+      "Traitement chronique : quantité pour tout le séjour et ordonnance, si possible traduite en anglais. Au-delà d'un mois à l'étranger, une procédure exceptionnelle permet de tout délivrer en une fois.",
+      "Carte européenne d'assurance maladie : à demander au moins 15 jours avant, une par personne, enfants compris.",
+      "Décalage horaire : mélatonine dès 0,5 mg (module « Les troubles du sommeil »), sieste de 20 à 30 minutes à l'arrivée.",
+      "Long trajet assis : compression de classe 2 (module « Les jambes lourdes »). Avion avec un rhume : bouchons Quies Specific Avion ou Blox Avion (module « Les otites »)."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Piqûres, tiques, méduses, morsures : gestes et produits",
+   "blocs": [
+    {
+     "ul": [
+      "Guêpe, abeille, frelon : même conduite. Eau et savon, antiseptique, glace dans un linge, paracétamol, 30 minutes au calme. Bagues retirées si la main est piquée.",
+      "Abeille : le dard s'enlève d'abord, en raclant avec une carte ou le dos d'un couteau. Jamais à la pince à épiler, qui presse la poche à venin.",
+      "On désinfecte avant tout topique. Puis un palier selon la gêne : apaisant, antihistaminique local, hydrocortisone locale.",
+      "Limites : formules aux huiles essentielles pas avant 30 à 36 mois ni chez la femme enceinte. Pas de soleil sur un antihistaminique local. Synthol : dès 7 ans, jamais après des convulsions (terpènes).",
+      "Tique : retrait immédiat au tire-tique, crochet glissé au ras de la peau, rotation, sans écraser. Ni éther ni alcool avant ; antiseptique après. Surveillance de la peau pendant 4 semaines.",
+      "Application gratuite « Signalement Tique » (programme CiTIQUE) : pour déclarer la morsure et suivre la zone.",
+      "Ordonnance d'érythème migrant : doxycycline 200 mg par jour en 2 prises, 10 jours (14 si plusieurs plaques) ; enfant 4 mg/kg par jour. En deuxième intention, amoxicilline 50 mg/kg par jour en 3 prises, 14 jours.",
+      "Méduse : rinçage à l'eau de mer, filaments retirés doucement, sans frotter. Du sable posé sur la zone et laissé sécher.",
+      "Morsure ou griffure en France : eau et savon, antiseptique, puis surveillance (rougeur, écoulement, douleur qui monte, fièvre).",
+      "Une prise en charge rémunérée de la piqûre de tique à l'officine est annoncée (protocoles Osys) : elle attend ses textes d'application.",
+      "Bleus et bosses de l'été : arnica et froid, voir le module « Douleurs musculaires, entorse et lombalgie »."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Mini-pompe aspirante à venin",
+       "q": "Tout de suite après la piqûre. Pour l'abeille, une fois le dard retiré.",
+       "e": "Aspivenin, Venimex"
+      },
+      {
+       "t": "Matériel",
+       "n": "Stylo chauffant",
+       "q": "Juste après la piqûre, sans produit à appliquer sur la peau.",
+       "e": "Hartmann"
+      },
+      {
+       "t": "Naturel",
+       "n": "Apaisant après piqûre (bisabolol, calendula, aloe vera ou huiles essentielles)",
+       "q": "Piqûre banale qui gratte. Avec huiles essentielles : pas avant 30 à 36 mois ni pendant la grossesse. Apaisyl Baby dès 3 mois.",
+       "e": "Calmiderm, Pistal, Cinq sur Cinq, Aromapic, roll-on Puressentiel, Apaisyl Baby"
+      },
+      {
+       "t": "Classique",
+       "n": "Antihistaminique local, avec ou sans lidocaïne",
+       "q": "Démangeaison plus forte. La zone traitée reste à l'abri du soleil.",
+       "e": "Apaisyl, Phenergan, Onctose"
+      },
+      {
+       "t": "Classique",
+       "n": "Hydrocortisone locale",
+       "q": "Guêpe, abeille, méduse ou autre animal marin : réaction locale inflammatoire.",
+       "e": "CortiSédermyl, Onctose Hydrocortisone"
+      },
+      {
+       "t": "Classique",
+       "n": "Solution locale aux dérivés terpéniques",
+       "q": "Piqûre de guêpe, d'abeille ou d'animal marin, dès 7 ans. Pas en cas d'antécédent de convulsions.",
+       "e": "Synthol"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le mal des transports se traite une demi-heure avant de partir. Le répulsif se met vingt minutes après la crème solaire. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Mal des transports : proposer trois niveaux. Essentiel : gingembre, ou antihistaminique pour un passager. Confort : plus les bracelets. Complet : plus les granules, ou le roll-on chez l'adulte.",
+      "Répulsif : choisir la substance et la concentration d'après l'âge du plus jeune, la grossesse et la destination, puis lire ensemble le nombre d'applications.",
+      "Trousse de départ : un produit par rôle. Répulsif, apaisant après piqûre, antiseptique et pansements, tire-tique, froid instantané, antinauséeux.",
+      "Tique retirée : faire noter la date et montrer la zone à surveiller 4 semaines. Vérifier le rappel de tétanos."
+     ]
+    },
+    {
+     "h": "Répondre aux objections"
+    },
+    {
+     "ul": [
+      "« Je préfère la citronnelle ou un bracelet, c'est naturel » : moins de 20 minutes de protection pour les huiles essentielles, aucune preuve pour les bracelets. L'IR3535 s'emploie dès 6 mois.",
+      "« Le sirop le fera dormir, tant mieux » : oui pour l'enfant passager, à la dose de son âge. Jamais pour celui qui conduit, ni avec de l'alcool.",
+      "« J'ai retiré la tique, il me faut un antibiotique » : le risque est de 1 à 4 %. On surveille 4 semaines ; l'antibiotique se prescrit si une plaque rouge s'étend.",
+      "« Je suis vacciné contre la rage, pas besoin de consulter » : si. Lavage 15 minutes, antiseptique, consultation : le vaccin simplifie le traitement, il ne le supprime pas."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Tire-tique dans chaque trousse",
+       "q": "Famille qui part camper, randonner ou jardiner : une tique retirée tout de suite, sans éther ni pince à épiler.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Départ demain pour 6 heures de route. Un enfant de 4 ans vomit à chaque long trajet. Sa mère, qui conduira, a elle aussi des nausées en voiture et demande « le même sirop pour les deux ».",
+   "reponse": "Enfant : Nausicalm sirop (dès 2 ans) ou demi-comprimé de Nautamine écrasé, 30 minutes avant le départ ; sinon gingembre en forme enfant (Petit Chêne, Vagaline dès 3 ans) ou Cocculine. Bracelets d'acupression en complément. Pas de roll-on aux huiles essentielles à cet âge. Mère : aucun antihistaminique sédatif puisqu'elle conduit. Gingembre 1 à 2 g par jour, pris 30 minutes avant, et bracelets. Repas léger avant de partir, enfant au centre de la banquette, regard vers la route, pas d'écran."
+  },
+  {
+   "situation": "Une femme enceinte de 5 mois part deux semaines aux Antilles avec son fils de 18 mois. Elle demande un bracelet à la citronnelle pour lui et un spray « tropiques » au DEET 50 % pour elle.",
+   "reponse": "Bracelet et citronnelle : pas une protection. Enfant de 18 mois : IR3535 à 10 % ou icaridine à 20 %, jamais sur les mains ni le visage, et moustiquaire imprégnée sur le lit. Elle : IR3535 ou icaridine à 20 % au plus, pas de DEET à 50 %. Répulsif 20 minutes après la crème solaire, le jour aussi : le moustique tigre, vecteur de la dengue et du chikungunya, pique en journée. Les vaccins contre la dengue et le chikungunya ne se font pas pendant la grossesse : avis médical avant le départ. Fièvre au retour : médecin, sans aspirine ni AINS."
+  },
+  {
+   "situation": "Un homme de 45 ans revient de randonnée. Hier, il a endormi une tique à l'éther puis l'a arrachée à la pince à épiler. Il demande une crème antibiotique « par sécurité ».",
+   "reponse": "La crème antibiotique ne répond pas au risque : la transmission ne survient que dans 1 à 4 % des cas, et c'est une plaque rouge qui s'étend qui conduit à l'antibiotique, prescrit par le médecin. Désinfecter, noter la date, surveiller la peau 4 semaines. Plaque rouge qui s'élargit, croûte noire, fièvre ou état grippal : médecin. Vérifier le rappel de tétanos. Pour la prochaine fois : tire-tique, sans éther ni alcool avant, inspection du corps au retour et le lendemain. Proposer l'application Signalement Tique et un répulsif pour les sorties."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quel moment se prend un antihistaminique contre le mal des transports ?",
+   "choix": [
+    "Dès les premières nausées du trajet",
+    "La veille au soir, au coucher",
+    "30 minutes avant le départ",
+    "Juste après un repas copieux"
+   ],
+   "bon": 2,
+   "expl": "Antihistaminiques et gingembre agissent en prévention : 30 minutes avant de partir, avec une nouvelle prise si le trajet se prolonge."
+  },
+  {
+   "q": "Quel produit peut-on délivrer pour un enfant de 3 ans malade en voiture ?",
+   "choix": [
+    "Nausicalm sirop",
+    "Mercalm comprimés",
+    "Nausicalm gélules",
+    "Un roll-on à la menthe poivrée"
+   ],
+   "bon": 0,
+   "expl": "Nausicalm sirop et Nautamine sont possibles dès 2 ans. Mercalm et les sachets : 6 ans. Gélules : 15 ans. Huiles essentielles : pas avant 7 à 12 ans."
+  },
+  {
+   "q": "Chez qui le gingembre est-il à éviter ?",
+   "choix": [
+    "Le conducteur du véhicule",
+    "L'enfant de plus de 6 ans",
+    "La personne sujette au mal de mer",
+    "Le patient sous anticoagulant"
+   ],
+   "bon": 3,
+   "expl": "Le gingembre ne se conseille ni sous anticoagulant ni en cas de calculs biliaires. Il ne fait pas dormir : c'est le choix du conducteur."
+  },
+  {
+   "q": "Comment s'utilise le patch Scopoderm TTS ?",
+   "choix": [
+    "Sur le bras, au moment du départ",
+    "Derrière l'oreille, 6 à 12 heures avant",
+    "Sur le thorax, une heure avant",
+    "Derrière l'oreille, dès les nausées"
+   ],
+   "bon": 1,
+   "expl": "Pose derrière l'oreille la veille au soir ou 6 à 12 heures avant le départ, pour 72 heures au plus. Mains lavées après la pose. Contre-indiqué avant 15 ans."
+  },
+  {
+   "q": "Quel répulsif convient à un nourrisson de 8 mois ?",
+   "choix": [
+    "DEET à 20 %",
+    "Icaridine à 20 %",
+    "IR3535 à 10 %",
+    "Huile essentielle de citronnelle"
+   ],
+   "bon": 2,
+   "expl": "IR3535 à 10 % dès 6 mois. Icaridine à partir de 12 mois, DEET à partir de 2 ans. Les huiles essentielles protègent moins de 20 minutes."
+  },
+  {
+   "q": "Crème solaire et répulsif : dans quel ordre ?",
+   "choix": [
+    "Le répulsif, puis la crème 20 minutes après",
+    "Les deux mélangés dans la main",
+    "La crème, puis le répulsif 20 minutes après",
+    "Le répulsif seul : il remplace la crème"
+   ],
+   "bon": 2,
+   "expl": "La crème solaire d'abord, le répulsif 20 minutes plus tard. Après la baignade, on remet du répulsif sans dépasser le nombre d'applications de la notice."
+  },
+  {
+   "q": "Piqûre d'abeille : comment retirer le dard ?",
+   "choix": [
+    "En raclant avec une carte rigide",
+    "En le pinçant à la pince à épiler",
+    "En pressant la peau autour",
+    "En l'aspirant à la mini-pompe"
+   ],
+   "bon": 0,
+   "expl": "On racle avec une carte ou le dos d'un couteau. La pince à épiler écrase la poche à venin. La mini-pompe vient après le retrait du dard."
+  },
+  {
+   "q": "Une tique est accrochée au mollet. Que conseiller ?",
+   "choix": [
+    "L'endormir à l'éther, puis la retirer",
+    "La retirer au tire-tique, surveiller 4 semaines",
+    "La laisser tomber seule, puis désinfecter",
+    "L'enlever à la pince, antibiotique d'emblée"
+   ],
+   "bon": 1,
+   "expl": "Retrait immédiat au tire-tique, sans produit avant, antiseptique après. Surveillance de la peau 4 semaines : une plaque rouge qui s'étend envoie chez le médecin."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Mal des transports : conseils et solutions à l'officine (01/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/mal-des-transports-conseils-et-solutions-a-lofficine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Nausées et vomissements : les conseils et traitements en officine (19/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/premiers-soins/nausees-et-vomissements-les-conseils-et-traitements-en-officine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Lutte contre les moustiques : le bon usage des répulsifs cutanés (12/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/lutte-contre-les-moustiques-le-bon-usage-des-repulsifs-cutanes"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Voyage : les mesures à conseiller avant le départ (15/06/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/voyage-les-mesures-a-conseiller-avant-le-depart"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Rage : les conseils à délivrer au comptoir avant un départ (20/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/rage-les-conseils-a-delivrer-au-comptoir-avant-un-depart"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Chikungunya, dengue : quelles vaccinations conseiller avant un voyage ? (27/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/chikungunya-dengue-quelles-vaccinations-conseiller-avant-un-voyage"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Piqûres, morsures : les bons conseils à délivrer cet été (03/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/piqures-morsures-les-bons-conseils-a-delivrer-cet-ete"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Piqûres d'insectes et contusions : solutions en officine (03/08/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/premiers-soins/piqures-dinsectes-et-contusions-solutions-en-officine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment réagir en cas de piqûre d'hyménoptère ? (26/07/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/premiers-soins/comment-reagir-en-cas-de-piqure-dhymenoptere"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment se protéger des morsures de tique ? (24/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/comment-se-proteger-des-morsures-de-tique"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Quelle est la conduite à tenir en cas de morsure de tique et de survenue de signes d'infection ? (27/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/premiers-soins/quelle-est-la-conduite-a-tenir-en-cas-de-morsure-de-tique-et-de-survenue-de-signes-dinfection"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : « Tiques & vous » : la semaine de mobilisation contre les tiques (12/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/premiers-soins/tiques-vous-la-semaine-de-mobilisation-contre-les-tiques"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : À Brive-la-Gaillarde, la drague des moustiques tourne court (16/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/premiers-soins/a-brive-la-gaillarde-la-drague-des-moustiques-tourne-court"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Qu'est-ce que le virus Usutu ? (13/08/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/fiches-pratiques/quest-ce-que-le-virus-usutu"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Essence de citron : l'alliée antinauséeuse et digestive (01/11/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/aromatherapie/essence-de-citron-lalliee-antinauseeuse-et-digestive"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de menthe poivrée : digestion, migraine et fatigue (26/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-menthe-poivree-digestion-migraine-et-fatigue"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Troubles du sommeil : quelle prise en charge au comptoir ? (16/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/troubles-du-sommeil-quelle-prise-en-charge-au-comptoir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Otalgies : comment les prendre en charge à l'officine ? (26/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/otalgies-comment-les-prendre-en-charge-a-lofficine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Insuffisance veineuse : quelle prise en charge pour les « jambes lourdes » ? (05/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/insuffisance-veineuse-quelle-prise-en-charge-pour-les-jambes-lourdes"
+  },
+  {
+   "nom": "Vidal : utiliser des répulsifs cutanés (mise à jour du 01/10/2026)",
+   "url": "https://www.vidal.fr/sante/voyage/avant-voyage/protection-insectes/repulsifs.html"
+  },
+  {
+   "nom": "Assurance maladie : prévention commune à toutes les maladies transmises par les moustiques",
+   "url": "https://www.ameli.fr/assure/sante/themes/piqure-moustique-maladies/prevention-commune"
+  },
+  {
+   "nom": "Haut Conseil de la santé publique : protection personnelle antivectorielle (juin 2026)",
+   "url": "https://www.hcsp.fr/Explore.cgi/Telecharger?NomFichier=hcspr20260612_protectionpersonnelleantivectori.pdf"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Scopoderm TTS 1 mg/72 heures, dispositif transdermique",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63958849/extrait"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Mal des transports, voyage et piqûres",
+  "a_retenir": "Mal des transports : tout se prend 30 minutes avant le départ ; gingembre (pas sous anticoagulant) et bracelets pour le conducteur ; Nausicalm sirop ou Nautamine dès 2 ans, Mercalm dès 6 ans, sédatifs, exclus en cas de glaucome ou de troubles de la prostate. | Répulsifs : IR3535 à 10 % dès 6 mois, icaridine à 20 % dès 12 mois, DEET à 20 % dès 2 ans ; femme enceinte 20 % au plus (IR3535, icaridine) ; 20 minutes après la crème solaire ; ni bracelet ni huile essentielle. | Piqûre : dard d'abeille raclé à la carte, antiseptique, froid, puis apaisant, antihistaminique local ou hydrocortisone ; tique retirée au tire-tique sans éther, peau surveillée 4 semaines.",
+  "orienter": "15 ou 112 si piqûre dans la bouche ou la gorge, gêne respiratoire, œdème qui s'étend, piqûres multiples ou morsure de serpent ; médecin pour une plaque rouge qui s'élargit après une tique, une morsure d'animal à l'étranger ou une fièvre au retour de voyage.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
