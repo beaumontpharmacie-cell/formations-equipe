@@ -2,7 +2,7 @@
  "id": "CC50",
  "titre": "La diarrhée aiguë de l'adulte et de l'enfant",
  "duree": "12 min",
- "maj": "10/12/2026",
+ "maj": "20/12/2026",
  "objectifs": [
   "Repérer en quelques questions la diarrhée qui ne relève pas du conseil.",
   "Délivrer un soluté de réhydratation orale avec le bon mode d'emploi.",
@@ -155,7 +155,56 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Compléter le conseil : repères, marques et doses",
+   "blocs": [
+    {
+     "ul": [
+      "Repères : au moins 3 selles molles ou liquides par jour ; 0,5 à 2 épisodes par an avant 3 ans ; pic viral en janvier. Dans l'historique, penser aussi à la diacéréine et à l'entacapone.",
+      "Jusqu'à 5 ans, le soluté est le seul produit d'hydratation recommandé : sa teneur réglementée en glucose et en sodium fait absorber l'eau. Les pastilles hydratantes (Hydratis, Aquapop, Hydra+) contiennent arômes, vitamines, plantes ou édulcorants : adulte et grand enfant, pour le sport ou la chaleur.",
+      "Probiotiques de l'enfant, doses des recommandations pédiatriques européennes : Lactobacillus rhamnosus GG, 10 milliards d'UFC par jour, ou Saccharomyces boulardii, 250 à 750 mg par jour, pendant 5 à 7 jours. Chez l'adulte, poursuivre quelques jours après l'épisode.",
+      "Diosmectite chez l'adulte : possible à raison d'un sachet après chaque selle, sans dépasser 6 par jour ni 3 jours.",
+      "Assiette de l'adulte, sans jeûner : riz, pâtes, semoule, viande maigre, carottes, banane, compote pomme-coing ; yaourts permis, moins de lait, d'alcool, de graisses et de fibres.",
+      "Vaccin contre le rotavirus : 4 semaines entre deux doses, report en cas de diarrhée ou de fièvre. Le virus vaccinal passe dans les selles : hygiène stricte des changes pendant quelques semaines."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Autres solutés de réhydratation",
+       "q": "Nutribén SRO en sachets, dès la naissance ; YdroviT prêt à boire, dès 3 ans ; LB SRO, avec lactobacilles inactivés.",
+       "e": "Nutribén SRO, YdroviT, LB SRO"
+      },
+      {
+       "t": "Classique",
+       "n": "Lopéramide associé à la siméticone",
+       "q": "Diarrhée de l'adulte quand les ballonnements gênent. Mêmes situations interdites que le lopéramide seul : sang, glaires, forte fièvre, antibiotiques.",
+       "e": "Imodiumduo"
+      },
+      {
+       "t": "Naturel",
+       "n": "Saccharomyces boulardii : autres marques",
+       "q": "Mêmes contre-indications que les marques de la section 4. Ultra-Levure : à partir de 2 ans.",
+       "e": "Levure Biogaran Conseil, ArkoLevure, Physionorm Plus-ATB, Granions Probio'Vit Flore, Gastrofluryl"
+      },
+      {
+       "t": "Naturel",
+       "n": "Probiotiques de l'enfant",
+       "q": "Lactobacillus rhamnosus GG ou Saccharomyces boulardii, 5 à 7 jours, avec le soluté.",
+       "e": "Guigoz Pro Bébé Diarrel, P'tit Probiolog DIA, Granions Baby Florilia"
+      },
+      {
+       "t": "Matériel",
+       "n": "Brochures gratuites du Cespharm",
+       "q": "Hygiène et vaccin contre le rotavirus : à commander sur cespharm.fr et à remettre aux parents.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Le soluté se donne à la petite cuillère toutes les cinq minutes : c'est la régularité qui réhydrate, pas la quantité bue d'un coup. »"
@@ -289,6 +338,28 @@
    ],
    "bon": 0,
    "expl": "La réalimentation est précoce ; le lait sans lactose relève d'un avis médical."
+  },
+  {
+   "q": "Un père demande des pastilles hydratantes pour son enfant de 18 mois qui a la diarrhée. Que répondre ?",
+   "choix": [
+    "Oui, une demi-pastille dans un biberon d'eau tiède",
+    "Oui, mais seulement si l'enfant refuse le soluté",
+    "Non : jusqu'à 5 ans, seul un soluté de réhydratation convient",
+    "Non : à cet âge, de l'eau pure donnée souvent suffit"
+   ],
+   "bon": 2,
+   "expl": "Ces pastilles sont prévues pour l'adulte et le grand enfant. Seul le soluté a une composition réglementée en glucose et en sodium."
+  },
+  {
+   "q": "Quelle dose de Saccharomyces boulardii retiennent les recommandations pédiatriques européennes dans la diarrhée aiguë ?",
+   "choix": [
+    "250 à 750 mg par jour pendant 5 à 7 jours",
+    "50 à 100 mg par jour pendant 2 à 3 jours",
+    "1 à 2 g par jour pendant 10 à 14 jours",
+    "2 à 3 g par jour pendant 1 à 2 jours"
+   ],
+   "bon": 0,
+   "expl": "250 à 750 mg par jour, 5 à 7 jours ; pour Lactobacillus rhamnosus GG, 10 milliards d'UFC par jour."
   }
  ],
  "sources": [
@@ -315,6 +386,18 @@
   {
    "nom": "ANSM : colchicine, signes de surdosage",
    "url": "https://ansm.sante.fr/informations-de-securite/prise-en-charge-par-colchicine-de-la-goutte-une-nouvelle-posologie-plus-faible-et-un-message-dalerte-sur-les-boites-pour-reduire-le-risque-de-surdosage"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Diarrhée : quelle prise en charge à l'officine ? (22/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/diarrhee-quelle-prise-en-charge-a-lofficine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La diarrhée aiguë de l'enfant : prise en charge et prévention (25/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/la-diarrhee-aigue-de-lenfant-prise-en-charge-et-prevention"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Peut-on utiliser des pastilles pour solution hydratante à la place d'un SRO pour un bébé qui a la diarrhée ? (18/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/peut-on-utiliser-des-pastilles-pour-solution-hydratante-a-la-place-dun-sro-pour-un-bebe-qui-a-la-diarrhee"
   }
  ],
  "carte": {
