@@ -2,7 +2,7 @@
  "id": "CC51",
  "titre": "Constipation et hémorroïdes",
  "duree": "12 min",
- "maj": "20/12/2026",
+ "maj": "21/12/2026",
  "objectifs": [
   "Repérer la constipation ou le saignement anal qui ne relève pas du conseil.",
   "Choisir le laxatif selon le profil du patient et annoncer son délai d'action.",
@@ -141,7 +141,7 @@
      "ul": [
       "Topique avec anesthésique local (lidocaïne 2 %) : applications espacées d'au moins 3 heures, 7 jours au plus, pas de cures répétées. Avant 6 ans : non ; chez l'enfant plus grand, avis médical.",
       "Veinotonique à forte dose en cure courte : fraction flavonoïque 1 000 mg, 3 comprimés par jour pendant 4 jours puis 2 par jour pendant 3 jours, aux repas. Non évalué avant 18 ans.",
-      "Douleur : paracétamol. Un AINS est efficace mais contre-indiqué à partir du sixième mois de grossesse, et réservé à la prescription avant.",
+      "Douleur : paracétamol, ou AINS à la dose la plus faible, 5 jours au plus ; jamais d'aspirine. AINS contre-indiqué à partir du sixième mois de grossesse, et réservé à la prescription avant.",
       "Les topiques qui contiennent un corticoïde sont sur ordonnance et ne se prolongent pas.",
       "Toujours ajouter un laxatif de lest ou osmotique si les selles sont dures : la constipation entretient la crise."
      ]
@@ -150,7 +150,7 @@
      "alerte": "Pièges de délivrance",
      "ul": [
       "Demande de traitement « de fond » : les veinotoniques n'ont aucun effet préventif, et les associer entre eux n'apporte rien. Pour le choix des molécules, voir le module « Les jambes lourdes ».",
-      "Femme enceinte : les RCP de la fraction flavonoïque 1 000 mg et de la crème à la lidocaïne demandent d'éviter par précaution. Froid local, paracétamol, régulation du transit, et avis du médecin ou de la sage-femme.",
+      "Femme enceinte : possibles selon le CRAT, la diosmine, l'hespéridine, la troxérutine et le rutoside par voie orale, et en local Titanoréine lidocaïne et Tronothane (les RCP de Daflon 1000 et de Titanoréine lidocaïne, plus prudents, demandent d'éviter). Y associer froid local, paracétamol et régulation du transit.",
       "Crème redemandée tous les mois : la répétition est à éviter (passage de la lidocaïne par la muqueuse) et impose un examen proctologique."
      ]
     },
@@ -196,7 +196,7 @@
       "Opioïde, fer ou anticholinergique sur l'ordonnance : laxatif doux dès la première délivrance. À dire : « Ce traitement constipe presque toujours, mieux vaut prévenir dès aujourd'hui. »",
       "Crise hémorroïdaire (1 à 3 semaines en général) : topique, qui soulage à court terme 9 fois sur 10, et phlébotrope au milieu du repas. Ajouter laxatif doux, froid local, lingettes ou lavant sans savon, coussin percé, doigtiers.",
       "Crise entretenue par une diarrhée : moins de fibres et de graisses, ralentisseur du transit ponctuel.",
-      "Enfant : vérifier le biberon (une mesure de lait pour 30 ml d'eau, sans dose en plus), pas d'eau riche en magnésium chez le nourrisson, petit banc sous les pieds, passage aux toilettes après un repas.",
+      "Enfant : vérifier le biberon (l'eau d'abord, une mesure de lait pour 30 ml, sans dose en plus), pas d'eau riche en magnésium chez le nourrisson, petit banc sous les pieds, passage aux toilettes après un repas.",
       "« J'ai peur de m'habituer » : l'accoutumance vient des stimulants pris plus de 10 jours, pas des laxatifs doux. « Les fibres me donnent des gaz » : monter par paliers avec un grand verre d'eau, ou passer à l'osmotique. « Je veux du naturel » : ispaghul ou pruneaux, avec la même règle de l'eau.",
       "Stimulant redemandé depuis des semaines : penser au mésusage (conduite addictive, trouble alimentaire). Au long cours : dépendance et colopathie sévère, dite maladie des laxatifs."
      ]
@@ -228,9 +228,6 @@
        "e": ""
       }
      ]
-    },
-    {
-     "p": "Grossesse : le CRAT cite la diosmine, l'hespéridine, la troxérutine et le rutoside, et en local Titanoréine lidocaïne et Tronothane. Les RCP restent prudents (section 5) : avis du médecin ou de la sage-femme."
     }
    ]
   },
@@ -279,7 +276,7 @@
   },
   {
    "situation": "Une femme enceinte de 7 mois, en crise hémorroïdaire douloureuse, demande de l'ibuprofène et un veinotonique.",
-   "reponse": "AINS contre-indiqué depuis le sixième mois : paracétamol. Veinotonique et crème à la lidocaïne à éviter par précaution selon leurs RCP : froid local, toilette douce, et avis du médecin ou de la sage-femme. Si elle est constipée, laxatif de lest ou osmotique, jamais de stimulant."
+   "reponse": "AINS contre-indiqué depuis le sixième mois : paracétamol. Veinotonique à base de diosmine et topique (Titanoréine lidocaïne ou Tronothane) possibles selon le CRAT, avec froid local et toilette douce. Si elle est constipée, laxatif de lest ou osmotique, jamais de stimulant."
   }
  ],
  "quiz": [
