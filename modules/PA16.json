@@ -1,0 +1,278 @@
+{
+ "id": "PA16",
+ "titre": "Constipation au naturel : ispaghul, psyllium et aloès",
+ "duree": "10 min",
+ "maj": "21/12/2026",
+ "objectifs": [
+  "Repérer les constipations qui ne relèvent pas du comptoir.",
+  "Choisir entre tégument, graine de psyllium et laxatif stimulant.",
+  "Expliquer la prise qui évite l'obstruction et les interactions.",
+  "Répondre à une demande d'aloe vera."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller",
+   "blocs": [
+    {
+     "alerte": "Ne rien vendre et orienter",
+     "ul": [
+      "Occlusion ou sub-occlusion, fécalome, rétrécissement de l'œsophage, de l'estomac ou du duodénum.",
+      "Douleurs abdominales sans cause identifiée.",
+      "Difficulté à avaler.",
+      "Constipation qui persiste."
+     ]
+    },
+    {
+     "ul": [
+      "Grossesse et allaitement : l'ispaghul est possible ; les laxatifs stimulants à l'aloès sont contre-indiqués chez la femme enceinte.",
+      "Enfant : ispaghul non préconisé avant 6 ans, et aucun médicament au psyllium blond n'est indiqué chez lui ; aloès laxatif contre-indiqué avant 12 ans.",
+      "Médicaments en cours : le gel formé par les mucilages peut retarder leur absorption.",
+      "Mégacolon : psyllium et ispaghul déconseillés.",
+      "Terrain allergique : la poudre inhalée peut provoquer rhinite, bronchospasme, voire choc anaphylactique."
+     ]
+    },
+    {
+     "p": "Pour la démarche générale et les hémorroïdes, voir le module Conseils comptoir « Constipation et hémorroïdes »."
+    }
+   ]
+  },
+  {
+   "titre": "2. Le lest d'abord",
+   "blocs": [
+    {
+     "p": "Les mucilages retiennent l'eau, forment un gel et augmentent le volume des selles : le péristaltisme repart par un effet mécanique, sans irriter. Avec les osmotiques, le lest est une option de première intention, y compris quand la constipation est chronique."
+    },
+    {
+     "ul": [
+      "Selles dures avec fissure ou hémorroïdes : l'ispaghul les ramollit et facilite l'évacuation.",
+      "Alimentation pauvre en fibres : il complète l'apport.",
+      "Cholestérol légèrement élevé : bénéfice modeste possible sur le LDL ; les compléments, moins dosés, ne peuvent pas le revendiquer.",
+      "Diarrhée légère et passagère : le gel peut aussi aider (au-delà, voir le module « La diarrhée aiguë »)."
+     ]
+    },
+    {
+     "p": "Le plantain lancéolé des prairies est un cousin, employé pour les voies respiratoires et les irritations : ce n'est pas le produit du transit."
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses et prise : la partie de la graine compte",
+   "blocs": [
+    {
+     "ul": [
+      "Tégument d'ispaghul, adulte : 7 à 11 g par jour, en 1 à 3 prises.",
+      "Graine de psyllium blond, à partir de l'adolescence : 25 à 40 g par jour, en 3 prises.",
+      "Graine de psyllium noir, dès l'adolescence : de 8 à 40 g quotidiens, fractionnés (2 à 3 prises).",
+      "Liquide : environ 30 mL par gramme de produit.",
+      "Posture : ne pas s'allonger dans l'heure qui suit.",
+      "Délai : souvent 12 à 24 heures, parfois davantage."
+     ]
+    },
+    {
+     "cle": "Commencer bas et monter progressivement limite flatulences et douleurs."
+    },
+    {
+     "alerte": "Deux risques évitables",
+     "ul": [
+      "Trop peu d'eau : un amas peut boucher l'œsophage ou l'intestin.",
+      "Autres traitements : les prendre à distance, au moins 30 à 60 minutes."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les produits à proposer",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Tégument d'ispaghul (médicament ou complément)",
+       "q": "Choix courant chez l'adulte : faible quantité à avaler, grossesse et allaitement possibles.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Graine de psyllium blond",
+       "q": "Alternative de lest à partir de l'adolescence, avec un grand volume d'eau.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Graine de psyllium noir",
+       "q": "Autre lest à usage équivalent ; adapter la quantité à la réponse.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Verre doseur ou bouteille graduée",
+       "q": "Pour rendre concrète la quantité d'eau à boire avec chaque prise.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Toujours rappeler les fibres alimentaires, l'activité physique régulière et le fait de ne pas se retenir d'aller à la selle."
+    }
+   ]
+  },
+  {
+   "titre": "5. Aloe vera : gel ou latex ?",
+   "blocs": [
+    {
+     "ul": [
+      "Gel, au cœur de la feuille : surtout cutané ; par voie orale, des résultats favorables sur certaines douleurs digestives et le côlon irritable. Ce n'est pas le laxatif.",
+      "Latex jaune de la couche externe : laxatif stimulant par ses dérivés hydroxyanthracéniques.",
+      "Depuis 2021, les compléments alimentaires ne peuvent plus apporter ces dérivés ; aucun médicament laxatif à l'aloès n'est commercialisé depuis 2020."
+     ]
+    },
+    {
+     "alerte": "Si le patient utilise un latex rapporté ou maison",
+     "ul": [
+      "Pas plus de 10 jours : dépendance, constipation au sevrage, colopathie.",
+      "Risque d'hypokaliémie : danger avec digitaliques, corticoïdes, amphotéricine B, amiodarone ou sotalol.",
+      "Gel maison : bien éplucher la feuille pour ne pas y mêler le latex."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Sans grand verre d'eau, le psyllium bouche au lieu de débloquer. »"
+    },
+    {
+     "ol": [
+      "Faire préciser la forme achetée : tégument et graine entière ne se dosent pas pareil.",
+      "Placer les prises avec le patient, sur son ordonnance réelle, pour garder un écart avec les médicaments et éviter la prise juste avant de dormir.",
+      "Devant « l'aloe vera qui nettoie », demander s'il s'agit du gel ou du suc : la réponse change tout."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme enceinte, constipée, a acheté de l'aloès « naturel » sur un marché et veut savoir combien en prendre.",
+   "reponse": "Ne pas en prendre : un suc ou un latex laxatif stimulant est contre-indiqué pendant la grossesse. Proposer le tégument d'ispaghul, en montant progressivement, avec beaucoup d'eau et à distance de ses autres prises ; orienter si la constipation persiste ou en cas de douleurs."
+  },
+  {
+   "situation": "Un homme âgé, sous plusieurs médicaments, veut prendre son psyllium au coucher avec un fond de verre d'eau.",
+   "reponse": "Vérifier d'abord qu'il avale sans difficulté et n'a pas de douleurs inexpliquées. Déplacer la prise en journée, ne pas s'allonger dans l'heure, boire un grand volume et laisser au moins 30 à 60 minutes avec les traitements, davantage si possible."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Comment agit l'ispaghul sur le transit ?",
+   "choix": [
+    "Il irrite la paroi et force la contraction",
+    "Il gonfle avec l'eau et augmente les selles",
+    "Il lubrifie le côlon grâce à ses lipides",
+    "Il bloque la réabsorption de la bile seule"
+   ],
+   "bon": 1,
+   "expl": "Ses mucilages forment un gel volumineux qui stimule mécaniquement l'intestin."
+  },
+  {
+   "q": "Quelle quantité de tégument d'ispaghul chez l'adulte ?",
+   "choix": [
+    "2 à 4 g par jour en une prise",
+    "25 à 40 g par jour en trois prises",
+    "7 à 11 g par jour",
+    "50 g par jour en deux prises"
+   ],
+   "bon": 2,
+   "expl": "C'est la fourchette d'usage bien établi, répartie en une à trois prises."
+  },
+  {
+   "q": "Quel patient ne doit pas recevoir d'ispaghul ?",
+   "choix": [
+    "Un adulte qui avale avec difficulté",
+    "Une femme qui allaite son enfant",
+    "Un adulte porteur d'hémorroïdes",
+    "Un adulte au cholestérol limite"
+   ],
+   "bon": 0,
+   "expl": "Des troubles de la déglutition exposent à une obstruction de l'œsophage."
+  },
+  {
+   "q": "Que dire à propos des autres médicaments ?",
+   "choix": [
+    "Les avaler avec le même verre",
+    "Les arrêter pendant toute la cure",
+    "Aucune précaution n'est utile",
+    "Les prendre à distance"
+   ],
+   "bon": 3,
+   "expl": "Le gel peut retarder leur absorption : un intervalle s'impose."
+  },
+  {
+   "q": "Que faire pour limiter les ballonnements au début ?",
+   "choix": [
+    "Réduire l'eau avalée avec la poudre",
+    "Augmenter la dose progressivement",
+    "Prendre la dose entière le soir",
+    "Ajouter un laxatif stimulant"
+   ],
+   "bon": 1,
+   "expl": "La fermentation partielle gêne moins quand l'intestin s'habitue par paliers."
+  },
+  {
+   "q": "Quelle partie de l'aloe vera a l'effet laxatif stimulant ?",
+   "choix": [
+    "Le gel translucide du centre",
+    "La fleur séchée en infusion",
+    "La racine réduite en poudre",
+    "Le latex de la couche externe"
+   ],
+   "bon": 3,
+   "expl": "Ce latex contient les dérivés hydroxyanthracéniques ; le gel est autre chose."
+  },
+  {
+   "q": "Quel traitement rend un suc d'aloès particulièrement risqué ?",
+   "choix": [
+    "La digoxine ou un autre digitalique",
+    "Un antihistaminique de la nuit",
+    "Un collyre contre la sécheresse",
+    "Une crème émolliente quotidienne"
+   ],
+   "bon": 0,
+   "expl": "La perte de potassium majore la toxicité des digitaliques."
+  },
+  {
+   "q": "Sous combien de temps attendre l'effet du lest ?",
+   "choix": [
+    "En une dizaine de minutes",
+    "Après un mois de prise continue",
+    "Souvent en 12 à 24 heures",
+    "En une heure, comme un suppositoire"
+   ],
+   "bon": 2,
+   "expl": "Le délai est parfois plus long : ne pas doubler la dose trop vite."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Constipation : le bon usage de l'ispaghul (25/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/phytotherapie/constipation-le-bon-usage-de-lispaghul"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les plantains (26/03/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-plantains"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'aloe vera (27/06/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/laloe-vera"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Constipation au naturel",
+  "a_retenir": "Le lest d'abord : tégument d'ispaghul, dose montée progressivement. | Beaucoup d'eau, pas couché dans l'heure, autres médicaments à distance. | Aloès : le gel n'est pas laxatif, le latex est à risque.",
+  "orienter": "Douleurs abdominales inexpliquées, difficulté à avaler, occlusion, fécalome ou constipation persistante : médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

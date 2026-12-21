@@ -1,0 +1,286 @@
+{
+ "id": "PA17",
+ "titre": "Foie, drainage et repas trop riches",
+ "duree": "11 min",
+ "maj": "21/12/2026",
+ "objectifs": [
+  "Écarter les situations où stimuler la bile est dangereux.",
+  "Choisir entre artichaut, radis noir, pissenlit et romarin selon la demande et le terrain.",
+  "Donner la forme, la dose et le moment de prise.",
+  "Savoir ce qu'une « détox » peut réellement promettre."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller",
+   "blocs": [
+    {
+     "p": "Les draineurs hépatiques augmentent la production ou l'évacuation de la bile. C'est leur intérêt, et c'est aussi leur principal danger."
+    },
+    {
+     "alerte": "À vérifier avant toute vente",
+     "ul": [
+      "Voies biliaires : calculs ou obstruction écartent artichaut, radis noir, pissenlit et romarin. Une inflammation des voies biliaires écarte aussi l'artichaut et le romarin.",
+      "Grossesse et allaitement : artichaut déconseillé, pissenlit contre-indiqué, romarin à dose thérapeutique déconseillé pendant la grossesse.",
+      "Enfant : pas d'artichaut, de pissenlit ni de romarin avant 12 ans.",
+      "Cœur et reins : le pissenlit, riche en potassium, est à écarter (risque d'hyperkaliémie), de même qu'en cas de calculs urinaires.",
+      "Traitements : interactions suspectées du pissenlit avec certains diurétiques, antidiabétiques, anticoagulants et le lithium.",
+      "Allergie aux astéracées : pas d'artichaut, et vigilance avec le pissenlit.",
+      "Orienter : maladie du foie, insuffisance hépatique grave, amaigrissement, douleurs abdominales importantes, troubles répétés."
+     ]
+    },
+    {
+     "cle": "Première question au comptoir : « Avez-vous déjà eu un problème de vésicule ? »"
+    }
+   ]
+  },
+  {
+   "titre": "2. La bonne plante selon le profil",
+   "blocs": [
+    {
+     "ul": [
+      "Lourdeur, plénitude, gaz après un repas gras : feuille d'artichaut, d'action surtout hépatobiliaire.",
+      "Même demande chez un patient au cholestérol ou aux triglycérides modérément élevés : artichaut, en appoint des mesures diététiques (effet léger).",
+      "Paresse hépatique avec ballonnements : radis noir, qui aide à émulsionner les graisses.",
+      "Envie de drainage avec élimination urinaire et digestive : pissenlit ; sa racine amère stimule aussi l'appétit.",
+      "Digestion lente avec spasmes et éructations : feuille de romarin.",
+      "Spasmes et gaz au premier plan : voir le module Phytoaroma « Digestion, ballonnements et spasmes »."
+     ]
+    },
+    {
+     "p": "Terrain gastrique sensible (reflux, gastrite, ulcère) : le radis noir est à éviter, son piquant irrite les muqueuses. Hypothyroïdie ou autre trouble thyroïdien : prudence aussi, car ses dérivés soufrés gênent la fixation de l'iode."
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses, formes et moment de prise",
+   "blocs": [
+    {
+     "ul": [
+      "Artichaut en tisane : 3 g de feuilles pour 150 mL, 10 minutes d'infusion, 1 à 2 fois par jour, idéalement 15 à 20 minutes avant le repas chargé.",
+      "Poudre d'artichaut : de 600 à 1500 mg chaque jour, fractionnés (2 à 4 prises). Extrait sec : prises de 200 mg (3 à 5 au fil de la journée), plutôt avant de manger.",
+      "Alcoolature de radis noir : compter 20 à 30 gouttes par prise, 2 à 3 prises quotidiennes. En complément alimentaire : dose du fabricant, en préférant extrait ou jus stabilisé à la poudre.",
+      "Pissenlit, racine : décoction de 10 minutes, 1 à 5 g pour 150 mL, 2 à 3 fois par jour. Parties aériennes : infusion de 4 à 10 g, 3 fois par jour.",
+      "Romarin : 1 à 2 g de feuilles infusées 10 minutes dans 150 mL, 2 à 3 fois par jour ; poudre : 4 à 6 g par jour."
+     ]
+    },
+    {
+     "p": "Avec le pissenlit, faire boire au moins 2 L d'eau par jour. Des symptômes qui durent plus de 2 semaines imposent un avis médical."
+    }
+   ]
+  },
+  {
+   "titre": "4. Les produits à proposer",
+   "blocs": [
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Feuille d'artichaut (comprimés, gélules d'extrait ou tisane)",
+       "q": "Digestion difficile des repas riches ; exclure d'abord tout problème biliaire.",
+       "e": "Chophytol, Phytostandard Artichaut/Radis noir"
+      },
+      {
+       "t": "Naturel",
+       "n": "Radis noir en extrait ou jus stabilisé",
+       "q": "Paresse hépatique avec ballonnements, hors thyroïde fragile et estomac sensible.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Pissenlit (tisane de racine ou de parties aériennes)",
+       "q": "Drainage chez l'adulte sans atteinte cardiaque, rénale ni lithiase.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Mélange pour tisane au romarin",
+       "q": "Drainage en boisson chaude après des excès ; dès 12 ans.",
+       "e": "Boldoflorine"
+      }
+     ]
+    },
+    {
+     "p": "Autres spécialités ou compléments digestifs cités par la presse professionnelle : Oddibil, Hépaclem phyto."
+    }
+   ]
+  },
+  {
+   "titre": "5. Les pièges",
+   "blocs": [
+    {
+     "ul": [
+      "« Détox » : un mot fourre-tout. Les plantes stimulent les fonctions d'élimination que l'organisme possède déjà ; ne rien promettre au-delà.",
+      "L'amertume de l'artichaut décourage : prévenir le patient, ou associer des plantes qui corrigent le goût.",
+      "Le romarin en huile essentielle n'est pas la tisane : chémotype, contre-indications et durée courte sont détaillés dans la fiche Phytoaroma « romarin à 1,8-cinéole ».",
+      "Artichaut : la feuille est la partie médicinale ; le cœur mangé à table n'est qu'un aliment.",
+      "De rares troubles digestifs (diarrhée légère, spasmes, nausées) ou une allergie peuvent survenir avec l'artichaut."
+     ]
+    },
+    {
+     "alerte": "Arrêter et orienter",
+     "ul": [
+      "Douleur vive après la prise, évocatrice d'une colique hépatique.",
+      "Aucune amélioration au bout de 2 semaines."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un draineur fait travailler la vésicule : avec des calculs, on n'en prend pas. »"
+    },
+    {
+     "ol": [
+      "Caler la prise sur le repas à risque : la tisane d'artichaut se boit un quart d'heure avant, pas au coucher.",
+      "Associer selon l'objectif : artichaut, radis noir, pissenlit et romarin se complètent, à condition de cumuler aussi la lecture de leurs contre-indications.",
+      "Lire la liste des traitements avant de proposer du pissenlit : diurétique ou lithium doivent faire changer de plante."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme d'âge mûr veut « un truc pour le foie » avant une semaine de repas de fête. Il dit avoir des calculs à la vésicule, qui ne le gênent pas.",
+   "reponse": "Aucune plante cholérétique ou cholagogue : ni artichaut, ni radis noir, ni pissenlit, ni romarin, même sans douleur, car ils peuvent déclencher une colique hépatique. Proposer des repas fractionnés, moins gras, et un avis médical si la digestion reste pénible."
+  },
+  {
+   "situation": "Une retraitée sous diurétique et suivie pour le cœur demande du pissenlit pour « drainer ».",
+   "reponse": "Déconseiller le pissenlit : potassium élevé, maladie cardiaque et interaction suspectée avec des diurétiques. Demander le motif réel ; en cas de digestion lente sans problème biliaire ni allergie aux astéracées, l'artichaut peut se discuter avec son médecin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel antécédent écarte l'ensemble des quatre draineurs du module ?",
+   "choix": [
+    "Une obstruction des voies biliaires",
+    "Une hypertension bien équilibrée",
+    "Une allergie au pollen de graminées",
+    "Une constipation occasionnelle"
+   ],
+   "bon": 0,
+   "expl": "Tous augmentent la bile : sur un canal obstrué, la pression monte et la douleur survient."
+  },
+  {
+   "q": "Chez un patient hypothyroïdien, quelle plante demande une précaution particulière ?",
+   "choix": [
+    "Le romarin en tisane",
+    "La feuille d'artichaut",
+    "Le radis noir",
+    "Le pissenlit"
+   ],
+   "bon": 2,
+   "expl": "Les dérivés de ses composés soufrés peuvent empêcher la thyroïde de capter l'iode."
+  },
+  {
+   "q": "Quand boire la tisane d'artichaut pour aider à digérer un repas copieux ?",
+   "choix": [
+    "Au coucher, plusieurs heures après",
+    "Quinze à vingt minutes avant",
+    "Au réveil, le lendemain matin",
+    "Juste à la fin du dessert"
+   ],
+   "bon": 1,
+   "expl": "L'amertume déclenche par réflexe les sécrétions digestives : la prise précède le repas."
+  },
+  {
+   "q": "Pourquoi éviter le pissenlit chez un insuffisant rénal ?",
+   "choix": [
+    "Il fait chuter brutalement la tension",
+    "Il bloque l'absorption du fer",
+    "Il provoque une rétention de sodium",
+    "Il apporte beaucoup de potassium"
+   ],
+   "bon": 3,
+   "expl": "La teneur élevée en potassium expose à une hyperkaliémie."
+  },
+  {
+   "q": "Quel patient ne doit pas recevoir de radis noir ?",
+   "choix": [
+    "Un adulte avec reflux gastro-œsophagien",
+    "Un adulte qui digère mal les graisses",
+    "Un adulte qui se plaint de flatulences",
+    "Un adulte qui mange beaucoup de choux"
+   ],
+   "bon": 0,
+   "expl": "Son caractère piquant irrite la muqueuse de l'estomac et de l'œsophage."
+  },
+  {
+   "q": "À partir de quel âge proposer une phytothérapie à l'artichaut ?",
+   "choix": [
+    "Dès 3 ans, à demi-dose",
+    "Dès 6 ans, en tisane",
+    "Dès 12 ans",
+    "À la majorité seulement"
+   ],
+   "bon": 2,
+   "expl": "Avant cet âge, les données manquent : l'emploi est déconseillé."
+  },
+  {
+   "q": "Que répondre à une femme enceinte qui réclame une cure de pissenlit ?",
+   "choix": [
+    "Possible à demi-dose au premier trimestre",
+    "Non, il est contre-indiqué",
+    "Oui, mais seulement la racine",
+    "Oui, avec deux litres d'eau"
+   ],
+   "bon": 1,
+   "expl": "Le pissenlit est contre-indiqué pendant la grossesse comme pendant l'allaitement."
+  },
+  {
+   "q": "Comment présenter honnêtement une cure « détox » ?",
+   "choix": [
+    "Elle efface les excès d'un week-end",
+    "Elle régénère les cellules du foie",
+    "Elle remplace un régime alimentaire",
+    "Elle soutient les fonctions d'élimination"
+   ],
+   "bon": 3,
+   "expl": "Le terme est vague : on stimule des fonctions physiologiques, sans plus."
+  },
+  {
+   "q": "Avec la racine ou les feuilles de pissenlit, quel conseil ajouter ?",
+   "choix": [
+    "Boire au moins deux litres d'eau par jour",
+    "Éviter tout produit laitier à table",
+    "Prendre chaque tasse avec du sucre",
+    "Poursuivre plusieurs mois sans pause"
+   ],
+   "bon": 0,
+   "expl": "L'effet diurétique impose une hydratation suffisante pour le rein."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : L'artichaut (29/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lartichaut"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Radis noir : des effets dépuratifs et respiratoires à connaître (16/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/radis-noir-des-effets-depuratifs-et-respiratoires-a-connaitre"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le pissenlit (01/03/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-pissenlit"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le romarin (01/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-romarin"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Confort digestif : comment faciliter la digestion (05/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/confort-digestif-comment-faciliter-la-digestion"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Foie, drainage et repas trop riches",
+  "a_retenir": "Toujours écarter un problème de vésicule avant un draineur. | Artichaut avant le repas chargé ; radis noir hors thyroïde fragile et reflux. | Pissenlit : non en cas d'atteinte cardiaque ou rénale, de grossesse ou d'allaitement.",
+  "orienter": "Calculs ou douleur biliaire, maladie du foie, amaigrissement ou symptômes de plus de 2 semaines : médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
