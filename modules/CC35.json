@@ -2,7 +2,7 @@
  "id": "CC35",
  "titre": "Le reflux gastro-œsophagien",
  "duree": "8 min",
- "maj": "28/11/2026",
+ "maj": "21/12/2026",
  "objectifs": [
   "Repérer les signes d'alarme.",
   "Choisir entre antiacide, alginate et inhibiteur de la pompe à protons.",
@@ -111,7 +111,24 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Reflux qui résiste à l'inhibiteur de la pompe à protons",
+   "blocs": [
+    {
+     "cle": "30 à 40 % des patients répondent mal aux inhibiteurs de la pompe à protons. Avant de parler d'échec, on contrôle la prise."
+    },
+    {
+     "ul": [
+      "Premier réflexe au comptoir : observance réelle et moment de prise, le matin à jeun, 20 à 30 minutes avant le petit-déjeuner.",
+      "Si la prise est correcte, le médecin a quatre options : répartir la dose en deux demi-doses, matin et soir ; passer à un autre inhibiteur ; doubler la dose, hors AMM ; associer un alginate.",
+      "À rappeler en attendant : dîner léger, 3 heures entre le repas et le coucher, tête du lit surélevée, alcool et tabac limités, perte de poids si besoin.",
+      "Échec qui persiste : nouvelle consultation, pour une endoscopie ou une pH-métrie.",
+      "Suites possibles, à connaître pour comprendre l'ordonnance : antidépresseur en cas d'hypersensibilité viscérale ; chirurgie (fundoplicature) au cas par cas."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « L'alginate se prend après le repas, jamais avant : il doit flotter au-dessus du contenu de l'estomac. »"
@@ -218,6 +235,28 @@
    ],
    "bon": 1,
    "expl": "L'oméprazole et l'ésoméprazole augmentent les concentrations d'escitalopram : surveillance clinique et ECG, ou choix d'un autre IPP."
+  },
+  {
+   "q": "Un patient sous oméprazole depuis un mois dit ne pas être soulagé. Quel est le premier réflexe au comptoir ?",
+   "choix": [
+    "Lui conseiller de doubler lui-même la dose pendant deux semaines de plus",
+    "Remplacer l'oméprazole par un antiacide pris au moment des brûlures",
+    "Vérifier l'observance et la prise à jeun, 20 à 30 minutes avant le petit-déjeuner",
+    "Lui dire d'attendre encore un mois, car le traitement agit lentement"
+   ],
+   "bon": 2,
+   "expl": "30 à 40 % des patients répondent mal aux inhibiteurs de la pompe à protons. On contrôle d'abord l'observance et le moment de prise ; si l'échec persiste, retour chez le médecin."
+  },
+  {
+   "q": "Un reflux résiste à un inhibiteur de la pompe à protons pourtant bien pris. Que peut décider le médecin ?",
+   "choix": [
+    "Associer deux inhibiteurs de la pompe à protons différents le matin",
+    "Répartir la dose matin et soir, changer d'inhibiteur ou ajouter un alginate",
+    "Déplacer la prise au coucher, juste après un dîner copieux",
+    "Arrêter tout traitement et attendre trois mois sans examen"
+   ],
+   "bon": 1,
+   "expl": "Demi-dose matin et soir, changement d'inhibiteur, dose doublée hors AMM ou alginate en plus. Si l'échec persiste : endoscopie ou pH-métrie."
   }
  ],
  "sources": [
@@ -232,6 +271,10 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Que faire en cas de RGO résistant aux inhibiteurs de la pompe à protons ? (02/05/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/que-faire-en-cas-de-rgo-resistant-aux-inhibiteurs-de-la-pompe-a-protons"
   }
  ],
  "carte": {
