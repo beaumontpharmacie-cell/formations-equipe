@@ -1,8 +1,8 @@
 {
  "id": "CC39",
  "titre": "Les otites",
- "duree": "8 min",
- "maj": "28/11/2026",
+ "duree": "9 min",
+ "maj": "22/12/2026",
  "objectifs": [
   "Distinguer otite moyenne, otite externe et bouchon de cérumen.",
   "Savoir ce qui ne se traite pas sans examen du tympan.",
@@ -130,7 +130,52 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Douleur d'oreille : compléter le conseil",
+   "blocs": [
+    {
+     "cle": "Jamais un antalgique seul : antidouleur par la bouche, gouttes antalgiques une fois le tympan vu par un médecin, puis de quoi éviter la récidive (spray d'hygiène, asséchant, bouchons)."
+    },
+    {
+     "ul": [
+      "Toute oreille douloureuse n'est pas une otite : demander s'il y a eu coton-tige enfoncé, avion ou plongée, bouchon de cérumen connu, rage de dents. Une dent infectée fait mal à l'oreille.",
+      "Paracétamol en attendant la consultation. Enfant : 60 mg/kg par jour, soit 15 mg/kg toutes les 6 heures ou 10 mg/kg toutes les 4 heures. Adulte et dès 50 kg : 500 mg à 1 g par prise, 4 heures d'écart au moins, 3 g par jour au plus.",
+      "Ibuprofène : seulement si le paracétamol ne suffit pas, et à éviter dès qu'une infection est possible. Adulte : 200 à 400 mg par prise, 1 200 mg par jour au plus. Enfant : 20 à 30 mg/kg par jour en 3 prises espacées de 6 heures.",
+      "Gouttes antalgiques, d'hygiène ou huileuses : uniquement si un médecin a vérifié que le tympan est intact. Produits locaux : 2 à 3 fois par jour, de 3 à 7 jours au plus.",
+      "Toilette de l'oreille : le pavillon seulement, sous la douche, sans diriger le jet dans le conduit, puis séchage en tamponnant."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Gouttes auriculaires antalgiques",
+       "q": "Tympan vérifié par un médecin. 2 à 3 fois par jour, 3 à 7 jours au plus.",
+       "e": "Otipax (phénazone), Aurigoutte (hexamidine), Cérualgie, Audispray Dolo (glycérol)"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray pour l'otite externe du nageur",
+       "q": "Conduit irrité après les baignades, tympan intact.",
+       "e": "Otinova"
+      },
+      {
+       "t": "Classique",
+       "n": "Autres sprays d'hygiène auriculaire",
+       "q": "À la place du coton-tige, qui tasse le cérumen et entretient la douleur.",
+       "e": "Otolaya, Ceruspray, Quies Docuspray, PediaKid Oti-Protect"
+      },
+      {
+       "t": "Matériel",
+       "n": "Bouchons selon l'usage",
+       "q": "Étanches pour la piscine, y compris chez l'enfant porteur d'aérateurs ; à filtre pour l'avion.",
+       "e": "Baignade : Quies Aquaplug ou Silicone Natation, Alvita, Blox aquatique. Avion : Blox Avion, Quies Specific Avion"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Jamais de gouttes dans une oreille qui coule ou qui porte un drain sans avis : le tympan est peut-être ouvert. »"
@@ -236,6 +281,28 @@
    ],
    "bon": 0,
    "expl": "Le traitement de l'otite externe repose sur des gouttes locales, par exemple ciprofloxacine avec dexaméthasone pendant 7 jours."
+  },
+  {
+   "q": "Gouttes auriculaires antalgiques, tympan vérifié par un médecin : quel rythme et quelle durée ?",
+   "choix": [
+    "1 fois par jour, 15 jours au plus",
+    "2 à 3 fois par jour, 3 à 7 jours au plus",
+    "6 fois par jour, 2 jours au plus",
+    "À la demande, sans limite de durée"
+   ],
+   "bon": 1,
+   "expl": "Les produits locaux de l'oreille s'emploient 2 à 3 fois par jour, de 3 à 7 jours au plus, et seulement sur un tympan dont l'intégrité a été vérifiée."
+  },
+  {
+   "q": "Un adulte a mal à l'oreille sans rhume ni baignade récente. Quelle autre cause rechercher ?",
+   "choix": [
+    "Une allergie aux pollens de graminées",
+    "Un effet indésirable du paracétamol",
+    "Une carence installée en vitamine D",
+    "Une dent infectée ou un coton-tige enfoncé"
+   ],
+   "bon": 3,
+   "expl": "Une douleur d'oreille peut venir d'une dent infectée, d'un coton-tige poussé trop loin, d'un changement de pression ou d'un bouchon de cérumen."
   }
  ],
  "sources": [
@@ -246,6 +313,10 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Otalgies : comment les prendre en charge à l'officine ? (26/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/otalgies-comment-les-prendre-en-charge-a-lofficine"
   }
  ],
  "carte": {

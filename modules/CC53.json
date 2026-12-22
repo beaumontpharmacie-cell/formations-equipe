@@ -1,8 +1,8 @@
 {
  "id": "CC53",
  "titre": "La rhinite allergique",
- "duree": "11 min",
- "maj": "11/12/2026",
+ "duree": "12 min",
+ "maj": "22/12/2026",
  "objectifs": [
   "Distinguer une rhinite allergique d'un rhume et repérer l'asthme associé.",
   "Choisir entre antihistaminique oral, cromoglicate et corticoïde nasal selon la gêne, l'âge et le terrain.",
@@ -171,7 +171,53 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Panier conseil et réponses aux objections",
+   "blocs": [
+    {
+     "cle": "Trois niveaux de panier : essentiel (antihistaminique), confort (lavage du nez et des yeux, collyre ou spray nasal), complet (barrière, gestes d'éviction, et un mot sur la désensibilisation, qui se prépare 4 mois avant la saison, 2 au minimum)."
+    },
+    {
+     "ul": [
+      "Forme légère et intermittente (au plus 4 jours par semaine ou 4 semaines par an) : antihistaminique à la demande les jours d'exposition, lavage du nez et des yeux, barrière avant de sortir. À dire : « Le comprimé calme la crise ; le lavage et la barrière évitent qu'elle revienne chaque jour. » Alertes : web.alertepollens.org, application Ma vie d'Allergik.",
+      "Nez bouché ou forme modérée à sévère : corticoïde nasal, en gardant l'antihistaminique les premiers jours. Viser l'extérieur de la narine, à l'opposé de la cloison : moins d'irritation et de saignements.",
+      "Yeux touchés (50 à 70 % des cas) : lavage, puis collyre sans conservateur. Deux collyres : 5 à 10 minutes d'écart, le plus visqueux en dernier. Ajouter lunettes, rinçage du visage et des cheveux le soir.",
+      "« Ça m'endort » : regarder la molécule et en essayer une autre, première prise le soir, pas avant de conduire. « Pas de cortisone » : le spray agit sur place, à faible dose ; sinon lavage, barrière et antihistaminique. « Mon comprimé ne marche pas » : c'est le nez bouché, proposer le spray et revoir le geste.",
+      "Allergies croisées. Pollen de bouleau : pomme, poire, pêche, cerise, noisette, carotte, céleri. Latex : avocat, banane, kiwi, châtaigne. Arachide : soja, lentilles, pois chiches. Plumes d'oiseaux : jaune d'œuf. Si une réaction sévère est à craindre, l'allergologue prescrit un stylo d'adrénaline.",
+      "Toux et gorge irritée sous des platanes par temps chaud, sec et venteux : ce sont les poils des jeunes feuilles (trichomes), une irritation mécanique, pas une allergie. Masque et lunettes ; aspirer les feuilles au lieu de les balayer. Gêne pour respirer : médecin."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Collyre antihistaminique à la lévocabastine",
+       "q": "Crise oculaire : 5 jours au plus en conseil.",
+       "e": "AllergiFlash, Levofree"
+      },
+      {
+       "t": "Classique",
+       "n": "Collyre antidégranulant sans conservateur",
+       "q": "Au long cours, pendant toute la saison.",
+       "e": "Ophtacalm, Opticron, Naabak"
+      },
+      {
+       "t": "Naturel",
+       "n": "Autres sprays et collyres barrière",
+       "q": "Avant l'exposition ; jamais juste avant un traitement local.",
+       "e": "Puressentiel spray protection, Hylo Dual"
+      },
+      {
+       "t": "Matériel",
+       "n": "Photothérapie nasale",
+       "q": "Appoint modeste et bien toléré, jamais seule : pour le patient qui enchaîne les saisons difficiles.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Le spray à la cortisone met deux à trois jours à agir pleinement : il se prend chaque jour de la saison, pas seulement les jours de crise. »"
@@ -305,6 +351,28 @@
    ],
    "bon": 0,
    "expl": "Le cromoglicate nasal est indiqué chez l'adulte et l'enfant : une pulvérisation par narine 4 à 6 fois par jour."
+  },
+  {
+   "q": "Un patient sous antihistaminique garde le nez bouché. Que lui proposer ?",
+   "choix": [
+    "Doubler la dose de son antihistaminique",
+    "Passer à un antihistaminique sédatif le soir",
+    "Un corticoïde nasal, en revoyant le geste",
+    "Arrêter le lavage de nez quelques jours"
+   ],
+   "bon": 2,
+   "expl": "L'antihistaminique oral agit moins sur l'obstruction. Le corticoïde nasal est plus efficace sur le nez bouché, pulvérisé vers l'extérieur de la narine, avec quelques jours pour agir."
+  },
+  {
+   "q": "Collyre à la lévocabastine en conseil : quelle durée ne pas dépasser ?",
+   "choix": [
+    "5 jours",
+    "10 jours",
+    "3 semaines",
+    "Toute la saison"
+   ],
+   "bon": 0,
+   "expl": "La lévocabastine en conseil se limite à 5 jours. Pour toute la saison, le relais se fait par un collyre antidégranulant sans conservateur."
   }
  ],
  "sources": [
@@ -375,6 +443,18 @@
   {
    "nom": "Base de données publique des médicaments : Acarizax 12 SQ-HDM",
    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67813445/extrait"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Rhinite allergique saisonnière : comment limiter les symptômes ? (26/03/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/rhinite-allergique-saisonniere-comment-limiter-les-symptomes"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Qu'est-ce qu'une allergie croisée ? (04/04/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/quest-ce-quune-allergie-croisee"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Qu'est-ce que la toux du platane ? (01/03/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/quest-ce-que-la-toux-du-platane"
   }
  ],
  "carte": {
