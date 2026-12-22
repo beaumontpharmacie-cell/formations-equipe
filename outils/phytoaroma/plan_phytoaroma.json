@@ -63,7 +63,7 @@
    "titre": "Nausées, mal des transports et grossesse",
    "requete": "nausee|vomissement|mal des transports|gingembre|mal de mer|cinetose",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "urinaire",
@@ -71,7 +71,7 @@
    "titre": "Confort urinaire et cystite",
    "requete": "urinaire|cystite|canneberge|cranberry|busserole|bruyere|piloselle|orthosiphon|prostate|sabal|palmier nain|courge",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA18, 22/12/2026)"
   },
   {
    "slug": "articulations-muscles",
@@ -79,7 +79,7 @@
    "titre": "Articulations, muscles et tendons",
    "requete": "articul|arthrose|muscul|tendin|crampe|courbature|harpagophytum|curcuma|cassis|reine.des.pres|saule|boswellia|arnica|gaultherie|collagene|glucosamine",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA19, 22/12/2026)"
   },
   {
    "slug": "jambes-circulation",

@@ -1,0 +1,356 @@
+{
+ "id": "PA18",
+ "titre": "Confort urinaire et cystite au naturel",
+ "duree": "11 min",
+ "maj": "22/12/2026",
+ "objectifs": [
+  "Repérer en trois questions les situations qui excluent tout conseil de plante.",
+  "Situer honnêtement la canneberge : ce qu'elle peut apporter, et ce qu'elle ne prouve pas.",
+  "Préciser la dose, le rythme de prise et les contre-indications de la canneberge.",
+  "Choisir une plante complémentaire (busserole, callune, bruyère, myrtille, pissenlit) selon le profil.",
+  "Répondre à l'homme qui demande de la canneberge, et placer le lycopène à sa juste place."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : les écarts à repérer",
+   "blocs": [
+    {
+     "p": "Les plantes du confort urinaire s'adressent à la femme adulte, pour la prévention ou les gênes légères. Avant de sortir un produit, trois filtres. Le traitement d'une cystite constatée relève de CC07."
+    },
+    {
+     "ol": [
+      "Des signes de gravité ? Fièvre, frissons, douleur dans le bas du dos, sang dans les urines : on pense à une atteinte du rein (pyélonéphrite), pas à une plante.",
+      "Qui est le patient ? Homme, femme enceinte, enfant : la canneberge n'est pas adaptée, car on risque de retarder une prise en charge médicale utile.",
+      "Que prend-il ? Warfarine ou tacrolimus : interactions possibles avec la canneberge. Antécédent de calculs rénaux : prudence, surtout en usage prolongé."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Fièvre, frissons ou douleur lombaire associés à des signes urinaires.",
+      "Présence de sang dans les urines.",
+      "Infection urinaire chez l'homme, même jeune : des complications (épididymite, prostatite) sont possibles.",
+      "Femme enceinte ou symptômes qui persistent au-delà de deux semaines avec le pissenlit."
+     ]
+    },
+    {
+     "cle": "Fièvre, frissons ou dos douloureux : on n'ouvre pas le rayon plantes, on oriente."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quelle place pour la canneberge",
+   "blocs": [
+    {
+     "p": "La canneberge est avant tout un outil de prévention des cystites chez la femme. Ses proanthocyanidines (PAC), surtout de type A, empêchent les bactéries E. coli de s'accrocher aux cellules de la paroi urinaire et de la vessie."
+    },
+    {
+     "ul": [
+      "Ce qui plaide pour : une méta-analyse Cochrane récente (novembre 2023) conclut que jus et compléments semblent réduire le risque chez les femmes aux infections récidivantes, chez les enfants et chez les personnes exposées après une intervention médicale.",
+      "Ce qui freine : cette même analyse ne retrouve pas d'efficacité chez la femme enceinte ni en cas de vidange incomplète de la vessie ; l'Anses jugeait en 2014 les données insuffisantes.",
+      "Pour traiter une infection déclarée : une autre analyse Cochrane (décembre 2023) ne trouve pas de données solides de bonne qualité. La canneberge ne remplace donc pas la prise en charge d'une cystite."
+     ]
+    },
+    {
+     "alerte": "À dire à la patiente",
+     "ul": [
+      "Une aide pour limiter les récidives, pas un traitement de la cystite.",
+      "Aucune allégation de santé n'est autorisée sur les aliments et compléments à base de canneberge : le conseil repose sur l'usage traditionnel et les données de prévention."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses, rythme et précautions de la canneberge",
+   "blocs": [
+    {
+     "p": "Usage recommandé à partir de 18 ans, chez la femme, en prévention."
+    },
+    {
+     "ul": [
+      "Complément alimentaire : un apport de 36 mg de PAC de type A par jour. La monter à 72 mg prolonge et renforce l'effet antiadhésion, ce qui explique certains dosages en officine.",
+      "Jus : environ 300 ml par jour.",
+      "Rythme : deux prises par jour plutôt qu'une seule, car l'action antiadhésion s'estompe après 12 heures environ.",
+      "Effets indésirables : surtout digestifs, croissants avec la dose."
+     ]
+    },
+    {
+     "alerte": "Précautions et interactions",
+     "ul": [
+      "Warfarine : effet anticoagulant possiblement potentialisé. Tacrolimus : concentrations sanguines possiblement diminuées. Le Moniteur de 2023 allait jusqu'à les contre-indiquer ; l'article de 2024, plus récent, parle d'interactions possibles : on demande l'avis du médecin ou du pharmacien référent avant de délivrer.",
+      "Calculs rénaux : la canneberge pourrait augmenter l'élimination d'oxalates de calcium, d'où une utilisation prolongée déconseillée chez la femme sujette aux lithiases.",
+      "Homme, femme enceinte, infection haute : usage non approprié."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Complément de canneberge titré en proanthocyanidines de type A",
+       "q": "Lire la teneur en PAC A sur l'étiquette : viser 36 mg par jour, en deux prises ; réservé à la femme adulte.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Jus de canneberge pur",
+       "q": "Environ 300 ml par jour en prévention ; contre-indication à rappeler en cas de calculs rénaux.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les plantes complémentaires selon le profil",
+   "blocs": [
+    {
+     "p": "D'autres plantes sont traditionnellement employées par la femme adulte pour prévenir ou soulager les troubles urinaires. Le Moniteur les présente comme des « cousines » de la canneberge, de la même famille botanique."
+    },
+    {
+     "ul": [
+      "Busserole (feuille), de préférence en macération ou à défaut en infusion : on prépare une tasse de 150 mL avec 1,5 à 4 g de plante, à renouveler deux à quatre fois dans la journée, plafond 8 g par jour.",
+      "Callune (sommité fleurie) ou bruyère cendrée : infusion de 10 minutes, 1,5 g pour une tasse de 150 mL, trois fois par jour.",
+      "Myrtille (feuille) : 1 g de plante par tasse de 150 mL, infusée 10 minutes, trois fois par jour.",
+      "Pissenlit, en adjuvant : son effet diurétique aide à vidanger la vessie en cas d'infection. Racines en décoction de 10 minutes, de 1 à 5 g par tasse de 150 mL, deux à trois fois par jour ; parties aériennes en infusion, de 4 à 10 g par tasse, trois fois par jour. Boire au minimum 2 L d'eau par jour."
+     ]
+    },
+    {
+     "alerte": "Pissenlit : à éviter",
+     "ul": [
+      "Grossesse, allaitement, calculs urinaires ou biliaires obstructifs, maladies cardiaques ou rénales (richesse en potassium, risque d'hyperkaliémie).",
+      "Déconseillé avant 12 ans ; allergie croisée possible avec les astéracées.",
+      "Interactions suspectées : certains diurétiques, antidiabétiques, anticoagulants, médicaments à base de lithium.",
+      "Sans amélioration après deux semaines : avis médical. Pour le drainage hépatique du pissenlit, voir PA17."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Feuilles de busserole en vrac ou en sachets, à préparer en macération",
+       "q": "Femme adulte uniquement ; respecter les 8 g par jour au maximum.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane urinaire associant callune, bruyère ou feuille de myrtille",
+       "q": "Pour compléter la canneberge ; infusion de 10 minutes, trois fois par jour.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane de pissenlit (parties aériennes ou racines)",
+       "q": "Adjuvant de la vidange ; vérifier calculs, potassium et traitements en cours.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. L'homme, le lycopène et les pièges",
+   "blocs": [
+    {
+     "p": "L'homme qui demande de la canneberge pour des troubles urinaires ne doit pas repartir avec : la plante n'est pas appropriée, et une infection urinaire masculine mérite un avis médical."
+    },
+    {
+     "ul": [
+      "Lycopène : pigment de la tomate, évalué dans la prévention des maladies de la prostate. Quelques études suggèrent un bénéfice sur les symptômes de l'hypertrophie bénigne de la prostate, mais une revue Cochrane de 2011 n'a pas trouvé de données robustes en prévention du cancer de la prostate.",
+      "Dose : la dose journalière recommandée dans les compléments est de 15 mg par jour. Aucune allégation de santé n'est reconnue au lycopène.",
+      "Précaution : chez le fumeur, des associations d'antioxydants avec bêta-carotène à partir de 20 mg par jour ont accru le risque de cancer du poumon ; la prudence est de mise avec les doses élevées.",
+      "Astuce d'assimilation : le lycopène est mieux absorbé cuit et accompagné de matières grasses (une sauce tomate au corps gras)."
+     ]
+    },
+    {
+     "alerte": "Pièges",
+     "ul": [
+      "Promettre que la canneberge guérit une cystite : faux, elle s'envisage en prévention.",
+      "Oublier de chercher fièvre, dos douloureux ou sang dans les urines.",
+      "Proposer jus ou complément à une femme aux calculs rénaux ou sous warfarine ou tacrolimus sans avis."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Complément de lycopène dosé à 15 mg par jour au maximum",
+       "q": "Pour l'homme qui veut soutenir sa prostate : sans avis médical préalable, pas de promesse sur le cancer.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La canneberge aide à éviter les récidives, elle ne soigne pas une cystite : fièvre ou dos douloureux, on consulte. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Chercher les signes de gravité avant toute plante.",
+      "Donner une dose titrée en PAC A et deux prises par jour, après avoir vérifié warfarine, tacrolimus et calculs.",
+      "Dire clairement que la canneberge est une prévention, pour que la patiente ne retarde pas une consultation."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme adulte a des cystites qui reviennent et n'a ni fièvre ni douleur dans le dos. Elle demande quelque chose pour éviter les récidives.",
+   "reponse": "La canneberge est cohérente en prévention. Compléments : 36 mg de PAC A par jour en deux prises, car l'action antiadhésion s'estompe après 12 heures environ ; 72 mg si le médecin ou le pharmacien le juge utile. Vérifier avant tout l'absence de warfarine, de tacrolimus et de calculs rénaux. En cas d'épisode actif, renvoi vers CC07."
+  },
+  {
+   "situation": "Une patiente décrit des brûlures urinaires depuis hier, avec de la fièvre, des frissons et une douleur lombaire. Elle réclame du jus de canneberge.",
+   "reponse": "Ces signes évoquent une atteinte rénale possible (pyélonéphrite) : avis médical rapide, pas de canneberge ni de tisane. La plante ne traite pas une infection installée, et un retard de prise en charge peut coûter cher."
+  },
+  {
+   "situation": "Un homme se plaint de gêne urinaire et demande de la canneberge, qu'il a vue conseillée à sa femme.",
+   "reponse": "La canneberge n'est pas appropriée chez l'homme, et une infection urinaire masculine appelle un avis médical (complications possibles). Pour la prostate, le lycopène (15 mg par jour au maximum dans les compléments) n'a que des études limitées sur l'hypertrophie bénigne et aucune allégation reconnue : à présenter comme un soutien incertain, jamais comme un traitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À partir de quel âge l'usage de la canneberge est-il recommandé ?",
+   "choix": [
+    "À partir de 12 ans",
+    "À partir de 18 ans",
+    "Dès la naissance",
+    "À partir de 2 semaines"
+   ],
+   "bon": 1,
+   "expl": "Le Moniteur (2024) recommande la canneberge à partir de 18 ans. Le pissenlit est déconseillé avant 12 ans, une limite différente."
+  },
+  {
+   "q": "Quel ensemble de signes impose un avis médical rapide plutôt qu'une plante ?",
+   "choix": [
+    "Fièvre, frissons et douleur lombaire",
+    "Envie fréquente d'uriner sans autre signe",
+    "Légère gêne en fin de journée",
+    "Urines plus foncées après un effort"
+   ],
+   "bon": 0,
+   "expl": "Fièvre, frissons et douleur lombaire évoquent une pyélonéphrite : avis médical rapide, de même que du sang dans les urines."
+  },
+  {
+   "q": "Quel est le rôle de la canneberge selon les données du dossier ?",
+   "choix": [
+    "Détruire les bactéries comme un antibiotique",
+    "Rendre les urines très alcalines",
+    "Aider à prévenir les cystites récidivantes chez la femme",
+    "Remplacer le traitement d'une pyélonéphrite"
+   ],
+   "bon": 2,
+   "expl": "Elle sert en prévention : les PAC gênent l'adhérence des E. coli. Les données de bonne qualité manquent pour traiter une infection déclarée."
+  },
+  {
+   "q": "Quel apport quotidien en PAC de type A retenir en prévention avec un complément ?",
+   "choix": [
+    "15 mg",
+    "30 mg",
+    "72 mg en toute première intention",
+    "36 mg"
+   ],
+   "bon": 3,
+   "expl": "36 mg de PAC A par jour ; la montée à 72 mg prolonge l'effet antiadhésion, mais elle n'est pas le point de départ."
+  },
+  {
+   "q": "Pourquoi répartir la canneberge en deux prises par jour ?",
+   "choix": [
+    "Pour masquer le goût du jus",
+    "Parce que l'action antiadhésion s'estompe après 12 heures environ",
+    "Parce que la dose doit doubler chaque jour",
+    "Pour éviter toute interaction médicamenteuse"
+   ],
+   "bon": 1,
+   "expl": "Une étude suggère deux prises, l'action antiadhésion s'estompant après 12 heures environ."
+  },
+  {
+   "q": "Quels traitements imposent la prudence avec la canneberge ?",
+   "choix": [
+    "Paracétamol et ibuprofène",
+    "Warfarine et tacrolimus",
+    "Vitamine D et fer",
+    "Antihistaminiques seuls"
+   ],
+   "bon": 1,
+   "expl": "La warfarine pourrait voir son effet potentialisé et les concentrations de tacrolimus diminuer (Moniteur, 2024)."
+  },
+  {
+   "q": "Une femme a déjà eu des calculs rénaux. Que dire de la canneberge ?",
+   "choix": [
+    "Elle est idéale pour les dissoudre",
+    "Elle ne change rien aux calculs",
+    "Elle est obligatoire en cure longue",
+    "Son usage prolongé est déconseillé, car elle augmente l'élimination d'oxalates"
+   ],
+   "bon": 3,
+   "expl": "La canneberge pourrait augmenter l'élimination urinaire des oxalates de calcium : on déconseille un usage prolongé en cas de lithiase."
+  },
+  {
+   "q": "Quelle quantité maximale de feuilles de busserole par jour ?",
+   "choix": [
+    "8 g",
+    "1 g",
+    "15 mg",
+    "2 L"
+   ],
+   "bon": 0,
+   "expl": "Pour la busserole, une tasse de 150 mL contient 1,5 à 4 g de plante, jusqu'à quatre fois par jour, avec un plafond de 8 g par jour."
+  },
+  {
+   "q": "Quelle précaution s'impose avec une tisane de pissenlit ?",
+   "choix": [
+    "Elle se prend sans limite chez l'enfant",
+    "Aucune, car elle est neutre",
+    "Elle est conseillée en cas de calculs urinaires",
+    "Boire au moins 2 L d'eau par jour et éviter en cas de maladie cardiaque ou rénale"
+   ],
+   "bon": 3,
+   "expl": "Le pissenlit est riche en potassium (risque d'hyperkaliémie) et diurétique ; il faut boire au minimum 2 L d'eau par jour."
+  },
+  {
+   "q": "Que dire du lycopène à un homme qui parle de sa prostate ?",
+   "choix": [
+    "Il guérit le cancer de la prostate",
+    "Aucune allégation n'est reconnue, et les données restent limitées",
+    "Il est interdit en complément",
+    "Il faut en prendre 30 mg par jour sans avis"
+   ],
+   "bon": 1,
+   "expl": "Aucune allégation de santé n'est reconnue au lycopène ; la dose journalière recommandée en complément est de 15 mg par jour."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : La canneberge (25/05/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-canneberge"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La canneberge (23/03/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-canneberge-2"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le pissenlit (01/03/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-pissenlit"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Lycopène, quelles doses, quelles précautions ? (08/10/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lycopene-quelles-doses-quelles-precautions"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Confort urinaire et cystite au naturel",
+  "a_retenir": "Canneberge : prévention des cystites chez la femme adulte, 36 mg de PAC A par jour en deux prises ; pas un traitement. | Prudence avec warfarine, tacrolimus et calculs rénaux ; usage non approprié chez l'homme et la femme enceinte. | Busserole : 8 g par jour au maximum ; pissenlit : au moins 2 L d'eau par jour, jamais en cas de calculs.",
+  "orienter": "Fièvre, frissons, douleur lombaire, sang dans les urines, infection chez l'homme : avis médical.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
