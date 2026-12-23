@@ -1,8 +1,8 @@
 {
  "id": "CC52",
  "titre": "La toux de l'adulte et de l'enfant",
- "duree": "11 min",
- "maj": "10/12/2026",
+ "duree": "12 min",
+ "maj": "23/12/2026",
  "objectifs": [
   "Repérer, selon l'âge et la durée, la toux qui ne relève pas du conseil.",
   "Choisir entre antitussif, expectorant et sirop dispositif médical selon la toux et le patient.",
@@ -181,7 +181,53 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Panier conseil et réponses aux objections",
+   "blocs": [
+    {
+     "cle": "Trois niveaux de panier, au choix du patient : essentiel (le produit qui calme ou qui fluidifie), confort (plus la gorge et le nez), complet (plus une huile essentielle diluée ou une inhalation, et la prévention). Un produit par rôle, jamais deux du même rôle."
+    },
+    {
+     "ul": [
+      "Toux sèche du soir, adulte : antitussif au coucher (oxomémazine, ou Hélicidine pour qui craint la somnolence), sirop ou pastilles filmogènes dans la journée, spray d'eau de mer ; tisane de guimauve, de mauve ou de coquelicot en plus. À dire : « Le sirop pour la nuit, les pastilles pour le jour, le spray pour que le nez ne relance pas la toux. »",
+      "Toux grasse, adulte : un seul fluidifiant (acétylcystéine, carbocistéine, lierre ou thym), lavage du nez, inhalation, tisane de thym. À dire : « Cette toux vous sert. On l'aide à évacuer et on lave le nez, on ne la coupe pas. »",
+      "Enfant de 2 à 12 ans : lierre dès 2 ans, sirop filmogène, sérum physiologique, chambre à 19 °C et tête de lit surélevée. Miel au coucher dès 1 an : sur la toux nocturne, il fait mieux qu'un placebo et autant que le dextrométhorphane (revue Cochrane, environ 1 000 enfants).",
+      "Huiles essentielles, diluées sur le thorax et le haut du dos : cyprès, pin sylvestre ou épinette noire pour la toux sèche ; eucalyptus radié, ravintsara ou niaouli pour la toux grasse. Jamais avant 30 mois, ni en cas d'antécédent de convulsions, ni près du visage d'un enfant ; pas d'inhalation chez l'asthmatique. Doses et mélanges : « Toux et rhume au naturel » et les fiches cyprès et niaouli (onglet Phytoaroma).",
+      "Au-delà du sirop. Fumeur qui tousse : c'est l'occasion de proposer l'arrêt et les substituts nicotiniques ; si sa toux change, si la voix se modifie ou s'il avale mal, médecin sans attendre. Rhumes à répétition : propolis après l'épisode, probiotiques en cure d'au moins 3 mois.",
+      "« Je n'aime pas les sirops » : il existe des pastilles, des sachets, une tisane ou une huile essentielle diluée. « Mon médecin ne m'a rien prescrit » : ce panier est du confort, on choisit ce qui n'interagit avec rien (filmogène, lavage du nez). « C'est trop cher » : deux produits de rôles différents suffisent, un pour la toux, un pour le nez."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Acétylcystéine",
+       "q": "Toux grasse de l'adulte, en alternative à la carbocistéine. Jamais avant 2 ans, jamais avec un antitussif.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Antitussif non sédatif de l'enfant",
+       "q": "Toux sèche sans somnolence : oxéladine dès 30 mois, pentoxyvérine en forme enfant dès 6 ans (pas chez l'asthmatique).",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Thym et primevère, pastilles aux plantes à mucilage",
+       "q": "Thym et primevère dès 12 ans dans la toux grasse, une semaine ; prudence en cas de gastrite. Pastilles à la mauve, au plantain, à la guimauve ou à l'érysimum : elles se combinent à tout.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Propolis",
+       "q": "Adulte : 500 mg à 1 g d'extrait, 1 à 3 fois par jour, sans cure longue. Pas par la bouche avant 6 ans (extrait glycériné, sans alcool, ensuite), ni pendant la grossesse, ni en cas d'asthme ou d'allergie aux pollens ou aux produits de la ruche.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une toux de rhume dure deux à trois semaines : le sirop la rend supportable, il ne la raccourcit pas. »"
@@ -315,6 +361,28 @@
    ],
    "bon": 0,
    "expl": "Fluidifier des sécrétions puis bloquer la toux qui les évacue n'a pas de sens : les RCP qualifient cette association d'irrationnelle."
+  },
+  {
+   "q": "Quel panier proposer à un adulte dont la toux sèche gêne surtout le soir ?",
+   "choix": [
+    "Fluidifiant au coucher et antitussif dans la journée",
+    "Deux antitussifs différents, un le jour, un la nuit",
+    "Antitussif au coucher, pastilles filmogènes, spray d'eau de mer",
+    "Antitussif matin et soir avec un fluidifiant à midi"
+   ],
+   "bon": 2,
+   "expl": "Un produit par rôle : l'antitussif calme la nuit, le filmogène protège la gorge le jour, le lavage du nez supprime l'écoulement qui relance la toux. Deux produits du même rôle ne s'additionnent pas."
+  },
+  {
+   "q": "Miel au coucher chez l'enfant de plus d'un an : que montre la revue Cochrane ?",
+   "choix": [
+    "Un effet inférieur à celui d'un simple placebo",
+    "Un effet comparable à celui du dextrométhorphane",
+    "Un effet réservé aux enfants de plus de 12 ans",
+    "Un effet limité à la toux grasse de la journée"
+   ],
+   "bon": 1,
+   "expl": "Sur environ 1 000 enfants, le miel réduit la toux nocturne mieux qu'un placebo et autant que le dextrométhorphane. Il reste interdit avant 1 an (botulisme infantile)."
   }
  ],
  "sources": [
@@ -393,6 +461,26 @@
   {
    "nom": "Base de données publique des médicaments : Tussidane 1,5 mg/ml",
    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60940109/extrait"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le miel peut-il atténuer la toux ? (19/10/2024, modifié le 18/07/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/le-miel-peut-il-attenuer-la-toux"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Quand parler de toux chronique ? (17/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/quand-parler-de-toux-chronique"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'intérêt antiseptique de la propolis (28/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/linteret-antiseptique-de-la-propolis"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de cyprès : très efficace sur la toux sèche (06/04/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/huile-essentielle-de-cypres-tres-efficace-sur-la-toux-seche"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de niaouli, antivirale et cicatrisante (20/09/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/huile-essentielle-de-niaouli-antivirale-et-cicatrisante"
   }
  ],
  "carte": {

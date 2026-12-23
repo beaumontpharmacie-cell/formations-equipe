@@ -1,8 +1,8 @@
 {
  "id": "CC54",
  "titre": "La bouche : aphtes, bouche sèche, hygiène dentaire",
- "duree": "11 min",
- "maj": "12/12/2026",
+ "duree": "12 min",
+ "maj": "23/12/2026",
  "objectifs": [
   "Reconnaître un aphte banal et repérer ce qui impose le médecin ou le dentiste.",
   "Choisir le produit contre l'aphte selon l'âge, la grossesse et le terrain.",
@@ -216,7 +216,47 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Panier conseil et réponses aux objections",
+   "blocs": [
+    {
+     "cle": "Trois niveaux de panier : essentiel (soulager), confort (protéger la lésion et adapter l'hygiène), complet (prévenir les récidives)."
+    },
+    {
+     "ul": [
+      "Aphte : filmogène ou anesthésique local, bain de bouche antiseptique contre la surinfection, brosse souple et dentifrice sans laurylsulfate. À dire : « Il guérit seul en dix à quinze jours ; d'ici là, un gel qui le couvre, un bain de bouche et une brosse douce. » Après un produit local, ni boisson ni aliment pendant une heure.",
+      "« J'ai essayé un gel, ça ne marche pas » : son effet est bref ; alterner anesthésique et filmogène, 5 jours au plus. « Ils reviennent sans arrêt » : chercher un médicament (AINS, bêtabloquant, nicorandil), le dentifrice, un aliment (noix, agrumes, fromages à pâte cuite), le stress, les variations hormonales.",
+      "Femme enceinte : filmogène d'abord ; ni alcool, ni terpènes, ni huiles essentielles. D'après le CRAT, un anesthésique local reste possible.",
+      "Bouche sèche : gel ou spray lubrifiant plusieurs fois par jour et au coucher, pastille adhésive la nuit, dentifrice et bain de bouche sans alcool. À dire : « Moins de salive, plus de caries : on hydrate la bouche et on protège les dents. » Sodas et jus acides à éviter ; moins de tabac, d'alcool et de café ; dentiste deux fois par an si la sécheresse dure. Un médicament sucré pris au long cours expose aussi aux caries.",
+      "Gencives : chez le fumeur elles saignent moins, l'alerte est masquée. Une maladie des gencives déséquilibre le diabète, les maladies cardiovasculaires et la polyarthrite, et favorise dénutrition et accouchement prématuré. Avant une chimiothérapie, un immunosuppresseur ou un bisphosphonate, un foyer dentaire peut retarder le traitement : bilan dentaire. Brossage à 30 minutes au moins des repas, fil ou brossettes avant la brosse, jamais de cure-dents en bois.",
+      "Mal de gorge léger : collutoire anesthésique, lidocaïne ou tétracaïne (jamais juste avant de manger, 5 jours en moyenne, prudence avant 12 ans, contrôle antidopage positif possible), pastilles filmogènes, propolis. « C'est naturel, donc sans risque » : non, la propolis expose à l'allergie. Pour aller plus loin : « Mal de gorge au naturel » (onglet Phytoaroma) ; bouton de fièvre : module « L'herpès »."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Autres produits de l'aphte",
+       "q": "Bain de bouche antiseptique, lysozyme ou filmogène, 5 jours au plus. Pastilles et collutoires à la lidocaïne : dès 6 ans ou chez l'adulte, selon le produit.",
+       "e": "Pluviax (bain de bouche), Cantalène (lysozyme), Orosedal (filmogène)"
+      },
+      {
+       "t": "Matériel",
+       "n": "Autres lubrifiants et soins « bouche sèche »",
+       "q": "Gel ou spray à répéter dans la journée et au coucher ; dentifrice et bain de bouche dédiés, sans alcool.",
+       "e": "TePe, Buccotherm, Evomucy, Ozalys, Hyalugel"
+      },
+      {
+       "t": "Naturel",
+       "n": "Homéopathie et oligoélément argent",
+       "q": "Appoint dans l'aphte. L'oligoélément argent est réservé à l'adulte.",
+       "e": "Borax, Mercurius solubilis"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Un aphte guérit seul en dix à quinze jours. S'il est encore là après deux semaines, montrez-le à votre médecin. »"
@@ -350,6 +390,28 @@
    ],
    "bon": 2,
    "expl": "Pansoral contient 39 % d'alcool : l'air expiré peut positiver un éthylotest dans les 10 minutes, sans passage dans le sang."
+  },
+  {
+   "q": "Aphtes à répétition : quel médicament rechercher dans l'historique ?",
+   "choix": [
+    "Le paracétamol",
+    "La metformine",
+    "La lévothyroxine",
+    "Le nicorandil"
+   ],
+   "bon": 3,
+   "expl": "Le nicorandil, comme les AINS et les bêtabloquants, peut provoquer des aphtes. Regarder aussi le dentifrice, les aliments déclencheurs et le stress."
+  },
+  {
+   "q": "Après un gel ou un bain de bouche pour aphte, combien de temps sans boire ni manger ?",
+   "choix": [
+    "Une heure",
+    "Dix minutes",
+    "Trois heures",
+    "Une demi-journée"
+   ],
+   "bon": 0,
+   "expl": "Rien à boire ni à manger dans l'heure qui suit un produit local, pour le laisser agir. L'anesthésique ne s'applique jamais juste avant un repas."
   }
  ],
  "sources": [
@@ -452,6 +514,18 @@
   {
    "nom": "Anses : allergie à la propolis dans les compléments alimentaires (avis NUT2017SA0215)",
    "url": "https://www.anses.fr/fr/system/files/NUT2017SA0215.pdf"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Bouche sèche : quelle prise en charge au comptoir ? (30/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/bouche-seche-quelle-prise-en-charge-au-comptoir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Santé buccodentaire : les conseils au comptoir (05/04/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/sante-buccodentaire-les-conseils-au-comptoir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : « J'ai un aphte sous la langue ! » (01/09/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/jai-un-aphte-sous-la-langue"
   }
  ],
  "carte": {
