@@ -87,7 +87,7 @@
    "titre": "Jambes lourdes, circulation et hémorroïdes",
    "requete": "jambes lourdes|veineu|circulation|hemorroid|vigne rouge|marronnier|hamamelis|petit houx|melilot|cypres|ginkgo",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "menopause-cycle",
@@ -95,7 +95,7 @@
    "titre": "Ménopause, règles et confort féminin",
    "requete": "menopause|bouffees|regles|menstru|premenstruel|sauge|houblon|soja|isoflavone|gattilier|achillee|alchemille|onagre|bourrache|dysmenorrhee|vaginal",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "peau-bobos",
@@ -103,7 +103,7 @@
    "titre": "Peau, plaies, piqûres et petits bobos",
    "requete": "cicatri|plaie|brulure|piqure|hematome|calendula|aloe|arnica|tea tree|arbre a the|herpes|bouton de fievre|verrue|mycose|aphte|eczema|demangeaison",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA20, 24/12/2026)"
   },
   {
    "slug": "moustiques-voyage",
@@ -111,7 +111,7 @@
    "titre": "Moustiques, tiques, poux et voyage",
    "requete": "moustique|tique|poux|repulsif|citronnelle|voyage|artemisia|paludisme|insecte",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA21, 24/12/2026)"
   },
   {
    "slug": "poids-minceur",

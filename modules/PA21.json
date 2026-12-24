@@ -1,0 +1,312 @@
+{
+ "id": "PA21",
+ "titre": "Moustiques, tiques, poux et voyage au naturel",
+ "duree": "10 min",
+ "maj": "24/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller une huile essentielle répulsive.",
+  "Choisir l'huile essentielle selon l'insecte : moustique, tique ou pou.",
+  "Donner le mode d'emploi : dilution, rythme de renouvellement, protocole antipoux.",
+  "Savoir pourquoi l'Artemisia est proscrite contre le paludisme."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller",
+   "blocs": [
+    {
+     "p": "Les huiles essentielles répulsives sont demandées au comptoir en été, mais elles ne se délivrent pas à tout le monde. Trois vérifications avant de sortir un flacon."
+    },
+    {
+     "ol": [
+      "Qui l'utilisera : femme enceinte ou allaitante, nourrisson de moins de 30 mois, épileptique : pas de lavande fine. Chez l'enfant, seule la lavande fine est admise de 30 mois à 7 ans, grâce à son camphre inférieur à 1 %.",
+      "Le camphre : à surveiller dans les huiles utilisées chez l'enfant ou la personne fragile. Lavandin environ 8 %, lavande aspic environ 15 %.",
+      "Le voyage : une zone à paludisme relève d'un conseil médical de prévention ; une plante ne remplace jamais ce traitement."
+     ]
+    },
+    {
+     "alerte": "Orienter ou refuser",
+     "ul": [
+      "Artemisia (tisane, gélules, plante sèche) : formellement proscrite en prévention comme en traitement du paludisme.",
+      "Voyageur partant en zone à paludisme : orienter vers le médecin ou le conseil aux voyageurs.",
+      "Piqûre de tique : la tique peut transmettre la maladie de Lyme ou l'encéphalite à tiques ; une huile essentielle limite l'approche, elle ne traite pas une morsure."
+     ]
+    },
+    {
+     "cle": "Une huile essentielle éloigne l'insecte, elle ne protège jamais du paludisme."
+    }
+   ]
+  },
+  {
+   "titre": "2. Moustiques : quelle huile essentielle",
+   "blocs": [
+    {
+     "p": "Les moustiques deviennent résistants aux répulsifs chimiques, d'où l'intérêt des huiles essentielles. Leur efficacité varie d'une espèce de moustique à l'autre : il faut connaître l'huile avant de la conseiller."
+    },
+    {
+     "ul": [
+      "Efficacité comparable au DEET dans plusieurs études : citronnelle de Ceylan, citronnelle de Java, géranium rosat, eucalyptus citronné. Cela vaut pour le moustique-tigre, le Culex et les Anopheles.",
+      "Mode d'emploi : diffusion, ou dilution dans une huile végétale pour la peau.",
+      "Rythme : ces huiles sont très volatiles, il faut renouveler l'application idéalement toutes les 3 heures.",
+      "Bonus : citronnelles et eucalyptus citronné calment aussi la piqûre (anti-inflammatoires, antalgiques, anesthésiantes)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de citronnelle (de Ceylan ou de Java)",
+       "q": "Répulsif moustiques : diluée dans une huile végétale, à renouveler toutes les 3 heures.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de géranium rosat",
+       "q": "Répulsif moustiques et tiques : diluée ou diffusée.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle d'eucalyptus citronné",
+       "q": "Moustiques et tiques ; apaise aussi la piqûre.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Tiques : des concentrations précises",
+   "blocs": [
+    {
+     "p": "Les tiques sont, après les moustiques, le plus grand vecteur de maladies pour l'être humain. Les données sur les huiles essentielles restent partielles."
+    },
+    {
+     "ul": [
+      "Eucalyptus citronné : bonne efficacité, même dilué à 2 %, mais effet perdu au bout de 4 heures.",
+      "Géranium rosat : répulsif à partir de 2 %.",
+      "Arbre à thé : effet avec une concentration minimale de 5 %.",
+      "Lavande fine : semble efficace, mais les résultats changent d'une étude à l'autre."
+     ]
+    },
+    {
+     "p": "La rémanence est faible : sur une sortie longue, il faut réappliquer, et rester prudent. Les études ne permettent pas encore de fixer le meilleur rythme."
+    }
+   ]
+  },
+  {
+   "titre": "4. Poux : prévention et traitement",
+   "blocs": [
+    {
+     "p": "Les huiles essentielles dont l'intérêt clinique contre les poux est établi : lavande fine, lavande aspic, lavandins, cajeput, eucalyptus globuleux, arbre à thé et ylang-ylang. L'arbre à thé est le plus net contre les lentes."
+    },
+    {
+     "ul": [
+      "Prévenir : ajouter une ou plusieurs de ces huiles à une dose de shampooing, sur le cuir chevelu.",
+      "Traiter : les incorporer à une cuillère à soupe d'huile de coco, qui étouffe mécaniquement le pou, en masque sur cheveux secs pendant 30 minutes, puis shampooing.",
+      "Pour un meilleur résultat, répéter plusieurs fois dans la même journée.",
+      "Chez l'enfant ou la personne fragile, vérifier la teneur en camphre."
+     ]
+    },
+    {
+     "p": "Pour les produits antipoux en pharmacie, voir le module CC58 ; pour le voyage et les piqûres, CC61."
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de lavande fine (Lavandula angustifolia)",
+       "q": "Prévention des poux dans le shampooing ; seule lavande admise chez l'enfant de 30 mois à 7 ans.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle d'arbre à thé (Melaleuca alternifolia)",
+       "q": "Poux et lentes ; aussi répulsif contre les tiques à 5 % au minimum.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Huile de coco, pour le masque antipoux",
+       "q": "Une cuillère à soupe avec l'huile essentielle, 30 minutes sur cheveux secs.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Paludisme : pas d'Artemisia",
+   "blocs": [
+    {
+     "p": "L'armoise annuelle (Artemisia annua) est promue contre le paludisme parce qu'elle contient de l'artémisinine. Le Haut Conseil de la santé publique rappelle qu'aucun produit à base de plante sèche n'a prouvé son efficacité ni son innocuité."
+    },
+    {
+     "ul": [
+      "Aucune préparation (tisane, gélules) n'est autorisée comme médicament en France ou aux États-Unis.",
+      "Des cas de paludisme grave sont survenus chez des voyageurs qui prenaient ces produits en prévention.",
+      "Réponse au comptoir : refuser la délivrance, expliquer le retard de prise en charge, orienter vers le médecin."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Les pièges",
+   "blocs": [
+    {
+     "ul": [
+      "Croire qu'une huile essentielle répulsive protège du paludisme.",
+      "Oublier de réappliquer : l'effet est court, la rémanence faible.",
+      "Appliquer pure : on dilue dans une huile végétale ou on diffuse.",
+      "Choisir la lavande stoechade, très riche en camphre : à éviter.",
+      "Penser que toutes les huiles sont efficaces sur tous les parasites : l'effet varie selon l'espèce."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une huile essentielle éloigne les moustiques pour quelques heures ; contre le paludisme, seul le médecin protège. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander la destination avant de conseiller : zone à paludisme, orientation médicale.",
+      "Donner le rythme : renouveler toutes les 3 heures, ou à chaque sortie pour les tiques.",
+      "Vérifier le camphre dès qu'un enfant ou une personne fragile est concerné."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un voyageur part en zone à paludisme et a acheté une tisane d'Artemisia sur internet. Il demande si elle suffit.",
+   "reponse": "Non : l'Artemisia est formellement proscrite en prévention. Elle n'a prouvé ni innocuité ni efficacité, et des cas graves sont survenus. Orienter vers le médecin pour la prévention du paludisme ; les huiles essentielles ne servent qu'à éloigner les moustiques."
+  },
+  {
+   "situation": "Une famille veut un répulsif naturel pour une randonnée en forêt, avec un enfant de plus de 30 mois.",
+   "reponse": "Proposer eucalyptus citronné ou géranium rosat dilués (2 % suffisent), à renouveler : l'effet disparaît après 4 heures pour l'eucalyptus citronné. Chez l'enfant, vérifier le camphre ; la lavande fine est la seule lavande admise de 30 mois à 7 ans."
+  },
+  {
+   "situation": "Une mère découvre des poux chez sa fille et veut une solution à l'huile essentielle.",
+   "reponse": "Incorporer lavande, arbre à thé ou autre huile listée à une cuillère à soupe d'huile de coco : masque sur cheveux secs pendant 30 minutes, puis shampooing, à répéter plusieurs fois dans la journée. Contrôler le camphre chez l'enfant."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quel rythme faut-il renouveler une huile essentielle répulsive anti-moustiques sur la peau ?",
+   "choix": [
+    "Une fois par jour suffit",
+    "Idéalement toutes les 3 heures",
+    "Une fois par semaine",
+    "Seulement le soir"
+   ],
+   "bon": 1,
+   "expl": "Les huiles essentielles sont très volatiles : le renouvellement idéal est toutes les trois heures (Moniteur, 2024)."
+  },
+  {
+   "q": "Quelle plante est formellement proscrite contre le paludisme ?",
+   "choix": [
+    "L'Artemisia annua en tisane ou gélule",
+    "Le géranium rosat",
+    "La citronnelle de Java",
+    "L'eucalyptus citronné"
+   ],
+   "bon": 0,
+   "expl": "Le Haut Conseil de la santé publique proscrit l'Artemisia, sans preuve d'efficacité ni d'innocuité (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle concentration minimale d'arbre à thé est répulsive contre les tiques ?",
+   "choix": [
+    "0,1 %",
+    "2 %",
+    "5 %",
+    "30 %"
+   ],
+   "bon": 2,
+   "expl": "L'arbre à thé agit sur les tiques à partir de 5 %, alors que le géranium rosat agit dès 2 % (Moniteur, 2024)."
+  },
+  {
+   "q": "Pourquoi la lavande fine est-elle la seule lavande admise chez l'enfant de 30 mois à 7 ans ?",
+   "choix": [
+    "Elle est la plus riche en camphre",
+    "Son taux de camphre est inférieur à 1 %",
+    "Elle est toujours bio",
+    "Elle est la moins volatile"
+   ],
+   "bon": 1,
+   "expl": "Lavandin environ 8 % et lavande aspic environ 15 % de camphre : seule la lavande fine est très pauvre (Moniteur, 2025)."
+  },
+  {
+   "q": "Quel est le protocole antipoux avec une huile essentielle ?",
+   "choix": [
+    "Huile pure sur le cuir chevelu mouillé toute la nuit",
+    "Une goutte dans le bain",
+    "Mélange dans de l'huile de coco, 30 minutes sur cheveux secs, puis shampooing",
+    "Simple diffusion dans la chambre"
+   ],
+   "bon": 2,
+   "expl": "L'huile de coco étouffe mécaniquement le pou ; répéter plusieurs fois dans la journée (Moniteur, 2024)."
+  },
+  {
+   "q": "Quelle huile essentielle agit nettement sur les lentes ?",
+   "choix": [
+    "Arbre à thé",
+    "Citronnelle de Java",
+    "Géranium rosat",
+    "Eucalyptus citronné"
+   ],
+   "bon": 0,
+   "expl": "C'est l'arbre à thé qui se montre le plus net contre les lentes (Moniteur, 2024)."
+  },
+  {
+   "q": "Après combien de temps l'eucalyptus citronné perd-il son effet sur les tiques ?",
+   "choix": [
+    "Après 10 minutes",
+    "Après 4 heures",
+    "Après 24 heures",
+    "Il ne le perd jamais"
+   ],
+   "bon": 1,
+   "expl": "Les études notent une inefficacité au bout de quatre heures, d'où la nécessité de réappliquer (Moniteur, 2024)."
+  },
+  {
+   "q": "Que faire face à une femme enceinte qui demande de la lavande fine contre les poux ?",
+   "choix": [
+    "La lui délivrer sans précaution",
+    "Lui conseiller de la boire",
+    "La refuser : grossesse et allaitement sont des contre-indications",
+    "La doubler en concentration"
+   ],
+   "bon": 2,
+   "expl": "Grossesse, allaitement, nourrisson de moins de 30 mois et épilepsie sont des contre-indications de la lavande fine (Moniteur, 2025)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Tiques, poux, moustiques, la protection naturelle avec les huiles essentielles (19/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/tiques-poux-moustiques-la-protection-naturelle-avec-les-huiles-essentielles"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Voyageurs, pas d'Artemisia contre le palu (26/07/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/voyageurs-pas-dartemisia-contre-le-palu"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'huile essentielle de lavande fine, reine de l'aromathérapie (04/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lhuile-essentielle-de-lavande-fine-reine-de-laromatherapie"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Moustiques, tiques, poux et voyage au naturel",
+  "a_retenir": "Moustiques : citronnelle, géranium rosat, eucalyptus citronné, à renouveler toutes les 3 heures. | Tiques : eucalyptus citronné et géranium rosat dès 2 %, arbre à thé dès 5 % ; effet court. | Paludisme : jamais d'Artemisia ; une huile essentielle ne protège pas.",
+  "orienter": "Voyageur en zone à paludisme, morsure de tique, femme enceinte ou nourrisson de moins de 30 mois : orienter vers le médecin.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

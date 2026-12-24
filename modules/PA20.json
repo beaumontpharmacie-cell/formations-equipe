@@ -1,0 +1,353 @@
+{
+ "id": "PA20",
+ "titre": "Peau, plaies, coups et piqûres au naturel",
+ "duree": "11 min",
+ "maj": "24/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller arnica, aloe vera ou huile essentielle sur la peau.",
+  "Choisir entre arnica, aloe vera, lavande fine et matricaire selon le type de lésion.",
+  "Donner la forme, la concentration et le rythme d'application de l'arnica.",
+  "Lire un flacon de lavande ou de matricaire et repérer les contre-indications.",
+  "Éviter les pièges : voie orale, plaie ouverte, allergie croisée, latex d'aloès."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller",
+   "blocs": [
+    {
+     "p": "Ces produits s'appliquent sur la peau, mais deux d'entre eux (arnica, huiles essentielles) ont des limites nettes. Quatre vérifications avant de sortir un tube ou un flacon."
+    },
+    {
+     "ol": [
+      "La lésion : coup, bosse, hématome ou entorse bénigne (arnica) ; brûlure légère ou coup de soleil (gel d'aloe vera) ; peau réactive, eczéma ou petite plaie (lavande fine, matricaire). Une plaie ouverte exclut l'arnica.",
+      "L'âge : arnica à partir de 3 ans selon certaines sources, dès 1 an pour la spécialité à 7 % de teinture ; lavande fine admise de 30 mois à 7 ans, mais jamais avant 30 mois ; matricaire : voie cutanée ou diffusion à partir de 30 mois.",
+      "Le terrain : grossesse, allaitement, épilepsie et asthme excluent la lavande fine comme la matricaire. Une allergie aux astéracées (arnica, matricaire, camomilles) peut être croisée.",
+      "La peau : test cutané préalable pour une peau réactive, avec une dilution plus forte pour la matricaire."
+     ]
+    },
+    {
+     "alerte": "Ne pas délivrer, ou orienter",
+     "ul": [
+      "Plaie ouverte : pas d'arnica, par précaution, car une toxicité pour le cœur est possible.",
+      "Voie orale : l'arnica est à proscrire, sauf en homéopathie. Cela vaut aussi pour les bains de bouche, usage traditionnel qui n'est plus recommandé.",
+      "Femme enceinte ou allaitante, nourrisson de moins de 30 mois, épileptique : aucune huile essentielle de lavande fine ni de matricaire.",
+      "Rougeur ou démangeaison nouvelle après application : dermatite de contact possible, arrêter le produit."
+     ]
+    },
+    {
+     "cle": "Une plaie ouverte exclut l'arnica ; un nourrisson ou une femme enceinte exclut l'huile essentielle."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quel produit pour quel bobo",
+   "blocs": [
+    {
+     "p": "On choisit sur la lésion, pas sur la plante la plus connue."
+    },
+    {
+     "ul": [
+      "Hématome, contusion, œdème, foulure, entorse, douleur musculaire ou tendineuse, piqûre d'insecte : arnica en application locale.",
+      "Brûlure légère, coup de soleil, peau à hydrater, érythème fessier : gel d'aloe vera, sur peau intacte.",
+      "Eczéma, urticaire, prurit, peau atopique ou sensible, crevasses, gerçures : huile essentielle de matricaire, en application locale ; cicatrisation et peau irritée : lavande fine.",
+      "Petite coupure ou crevasse : la ciste ladanifère, associée à la matricaire, aide à refermer les bords et à stopper le saignement.",
+      "Hématome rebelle : l'hélichryse italienne, parfois surnommée « super-arnica » (fiche PA15)."
+     ]
+    },
+    {
+     "p": "Pour les piqûres et le voyage, voir aussi le module Conseils comptoir CC61 ; pour les muscles et tendons, PA19."
+    }
+   ]
+  },
+  {
+   "titre": "3. Arnica : forme, concentration et rythme",
+   "blocs": [
+    {
+     "p": "L'arnica des montagnes est un usage traditionnel contre les petits traumatismes bénins. Seule la voie locale est possible."
+    },
+    {
+     "ul": [
+      "Gel, crème ou pommade à 20 % de teinture d'Arnica montana : une fine couche, deux à trois fois par jour.",
+      "Teinture diluée à 10 % : en spray ou en compresses, deux à trois fois par jour.",
+      "Infusion pour usage local : 2 g de fleurs pour 100 mL d'eau, laissées 15 minutes, puis appliquées en compresses.",
+      "Enfant : certaines sources fixent le minimum à 3 ans ; une spécialité à 7 % de teinture est proposée dès 1 an."
+     ]
+    },
+    {
+     "p": "La durée d'essai n'est pas chiffrée dans les articles : redemander au patient, à chaque passage, si la lésion régresse, et ne pas prolonger sans amélioration."
+    },
+    {
+     "alerte": "Pourquoi une alternative à l'arnica ?",
+     "ul": [
+      "La plante sauvage régresse (pression de cueillette, pratiques agricoles, climat).",
+      "Alternatives citées : arnica américain, pâquerette, hélichryse. Un fabricant a déjà remplacé l'arnica des montagnes par l'arnica américain, associé à des huiles essentielles, dans une crème à 4 %."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gel ou crème d'arnica à 20 % de teinture",
+       "q": "Hématome, contusion, entorse bénigne : deux à trois applications par jour sur peau intacte.",
+       "e": "Arnigel Boiron"
+      },
+      {
+       "t": "Naturel",
+       "n": "Crème à base d'arnica américain et d'huiles essentielles, à 4 %",
+       "q": "Alternative qui préserve la ressource ; mêmes indications locales.",
+       "e": "Arnican"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Lavande fine et matricaire : lire le flacon",
+   "blocs": [
+    {
+     "p": "Le mot lavande recouvre des plantes différentes. Pour la peau et l'enfant, seule la lavande fine convient : son taux de camphre est inférieur à 1 %, contre environ 8 % pour le lavandin et environ 15 % pour la lavande aspic. La stoechade est à éviter."
+    },
+    {
+     "ul": [
+      "Lavande fine : nom latin Lavandula angustifolia, organe producteur fleurs, composition acétate de linalyle et linalol. Cicatrisante pour brûlures, plaies et allergies cutanées.",
+      "Matricaire (camomille allemande, Chamomilla recutita) : exiger le chémotype α-bisabolol et chamazulène, seul garant de l'effet. Anti-inflammatoire et antiallergique : eczéma, urticaire, psoriasis, dermatite séborrhéique, acné, rosacée.",
+      "Elle est de couleur bleu foncé mais ne tache ni la peau ni les dents ; elle est coûteuse, environ 30 € pour 5 ml.",
+      "Associations proposées : lavande et matricaire pour la cicatrisation ; ylang-ylang avec la lavande pour apaiser l'eczéma."
+     ]
+    },
+    {
+     "alerte": "Contre-indications des deux huiles essentielles",
+     "ul": [
+      "Grossesse, allaitement, bébé de moins de 30 mois, épilepsie.",
+      "Déconseillées chez l'asthmatique ; test cutané pour une peau réactive.",
+      "Avant 7 ans : éviter la voie orale, préférer la voie cutanée diluée ou la diffusion dès 30 mois."
+     ]
+    },
+    {
+     "p": "Objection fréquente sur la lavande : un effet perturbateur endocrinien. Les produits en cause ne contenaient pas d'huile essentielle de lavande ; les données récentes la jugent sûre dans ses usages recommandés."
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de lavande fine (Lavandula angustifolia)",
+       "q": "Peau irritée, brûlure légère, cicatrisation : application diluée ; vérifier le nom latin avant de vendre.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de matricaire à α-bisabolol et chamazulène",
+       "q": "Peau atopique, eczéma, démangeaisons : application locale ; test cutané d'abord.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Huile essentielle de ciste ladanifère, en complément",
+       "q": "Petite coupure ou crevasse : aide à refermer les bords de la plaie.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Aloe vera : le gel, jamais le latex",
+   "blocs": [
+    {
+     "p": "Le gel est la partie translucide au centre de la feuille. Il hydrate, apaise, forme un film sur la peau et favorise la cicatrisation des brûlures et des coups de soleil. Il se met tel quel sur la peau ou entre dans des cosmétiques."
+    },
+    {
+     "ul": [
+      "Gel : usage cutané courant, de rares allergies signalées.",
+      "Latex jaune de la feuille : laxatif stimulant, à ne pas confondre avec le gel. Pour la constipation, voir le module PA16.",
+      "Gel de feuille fraîche : bien éplucher la feuille pour ne pas le contaminer par le latex, surtout en usage interne."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gel d'aloe vera apaisant, sans latex",
+       "q": "Coup de soleil, brûlure légère, érythème fessier : fine couche sur peau intacte.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Les pièges",
+   "blocs": [
+    {
+     "ul": [
+      "Conseiller l'arnica en gel pour une plaie qui saigne : exclu, par précaution.",
+      "Confondre arnica oral et homéopathie : seule l'homéopathie se prend par la bouche.",
+      "Prendre le lavandin ou la lavande aspic pour de la lavande fine chez l'enfant : le camphre est trop élevé.",
+      "Oublier l'allergie croisée entre astéracées : arnica, matricaire et camomilles.",
+      "Acheter une matricaire sans chémotype indiqué : certains lots sont de moindre qualité."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « L'arnica s'étale sur la peau fermée, jamais sur une plaie ni dans la bouche. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Regarder la lésion avant de choisir : peau fermée pour l'arnica, peau réactive pour l'huile essentielle.",
+      "Lire le nom latin et le chémotype sur le flacon, et écarter grossesse, allaitement, épilepsie, asthme.",
+      "Donner le rythme exact : deux à trois applications par jour, en fine couche."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un adulte vient de se faire un hématome au tibia en jouant au football. Il demande un gel naturel et voudrait aussi se rincer la bouche à l'arnica après une aphte.",
+   "reponse": "Gel ou crème d'arnica à 20 % de teinture, fine couche deux à trois fois par jour, sur peau intacte. Refuser l'arnica en bain de bouche : usage traditionnel qui n'est plus recommandé, et la voie orale est à proscrire."
+  },
+  {
+   "situation": "Une mère veut de l'huile essentielle de lavande pour la peau irritée de son jeune enfant, âgé de plus de 30 mois.",
+   "reponse": "Seule la lavande fine est admise, de 30 mois à 7 ans, en voie cutanée diluée avec test préalable. Vérifier le nom latin ; écarter le lavandin et l'aspic, plus riches en camphre. Pas de voie orale avant 7 ans."
+  },
+  {
+   "situation": "Une cliente enceinte souffre de démangeaisons dues à un eczéma et demande de l'huile essentielle de matricaire.",
+   "reponse": "La grossesse contre-indique la matricaire. Ne pas la délivrer et orienter vers le médecin ou le pharmacien pour une prise en charge adaptée."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle concentration de teinture d'arnica trouve-t-on dans un gel ou une crème classique ?",
+   "choix": [
+    "Environ 20 %, appliqués deux à trois fois par jour",
+    "Environ 4 %, appliqués une fois par semaine",
+    "Environ 50 %, appliqués en couche épaisse",
+    "Environ 1 %, appliqués toutes les heures"
+   ],
+   "bon": 0,
+   "expl": "Les formes semi-solides contiennent 20 % de teinture d'Arnica montana, en fine couche deux à trois fois par jour (Moniteur, 2023)."
+  },
+  {
+   "q": "Pourquoi la lavande fine est-elle la seule lavande admise chez l'enfant de 30 mois à 7 ans ?",
+   "choix": [
+    "Elle est la moins chère des lavandes",
+    "Elle contient plus de camphre que le lavandin",
+    "Elle ne contient pas de linalol du tout",
+    "Son taux de camphre est inférieur à 1 %"
+   ],
+   "bon": 3,
+   "expl": "Le lavandin en contient environ 8 % et l'aspic environ 15 % : seule la lavande fine a un taux très faible (Moniteur, 2025)."
+  },
+  {
+   "q": "Quel chémotype faut-il exiger pour l'huile essentielle de matricaire ?",
+   "choix": [
+    "Oxyde d'α-bisabolol, plus abordable",
+    "Camphre et fenchone, plus puissant",
+    "α-bisabolol et chamazulène, seul garant de l'effet",
+    "Linalol et acétate de linalyle seulement"
+   ],
+   "bon": 2,
+   "expl": "Seul le chémotype α-bisabolol et chamazulène garantit les propriétés ; des lots à oxyde d'α-bisabolol, moins qualitatifs, circulent (Moniteur, 2025)."
+  },
+  {
+   "q": "Un patient a une plaie ouverte au genou. Que retenir pour l'arnica ?",
+   "choix": [
+    "Elle accélère la cicatrisation de la plaie",
+    "Elle est à éviter sur plaie ouverte, par précaution",
+    "Elle est possible si on dilue à 10 %",
+    "Elle est préférable sous pansement occlusif"
+   ],
+   "bon": 1,
+   "expl": "Par précaution, on évite l'arnica sur une blessure ouverte : un risque de toxicité pour le cœur existe (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle partie de l'aloe vera convient à un coup de soleil ?",
+   "choix": [
+    "Le latex jaune de la feuille",
+    "Le suc concentré en poudre",
+    "Le gel translucide du centre de la feuille",
+    "La feuille entière mixée"
+   ],
+   "bon": 2,
+   "expl": "Le gel apaise et cicatrise ; le latex contient des dérivés hydroxyanthracéniques, laxatifs stimulants (Moniteur, 2023)."
+  },
+  {
+   "q": "Qui doit éviter les huiles essentielles de lavande fine et de matricaire ?",
+   "choix": [
+    "Les adultes de plus de 40 ans",
+    "Les sportifs réguliers",
+    "Les personnes à peau grasse",
+    "Les femmes enceintes, allaitantes et les épileptiques"
+   ],
+   "bon": 3,
+   "expl": "Grossesse, allaitement, nourrisson de moins de 30 mois et épilepsie sont des contre-indications ; l'asthme les fait déconseiller (Moniteur, 2025)."
+  },
+  {
+   "q": "Une cliente allergique aux camomilles demande de l'arnica. Quelle précaution ?",
+   "choix": [
+    "Aucune, les plantes n'ont aucun lien",
+    "Rester vigilant : l'allergie peut être croisée entre astéracées",
+    "Passer à la voie orale pour éviter la peau",
+    "Doubler la concentration pour compenser"
+   ],
+   "bon": 1,
+   "expl": "Les lactones sesquiterpéniques de l'arnica donnent des dermatites de contact, avec allergie croisée possible avec d'autres astéracées (Moniteur, 2023)."
+  },
+  {
+   "q": "Pourquoi proposer une alternative à l'arnica des montagnes ?",
+   "choix": [
+    "La plante sauvage régresse sous la pression de cueillette et du climat",
+    "Elle est devenue interdite à la vente",
+    "Elle ne cicatrise plus du tout",
+    "Elle est trop toxique en application locale"
+   ],
+   "bon": 0,
+   "expl": "Les populations sauvages reculent ; arnica américain, pâquerette et hélichryse sont cités en alternatives (Moniteur, 2023)."
+  },
+  {
+   "q": "Quelle huile essentielle est surnommée « super-arnica » ?",
+   "choix": [
+    "La lavande aspic",
+    "L'hélichryse italienne",
+    "Le ciste ladanifère",
+    "La gaulthérie"
+   ],
+   "bon": 1,
+   "expl": " (Moniteur, 2023)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : L'huile essentielle de lavande fine, reine de l'aromathérapie (04/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lhuile-essentielle-de-lavande-fine-reine-de-laromatherapie"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de matricaire, pour le rhume des foins et l'eczéma (25/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-matricaire-pour-le-rhume-des-foins-et-leczema"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'aloe vera (27/06/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/laloe-vera"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'arnica (30/05/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/larnica"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Peau, plaies, coups et piqûres au naturel",
+  "a_retenir": "Arnica : gel à 20 % de teinture, fine couche deux à trois fois par jour, sur peau fermée, jamais en voie orale. | Lavande fine seule chez l'enfant (30 mois à 7 ans) ; matricaire : chémotype α-bisabolol et chamazulène. | Aloe vera : le gel, jamais le latex ; huiles essentielles exclues pendant grossesse, allaitement, épilepsie.",
+  "orienter": "Plaie ouverte, rougeur ou démangeaison nouvelle, nourrisson de moins de 30 mois ou femme enceinte : ne pas délivrer et orienter.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
