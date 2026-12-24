@@ -1,8 +1,8 @@
 {
  "id": "CC16",
  "titre": "L'ophtalmologie au comptoir",
- "duree": "14 min",
- "maj": "10/12/2026",
+ "duree": "15 min",
+ "maj": "24/12/2026",
  "objectifs": [
   "Reconnaître l'œil rouge qui ne relève pas du conseil.",
   "Choisir le bon produit pour l'œil sec, l'allergie, la conjonctivite, l'orgelet.",
@@ -327,7 +327,38 @@
    ]
   },
   {
-   "titre": "8. Le conseil d'expert",
+   "titre": "8. Œil sec : chercher la cause, compléter le panier",
+   "blocs": [
+    {
+     "ul": [
+      "Lire l'ordonnance : des médicaments assèchent l'œil. Atropiniques (certains antidépresseurs et antihistaminiques), bêtabloquants, anxiolytiques, isotrétinoïne, antiandrogènes, certains anticancéreux.",
+      "Le conservateur des collyres (chlorure de benzalkonium) est lui-même une cause d'œil sec : d'où sa fréquence chez les patients traités pour un glaucome. Larmes artificielles toujours sans conservateur : unidoses ou flacon à filtre.",
+      "Terrain à repérer : femme, surtout après la ménopause, et âge ; maladie auto-immune (syndrome de Gougerot-Sjögren, polyarthrite rhumatoïde, lupus), diabète, maladie de la thyroïde ; rosacée, blépharite, lentilles, opération de la cataracte.",
+      "L'œil sec tend à s'installer : l'inflammation s'entretient elle-même. Une instillation systématique au lever et une au coucher, puis la texture fluide à la demande dans la journée.",
+      "Poste sur écran : clignements volontaires, écran un peu sous la ligne du regard, éclairage indirect, luminosité et contraste réglés, climatisation réduite. Pendant la pause de 20 secondes, fixer un point à 20 mètres. Dehors, des lunettes contre le vent.",
+      "Oméga-3 : bénéfice léger, à proposer surtout à qui mange peu de poissons gras, en plus des larmes. Bilan chez l'ophtalmologiste dès les premiers symptômes, surtout vers 40 à 50 ans ; porteur de lentilles mal soulagé : avis rapide (risque d'infection)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Larmes artificielles sans conservateur en flacon à filtre",
+       "q": "Usage régulier, à la place des unidoses.",
+       "e": "Flacons Abak, flacons Comod"
+      },
+      {
+       "t": "Classique",
+       "n": "Spray oculaire à vaporiser sur les paupières fermées",
+       "q": "Rien ne touche l'œil : patient maladroit avec les gouttes, pratique dans la journée.",
+       "e": "Innoxa, Aqualarm, Zaspray"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "9. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Douleur, vue qui baisse ou lumière insupportable : ce n'est pas pour nous, c'est l'ophtalmologue aujourd'hui. »"
@@ -458,6 +489,28 @@
    ],
    "bon": 1,
    "expl": "Avant 3 ans, seul le 5 mg/ml (0,5 %) est utilisable, à une goutte par œil et par jour au maximum. Le 10 mg/ml correspond à l'atropine 1 %."
+  },
+  {
+   "q": "Une patiente traitée depuis des années par un collyre contre le glaucome a les yeux secs. Quelle cause fréquente évoquer ?",
+   "choix": [
+    "Une allergie aux pollens passée inaperçue",
+    "Une conjonctivite virale qui se prolonge",
+    "Un manque d'oméga-3 dans son alimentation",
+    "Le conservateur de son collyre quotidien"
+   ],
+   "bon": 3,
+   "expl": "Le chlorure de benzalkonium, conservateur de collyres, est une cause d'œil sec, fréquent chez les patients traités pour un glaucome. Les larmes artificielles se choisissent sans conservateur."
+  },
+  {
+   "q": "Parmi ces médicaments, lequel le module cite-t-il comme cause possible d'œil sec ?",
+   "choix": [
+    "L'isotrétinoïne (acné sévère)",
+    "Le paracétamol (douleur, fièvre)",
+    "L'amoxicilline (antibiotique)",
+    "Le macrogol (constipation)"
+   ],
+   "bon": 0,
+   "expl": "L'isotrétinoïne assèche l'œil, comme les atropiniques (certains antidépresseurs et antihistaminiques), les bêtabloquants, les anxiolytiques, les antiandrogènes et certains anticancéreux : un œil sec fait relire l'ordonnance."
   }
  ],
  "sources": [
@@ -472,6 +525,14 @@
   {
    "nom": "ANSM : collyres d'atropine, risques d'erreurs chez les nourrissons et les enfants de moins de 3 ans (2026)",
    "url": "https://ansm.sante.fr/actualites/collyres-datropine-risques-derreurs-medicamenteuses-chez-les-nourrissons-et-les-enfants-de-moins-de-3-ans"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment limiter la sécheresse oculaire liée au travail sur écran ? (18/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/comment-limiter-la-secheresse-oculaire-liee-au-travail-sur-ecran"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Prendre en charge la sécheresse oculaire au comptoir (08/02/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/prendre-en-charge-la-secheresse-oculaire-au-comptoir"
   }
  ],
  "carte": {
