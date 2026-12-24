@@ -32,6 +32,16 @@
    "titre": "2. Les produits à conseiller",
    "blocs": [
     {
+     "h": "Le conseil en trois temps"
+    },
+    {
+     "ol": [
+      "Laver : on nettoie l'œil dans tous les cas, avant tout autre produit (sérum physiologique ou solution de lavage oculaire).",
+      "Traiter : le produit adapté à la situation, anti-infectieux, antiallergique ou anti-inflammatoire.",
+      "Prévenir : protéger et hydrater l'œil ensuite, pour éviter la rechute et le traitement au long cours. Spray protecteur (Aqualarm, Innoxa) ou larmes artificielles sans conservateur (flacon Comod)."
+     ]
+    },
+    {
      "h": "Œil sec, fatigue d'écran"
     },
     {
@@ -511,6 +521,17 @@
    ],
    "bon": 0,
    "expl": "L'isotrétinoïne assèche l'œil, comme les atropiniques (certains antidépresseurs et antihistaminiques), les bêtabloquants, les anxiolytiques, les antiandrogènes et certains anticancéreux : un œil sec fait relire l'ordonnance."
+  },
+  {
+   "q": "Œil irrité qui relève du conseil : dans quel ordre construire le panier ?",
+   "choix": [
+    "Traiter d'abord, laver ensuite, puis protéger",
+    "Laver d'abord, traiter ensuite, puis protéger",
+    "Protéger d'abord, traiter ensuite, puis laver",
+    "Traiter seulement : laver n'apporte rien de plus"
+   ],
+   "bon": 1,
+   "expl": "Le lavage vient toujours en premier, puis le traitement adapté, puis la protection et l'hydratation (spray Aqualarm ou Innoxa, larmes sans conservateur en flacon Comod) pour éviter la rechute et le traitement au long cours."
   }
  ],
  "sources": [
