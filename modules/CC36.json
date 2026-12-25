@@ -1,8 +1,8 @@
 {
  "id": "CC36",
  "titre": "Le vitiligo",
- "duree": "6 min",
- "maj": "28/11/2026",
+ "duree": "7 min",
+ "maj": "25/12/2026",
  "objectifs": [
   "Comprendre les traitements prescrits.",
   "Conseiller la photoprotection et le camouflage.",
@@ -97,7 +97,22 @@
    ]
   },
   {
-   "titre": "4. Le conseil d'expert",
+   "titre": "4. Soleil, frottements et observance : compléter le conseil",
+   "blocs": [
+    {
+     "ul": [
+      "Repérer : beaucoup de patients demandent un solaire ou un maquillage correcteur sans nommer leur maladie. Deux ou trois questions ouvertes lancent la discussion ; l'anxiété touche près d'un patient sur trois, la dépression un sur quatre.",
+      "Le soleil aide à repigmenter, il n'est pas à fuir : zones blanches protégées dès les premiers rayons, puis exposition progressive de 2 à 15 minutes, arrêtée quand les plaques rosissent ; vêtements couvrants le reste du temps.",
+      "Frottements à chercher avec le patient, en plus des gommages et des ceintures : rasoir électrique, colliers, cols serrés, jeans. Un microtraumatisme répété peut créer une nouvelle tache.",
+      "Observance : la repigmentation demande de 6 mois à 2 ans, et beaucoup de patients arrêtent au bout de 1 à 2 mois. Annoncer ce délai dès la première délivrance.",
+      "Repères chiffrés : 0,5 à 2 % de la population, environ un million de personnes en France ; début avant 20 ans une fois sur deux ; thyroïdite auto-immune dans 15 à 20 % des formes généralisées.",
+      "Vers qui adresser : dermatologue dès les premières taches, si possible équipé d'une cabine UV ; centres de référence à Nice, Bordeaux et Créteil ; Association française du vitiligo, permanence téléphonique le mercredi de 14 h à 17 h."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Le frottement fait apparaître de nouvelles taches : on tamponne, on ne frotte pas. »"
@@ -203,6 +218,28 @@
    ],
    "bon": 1,
    "expl": "Protocole ANSM du 21/03/2024 : prescription réservée aux dermatologues avec cette mention ; le formulaire de médicament d'exception ne s'applique pas."
+  },
+  {
+   "q": "Comment conseiller l'exposition au soleil des plaques de vitiligo ?",
+   "choix": [
+    "Aucune exposition, même brève et protégée",
+    "Exposition libre, sans écran sur les plaques",
+    "Exposition progressive, de 2 à 15 minutes",
+    "Exposition d'une heure, en milieu de journée"
+   ],
+   "bon": 2,
+   "expl": "Le soleil aide à repigmenter : zones blanches protégées dès les premiers rayons, puis exposition progressive de 2 à 15 minutes, jusqu'à ce que les plaques rosissent."
+  },
+  {
+   "q": "À quel moment beaucoup de patients abandonnent-ils leur traitement du vitiligo ?",
+   "choix": [
+    "Au bout de 1 à 2 mois de traitement",
+    "Dès la toute première semaine",
+    "Au bout de 6 à 8 mois de traitement",
+    "Après plus de 2 ans de traitement"
+   ],
+   "bon": 0,
+   "expl": "La repigmentation prend de 6 mois à 2 ans ; les arrêts surviennent souvent après 1 à 2 mois, faute de résultat visible. Annoncer le délai dès la première délivrance les limite."
   }
  ],
  "sources": [
@@ -213,6 +250,10 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'accompagnement des patients atteints de vitiligo se joue aussi en pharmacie (04/08/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/laccompagnement-des-patients-atteints-de-vitiligo-se-joue-aussi-en-pharmacie"
   }
  ],
  "carte": {

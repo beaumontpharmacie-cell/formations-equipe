@@ -1,8 +1,8 @@
 {
  "id": "CC41",
  "titre": "L'herpès",
- "duree": "8 min",
- "maj": "28/11/2026",
+ "duree": "10 min",
+ "maj": "25/12/2026",
  "objectifs": [
   "Reconnaître un bouton de fièvre et les situations à risque.",
   "Proposer le bon produit au bon stade.",
@@ -115,7 +115,53 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Bouton de fièvre : compléter le panier",
+   "blocs": [
+    {
+     "cle": "Trois niveaux de panier : essentiel (l'antiviral dès les picotements, comprimé gingival ou crème), confort (plus un patch ou un film qui protège et limite la contagion), complet (plus le stick solaire 50+ si le soleil déclenche les poussées, et le soin de la croûte). Le patch s'ajoute au comprimé gingival, pas à la crème. À dire : « Dès les picotements, l'antiviral ; et un patch pour protéger le bouton et ne contaminer personne. »"
+    },
+    {
+     "ul": [
+      "Crèmes antivirales : aciclovir 5 % dès 6 ans (Activir, Kendix, HerpéSédermyl), docosanol 10 % dès 12 ans (Erazaban). Dans les deux cas, couche fine 5 fois par jour dès les picotements, mains lavées après chaque application.",
+      "Comprimé gingival d'aciclovir (Virpax), le geste de pose : du côté du bouton, face arrondie contre la gencive, maintenu 30 secondes ; ensuite, au moins 6 heures sans chewing-gum ni brossage.",
+      "Patch : jusqu'à 12 heures de pose, à remplacer s'il se décolle ; chez le jeune enfant, prévenir du risque qu'il l'avale.",
+      "Produits naturels : mélisse, zinc et propolis sont moins évalués que l'antiviral ; ils se proposent en plus ou en second, pas à sa place. « C'est naturel, donc sans risque » : non, la propolis expose à l'allergie aux produits de la ruche.",
+      "À ne pas mettre sur le bouton : alcool et antiseptiques, qui retardent la cicatrisation. Bouton douloureux : paracétamol.",
+      "Contagion, à ajouter aux consignes : ni verre, ni couverts, ni brosse à dents partagés ; pas de rapport bucco-génital pendant la poussée, le virus se transmet aussi aux organes génitaux."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Crème au docosanol 10 %",
+       "q": "Dès 12 ans. Couche fine 5 fois par jour, dès les picotements.",
+       "e": "Erazaban"
+      },
+      {
+       "t": "Matériel",
+       "n": "Film protecteur liquide",
+       "q": "Dès 6 ans, 4 applications par jour.",
+       "e": "Urgo Filmogène"
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Soins labiaux prêts à l'emploi aux huiles essentielles",
+       "q": "Pas chez la femme enceinte ; à éviter en cas d'épilepsie ou d'asthme ; le plus souvent pas avant 6 ans.",
+       "e": "Le Comptoir Aroma, Olioseptil, Labiarom, SOS Labial Puressentiel"
+      },
+      {
+       "t": "Naturel",
+       "n": "Soin labial à la propolis, autres soins locaux",
+       "q": "Propolis : pas avant 3 ans, jamais en cas d'allergie aux produits de la ruche. LabiaMeo : dès 6 ans.",
+       "e": "Prozalips, LabiaMeo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « La crème, c'est au premier picotement ; une fois le bouton sorti, c'est le patch qui sert. »"
@@ -221,6 +267,28 @@
    ],
    "bon": 1,
    "expl": "Application unique sur la gencive supérieure, au stade des prodromes ; il ne se croque ni ne s'avale."
+  },
+  {
+   "q": "Un enfant de 10 ans sent les picotements d'un bouton de fièvre. Quelle crème antivirale peut-on lui proposer ?",
+   "choix": [
+    "Le docosanol 10 %, autorisé dès 6 ans",
+    "L'aciclovir 5 %, autorisé dès 6 ans",
+    "Aucune crème avant l'âge de 12 ans",
+    "L'aciclovir ou le docosanol, au choix"
+   ],
+   "bon": 1,
+   "expl": "L'aciclovir en crème s'utilise dès 6 ans ; le docosanol seulement à partir de 12 ans. Les deux se posent en couche fine, 5 fois par jour, dès les picotements."
+  },
+  {
+   "q": "Que faut-il éviter d'appliquer sur un bouton de fièvre ?",
+   "choix": [
+    "Un patch hydrocolloïde protecteur",
+    "Une crème antivirale en couche fine",
+    "Un film protecteur liquide dès 6 ans",
+    "De l'alcool ou un produit antiseptique"
+   ],
+   "bon": 3,
+   "expl": "Alcool et antiseptiques retardent la cicatrisation. Le panier utile : l'antiviral au plus tôt, une protection par patch ou film, et les consignes de contagion."
   }
  ],
  "sources": [
@@ -231,6 +299,10 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Herpès labial : conseils au comptoir (31/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/herpes-labial-conseils-au-comptoir"
   }
  ],
  "carte": {
