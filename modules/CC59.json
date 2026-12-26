@@ -1,8 +1,8 @@
 {
  "id": "CC59",
  "titre": "Acné et chute de cheveux",
- "duree": "12 min",
- "maj": "17/12/2026",
+ "duree": "13 min",
+ "maj": "26/12/2026",
  "objectifs": [
   "Construire la routine d'une acné légère et savoir ce qui se délivre sans ordonnance.",
   "Accompagner une ordonnance d'antiacnéiques : délais, irritation, soleil, grossesse, écarts de prise du zinc et des cyclines.",
@@ -217,7 +217,44 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Cheveux et acné : compléter le conseil",
+   "blocs": [
+    {
+     "ul": [
+      "Troisième médicament d'appoint sans ordonnance, à côté de la biotine et de la cystine B6 : le dexpanthénol en comprimés (Bépanthène 100 mg). Chute diffuse de l'adulte, 3 comprimés par jour pendant 6 semaines ; non remboursable ; à éviter pendant la grossesse et l'allaitement.",
+      "Compléments : vitamines B, zinc, sélénium, acides aminés soufrés, en cure de 3 mois. Aux marques déjà citées s'ajoutent Capileov et Ergycapil.",
+      "« Je les lave trop souvent » : non, le lavage fréquent ne fait pas tomber les cheveux.",
+      "Femme non ménopausée dont la chute s'accompagne de séborrhée, d'acné ou de cycles irréguliers : signes d'hyperandrogénie, avis médical.",
+      "Acné, traitements locaux de l'ordonnance (rétinoïde, peroxyde de benzoyle non rincé) : 30 minutes après le nettoyage, sans frotter, à distance du cou aussi. Au retour de vacances, ils se reprennent sans attendre.",
+      "Adolescent qui se rase : produits de rasage adaptés à la peau acnéique, non comédogènes comme le reste de la routine."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Dexpanthénol 100 mg en comprimés",
+       "q": "Chute diffuse de l'adulte, en appoint : 3 comprimés par jour pendant 6 semaines.",
+       "e": "Bépanthène 100 mg"
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément cheveux : vitamines B, zinc, sélénium, acides aminés soufrés",
+       "q": "Chute passagère : cure de 3 mois.",
+       "e": "Capileov, Ergycapil"
+      },
+      {
+       "t": "Classique",
+       "n": "Produits de rasage pour peau acnéique",
+       "q": "Non comédogènes, pour l'adolescent qui se rase.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Trois mois avant de juger : ni la peau ni les cheveux ne vont plus vite. »"
@@ -351,6 +388,28 @@
    ],
    "bon": 0,
    "expl": "La biotine perturbe certains dosages, à la hausse ou à la baisse. Le médecin ou le laboratoire peut demander de l'arrêter avant le prélèvement."
+  },
+  {
+   "q": "Chute diffuse de l'adulte : quel médicament d'appoint sans ordonnance s'ajoute à la biotine et à la cystine B6 ?",
+   "choix": [
+    "Le finastéride 1 mg en comprimés",
+    "Le dexpanthénol 100 mg en comprimés",
+    "Le gluconate de zinc 15 mg en gélules",
+    "La doxycycline 100 mg en comprimés"
+   ],
+   "bon": 1,
+   "expl": "Le dexpanthénol (Bépanthène 100 mg) se prend à raison de 3 comprimés par jour pendant 6 semaines. Le finastéride et la doxycycline sont sur ordonnance ; le zinc en gélules vise l'acné inflammatoire."
+  },
+  {
+   "q": "Un rétinoïde local est prescrit pour une acné. Quand l'appliquer ?",
+   "choix": [
+    "Le matin, juste avant la protection solaire",
+    "Le soir, sur peau encore humide, en massant",
+    "Matin et soir, en couche épaisse sur les boutons",
+    "Le soir, 30 minutes après le nettoyage, sans frotter"
+   ],
+   "bon": 3,
+   "expl": "Couche fine le soir, une demi-heure après le nettoyage, loin des yeux, de la bouche et du cou. Si la peau rougit fort au début, on espace les applications sans arrêter."
   }
  ],
  "sources": [
@@ -465,6 +524,18 @@
   {
    "nom": "Assurance maladie : prise en charge des perruques et accessoires capillaires",
    "url": "https://www.ameli.fr/assure/remboursements/rembourse/medicaments-vaccins-dispositifs-medicaux/remboursement-perruques"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Chute des cheveux : les conseils au comptoir (21/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/chute-des-cheveux-les-conseils-au-comptoir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Acné : accompagner les ados avec un plan d'attaque ciblé (28/10/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/acne-accompagner-les-ados-avec-un-plan-dattaque-cible"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Bépanthène 100 mg, comprimé",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64852941/extrait"
   }
  ],
  "carte": {

@@ -1,8 +1,8 @@
 {
  "id": "CC22",
  "titre": "La dermatite atopique",
- "duree": "8 min",
- "maj": "28/11/2026",
+ "duree": "9 min",
+ "maj": "26/12/2026",
  "objectifs": [
   "Comprendre l'ordonnance : dermocorticoïde, immunomodulateur, biothérapie.",
   "Lever la peur des corticoïdes.",
@@ -110,7 +110,35 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Corticophobie, psoriasis, vêtements : compléter le conseil",
+   "blocs": [
+    {
+     "cle": "À dire au parent qui craint la cortisone : « Cette crème éteint la poussée, elle ne guérit pas la maladie. Comptons ensemble les tubes utilisés. »"
+    },
+    {
+     "ul": [
+      "Eczéma ou psoriasis ? Dermatite atopique : peau très sèche, démangeaisons intenses, plaques rouges aux bords flous sur le visage, le cou et les plis, début souvent dès 3 mois. Psoriasis : plaques épaisses, nettes, à squames blanches, sur les coudes, les genoux, le cuir chevelu et le bas du dos, début à l'adolescence ou chez l'adulte jeune.",
+      "Psoriasis au comptoir : la même hydratation quotidienne, plus un kératoréducteur doux (urée faiblement dosée, acide salicylique) en crème, lotion ou shampooing pour décoller les squames.",
+      "Corticophobie, d'où vient-elle : idées reçues, confusion avec la cortisone par voie générale, maladie chronique mal comprise, discours contradictoires des soignants. Toute l'équipe tient donc le même discours.",
+      "La réponse en trois temps : écouter la peur sans la minimiser ; redire le rôle et les bénéfices de la crème ; donner un outil, le compte des tubes utilisés et un journal des poussées. L'hôpital propose aussi des séances d'éducation thérapeutique.",
+      "Vêtements, linge de toilette et literie : coton, lin ou soie. Pas de laine à même la peau (sous-pull en coton), pas de synthétique (la transpiration déclenche des poussées), coupes amples, étiquettes coupées. Aucun métal contre la peau (boutons, boucles, fermetures) : allergie au nickel.",
+      "Lessive : liquide, hypoallergénique, sans parfum ; machine peu chargée, double rinçage, adoucissant évité ou sans parfum. Vêtement neuf lavé avant d'être porté. Pas de séchage dehors par vent ou forte pollinisation."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Kératoréducteur doux : urée faiblement dosée ou acide salicylique",
+       "q": "Psoriasis, pas eczéma : crème, lotion ou shampooing pour décoller les squames, avec l'hydratation de tous les jours.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « La règle de la phalangette : ce qui tient sur la dernière phalange de l'index traite une surface grande comme deux mains. »"
@@ -229,6 +257,28 @@
    ],
    "bon": 1,
    "expl": "L'ANSM restreint les anti-JAK chez les 65 ans et plus, les fumeurs ou anciens fumeurs de longue date et les patients à risque cardiovasculaire ou de cancer."
+  },
+  {
+   "q": "Plaques épaisses, bien délimitées, à squames blanches, sur les coudes et les genoux d'un adulte jeune : à quoi penser ?",
+   "choix": [
+    "À une dermatite atopique en pleine poussée",
+    "À un eczéma de contact, allergie au nickel",
+    "À un psoriasis : hydrater, décoller les squames",
+    "À une mycose étendue, à traiter par antifongique"
+   ],
+   "bon": 2,
+   "expl": "La dermatite atopique donne des plaques aux bords flous, sur le visage, le cou et les plis, souvent dès 3 mois. Le psoriasis s'hydrate aussi chaque jour, avec un kératoréducteur doux (urée, acide salicylique) sur les squames."
+  },
+  {
+   "q": "Un parent craint la cortisone en crème pour l'eczéma de son bébé. Quel outil concret lui proposer ?",
+   "choix": [
+    "Compter les tubes utilisés, tenir un journal des poussées",
+    "Appliquer la crème un jour sur trois, par prudence",
+    "Remplacer la crème par l'émollient dès le premier mieux",
+    "Réserver la crème aux seules poussées très étendues"
+   ],
+   "bon": 0,
+   "expl": "On écoute la peur sans la minimiser, on redit que la crème éteint la poussée sans guérir la maladie, puis on donne un repère objectif : le nombre de tubes et le journal des poussées."
   }
  ],
  "sources": [
@@ -239,6 +289,18 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment distinguer la dermatite atopique du psoriasis ? (06/06/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/comment-distinguer-la-dermatite-atopique-du-psoriasis"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment se manifeste la corticophobie ? (29/06/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/comment-se-manifeste-la-corticophobie"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment choisir ses vêtements quand on a de l'eczéma ? (22/06/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/comment-choisir-ses-vetements-quand-on-a-de-leczema"
   }
  ],
  "carte": {
