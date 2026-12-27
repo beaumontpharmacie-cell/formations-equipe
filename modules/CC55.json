@@ -1,8 +1,8 @@
 {
  "id": "CC55",
  "titre": "Douleurs musculaires, entorse et lombalgie",
- "duree": "12 min",
- "maj": "13/12/2026",
+ "duree": "13 min",
+ "maj": "27/12/2026",
  "objectifs": [
   "Repérer l'entorse, le claquage ou le mal de dos qui ne relèvent pas du conseil.",
   "Choisir entre froid et chaud, repos et mouvement, selon la situation.",
@@ -158,7 +158,59 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Panier conseil et réponses aux objections",
+   "blocs": [
+    {
+     "cle": "Trois niveaux de panier : essentiel (l'antalgique ou le gel), confort (plus le chaud ou le froid selon le cas), complet (plus l'orthèse essayée au comptoir et le conseil de mouvement). À dire pour un lumbago : « Un antalgique contre la douleur, un patch chauffant pour détendre le muscle, et vous continuez à bouger. »"
+    },
+    {
+     "ul": [
+      "Courbatures après le sport : topique décontractant en massage, chaleur douce, étirements. Sportif régulier : friction tonique avant l'effort, massage lent après, avec patchs, bandes et manchons de récupération (Thuasne, Sigvaris, Cizeta).",
+      "Lumbago : paracétamol, puis ibuprofène si besoin, patch chauffant, gel de diclofénac, ceinture lombaire le temps de la crise. Entorse récente : froid, gel anti-inflammatoire, paracétamol, chevillère ou attelle essayée sur place. À dire : « Elle ne sert que portée : je vous la fais essayer. »",
+      "Contusion : froid sur un linge, puis arnica ou Hemoclar, sans massage appuyé.",
+      "Patch chauffant, à ajouter aux consignes : ni pendant le sommeil ni sous un vêtement serré, risque de brûlure ; avis médical d'abord en cas de trouble de la sensibilité ou de la circulation. Autres marques : Emplâtre Saint-Bernard, Myocalm.",
+      "Allergie à l'aspirine : écarter aussi le saule et la reine-des-prés, qui apportent des salicylés.",
+      "« Le gel ne marche pas » : rappeler les 2 à 3 massages quotidiens, y associer un antalgique, et de la chaleur à distance de l'application. « Je préfère rester couché » : l'alitement entretient la douleur, on bouge doucement. « Je prends déjà un anti-inflammatoire » : pas de second par la bouche ; paracétamol et gel local restent possibles, pas l'emplâtre (voir les pièges)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Matériel",
+       "n": "Poche chaude de gel ou d'argile",
+       "q": "Tension musculaire simple. Réchauffée, posée sur un tissu, jamais en même temps qu'un topique.",
+       "e": "Argicalm, Actipoche, TheraPearl, Nexcare ColdHot"
+      },
+      {
+       "t": "Classique",
+       "n": "Baume à l'acide salicylique",
+       "q": "Douleur musculaire ou tendineuse dès 7 ans : massage 2 à 3 fois par jour. Pas en cas d'allergie aux salicylés, ni pendant la grossesse, ni chez l'enfant aux antécédents de convulsions.",
+       "e": "Baume Algésal"
+      },
+      {
+       "t": "Classique",
+       "n": "Acide salicylique en solution",
+       "q": "Contracture, dès 7 ans : en friction ou dilué. Pas en cas d'antécédent de convulsions.",
+       "e": "Synthol"
+      },
+      {
+       "t": "Classique",
+       "n": "Sulfate de magnésium et lidocaïne en gel",
+       "q": "Contusion, à partir de 15 ans.",
+       "e": "Osmogel"
+      },
+      {
+       "t": "Naturel",
+       "n": "Arnica en crème ou en gel, autres marques",
+       "q": "Pas sur une peau lésée ; prudence en cas d'allergie aux astéracées (camomille, pissenlit).",
+       "e": "Arnicrème, VoltaNatura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Un coup ou une entorse, c'est du froid. Un dos bloqué, c'est du chaud et du mouvement. »"
@@ -292,6 +344,28 @@
    ],
    "bon": 2,
    "expl": "Les fluoroquinolones exposent à la tendinite et à la rupture de tendon. Aux premiers signes, le traitement s'arrête et le patient consulte."
+  },
+  {
+   "q": "Patch chauffant pour un lumbago : quelle consigne donner pour la nuit ?",
+   "choix": [
+    "Le garder en dormant pour prolonger l'effet",
+    "Le poser sur le gel pour renforcer l'action",
+    "Le retirer avant de dormir, risque de brûlure",
+    "Le serrer sous une ceinture bien ajustée"
+   ],
+   "bon": 2,
+   "expl": "Ni port pendant le sommeil ni vêtement serré par-dessus : la chaleur prolongée ou comprimée peut brûler. Le patch ne se pose pas non plus sur un topique."
+  },
+  {
+   "q": "Un patient allergique à l'aspirine veut un produit « naturel » pour ses courbatures. Que faut-il écarter ?",
+   "choix": [
+    "Les poches chaudes de gel ou d'argile",
+    "Les manchons de compression de récupération",
+    "Les crèmes à l'arnica sur une peau intacte",
+    "Les produits au saule ou à la reine-des-prés"
+   ],
+   "bon": 3,
+   "expl": "Saule et reine-des-prés apportent des salicylés, comme les baumes révulsifs et la gaulthérie. L'arnica expose à une autre allergie, celle des astéracées."
   }
  ],
  "sources": [
@@ -390,6 +464,14 @@
   {
    "nom": "Base de données publique des médicaments : Atépadène 30 mg",
    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60453083/extrait"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Douleurs musculaires à l'officine : quels produits et conseils ? (01/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/douleurs-musculaires-a-lofficine-quels-produits-et-conseils"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Algésal Baume, crème",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65716467/extrait"
   }
  ],
  "carte": {

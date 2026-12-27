@@ -1,8 +1,8 @@
 {
  "id": "CC56",
  "titre": "Les troubles du sommeil",
- "duree": "11 min",
- "maj": "14/12/2026",
+ "duree": "12 min",
+ "maj": "27/12/2026",
  "objectifs": [
   "Repérer derrière une plainte de sommeil l'insomnie chronique, l'apnée et les jambes sans repos.",
   "Conseiller la doxylamine, les plantes ou la mélatonine avec le bon âge, la bonne dose et une date de fin.",
@@ -157,7 +157,52 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Panier conseil et réponses aux objections",
+   "blocs": [
+    {
+     "cle": "Trois niveaux de panier : essentiel (le produit du soir), confort (plus la tisane et les repères d'hygiène), complet (plus les accessoires de sommeil et un point à 5 jours). À dire : « Le produit vous aide à passer la semaine ; les habitudes du soir font la différence. Je vous donne les deux. »"
+    },
+    {
+     "ul": [
+      "Nuit difficile ponctuelle, adulte de moins de 65 ans : doxylamine 5 jours ou mélatonine, avec une tisane de mélisse ou de passiflore. Personne âgée : plantes ou mélatonine plutôt que doxylamine, après lecture des traitements. Grossesse : ni plantes ni huiles essentielles, les repères d'hygiène seulement.",
+      "Terrain stressé : plantes calmantes (valériane, eschscholtzia, passiflore, houblon, mélisse) ou lavande en capsule, sur 2 à 4 semaines. À dire : « Cela agit doucement, comptez quelques jours. »",
+      "Décalage horaire : mélatonine une heure avant le coucher, à l'heure du pays d'arrivée, 3 à 4 jours après un vol vers l'est ; masque, bouchons d'oreilles, lumière le matin.",
+      "À chercher aussi à l'historique : corticoïde ou antiparkinsonien récent. Doxylamine : pas avec un autre anticholinergique ni un antihypertenseur. Mélatonine : interactions aussi avec l'aspirine et les œstroprogestatifs. Huiles essentielles par la bouche : pas avant 12 ans.",
+      "« La mélatonine ne marche pas » : vérifier l'heure de prise, la dose et les écrans du soir, puis proposer une plante ou la doxylamine ponctuelle. « Je veux un vrai somnifère » : rien sans ordonnance, et la doxylamine s'arrête à 5 jours. « Je dors mal depuis longtemps » : le produit de comptoir ne suffit plus ; on travaille les habitudes et on parle du médecin et de la TCC."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Lavande en capsule (80 mg)",
+       "q": "Sommeil troublé par l'anxiété, dès 12 ans.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium, L-théanine, GABA, alpha-casozépine",
+       "q": "Stress, détente, en plus d'une plante. Efficacité incertaine : le dire. Ni chez l'enfant ni chez la femme enceinte.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "CBD",
+       "q": "Adulte seulement. Vérifier d'abord : antiépileptique, warfarine, hormone thyroïdienne, immunosuppresseur, digoxine.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Masque de nuit et bouchons d'oreilles",
+       "q": "Terrain stressé, voyage avec décalage horaire.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Le sommeil se règle le matin : même heure de lever tous les jours, et de la lumière. »"
@@ -291,6 +336,28 @@
    ],
    "bon": 3,
    "expl": "La TCC, en général 6 séances. Les benzodiazépines et apparentés ne sont pas indiqués dans l'insomnie chronique."
+  },
+  {
+   "q": "Mélatonine après un vol vers l'est : comment la prendre ?",
+   "choix": [
+    "Au réveil, à l'heure du pays de départ, 10 jours",
+    "Une heure avant le coucher, heure d'arrivée, 3 à 4 jours",
+    "À chaque réveil nocturne, heure d'arrivée, 1 semaine",
+    "Avant le dîner, à l'heure du pays de départ, 15 jours"
+   ],
+   "bon": 1,
+   "expl": "Elle se cale sur l'heure du pays d'arrivée, une heure avant le coucher, pendant 3 à 4 jours. Masque, bouchons d'oreilles et lumière du matin complètent le panier."
+  },
+  {
+   "q": "Que dire en conseillant du GABA, de la L-théanine ou de l'alpha-casozépine ?",
+   "choix": [
+    "Que leur efficacité reste incertaine",
+    "Qu'ils agissent dès le premier soir",
+    "Qu'ils conviennent à l'enfant stressé",
+    "Qu'ils remplacent bien la doxylamine"
+   ],
+   "bon": 0,
+   "expl": "Ces compléments du stress se proposent en plus d'une plante, en annonçant une efficacité incertaine. Ils ne se conseillent ni à l'enfant ni à la femme enceinte."
   }
  ],
  "sources": [
@@ -365,6 +432,10 @@
   {
    "nom": "Base de données publique des médicaments : Circadin 2 mg, comprimé à libération prolongée",
    "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68578854/extrait"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Troubles du sommeil : quelle prise en charge au comptoir ? (16/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/troubles-du-sommeil-quelle-prise-en-charge-au-comptoir"
   }
  ],
  "carte": {
