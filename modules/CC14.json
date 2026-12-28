@@ -1,8 +1,8 @@
 {
  "id": "CC14",
  "titre": "L'arthrose",
- "duree": "14 min",
- "maj": "28/11/2026",
+ "duree": "15 min",
+ "maj": "28/12/2026",
  "objectifs": [
   "Distinguer une poussée d'arthrose de ce qui doit être orienté.",
   "Choisir l'antalgique de conseil selon le terrain.",
@@ -244,7 +244,53 @@
    ]
   },
   {
-   "titre": "7. Le conseil d'expert",
+   "titre": "7. Compléter le panier et répondre à « j'économise mon genou »",
+   "blocs": [
+    {
+     "cle": "« J'évite de marcher pour économiser mon genou » : à contredire. Pour la HAS (2022), l'activité physique adaptée est le premier traitement de l'arthrose, avant les médicaments, et elle n'abîme pas l'articulation."
+    },
+    {
+     "ul": [
+      "Avant de reprendre : avis médical pour adapter l'effort, car obésité, diabète et maladie coronaire accompagnent souvent l'arthrose. Le médecin peut prescrire l'activité physique.",
+      "Chiffres à donner : quand elle fait mal, l'arthrose gêne la mobilité de 8 patients sur 10 ; un quart est limité dans ses gestes de tous les jours.",
+      "Poussée d'un rhumatisme connu : repos relatif de l'articulation et froid en attendant la consultation. Raideur chronique : chaleur.",
+      "Anti-inflammatoire local : seul le diclofénac a l'indication arthrose, en gel ou en emplâtre (Flector Tissugel EP). Un seul à la fois : gel et patch ne se cumulent pas.",
+      "Gel d'ibuprofène : dès 15 ans, 3 applications par jour au plus. Ibuprofène par la bouche : dose la plus faible, 5 jours au plus.",
+      "Huiles essentielles en massage : en général pas avant 7 ans, ni pendant la grossesse ou l'allaitement, ni chez l'épileptique."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Gel d'ibuprofène",
+       "q": "Autre anti-inflammatoire local de conseil, dès 15 ans. Pas sur une peau lésée, ni à partir du 6e mois de grossesse.",
+       "e": "Cliptol, Advilmed gel"
+      },
+      {
+       "t": "Matériel",
+       "n": "Poche chaude en gel ou en argile, patch chauffant",
+       "q": "Raideur chronique. Pas sur une articulation gonflée et chaude : là, du froid.",
+       "e": "Argicalm, TheraPearl ; Emplâtre Saint-Bernard"
+      },
+      {
+       "t": "Naturel",
+       "n": "Curcuma associé à la pipérine, boswellia",
+       "q": "Curcuma : surtout étudié dans l'arthrose du genou ; pas en cas de maladie des voies biliaires, prudence sous anticoagulant.",
+       "e": "Vegedol"
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément à base de glucosamine ou de chondroïtine",
+       "q": "En cure de fond, après lecture de la formule (doses : voir la section 5).",
+       "e": "Artrobiol, Ergycartil"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "8. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Un genou qui bouge s'abîme moins vite : la marche fait partie du traitement. »"
@@ -363,6 +409,28 @@
    ],
    "bon": 2,
    "expl": "Le saule et la reine-des-prés : pas en cas d'allergie à l'aspirine, pas avec un anti-inflammatoire, pas sous anticoagulant pour le saule."
+  },
+  {
+   "q": "Une patiente de 80 ans évite de marcher pour « économiser » ses genoux arthrosiques. Que répondre ?",
+   "choix": [
+    "Le repos protège le cartilage : elle a raison de limiter la marche",
+    "Marcher seulement après trois mois de cure de chondroïtine",
+    "Attendre une infiltration avant de reprendre toute activité",
+    "L'activité physique adaptée est le premier traitement de l'arthrose"
+   ],
+   "bon": 3,
+   "expl": "Pour la HAS, l'activité adaptée passe avant les médicaments et n'abîme pas l'articulation. Un avis médical aide à la doser."
+  },
+  {
+   "q": "Un patient met un gel de diclofénac sur son genou et veut y ajouter un emplâtre anti-inflammatoire. Conduite ?",
+   "choix": [
+    "Refuser : gel et patch ne se cumulent pas",
+    "Accepter : le gel le jour, l'emplâtre la nuit",
+    "Accepter, en espaçant les deux de 2 heures",
+    "Refuser, sauf si la douleur dure depuis 5 jours"
+   ],
+   "bon": 0,
+   "expl": "Un seul anti-inflammatoire local à la fois. Si le gel ne suffit pas, on y associe du paracétamol ou du froid."
   }
  ],
  "sources": [
@@ -373,6 +441,22 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Douleurs articulaires : comment les soigner ? (20/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/douleurs-articulaires-comment-les-soigner"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'exercice physique est-il recommandé en cas de gonarthrose ? (13/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/lexercice-physique-est-il-recommande-en-cas-de-gonarthrose"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Cliptol, gel",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/67342541/extrait"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Advilmed 5 %, gel",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69955824/extrait"
   }
  ],
  "carte": {
