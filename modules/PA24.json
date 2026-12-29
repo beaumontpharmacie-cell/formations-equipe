@@ -1,0 +1,267 @@
+{
+ "id": "PA24",
+ "titre": "Mémoire, concentration et examens au naturel",
+ "duree": "11 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant ginseng, ginkgo ou L-tyrosine.",
+  "Choisir selon le profil : étudiant surchargé, adulte fatigué, personne âgée.",
+  "Donner la dose, le moment de prise et la durée d'essai.",
+  "Repérer les risques de saignement et les interactions.",
+  "Annoncer honnêtement ce que valent les preuves."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Ces produits sont en vente libre ou à l'officine, mais plusieurs ont des interactions sérieuses. Trois questions avant de choisir."
+    },
+    {
+     "ol": [
+      "L'âge et la situation : ginseng, ginkgo et L-tyrosine sont déconseillés avant 18 ans (ou chez l'enfant pour la tyrosine) et pendant la grossesse et l'allaitement. Le ginkgo est même contre-indiqué pendant la grossesse.",
+      "Les médicaments : ginkgo et saignement (anticoagulant, antiagrégant, AINS, aspirine), éfavirenz, épilepsie ; tyrosine et traitements dopaminergiques (antiparkinsoniens).",
+      "Le terrain : tyrosine déconseillée en cas de trouble thyroïdien, de trouble psychotique, et avec prudence si la tension est mal équilibrée."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Pas d'amélioration après 2 semaines de ginseng ou de poudre de ginkgo.",
+      "Troubles de mémoire chez une personne âgée, ou aggravation : le diagnostic ne se fait pas au comptoir.",
+      "Intervention chirurgicale prévue : arrêt du ginkgo 3 à 4 jours avant.",
+      "Antécédent d'épilepsie : le ginkgo peut favoriser les crises. Pour la fatigue et le stress plus généralement, voir PA01 et PA02."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : âge, médicaments, terrain."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quelle plante pour quel profil",
+   "blocs": [
+    {
+     "ul": [
+      "Surcharge mentale, période d'examens, stress cognitif : L-tyrosine, le matin ou à midi.",
+      "Fatigue physique et intellectuelle, convalescence, surmenage : ginseng, adaptogène traditionnel.",
+      "Personne âgée avec déclin cognitif lié à l'âge : extrait standardisé de ginkgo, après avis du médecin.",
+      "Jambes lourdes, extrémités froides : poudre de feuille de ginkgo (voir aussi CC12)."
+     ]
+    },
+    {
+     "alerte": "Ce que disent les preuves",
+     "ul": [
+      "Ginseng : de nombreuses études mais de faible qualité méthodologique ; l'indication repose sur l'usage traditionnel.",
+      "Ginkgo : résultats modestes face au placebo, spécialités déremboursées ; sur les troubles de mémoire bénins des moins de 50 ans, l'efficacité n'est pas établie.",
+      "L-tyrosine : plusieurs études positives en surcharge cognitive, à consolider, aucune allégation. Aucun gain démontré chez le sportif.",
+      "À dire au patient : un essai limité dans le temps, pas une promesse de réussite à l'examen."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses et durée d'essai",
+   "blocs": [
+    {
+     "ul": [
+      "Ginseng blanc : poudre de 600 à 2 000 mg par jour, ou extrait sec à 4 % de ginsénosides de 40 à 200 mg par jour. Ginseng rouge : poudre de 600 à 1 200 mg, ou extrait sec de 360 à 500 mg par jour. Matin et midi, pendant 3 mois au plus.",
+      "Ginkgo, extrait standardisé : 120 à 240 mg par jour, pendant au moins 8 semaines ; réévaluation médicale si rien n'a changé au bout de 3 mois. Avec la poudre de feuille, compter 750 mg quotidiens, répartis en 2 à 3 prises. La tisane ne convient pas, les actifs se dissolvent mal dans l'eau.",
+      "L-tyrosine : de 250 mg à 1,5 g par jour, répartis sur 1 ou 2 prises, le matin ou à midi puisqu'elle stimule un peu, à distance des repas riches en protéines. Cure d'au moins 2 semaines, renouvelable."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "L-tyrosine seule, ou associée à rhodiole, ginseng, théanine ou magnésium",
+       "q": "Examens et surcharge mentale : adulte seulement, le matin ou à midi, loin des repas protéinés.",
+       "e": "Unibiane Tyrosine, DynaRegul, D-Stress Focus"
+      },
+      {
+       "t": "Naturel",
+       "n": "Extrait de ginseng dosé (blanc ou rouge)",
+       "q": "Fatigue de surmenage : prise matin ou midi, pas plus de 3 mois.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Extrait standardisé de ginkgo en spécialité pharmaceutique",
+       "q": "Mieux dosé que la plupart des compléments ; traitement long, au moins 8 semaines.",
+       "e": "Tanakan, Ginkogink, Vitalogink"
+      },
+      {
+       "t": "Naturel",
+       "n": "Association stress et tonus (adaptogènes, vitamines B, magnésium)",
+       "q": "Un seul produit multi-actifs plutôt que plusieurs compléments cumulés.",
+       "e": "Ergystress activ, Dynabiane Start"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Ginkgo et saignement : il s'additionne avec anticoagulants, antiagrégants, AINS, aspirine, et avec d'autres plantes fluidifiantes (saule, ginseng, curcuma). Voir CC46.",
+      "Insomnie : ginseng et tyrosine stimulent, pas de prise le soir.",
+      "Compléments moins dosés et de qualité inégale que les spécialités à base de ginkgo.",
+      "Cumul de compléments antioxydants ou stimulants de marques différentes : on regarde les compositions.",
+      "Réactions d'hypersensibilité (urticaire avec le ginseng, gonflement avec le ginkgo) : arrêt immédiat."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Cette plante se prend le matin, pendant une durée limitée, et on arrête si rien ne change. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Vérifier les médicaments avant le ginkgo : le saignement est le risque principal.",
+      "Fixer d'emblée l'heure de prise et la durée d'essai.",
+      "Préférer une spécialité dosée à un complément mal standardisé."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un étudiant adulte, surchargé avant ses examens, demande quelque chose pour se concentrer. Il ne prend aucun traitement.",
+   "reponse": "La L-tyrosine correspond à la surcharge cognitive : de 250 mg à 1,5 g par jour, répartis sur 1 ou 2 prises, au réveil ou à midi, loin des repas riches en protéines, pendant au moins 2 semaines. Pas d'allégation : on annonce un essai, pas un résultat garanti."
+  },
+  {
+   "situation": "Un patient sous anticoagulant demande du ginkgo pour sa mémoire.",
+   "reponse": "Le saignement est le risque principal : avis du médecin avant toute délivrance. Sans accord, on ne propose pas le ginkgo, ni d'autres plantes fluidifiantes comme le ginseng."
+  },
+  {
+   "situation": "Une cliente fatiguée après une longue maladie veut du ginseng.",
+   "reponse": "Il est indiqué en convalescence : extrait de ginseng rouge de 360 à 500 mg par jour, le matin ou à midi, pendant 3 mois au plus. Avis médical si la fatigue dure plus de 2 semaines, et pas de ginseng en cas de grossesse ou d'allaitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À quel moment de la journée prend-on le ginseng ?",
+   "choix": [
+    "Au coucher, pour dormir",
+    "Le matin et/ou à midi",
+    "Uniquement pendant les repas du soir",
+    "À toute heure, sans précaution"
+   ],
+   "bon": 1,
+   "expl": "Le ginseng est stimulant : on privilégie le matin et le midi, pour 3 mois au plus."
+  },
+  {
+   "q": "Quel est le principal risque du ginkgo avec un anticoagulant ?",
+   "choix": [
+    "Une baisse de la tension",
+    "Une somnolence importante",
+    "Un risque accru de saignement",
+    "Une photosensibilité"
+   ],
+   "bon": 2,
+   "expl": "Le ginkgo augmente le risque de saignement avec anticoagulants, antiagrégants, AINS et aspirine."
+  },
+  {
+   "q": "Combien de temps avant une chirurgie arrête-t-on le ginkgo ?",
+   "choix": [
+    "3 à 4 jours",
+    "2 mois",
+    "Le jour même seulement",
+    "Il n'est pas nécessaire de l'arrêter"
+   ],
+   "bon": 0,
+   "expl": "Il faut interrompre la prise 3 à 4 jours avant une intervention."
+  },
+  {
+   "q": "Quelle dose d'extrait standardisé de ginkgo est habituelle ?",
+   "choix": [
+    "10 à 20 mg par jour",
+    "1 à 2 g par jour",
+    "120 à 240 mg par jour",
+    "600 à 900 mg par jour"
+   ],
+   "bon": 2,
+   "expl": "De 120 à 240 mg par jour d'extrait standardisé, pendant au moins 8 semaines."
+  },
+  {
+   "q": "Pourquoi la tisane de ginkgo ne convient-elle pas ?",
+   "choix": [
+    "Elle est trop amère pour être bue",
+    "Elle contient trop de caféine",
+    "Elle est réservée aux enfants",
+    "Ses actifs se dissolvent mal dans l'eau"
+   ],
+   "bon": 3,
+   "expl": "La faible solubilité des constituants actifs rend la tisane inappropriée."
+  },
+  {
+   "q": "Quelle est la dose de L-tyrosine généralement proposée ?",
+   "choix": [
+    "De 250 mg à 1,5 g par jour",
+    "De 5 à 10 g par jour",
+    "De 10 à 20 mg par jour",
+    "De 3 à 4 g en une prise"
+   ],
+   "bon": 0,
+   "expl": "Répartis sur 1 ou 2 prises matinales ou méridiennes, pendant au moins 2 semaines."
+  },
+  {
+   "q": "Pour quelle situation la L-tyrosine est-elle déconseillée ?",
+   "choix": [
+    "Une fatigue passagère",
+    "Un traitement dopaminergique antiparkinsonien",
+    "Une période d'examens",
+    "Un régime pauvre en viande"
+   ],
+   "bon": 1,
+   "expl": "Elle est déconseillée avec les traitements dopaminergiques, en cas de dysthyroïdie, de trouble psychotique, chez l'enfant et la femme enceinte ou allaitante."
+  },
+  {
+   "q": "Que dit-on au patient sur les preuves du ginseng ?",
+   "choix": [
+    "Elles sont démontrées par des études solides",
+    "L'usage repose sur la tradition, les études étant de faible qualité",
+    "Il est prouvé qu'il remplace un traitement",
+    "Il n'existe aucune étude à son sujet"
+   ],
+   "bon": 1,
+   "expl": "De nombreuses études existent mais leur qualité méthodologique est faible, l'indication repose donc sur l'usage traditionnel."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Le ginseng traite la fatigue à la racine (23/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-ginseng-traite-la-fatigue-a-la-racine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Phytothérapie, zoom sur le ginkgo biloba (30/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/phytotherapie-zoom-sur-le-ginkgo-biloba"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le ginkgo biloba (30/08/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-ginkgo-biloba"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Stress, que vaut la L-tyrosine ? (07/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/stress-que-vaut-la-l-tyrosine"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Mémoire, concentration et examens au naturel",
+  "a_retenir": "Trois questions avant de choisir : âge, médicaments, terrain. | Ginkgo : risque de saignement, arrêt 3 à 4 jours avant une chirurgie ; ginseng et L-tyrosine le matin ou à midi. | Un essai à durée limitée, sans promesse, avec avis médical si rien ne change.",
+  "orienter": "Orienter vers le médecin sous anticoagulant, en cas de troubles de mémoire chez la personne âgée ou sans amélioration après 2 semaines.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

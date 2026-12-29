@@ -1,0 +1,275 @@
+{
+ "id": "PA25",
+ "titre": "Allergies saisonnières et rhume des foins au naturel",
+ "duree": "10 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller une plante ou une huile essentielle antiallergique.",
+  "Choisir entre plantain, camomille matricaire et huile essentielle de matricaire.",
+  "Donner la dose et la durée pour la tisane et le collyre.",
+  "Repérer le bon flacon d'huile essentielle de matricaire.",
+  "Savoir répondre à la question de la désensibilisation."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "La phytothérapie accompagne l'allergie légère ; elle ne remplace pas le traitement d'un patient mal contrôlé. Trois questions avant de choisir."
+    },
+    {
+     "ol": [
+      "Les allergies connues : la camomille matricaire et la romaine sont à éviter si le patient est allergique à la plante ou à une autre astéracée. Le pollen de plantain est lui-même impliqué dans des allergies saisonnières.",
+      "L'âge et la situation : camomille romaine déconseillée pendant la grossesse et avant 12 ans. L'huile essentielle de matricaire est contre-indiquée chez la femme enceinte ou allaitante, le nourrisson de moins de 30 mois et l'épileptique, déconseillée chez l'asthmatique.",
+      "L'intensité des symptômes : symptômes modérés à sévères, insuffisamment contrôlés par les traitements, ou intolérance aux traitements nasaux (corticoïdes notamment) : consultation et possible désensibilisation."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Symptômes modérés à sévères ou mal contrôlés malgré le traitement habituel.",
+      "Asthme associé : l'huile essentielle de matricaire est déconseillée.",
+      "Patient qui demande une désensibilisation : elle suppose un bilan allergologique (prick tests ou dosage d'IgE spécifiques). Pour le traitement habituel de la rhinite, voir CC53."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : astéracées, grossesse ou âge, intensité des symptômes."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quelle option pour quel profil",
+   "blocs": [
+    {
+     "ul": [
+      "Rhinite ou conjonctivite saisonnière légère, adulte : tisane de plantain, en complément du traitement.",
+      "Yeux irrités et gênés : collyre au plantain.",
+      "Allergie respiratoire ou cutanée tenace chez un adulte sans asthme : huile essentielle de matricaire, par voie orale pour le rhume des foins.",
+      "Jeune enfant avec gêne légère : tisane de camomille matricaire, tolérée dès 6 mois, aux doses de son âge.",
+      "Peau irritée ou piqûre d'insecte : plantain en usage externe."
+     ]
+    },
+    {
+     "alerte": "Ce que disent les preuves",
+     "ul": [
+      "Plantain : propriétés anti-inflammatoires modérées, usage traditionnel.",
+      "Huile essentielle de matricaire : considérée comme l'antiallergique de référence en aromathérapie, mais aucune équivalente exacte : l'achillée et la tanaisie ressemblent par leur chamazulène, pas par leur α-bisabolol.",
+      "Photothérapie intranasale : efficacité modeste, souvent insuffisante seule, preuves jugées insuffisantes pour la recommander ; peu contraignante."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses, durée et bon flacon",
+   "blocs": [
+    {
+     "ul": [
+      "Tisane de plantain : 2 à 4 g de feuilles infusées 10 minutes pour une tasse de 150 mL, 2 à 3 fois par jour. Préférer la plante fraîche ou ses extraits à la poudre sèche, car les iridoïdes se dégradent au séchage.",
+      "Collyre au plantain : une ou deux gouttes dans chaque œil, de deux à quatre applications quotidiennes.",
+      "Camomille matricaire adulte : 1,5 à 4 g de capitules par tasse de 150 mL, infusés 10 minutes, 3 à 4 fois par jour. Enfant, 2 à 4 fois par jour : 0,5 à 1 g de 6 à 24 mois, 1 à 1,5 g de 2 à 6 ans, 1,5 à 3 g de 6 à 12 ans.",
+      "Camomille romaine : 1 à 4 g par tasse, 3 fois par jour, un capitule par tasse au maximum (amère).",
+      "Huile essentielle de matricaire : l'article ne chiffre pas de dose, on ne l'invente pas ; voie orale à éviter avant 7 ans, voie cutanée ou diffusion à partir de 30 mois, test cutané sur peau réactive."
+     ]
+    },
+    {
+     "p": "Cinq points à lire sur le flacon d'huile essentielle de matricaire : nom commun (matricaire ou camomille allemande), nom latin Chamomilla recutita, origine, chémotype α-bisabolol et chamazulène, organe producteur (capitules floraux). Des lots à oxyde d'α-bisabolol, moins qualitatifs, circulent. Demander le bulletin d'analyse au fournisseur."
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de matricaire (camomille allemande), chémotype α-bisabolol et chamazulène",
+       "q": "Rhume des foins et peaux allergiques ; vérifier le nom latin et le chémotype, contre-indiquée en cas de grossesse.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane ou extrait de feuille de plantain lancéolé",
+       "q": "Allergie saisonnière légère ; plante fraîche ou extrait plutôt que poudre sèche.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Collyre au plantain",
+       "q": "Yeux irrités par les pollens : une ou deux gouttes dans chaque œil, quelques applications par jour.",
+       "e": "Sensivision"
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane de camomille matricaire en sachets ou capitules",
+       "q": "Utilisable dès 6 mois aux doses de l'âge ; éviter en cas d'allergie aux astéracées.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Confondre matricaire (camomille allemande), camomille romaine et grande camomille : usages et contre-indications différents.",
+      "Proposer des camomilles à un patient allergique aux astéracées.",
+      "Huile essentielle de matricaire chez l'asthmatique : déconseillée.",
+      "Désensibilisation en avril : elle commence environ 4 mois avant la saison (2 mois au minimum) et court sur plusieurs saisons polliniques, avec une prise sublinguale quotidienne en saison. Trop tard pour cette année, mais on peut préparer la prochaine.",
+      "Allergènes à identifier d'abord : prick tests ou IgE, avec 1 ou 2 allergènes ciblés en cas de polysensibilisation."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La tisane et le collyre calment la saison ; seule la désensibilisation, commencée 4 mois avant, agit sur la cause. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander d'abord s'il y a une allergie aux astéracées ou un asthme.",
+      "Lire le nom latin et le chémotype avant de délivrer l'huile essentielle de matricaire.",
+      "Parler de la désensibilisation dès l'automne pour la saison suivante."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un adulte a les yeux qui piquent à chaque saison des pollens et veut quelque chose de doux.",
+   "reponse": "Collyre au plantain : une ou deux gouttes dans chaque œil, deux à quatre fois par jour, et tisane de plantain de 2 à 4 g, 2 à 3 fois par jour. Si les symptômes sont mal contrôlés, avis médical."
+  },
+  {
+   "situation": "Une mère demande une tisane pour son enfant de 2 ans qui éternue et a le nez qui coule au printemps.",
+   "reponse": "La camomille matricaire est possible dès 6 mois : de 2 à 6 ans, 1 à 1,5 g par prise, 2 à 4 fois par jour, sauf allergie aux astéracées. Pas de camomille romaine avant 12 ans."
+  },
+  {
+   "situation": "Une cliente asthmatique veut l'huile essentielle de matricaire pour son rhume des foins.",
+   "reponse": "Elle est déconseillée chez l'asthmatique. On la renvoie vers son médecin pour un traitement adapté, avec éventuellement une désensibilisation."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel est le chémotype recherché pour l'huile essentielle de matricaire ?",
+   "choix": [
+    "Linalol et acétate de linalyle",
+    "α-bisabolol et chamazulène",
+    "Camphre et cinéole",
+    "Menthol et carvone"
+   ],
+   "bon": 1,
+   "expl": "Seul ce chémotype garantit les propriétés recherchées ; les lots à oxyde d'α-bisabolol sont moins qualitatifs."
+  },
+  {
+   "q": "Chez qui l'huile essentielle de matricaire est-elle déconseillée ?",
+   "choix": [
+    "L'adulte sans antécédent",
+    "Le patient qui a une peau sèche",
+    "Le patient asthmatique",
+    "Le patient qui voyage"
+   ],
+   "bon": 2,
+   "expl": "Elle est déconseillée chez l'asthmatique, et contre-indiquée en cas de grossesse, d'allaitement, d'épilepsie et avant 30 mois."
+  },
+  {
+   "q": "À partir de quel âge propose-t-on une tisane de camomille matricaire ?",
+   "choix": [
+    "De 12 ans",
+    "De 18 ans",
+    "De 2 ans",
+    "De 6 mois"
+   ],
+   "bon": 3,
+   "expl": "Bien tolérée, elle s'emploie dès 6 mois, à doses adaptées (0,5 à 1 g de 6 à 24 mois)."
+  },
+  {
+   "q": "Quelle précaution vaut pour toutes les camomilles ?",
+   "choix": [
+    "Allergie à la plante ou aux autres astéracées",
+    "Interdiction chez le diabétique",
+    "Prise uniquement le soir",
+    "Association obligatoire avec un laxatif"
+   ],
+   "bon": 0,
+   "expl": "Elle est à éviter chez le patient allergique à la plante ou aux astéracées."
+  },
+  {
+   "q": "Quelle est la posologie du collyre au plantain ?",
+   "choix": [
+    "Une goutte par semaine",
+    "Dix gouttes par œil, une fois par jour",
+    "Une ou deux gouttes dans chaque œil, deux à quatre fois par jour",
+    "Un flacon entier par jour"
+   ],
+   "bon": 2,
+   "expl": "Une ou deux gouttes dans chaque œil, de deux à quatre applications quotidiennes."
+  },
+  {
+   "q": "Pourquoi préférer le plantain frais ou en extrait à la poudre sèche ?",
+   "choix": [
+    "La poudre est toxique",
+    "Les iridoïdes se dégradent au séchage",
+    "L'extrait est toujours moins cher",
+    "La poudre est interdite à la vente"
+   ],
+   "bon": 1,
+   "expl": "Les iridoïdes, actifs du plantain, sont sensibles et en partie dégradés par le séchage et la conservation."
+  },
+  {
+   "q": "Combien de temps avant la saison commence une désensibilisation ?",
+   "choix": [
+    "Le jour de l'apparition des symptômes",
+    "Environ 4 mois avant, au moins 2 mois",
+    "Environ 1 semaine avant",
+    "Pendant la saison, selon l'envie"
+   ],
+   "bon": 1,
+   "expl": "Elle se poursuit trois années consécutives, avec une prise quotidienne pendant la saison pollinique."
+  },
+  {
+   "q": "Que dire de la photothérapie intranasale ?",
+   "choix": [
+    "Elle guérit définitivement l'allergie",
+    "Elle est réservée à l'enfant de moins de 6 ans",
+    "Elle remplace les antihistaminiques",
+    "Son efficacité est modeste, elle est rarement suffisante seule"
+   ],
+   "bon": 3,
+   "expl": "Elle apporte un bénéfice modeste, bien toléré, et peut être associée aux autres traitements."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de matricaire, pour le rhume des foins et l'eczéma (25/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-matricaire-pour-le-rhume-des-foins-et-leczema"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les plantains (26/03/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-plantains"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les camomilles (19/01/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-camomilles"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : En avril, est-il trop tard pour débuter une désensibilisation ? (06/04/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/en-avril-est-il-trop-tard-pour-debuter-une-desensibilisation"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Rhinite allergique, l'apport modeste de la photothérapie intranasale (04/05/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/rhinite-allergique-lapport-modeste-de-la-phototherapie-intranasale"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Allergies saisonnières et rhume des foins au naturel",
+  "a_retenir": "Avant tout : allergie aux astéracées, asthme, grossesse, âge. | Plantain en tisane ou collyre, camomille matricaire dès 6 mois ; huile essentielle de matricaire seulement au bon chémotype. | La désensibilisation démarre environ 4 mois avant la saison et s'étale sur plusieurs années.",
+  "orienter": "Orienter vers le médecin si les symptômes sont modérés à sévères, mal contrôlés, ou en cas d'asthme.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
