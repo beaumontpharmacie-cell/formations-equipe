@@ -1,8 +1,8 @@
 {
  "id": "CC03",
  "titre": "La contraception hormonale régulière",
- "duree": "13 min",
- "maj": "28/11/2026",
+ "duree": "14 min",
+ "maj": "29/12/2026",
  "objectifs": [
   "Identifier le type de pilule pour appliquer le bon délai d'oubli.",
   "Gérer un oubli au comptoir, contraception d'urgence comprise.",
@@ -265,7 +265,47 @@
    ]
   },
   {
-   "titre": "9. Le conseil d'expert",
+   "titre": "9. Syndrome prémenstruel : panier conseil et pièges sous pilule",
+   "blocs": [
+    {
+     "cle": "La question qui le repère : « Ça revient chaque mois, quelques jours avant les règles, et ça cesse quand elles arrivent ? » C'est ce rythme qui le distingue d'une dépression."
+    },
+    {
+     "ul": [
+      "Signes, environ 5 jours avant les règles : seins tendus, ventre gonflé, prise de poids, maux de tête, acné, irritabilité, tristesse, anxiété. 20 à 40 % des femmes en âge d'avoir des enfants ; plus marqué à l'approche de la ménopause.",
+      "Consultation dès que la vie quotidienne en souffre, en urgence en cas d'idées noires. Forme sévère (trouble dysphorique prémenstruel, 5 à 7 % des femmes) : le médecin prescrit une pilule combinée en continu ou un antidépresseur (fluoxétine, sertraline), en seconde partie de cycle ou en continu.",
+      "Gattilier : la plante la mieux établie ici. Extrait sec, 20 mg par jour, tous les jours pendant 3 mois, règles comprises ; ou poudre de baies, 400 mg 2 fois par jour (usage traditionnel). Sans mieux après 3 mois : avis médical.",
+      "Gattilier, à écarter : avant 18 ans, grossesse, allaitement. Avis médical d'abord en cas de cancer hormonodépendant, d'antécédent hypophysaire (il peut masquer un prolactinome), de traitement par œstrogène (pilule combinée, patch et anneau compris), antiœstrogène, agoniste ou antagoniste de la dopamine.",
+      "À annoncer avec le gattilier : troubles digestifs, maux de tête, vertiges, cycles irréguliers, acné aggravée, éruption.",
+      "Panier à plusieurs rôles : gattilier en fond ; magnésium, vitamines B ou oméga 3 en complément ; safran, griffonia, tryptophane ou probiotiques possibles. Avant les règles : moins de sel, de café, de thé, d'alcool et de sucres rapides ; yoga, Pilates, cohérence cardiaque."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gattilier, extrait sec 20 mg",
+       "q": "Femme adulte : 1 comprimé par jour pendant 3 mois, sans pause pendant les règles. Sans ordonnance, non remboursé.",
+       "e": "Cyclodynon"
+      },
+      {
+       "t": "Naturel",
+       "n": "Magnésium, vitamines B, oméga 3",
+       "q": "Compléments possibles du syndrome prémenstruel, en plus du gattilier ou à sa place.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Safran, griffonia, tryptophane, probiotiques",
+       "q": "Autres compléments cités. Lire la formule : jamais de millepertuis chez une femme sous contraception hormonale.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "10. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Un oubli, ça se règle dans l'heure : appelez-nous avant de chercher sur internet. »"
@@ -384,6 +424,28 @@
    ],
    "bon": 1,
    "expl": "Dans les 4 heures, on reprend un comprimé. Au-delà de 4 heures, aucun effet."
+  },
+  {
+   "q": "Gattilier dans le syndrome prémenstruel : quelle dose d'extrait sec, et combien de temps ?",
+   "choix": [
+    "200 mg par jour, pendant 10 jours",
+    "20 mg, les seuls jours de règles",
+    "20 mg par jour, pendant 3 mois",
+    "2 mg par jour, pendant un an"
+   ],
+   "bon": 2,
+   "expl": "Un comprimé à 20 mg chaque jour, règles comprises, pendant 3 mois. Sans amélioration ensuite : avis médical."
+  },
+  {
+   "q": "À quelle patiente ne conseille-t-on pas le gattilier sans avis médical ?",
+   "choix": [
+    "Femme de 30 ans sans traitement, seins tendus avant les règles",
+    "Femme de 38 ans, ballonnée et irritable avant les règles",
+    "Femme de 25 ans qui prend déjà du magnésium",
+    "Femme de 45 ans sous antiœstrogène pour un cancer du sein"
+   ],
+   "bon": 3,
+   "expl": "Cancer hormonodépendant, antécédent hypophysaire, traitement par œstrogène, antiœstrogène ou dopaminergique : avis médical d'abord. Jamais avant 18 ans, ni pendant la grossesse ou l'allaitement."
   }
  ],
  "sources": [
@@ -394,6 +456,18 @@
   {
    "nom": "Résumés des caractéristiques des produits (base de données publique des médicaments)",
    "url": "https://base-donnees-publique.medicaments.gouv.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le syndrome prémenstruel, un mal trop méconnu (02/11/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/le-syndrome-premenstruel-un-mal-trop-meconnu"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Phytothérapie : le gattilier dans le syndrome prémenstruel (01/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/phytotherapie-le-gattilier-dans-le-syndrome-premenstruel"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Cyclodynon, comprimé pelliculé",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61635904/extrait"
   }
  ],
  "carte": {
