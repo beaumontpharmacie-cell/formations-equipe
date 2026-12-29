@@ -175,7 +175,7 @@
    "titre": "Phytothérapie et aromathérapie : enfant, femme enceinte, allaitement",
    "requete": "enfant|nourrisson|bebe|pediatri|grossesse|enceinte|allaitement|allaitante",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "reporté : moins de 3 articles depuis 2023"
   },
   {
    "slug": "cbd",
@@ -183,7 +183,7 @@
    "titre": "CBD et cannabidiol au comptoir",
    "requete": "\\bcbd\\b|cannabidiol|cannabis|chanvre",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA28, 29/12/2026)"
   },
   {
    "slug": "complements-etiquette",

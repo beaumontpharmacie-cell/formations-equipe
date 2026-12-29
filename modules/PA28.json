@@ -1,0 +1,292 @@
+{
+ "id": "PA28",
+ "titre": "CBD au comptoir : informer sans promettre",
+ "duree": "10 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Rappeler ce qui est légal et ce qui ne l'est pas pour le CBD en officine.",
+  "Repérer les patients à qui le CBD pose un problème : médicaments, foie, grossesse.",
+  "Dire honnêtement ce que valent les preuves pour le stress, le sommeil et la douleur.",
+  "Répondre à un sportif et à un jeune consommateur.",
+  "Savoir quels produits à base de chanvre peuvent être vendus et quand orienter."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller",
+   "blocs": [
+    {
+     "p": "Le CBD est en vente libre dans les magasins spécialisés, mais il agit sur le cerveau. Le patient le prend souvent comme une plante inoffensive : à vous de poser les bonnes questions avant toute délivrance."
+    },
+    {
+     "alerte": "Les points qui font renoncer ou orienter",
+     "ul": [
+      "Médicaments en cours : des interactions sont décrites avec les antiépileptiques, les anticoagulants (warfarine), les immunosuppresseurs, la méthadone, le lithium, le tamoxifène, la rifampicine, le kétoconazole et la caféine. Demandez le traitement complet.",
+      "Foie : une atteinte hépatique impose des précautions, voire une contre-indication ; des atteintes du foie ont été rapportées, plus rarement.",
+      "Grossesse et allaitement : des effets sur la reproduction ont été observés chez l'animal selon l'EFSA. Ne pas conseiller.",
+      "Épilepsie : le CBD existe sous forme de médicament encadré. Un produit de vente libre ne le remplace jamais ; en cas de rupture de ce médicament, le patient doit voir son médecin et non se tourner vers un produit de rayon.",
+      "Somnolence : fatigue et sédation sont les effets les plus fréquents ."
+     ]
+    },
+    {
+     "p": "Pour le sommeil et le stress en général, les plantes décrites dans le module Phytoaroma PA01 ont plus de recul : renvoyez-y plutôt que de partir sur le CBD."
+    },
+    {
+     "cle": "Trois questions : quels médicaments, quel foie, quelle attente."
+    }
+   ]
+  },
+  {
+   "titre": "2. Ce qui est permis et ce qui ne l'est pas",
+   "blocs": [
+    {
+     "p": "Le CBD de chanvre n'est pas classé comme stupéfiant en France tant que le produit ne dépasse pas 0,3 % de THC. Au-delà, c'est un stupéfiant. Le Conseil d'État a d'ailleurs annulé l'interdiction générale de vendre les fleurs et feuilles de chanvre à faible taux de THC."
+    },
+    {
+     "ul": [
+      "Voies d'usage courantes : orale (compléments, infusions, gélules de poudre), sublinguale (huiles), inhalée (e-liquide) et locale (pommade).",
+      "À l'officine, vous ne pouvez vendre que les produits de la liste de l'arrêté du 15 février 2002 modifié : cosmétiques, produits diététiques et compléments contenant graines, fleurs ou fibres de chanvre, et leurs dérivés comme les huiles.",
+      "Les produits de vente libre ne sont pas comparables aux médicaments de qualité pharmaceutique : teneur réelle et quantités consommées restent très difficiles à connaître."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Ce que valent les preuves",
+   "blocs": [
+    {
+     "p": "Reconnu : un médicament à base de CBD, réservé à certaines épilepsies sévères (syndromes de Lennox-Gastaut et de Dravet, sclérose tubéreuse de Bourneville), avec un bénéfice modeste sur la fréquence des crises mais réel sur l'agitation et la qualité de vie. Épidyolex est un traitement adjuvant ; pour la sclérose tubéreuse, il concerne les patients de 2 ans et plus."
+    },
+    {
+     "alerte": "Allégations bien-être",
+     "ul": [
+      "Pour le stress, l'anxiété, le sommeil et la douleur, les preuves manquent : les spécialistes parlent d'allégations purement spéculatives.",
+      "Un effet placebo important est observé avec cette molécule, nourri par son image naturelle et médiatique.",
+      "Idée reçue : soulager un sevrage du cannabis avec du CBD n'a qu'un faible fondement, car le THC agit sur d'autres récepteurs."
+     ]
+    },
+    {
+     "p": "Message utile : ce que le patient ressent peut être réel, mais il ne démontre pas une efficacité du produit."
+    }
+   ]
+  },
+  {
+   "titre": "4. Les profils qui reviennent",
+   "blocs": [
+    {
+     "ul": [
+      "Adulte de 55 à 75 ans, orienté bien-être : il prend plutôt le CBD par voie orale, parfois pour s'autotraiter. C'est le profil à interroger sur ses médicaments.",
+      "Jeune de 18 à 24 ans : il fume surtout le CBD, comme alternative au joint. Près d'un consommateur sur dix était mineur lors de la première prise.",
+      "Sportif en compétition : le CBD est autorisé, mais certaines huiles ou extraits peuvent contenir d'autres cannabinoïdes interdits. Conseillez de vérifier la composition précise.",
+      "Patient qui réclame plus de produit ou n'arrive pas à arrêter : le risque d'addiction n'est pas écarté, orientez vers le médecin ou l'addictovigilance."
+     ]
+    },
+    {
+     "p": "Le vapotage rend le CBD plus biodisponible. La combustion pourrait altérer le produit, voire produire du THC."
+    }
+   ]
+  },
+  {
+   "titre": "5. Les produits à base de chanvre autorisés",
+   "blocs": [
+    {
+     "p": "Proposez d'abord le type de produit, puis la marque si le patient en demande. Aucune dose n'est établie par les articles : n'en annoncez pas, renvoyez à l'étiquette et aux conseils du fabricant, en rappelant que les quantités réelles sont mal connues."
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Huile de chanvre sublinguale à teneur en THC contrôlée",
+       "q": "Vérifier la mention de moins de 0,3 % de THC ; rappeler l'absence de preuve pour le sommeil et le stress.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Infusion de chanvre ou tisane à base de feuilles",
+       "q": "Option douce pour qui veut une détente ; la sédation reste possible.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément alimentaire à base de chanvre en gélules de poudre",
+       "q": "Voie orale, la plus courante chez les plus de 55 ans ; interroger d'abord sur les médicaments.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Pommade ou baume au chanvre pour usage local",
+       "q": "Usage externe ; pas de promesse sur la douleur, les preuves manquent.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Les pièges",
+   "blocs": [
+    {
+     "ul": [
+      "Dire « c'est naturel donc sans danger » : le CBD agit sur plusieurs neuromédiateurs.",
+      "Oublier la caféine et les médicaments occasionnels dans les interactions.",
+      "Laisser croire qu'un produit de rayon équivaut à un médicament de qualité pharmaceutique.",
+      "Promettre un effet sur le stress, le sommeil ou la douleur sans preuve.",
+      "Négliger le sportif : la composition réelle de l'huile ou de l'extrait compte."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le CBD n'est pas un produit anodin : dites-moi vos médicaments avant d'en prendre. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander les médicaments, le foie et la grossesse avant de parler du produit.",
+      "Dire ce que valent les preuves sans casser la confiance du patient.",
+      "Vérifier la mention de THC sur l'étiquette et orienter dès qu'un traitement ou une dépendance est évoqué."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme âgé, sous anticoagulant, demande une huile de CBD pour mieux dormir.",
+   "reponse": "Les anticoagulants, en particulier la warfarine, figurent parmi les interactions décrites : ne pas délivrer sans avis du médecin. Rappeler que les preuves manquent pour le sommeil et proposer de voir son médecin."
+  },
+  {
+   "situation": "Un jeune sportif prépare une compétition et veut un extrait de CBD pour récupérer.",
+   "reponse": "Le CBD est autorisé aux sportifs en compétition, mais certaines huiles ou extraits peuvent contenir d'autres cannabinoïdes interdits. Il doit contrôler la composition, savoir que l'efficacité pour la récupération n'est pas démontrée, et que la somnolence est possible."
+  },
+  {
+   "situation": "Une mère dit que le médicament à base de CBD de son fils épileptique est en rupture et demande un produit de vente libre.",
+   "reponse": "Les produits de vente libre ne sont pas comparables aux médicaments de qualité pharmaceutique. Ne rien délivrer à la place, l'orienter vers le prescripteur le jour même."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "À partir de quel taux de THC un produit est-il considéré comme stupéfiant ?",
+   "choix": [
+    "Plus de 0,3 %",
+    "Plus de 3 %",
+    "Plus de 0,03 %",
+    "Plus de 30 %"
+   ],
+   "bon": 0,
+   "expl": "Au-delà de 0,3 % de THC, le produit est un stupéfiant. En dessous, le CBD de chanvre n'est pas classé comme tel."
+  },
+  {
+   "q": "Quels produits à base de chanvre le pharmacien peut-il vendre à l'officine ?",
+   "choix": [
+    "Tous les produits de CBD du marché",
+    "Uniquement ceux de la liste de l'arrêté de 2002 modifié",
+    "Seulement les e-liquides pour vapotage",
+    "Aucun, la vente est interdite en pharmacie"
+   ],
+   "bon": 1,
+   "expl": "Seuls les cosmétiques, produits diététiques et compléments de la liste de l'arrêté du 15 février 2002 modifié, contenant graines, fleurs ou fibres de chanvre et leurs dérivés."
+  },
+  {
+   "q": "Quel effet indésirable est le plus souvent rapporté avec le CBD ?",
+   "choix": [
+    "Fatigue et somnolence",
+    "Toux persistante",
+    "Chute de cheveux",
+    "Fièvre"
+   ],
+   "bon": 0,
+   "expl": "Fatigue et somnolence sont les plus fréquents. Des troubles digestifs et, plus rarement, des atteintes du foie sont aussi cités."
+  },
+  {
+   "q": "Pourquoi demander le traitement complet avant de délivrer du CBD ?",
+   "choix": [
+    "Pour connaître la mutuelle du patient",
+    "Parce qu'il interagit avec plusieurs médicaments",
+    "Parce qu'il n'agit qu'avec des médicaments",
+    "Pour vérifier l'âge du patient"
+   ],
+   "bon": 1,
+   "expl": "Des interactions sont décrites avec les antiépileptiques, anticoagulants, immunosuppresseurs, méthadone et d'autres, liées aux enzymes CYP2C19 et CYP3A4."
+  },
+  {
+   "q": "Que dire à un patient qui veut du CBD pour réduire son anxiété ?",
+   "choix": [
+    "C'est prouvé et sans risque",
+    "Les preuves manquent et un effet placebo existe",
+    "C'est inefficace dans tous les cas",
+    "Il vaut mieux le fumer pour mieux l'absorber"
+   ],
+   "bon": 1,
+   "expl": "Les allégations de bien-être sont jugées spéculatives et l'effet placebo est important ; on informe sans rejeter le ressenti du patient."
+  },
+  {
+   "q": "Quelle est la position du CBD pour un sportif en compétition ?",
+   "choix": [
+    "Interdit, comme tous les cannabinoïdes",
+    "Interdit sauf en pommade",
+    "Autorisé, mais vérifier qu'aucun autre cannabinoïde n'est présent",
+    "Autorisé sans aucune vérification"
+   ],
+   "bon": 2,
+   "expl": "Le CBD est autorisé, contrairement aux autres cannabinoïdes ; certains produits pouvant en contenir, il faut contrôler la composition."
+  },
+  {
+   "q": "Quelle voie rend le CBD le plus facilement biodisponible ?",
+   "choix": [
+    "La voie locale en pommade",
+    "La tisane",
+    "Le vapotage",
+    "La gélule de poudre"
+   ],
+   "bon": 2,
+   "expl": "Le vapotage est la voie qui rend le CBD le plus biodisponible ; la combustion pourrait altérer le produit voire produire du THC."
+  },
+  {
+   "q": "Quelle précaution pour une femme enceinte qui demande du CBD ?",
+   "choix": [
+    "Aucune, c'est un produit naturel",
+    "Diminuer simplement la dose",
+    "Ne pas le conseiller, des effets sur la reproduction existent chez l'animal",
+    "Le réserver au dernier trimestre"
+   ],
+   "bon": 2,
+   "expl": "L'EFSA a signalé des effets indésirables sur la reproduction chez l'animal : on ne conseille pas le CBD pendant la grossesse."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Cannabidiol : les précautions à connaître (25/05/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cannabidiol-les-precautions-a-connaitre"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : CBD : quels effets indésirables peut induire sa consommation ? (05/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cbd-quels-effets-indesirables-peut-induire-sa-consommation"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le CBD est-il inscrit sur la liste des produits dopants ? (12/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-cbd-est-il-inscrit-sur-la-liste-des-produits-dopants-2"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : CBD : quelle consommation en France ? (27/10/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cbd-quelle-consommation-en-france"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : CBD : la vente des fleurs et feuilles de chanvre est autorisée (02/01/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cbd-la-vente-des-fleurs-et-feuilles-de-chanvre-est-autorisee"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "CBD au comptoir",
+  "a_retenir": "Le CBD de chanvre n'est pas un stupéfiant sous 0,3 % de THC, mais il agit sur le cerveau et interagit avec de nombreux médicaments. | Pour le stress, le sommeil et la douleur, les preuves manquent et l'effet placebo est important. | Avant de délivrer : médicaments, foie, grossesse, et composition pour le sportif.",
+  "orienter": "Orienter vers le médecin en cas de traitement à risque, d'épilepsie, de grossesse ou de difficulté à arrêter.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
