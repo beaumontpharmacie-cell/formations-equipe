@@ -1,0 +1,283 @@
+{
+ "id": "PA22",
+ "titre": "Poids et minceur au naturel : coupe-faim, caféine et drainage",
+ "duree": "11 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant de conseiller un produit minceur.",
+  "Choisir entre coupe-faim, plante à caféine et tisane drainante selon le profil.",
+  "Donner la dose, le moment de prise et la quantité d'eau pour konjac et fucus.",
+  "Repérer les pièges : iode, caféine cumulée, substance suspendue.",
+  "Annoncer honnêtement ce qu'une plante peut et ne peut pas faire."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : trois vérifications",
+   "blocs": [
+    {
+     "p": "Aucune plante ne fait maigrir à elle seule : elle accompagne un régime et une hygiène de vie. Trois questions avant de proposer un produit."
+    },
+    {
+     "ol": [
+      "La thyroïde : le fucus apporte de l'iode, il est contre-indiqué en cas de trouble thyroïdien. Les algues marines en général sont à écarter chez ces patients.",
+      "La caféine et le cœur : guarana, maté, thé ou café concentrés demandent de la prudence en cas d'hypertension, d'arythmie, d'hyperthyroïdie ou de trouble anxieux. Elle est aussi à limiter pendant la grossesse (200 mg par jour au plus) et chez l'enfant (3 mg/kg par jour).",
+      "La déglutition et les médicaments : le konjac gonfle dans l'œsophage, on ne le propose pas en cas de trouble de la déglutition, et on le prend à distance des médicaments."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Perte de poids recherchée chez un adulte avec obésité : voir le module CC42 sur l'obésité de l'adulte.",
+      "Palpitations, nervosité marquée ou insomnie sous produit à caféine : arrêt et avis médical.",
+      "Trouble thyroïdien connu ou suspecté, grossesse, allaitement : pas de produit minceur sans avis."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : thyroïde, cœur, déglutition."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quel mécanisme pour quel profil",
+   "blocs": [
+    {
+     "p": "Les plantes minceur agissent par trois voies. On choisit selon le comportement alimentaire du patient, pas selon la publicité."
+    },
+    {
+     "ul": [
+      "Grignotage, faim entre les repas : coupe-faim à gel (konjac en premier, fucus, nopal).",
+      "Fatigue et manque d'élan à l'effort : plante à caféine, avec ses limites.",
+      "Jambes ou ventre gonflés pendant un régime : tisane drainante (artichaut, pissenlit, orthosiphon).",
+      "Surcharge de graisse localisée (cuisses, hanches, ventre) : gel à la caféine en application locale."
+     ]
+    },
+    {
+     "alerte": "Ce que disent les preuves",
+     "ul": [
+      "Seul le konjac bénéficie d'une allégation officielle sur la perte de poids, à condition d'être associé à un régime hypocalorique.",
+      "Pour la caféine, une méta-analyse suggère un effet sur le poids et la masse grasse, mais les résultats restent contradictoires et les études fragiles.",
+      "À dire au patient : un appui pour tenir le régime, pas une promesse de kilos."
+     ]
+    },
+    {
+     "p": "Autre effet à annoncer : les coupe-faim à gel ont une action laxative douce de type lest. Pour la constipation proprement dite, voir PA16."
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses, moment de prise et durée",
+   "blocs": [
+    {
+     "ul": [
+      "Konjac : 1 g, 3 fois par jour (soit 3 g de glucomannane par jour pour le poids), au moins 15 minutes avant les repas, avec 1 à 2 verres d'eau à chaque prise. L'allégation cholestérol correspond à 4 g par jour.",
+      "Fucus en poudre : 130 mg, 2 fois par jour, de préférence 2 heures avant les repas. L'iode apporté par les compléments ne doit pas dépasser 150 µg par jour chez l'adulte.",
+      "Caféine : au plus 400 mg par jour chez l'adulte en bonne santé, alimentation comprise ; dans un complément, ne pas dépasser 200 mg par jour. Repères : une tasse de café filtre de 200 ml apporte environ 90 mg, un expresso environ 80 mg. Elle ne se prend pas tard : le sommeil peut être gêné dès 100 mg avant le coucher.",
+      "Gel à la caféine à 5 % : entre 10 et 20 g quotidiens, appliqués une ou deux fois, pendant un mois.",
+      "Artichaut : 1,5 g de feuilles par tasse, infusé 10 à 15 minutes, jusqu'à 4 fois par jour (amer). Pissenlit : 1 à 5 g de racines par tasse, décoction de 10 minutes, 2 à 3 fois par jour. Orthosiphon : 2 à 3 g de feuilles par tasse, infusion de 10 à 15 minutes, 2 à 3 fois par jour."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gélules ou poudre de konjac dosées en glucomannane",
+       "q": "Coupe-faim de référence : vérifier l'apport de 3 g par jour, prise avant repas avec un grand verre d'eau.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Poudre ou gélules de fucus avec l'apport en iode affiché",
+       "q": "Seulement si la thyroïde est saine ; contrôler que l'iode reste sous 150 µg par jour.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane drainante (artichaut, pissenlit, orthosiphon)",
+       "q": "Accompagne le régime en cas de gonflement ; amère, à proposer en mélange.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Gel à la caféine pour surcharge localisée",
+       "q": "Application locale sur les zones concernées pendant un mois, en complément du régime.",
+       "e": "Percutaféine gel"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Konjac sans eau : risque d'étouffement par gonflement dans l'œsophage. Le verre d'eau est obligatoire.",
+      "Caféine cumulée : le patient prend déjà du café, du thé et une boisson énergisante. On additionne avant de vendre.",
+      "Association caféine et p-synéphrine (oranger amer) : non recommandée, leurs effets indésirables se ressemblent.",
+      "Spiruline présentée comme source de vitamine B12 : peu fiable, on lui préfère la chlorella.",
+      "Klamath : à conseiller avec prudence, car certaines souches produisent des toxines que l'on ne sait pas distinguer."
+     ]
+    },
+    {
+     "alerte": "Substance suspendue",
+     "ul": [
+      "Les compléments à base de Garcinia cambogia sont suspendus à la vente en France jusqu'au 18 avril 2027, après des atteintes hépatiques et d'autres effets graves : on n'en délivre pas, on ne les remplace pas par un autre produit sans question préalable."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Le konjac se prend avant le repas avec beaucoup d'eau, il aide à mieux tenir le régime, il ne le remplace pas. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Poser les trois questions (thyroïde, cœur, déglutition) avant de choisir.",
+      "Donner la dose, le moment de prise et la quantité d'eau par écrit.",
+      "Faire le total de caféine de la journée avant de proposer une plante qui en contient."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une patiente veut un coupe-faim pour le grignotage de l'après-midi. Elle est suivie pour un trouble thyroïdien.",
+   "reponse": "Le fucus est contre-indiqué à cause de l'iode. Le konjac est possible, 1 g avant les repas avec 1 à 2 verres d'eau, à distance de ses médicaments, après avis de son médecin."
+  },
+  {
+   "situation": "Un homme boit déjà plusieurs cafés par jour et demande un brûle-graisse au guarana.",
+   "reponse": "On additionne d'abord sa caféine : la limite est 400 mg par jour, et 200 mg au plus dans un complément. Chez lui, mieux vaut un coupe-faim à gel qu'une plante à caféine, avec avis médical s'il a de l'hypertension ou des palpitations."
+  },
+  {
+   "situation": "Une cliente réclame un produit à base de Garcinia cambogia vu sur internet.",
+   "reponse": "Ces compléments sont suspendus à la vente jusqu'au 18 avril 2027 en raison d'effets graves, notamment hépatiques. On explique pourquoi et on propose, après les trois questions, un konjac dosé avec ses conseils de prise."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle plante dispose d'une allégation autorisée pour contribuer à la perte de poids ?",
+   "choix": [
+    "Le fucus, grâce à son iode",
+    "Le guarana, grâce à sa caféine",
+    "Le nopal, grâce à ses mucilages",
+    "Le konjac, grâce à son glucomannane"
+   ],
+   "bon": 3,
+   "expl": "Le konjac est la seule plante dotée de cette allégation, dans le cadre d'un régime hypocalorique."
+  },
+  {
+   "q": "Comment se prend le konjac pour la perte de poids ?",
+   "choix": [
+    "1 g trois fois par jour, avant les repas, avec 1 à 2 verres d'eau",
+    "1 g une fois par jour, au coucher, sans boisson",
+    "4 g en une seule prise, pendant le repas, sans eau",
+    "130 mg deux fois par jour, deux heures avant les repas"
+   ],
+   "bon": 0,
+   "expl": "Prise d'au moins 15 minutes avant le repas, avec de l'eau pour éviter le blocage dans l'œsophage."
+  },
+  {
+   "q": "Pour quel patient le fucus est-il contre-indiqué ?",
+   "choix": [
+    "Celui qui grignote l'après-midi",
+    "Celui qui souffre d'un trouble de la thyroïde",
+    "Celui qui boit peu de café",
+    "Celui qui prend un régime hypocalorique"
+   ],
+   "bon": 1,
+   "expl": "Le fucus est riche en iode, ce qui pose problème en cas de trouble thyroïdien."
+  },
+  {
+   "q": "Quel apport d'iode ne faut-il pas dépasser par les compléments chez l'adulte ?",
+   "choix": [
+    "50 µg par jour",
+    "400 µg par jour",
+    "1 g par jour",
+    "150 µg par jour"
+   ],
+   "bon": 3,
+   "expl": "Les compléments à base d'algues marines doivent rester sous 150 µg d'iode par jour."
+  },
+  {
+   "q": "Quelle quantité de caféine est jugée sans risque chez l'adulte en bonne santé ?",
+   "choix": [
+    "Jusqu'à 400 mg par jour, tous apports confondus",
+    "Jusqu'à 100 mg par jour, tous apports confondus",
+    "Jusqu'à 800 mg par jour, tous apports confondus",
+    "Il n'existe aucune limite chiffrée connue"
+   ],
+   "bon": 0,
+   "expl": "La limite est de 400 mg par jour, et de 200 mg au plus dans un complément alimentaire."
+  },
+  {
+   "q": "Quelle limite de caféine s'applique à la femme enceinte ?",
+   "choix": [
+    "400 mg par jour",
+    "200 mg par jour",
+    "3 mg par jour",
+    "Elle n'a aucune limite"
+   ],
+   "bon": 1,
+   "expl": "Chez la femme enceinte, les apports ne devraient pas dépasser 200 mg par jour."
+  },
+  {
+   "q": "Que faire face à une demande de Garcinia cambogia ?",
+   "choix": [
+    "Le délivrer avec une dose réduite",
+    "Le conseiller seulement au patient en bonne santé",
+    "Expliquer que sa vente est suspendue et proposer une autre option",
+    "Le commander à un fournisseur étranger"
+   ],
+   "bon": 2,
+   "expl": "Sa commercialisation est suspendue jusqu'au 18 avril 2027 en raison d'effets indésirables graves."
+  },
+  {
+   "q": "Quel risque spécifique impose de boire un grand verre d'eau avec le konjac ?",
+   "choix": [
+    "Une hypoglycémie brutale",
+    "Une baisse de la tension",
+    "Un étouffement par gonflement dans l'œsophage",
+    "Une irritation de la peau"
+   ],
+   "bon": 2,
+   "expl": "Le gel gonfle : sans eau suffisante il peut gêner le passage, d'où la mention obligatoire sur les produits."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Les plantes « minceur » (28/04/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-plantes-minceur"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Konjac, sur quelles précautions insister ? (12/05/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/konjac-sur-quelles-precautions-insister"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La caféine (03/06/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-cafeine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Les algues, du superaliment à l'antimicrobien (08/08/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-algues-du-superaliment-a-lantimicrobien"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Garcinia cambogia, la suspension de commercialisation est prolongée (30/04/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/garcinia-cambogia-la-suspension-de-commercialisation-est-prolongee"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Poids et minceur au naturel",
+  "a_retenir": "Trois questions avant tout produit : thyroïde, cœur, déglutition. | Konjac : 1 g trois fois par jour avant les repas avec 1 à 2 verres d'eau ; caféine : 400 mg par jour au plus, 200 mg dans un complément. | Garcinia cambogia est suspendu à la vente jusqu'au 18 avril 2027.",
+  "orienter": "Orienter vers le médecin en cas de trouble thyroïdien, de grossesse, de palpitations ou d'obésité.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

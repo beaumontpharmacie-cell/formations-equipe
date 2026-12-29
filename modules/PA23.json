@@ -1,0 +1,290 @@
+{
+ "id": "PA23",
+ "titre": "Cholestérol et glycémie au naturel : prévention cardiovasculaire",
+ "duree": "12 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Poser les vérifications avant tout complément pour le cholestérol ou la glycémie.",
+  "Choisir entre levure rouge de riz, phytostérols, ail, chrome et coenzyme Q10 selon le profil.",
+  "Donner la dose maximale et le suivi médical associé.",
+  "Repérer les interactions qui font la différence : statines, anticoagulants, antidiabétiques.",
+  "Replacer le complément après l'alimentation et l'activité physique."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : le complément vient après le médecin",
+   "blocs": [
+    {
+     "p": "Ces produits s'adressent à des valeurs un peu limites, avant qu'un médicament soit indiqué, et toujours en parallèle du suivi médical. Vers 45-50 ans, un bilan de prévention fait le point sur les analyses récentes ou oriente vers le médecin."
+    },
+    {
+     "ol": [
+      "Le traitement en cours : statine ou fibrate (jamais de levure rouge de riz en plus), antidiabétique (le chrome et la berbérine renforcent son effet), anticoagulant ou antiagrégant (prudence avec l'ail et la coenzyme Q10).",
+      "L'âge et le terrain : levure rouge de riz déconseillée avant 18 ans et après 70 ans, en cas d'atteinte du foie, d'insuffisance rénale, de maladie musculaire ou d'hypothyroïdie non traitée.",
+      "La situation : grossesse et allaitement écartent levure rouge de riz, phytostérols, ail et berbérine."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Patient sans bilan récent, ou valeurs non connues.",
+      "Douleurs ou faiblesse musculaires, jaunisse ou fatigue inhabituelle sous complément : arrêt et avis médical.",
+      "Patient ayant mal toléré une statine : c'est lui qui est le plus exposé aux effets de la levure rouge de riz, elle ne le remplace pas.",
+      "Anticoagulant ou intervention prévue : voir aussi CC46 sur les anticoagulants oraux."
+     ]
+    },
+    {
+     "cle": "Trois questions suffisent : traitement, âge et foie, grossesse."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quel produit pour quel profil",
+   "blocs": [
+    {
+     "ul": [
+      "Cholestérol un peu élevé, adulte de moins de 70 ans sans traitement : levure rouge de riz dosée, sous suivi médical.",
+      "Patient peu répondeur ou qui refuse la levure : phytostérols, uniquement sous surveillance médicale.",
+      "Prévention cardiovasculaire et plantes : ail, artichaut, olivier, chrysantellum, coriandre.",
+      "Glycémie à la limite, envies de sucre : chrome, seul ou associé à des plantes (cannelle, olivier, gymnema).",
+      "Douleurs musculaires sous statine : la coenzyme Q10 est parfois proposée, mais les études se contredisent."
+     ]
+    },
+    {
+     "alerte": "Ce que disent les preuves",
+     "ul": [
+      "Levure rouge de riz : à 3 mg de monacoline par jour au plus, la baisse attendue du LDL est d'environ 14,8 %, moins qu'un médicament.",
+      "Ail : les essais donnent des résultats contradictoires, on ne le propose pas comme traitement de l'hypercholestérolémie.",
+      "Chrome : amélioration de la glycémie et des triglycérides chez le diabétique de type 2, sans effet sur le LDL ; aucune preuve pour la masse musculaire.",
+      "Phytostérols : certaines personnes ne répondent pas du tout.",
+      "Berbérine : études sur de petits effectifs, surtout chez des populations asiatiques."
+     ]
+    },
+    {
+     "p": "Pour les autres plantes à visée minceur ou diurétique, voir PA22."
+    }
+   ]
+  },
+  {
+   "titre": "3. Doses, durée et suivi",
+   "blocs": [
+    {
+     "ul": [
+      "Levure rouge de riz : moins de 3 mg de monacolines par jour dans un complément, règle européenne depuis juin 2022. Des effets musculaires et hépatiques existent même à faible dose : le suivi médical est indispensable.",
+      "Chrome : 250 µg par jour au plus chez l'adulte, 125 µg chez l'adolescent, 50 µg chez l'enfant. Le picolinate est mieux absorbé que les autres sels. Les antiacides diminuent son absorption, la vitamine C l'augmente.",
+      "Coenzyme Q10 : 50 à 200 mg par jour en complément. Avec un antivitamine K, risque de saignement et d'INR perturbé ; non recommandée chez l'enfant et la femme enceinte.",
+      "Ail en poudre, chez l'adulte : 900 à 1 380 mg par jour, répartis en prises de 300 à 750 mg (de trois à cinq prises). À arrêter 7 jours avant une opération.",
+      "Berbérine : des effets indésirables dès 600 mg par jour, et l'Anses la déconseille aux diabétiques, aux cardiaques, aux personnes avec atteinte du foie et pendant la grossesse. Elle modifie aussi plusieurs médicaments (metformine, statines, digoxine)."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Levure rouge de riz dosée à moins de 3 mg de monacolines, seule ou avec coenzyme Q10",
+       "q": "Cholestérol limite, adulte de moins de 70 ans sans statine ; surveillance médicale.",
+       "e": "Arkogélules Levure de riz rouge, Dayang Levure de riz rouge Q10"
+      },
+      {
+       "t": "Naturel",
+       "n": "Phytostérols seuls ou associés à des plantes",
+       "q": "Alternative sous surveillance médicale ; à arrêter si aucun effet, car certains patients sont non répondeurs.",
+       "e": "Arterin Cholesterol, Léro Phytostérol"
+      },
+      {
+       "t": "Naturel",
+       "n": "Ail noir ou formule de plantes cardiovasculaires",
+       "q": "Vérifier l'absence d'anticoagulant ou d'antiagrégant avant de délivrer.",
+       "e": "Granions Ail noir, Superdiet Quatuor Cardiovasculaire"
+      },
+      {
+       "t": "Naturel",
+       "n": "Chrome, de préférence sous forme de picolinate",
+       "q": "Glycémie limite : 250 µg par jour au plus, prévenir le diabétique traité.",
+       "e": "Granions de Chrome, Forté Pharma Chrome, Oligomax Chrome, Dayang Picolinate de chrome"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Un patient qui a eu des douleurs sous statine se tourne vers la levure rouge de riz : c'est pourtant lui que l'on protège le plus, car elle expose aux mêmes effets.",
+      "Pamplemousse, alcool, macrolides et antifongiques azolés augmentent le risque avec la levure rouge de riz.",
+      "Ail avec d'autres plantes fluidifiantes comme le ginkgo ou le saule : à éviter.",
+      "Chrome chez un diabétique traité : l'effet du traitement peut être renforcé, le médecin doit être au courant.",
+      "Lycopène présenté comme anti-cholestérol : résultats contradictoires, pas d'allégation, limite de 15 mg par jour dans un complément.",
+      "Ail des ours : la confusion avec la colchique a causé 28 intoxications et 2 décès en 2020-2022. L'odeur d'ail au froissage est le critère."
+     ]
+    },
+    {
+     "p": "Les conseils d'hygiène de vie restent la base : alimentation de type méditerranéen avec au plus 3 fruits par jour chez le diabétique, une demi-heure de marche au minimum, cinq jours sur sept, et l'arrêt du tabac."
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Un complément pour le cholestérol se prend avec l'accord du médecin et ne remplace ni l'assiette ni la marche. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander le traitement et les derniers résultats avant de choisir.",
+      "Écrire la dose maximale et les signes qui imposent d'arrêter (muscles, foie).",
+      "Proposer le conseil d'hygiène de vie en même temps que le produit."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Un homme d'une cinquantaine d'années, cholestérol un peu élevé, refuse la statine proposée par son médecin et demande de la levure rouge de riz.",
+   "reponse": "Elle est possible s'il n'a ni problème de foie, de rein ou de muscles, ni interaction, mais jamais en plus d'une statine. Le complément doit contenir moins de 3 mg de monacolines, et son médecin doit connaître la démarche et suivre foie et muscles."
+  },
+  {
+   "situation": "Une patiente de plus de 70 ans, qui a arrêté sa statine pour douleurs musculaires, veut essayer la levure rouge de riz.",
+   "reponse": "C'est le profil à qui on la déconseille : après 70 ans, et mauvaise tolérance préalable aux statines. On renvoie vers le médecin pour une autre option."
+  },
+  {
+   "situation": "Un diabétique traité demande du chrome et de la cannelle pour ses envies de sucre.",
+   "reponse": "Le chrome peut renforcer son antidiabétique, donc le médecin doit être prévenu. La dose ne dépasse pas 250 µg par jour, la glycémie est surveillée."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle teneur en monacolines les compléments de levure rouge de riz doivent-ils respecter ?",
+   "choix": [
+    "Moins de 3 mg par jour",
+    "Exactement 10 mg par jour",
+    "Plus de 12 mg par jour",
+    "Aucune limite n'est imposée"
+   ],
+   "bon": 0,
+   "expl": "Depuis juin 2022, la réglementation européenne impose moins de 3 mg de monacolines dans les compléments."
+  },
+  {
+   "q": "Pour quel patient la levure rouge de riz est-elle déconseillée ?",
+   "choix": [
+    "Un adulte de 50 ans sans traitement",
+    "Un patient de plus de 70 ans ayant mal supporté une statine",
+    "Un patient dont le bilan est limite",
+    "Un adulte qui marche chaque jour"
+   ],
+   "bon": 1,
+   "expl": "Elle est déconseillée après 70 ans et chez les personnes qui ont déjà eu des effets sous statine."
+  },
+  {
+   "q": "Quelle dose quotidienne de chrome ne faut-il pas dépasser chez l'adulte ?",
+   "choix": [
+    "50 µg",
+    "1 000 µg",
+    "250 µg",
+    "125 µg"
+   ],
+   "bon": 2,
+   "expl": "Le seuil de supplémentation est de 250 µg par jour chez l'adulte, 125 µg chez l'adolescent et 50 µg chez l'enfant."
+  },
+  {
+   "q": "Quel est le risque du chrome chez un diabétique traité ?",
+   "choix": [
+    "Aucun, c'est un simple oligoélément",
+    "Il neutralise complètement l'antidiabétique",
+    "Il augmente le LDL-cholestérol",
+    "Il peut renforcer l'effet des hypoglycémiants"
+   ],
+   "bon": 3,
+   "expl": "Le chrome potentialise les hypoglycémiants : le patient et son médecin doivent être prévenus."
+  },
+  {
+   "q": "Quel traitement pose problème avec l'ail en complément ?",
+   "choix": [
+    "Un anticoagulant ou un antiagrégant",
+    "Un antihistaminique",
+    "Un collyre",
+    "Un sirop contre la toux"
+   ],
+   "bon": 0,
+   "expl": "L'ail allonge le temps de saignement. Il est aussi à arrêter 7 jours avant une opération."
+  },
+  {
+   "q": "Que dire d'un patient qui prend des phytostérols ?",
+   "choix": [
+    "Ils n'ont aucun risque, on les vend librement",
+    "Ils sont réservés aux adolescents",
+    "Certains ne répondent pas, le suivi médical reste nécessaire",
+    "Ils remplacent obligatoirement une statine"
+   ],
+   "bon": 2,
+   "expl": "La réponse varie d'une personne à l'autre, d'où la surveillance médicale systématique."
+  },
+  {
+   "q": "Quelle dose de coenzyme Q10 est généralement proposée en complément ?",
+   "choix": [
+    "5 à 10 mg par jour",
+    "50 à 200 mg par jour",
+    "500 à 900 mg par jour",
+    "3 000 mg par jour"
+   ],
+   "bon": 1,
+   "expl": "Les compléments sont proposés de 50 à 200 mg par jour ; prudence avec un antivitamine K."
+  },
+  {
+   "q": "Quelle activité physique minimale recommande-t-on pour le risque cardiovasculaire ?",
+   "choix": [
+    "10 minutes par semaine",
+    "1 heure de sport chaque jour",
+    "une demi-heure de marche, cinq jours sur sept",
+    "Aucune, si le complément est pris"
+   ],
+   "bon": 2,
+   "expl": "Ne pas rester deux jours de suite sans bouger, avec une demi-heure de marche par jour au minimum."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Cholestérol et glycémie, prise en charge à l'officine (25/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/cholesterol-et-glycemie-prise-en-charge-a-lofficine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Équilibre métabolique, comment prévenir le risque cardiovasculaire ? (19/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lequilibre-metabolique-quels-conseils-au-comptoir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le chrome, l'oligoélément de l'équilibre cardiovasculaire (09/11/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-chrome-2"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Coenzyme Q10 (28/06/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/coenzyme-q10"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La levure rouge de riz (02/09/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-levure-rouge-de-riz"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'ail (09/09/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lail"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Berberis aristata (29/04/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/berberis-aristata"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Cholestérol et glycémie au naturel",
+  "a_retenir": "Un complément ne s'ajoute jamais à une statine et se prend avec l'accord du médecin. | Levure rouge de riz : moins de 3 mg de monacolines par jour, déconseillée après 70 ans ; chrome : 250 µg par jour au plus. | Alimentation méditerranéenne et marche régulière restent la base.",
+  "orienter": "Orienter vers le médecin sans bilan récent, sous statine, anticoagulant ou antidiabétique, ou en cas de douleurs musculaires.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

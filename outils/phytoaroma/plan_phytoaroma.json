@@ -119,7 +119,7 @@
    "titre": "Poids, minceur et coupe-faim",
    "requete": "minceur|poids|obesite|coupe-faim|konjac|garcinia|the vert|berberis|fucus|algue|cafeine|satiete",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA22, 29/12/2026)"
   },
   {
    "slug": "cholesterol-glycemie",
@@ -127,7 +127,7 @@
    "titre": "Cholestérol, glycémie et cœur",
    "requete": "cholesterol|glycemie|diabete|cardiovasculaire|levure de riz|berberine|chrome|\\bail\\b|omega|coenzyme|lycopene|tension|hypertension",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA23, 29/12/2026)"
   },
   {
    "slug": "memoire-concentration",
