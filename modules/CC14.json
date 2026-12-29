@@ -2,7 +2,7 @@
  "id": "CC14",
  "titre": "L'arthrose",
  "duree": "15 min",
- "maj": "28/12/2026",
+ "maj": "29/12/2026",
  "objectifs": [
   "Distinguer une poussée d'arthrose de ce qui doit être orienté.",
   "Choisir l'antalgique de conseil selon le terrain.",
@@ -265,7 +265,7 @@
        "t": "Classique",
        "n": "Gel d'ibuprofène",
        "q": "Autre anti-inflammatoire local de conseil, dès 15 ans. Pas sur une peau lésée, ni à partir du 6e mois de grossesse.",
-       "e": "Cliptol, Advilmed gel"
+       "e": ""
       },
       {
        "t": "Matériel",
