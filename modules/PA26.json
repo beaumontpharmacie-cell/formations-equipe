@@ -1,0 +1,293 @@
+{
+ "id": "PA26",
+ "titre": "Huiles essentielles : les règles de sécurité au comptoir",
+ "duree": "12 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Appliquer les contre-indications communes à toutes les huiles essentielles avant de délivrer.",
+  "Choisir la voie (orale, cutanée, diffusion) selon l'âge et l'huile.",
+  "Respecter les doses, la dilution et la durée, surtout par voie orale.",
+  "Repérer les confusions de plantes et de chémotypes qui font les accidents.",
+  "Savoir faire un test de tolérance cutanée."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : les contre-indications communes",
+   "blocs": [
+    {
+     "p": "Les huiles essentielles sont des produits puissants, vendus à tous. Le socle de sécurité est quasi identique d'une huile à l'autre ; on le déroule à chaque délivrance."
+    },
+    {
+     "ol": [
+      "Grossesse et allaitement, nourrisson de moins de 30 mois, épilepsie : contre-indiqués pour les huiles étudiées dans le dossier.",
+      "Asthme : la plupart de ces huiles (matricaire, menthe poivrée, eucalyptus, lavande, myrte, sarriette) sont déconseillées.",
+      "Âge : voie orale à éviter avant 7 ans ; avant cet âge, voie cutanée diluée, ou diffusion à partir de 30 mois. Pour la menthe poivrée, l'enfant n'est concerné qu'au-delà de 7 ans.",
+      "Peau réactive ou terrain allergique : test de tolérance cutanée préalable."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Asthmatique, épileptique, femme enceinte ou allaitante, nourrisson : on ne délivre pas d'huile essentielle sans avis.",
+      "Toute prise massive ou accidentelle par voie orale, en particulier chez l'enfant : centre antipoison ou médecin immédiatement.",
+      "Symptômes qui persistent ou s'aggravent malgré l'huile : consultation."
+     ]
+    },
+    {
+     "cle": "Quatre questions suffisent : grossesse, âge, asthme ou épilepsie, peau."
+    }
+   ]
+  },
+  {
+   "titre": "2. Le bon flacon : cinq points à lire",
+   "blocs": [
+    {
+     "p": "La plupart des accidents viennent d'une confusion entre deux huiles de même nom. Sur le flacon, lire : nom commun, nom latin, origine, organe producteur, composition. En cas de doute, demander le bulletin d'analyse au fournisseur, souvent téléchargeable avec le numéro de lot."
+    },
+    {
+     "ul": [
+      "Lavande : seule la lavande fine (moins de 1 % de camphre) est admise chez l'enfant de 30 mois à 7 ans. Lavandin autour de 8 %, lavande aspic autour de 15 %, lavande stoechade de 16 à 50 % de camphre et de fenchone : à éviter. Voir aussi PA01.",
+      "Eucalyptus : le radié (riche en cinéole) sert à fluidifier le mucus ; le citronné (riche en citronellal) est anti-inflammatoire et répulsif ; le globuleux est à éviter en diffusion et avant 7 ans.",
+      "Menthe : la poivrée contient du menthol ; la menthe pouliot, riche en pulégone, est neurotoxique et hépatotoxique, fortement déconseillée en usage thérapeutique.",
+      "Myrte : le myrte rouge (Myrtus communis) n'a rien à voir avec les faux myrtes australiens du genre Backhousia ; le myrte citronné est irritant pour la peau et très dilué.",
+      "Camomilles : matricaire, camomille noble et grande camomille sont trois plantes différentes."
+     ]
+    },
+    {
+     "alerte": "Fausse alerte à connaître",
+     "ul": [
+      "La suspicion d'effet perturbateur endocrinien de la lavande fine n'est pas retenue : les produits en cause ne contenaient pas d'huile essentielle de lavande. Elle est sûre dans ses usages recommandés."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "3. Voies, doses, dilution et durée",
+   "blocs": [
+    {
+     "ul": [
+      "Eucalyptus radié par voie orale : les repères habituels vont de 9 à 18 gouttes quotidiennes pour un adulte, mais 8 gouttes par jour suffisent, et 4 gouttes par jour chez l'enfant dès 7 ans. Les intoxications graves rapportées en France venaient de prises de 150 à 900 gouttes, souvent chez de très jeunes patients.",
+      "Menthe poivrée par voie orale : 6 à 12 gouttes par jour au maximum, 1 à 3 gouttes suffisent souvent. Pas plus d'une semaine, et jamais le soir car elle gêne l'endormissement. Pas de diffusion, pas d'application sur de grandes surfaces à cause de l'effet de froid.",
+      "Sarriette vivace : huile phénolée, dermocaustique, irritante : voie cutanée réservée aux verrues, très localisée et diluée, peau saine protégée ; pas de diffusion ; cure curative courte d'environ 7 jours puis relais par une huile plus douce (arbre à thé, thym à thuyanol). Contre-indiquée avant 7 ans.",
+      "Dilution cutanée : pour l'eucalyptus citronné, mélanger chaque goutte d'huile essentielle avec 4 à 8 gouttes de corps gras végétal, davantage chez les peaux sensibles. Par voie orale, la déposer sur du miel, un sirop ou un comprimé neutre pour éviter l'échauffement de la bouche.",
+      "Test de tolérance : diluer 1 à 2 gouttes d'huile essentielle dans 4 à 8 gouttes d'huile végétale, appliquer un peu sur peau saine, lire le résultat 24 heures plus tard, refaire environ 1 semaine après. En cas de réaction, ne plus utiliser d'huile riche en aldéhydes."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de lavande fine (Lavandula angustifolia) à moins de 1 % de camphre",
+       "q": "La seule lavande adaptée à l'enfant à partir de 30 mois ; vérifier le nom latin.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle d'eucalyptus radié, chémotype cinéole",
+       "q": "Toux grasse, sinusite : adulte ou enfant de plus de 7 ans pour la voie orale, avec la dose maximale écrite.",
+       "e": ""
+      },
+      {
+       "t": "Aromathérapie",
+       "n": "Huile essentielle de menthe poivrée en capsules entérosolubles ou en spécialité",
+       "q": "Digestion et côlon irritable : adulte et enfant de plus de 7 ans, une semaine au plus.",
+       "e": "Enteroplant"
+      },
+      {
+       "t": "Naturel",
+       "n": "Crème ou gel à l'arnica à usage externe",
+       "q": "Hématomes et contusions : voie cutanée uniquement, jamais sur plaie ouverte ni par voie orale.",
+       "e": "Arnigel Boiron"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les pièges au comptoir",
+   "blocs": [
+    {
+     "ul": [
+      "Surdosage par gouttes comptées « à l'œil » : donner la dose chiffrée et la durée par écrit.",
+      "Arnica : pas de voie orale (sauf homéopathie), pas sur traumatisme ouvert ; allergie croisée possible avec les astéracées. À partir de 3 ans, ou de 1 an pour un médicament à 7 % de teinture.",
+      "Diffusion de menthe poivrée, de sarriette ou d'eucalyptus globuleux : à déconseiller.",
+      "Huiles riches en aldéhydes (eucalyptus citronné, myrte citronné) : irritantes pures, sensibilisantes à l'usage prolongé : toujours diluées.",
+      "Eucalyptus radié et eucalyptus citronné confondus : indications et modes d'emploi très différents."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Une huile essentielle se dose en gouttes comptées, se dilue sur la peau et se range hors de portée des enfants. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Poser les quatre questions (grossesse, âge, asthme ou épilepsie, peau) avant d'ouvrir le tiroir.",
+      "Lire le nom latin et le chémotype sur le flacon avant de le délivrer.",
+      "Écrire la dose, la voie et la durée maximale sur la boîte."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une mère veut de l'huile essentielle d'eucalyptus pour la toux grasse de son jeune enfant, en gouttes sous la langue.",
+   "reponse": "La voie orale est à éviter avant 7 ans. On propose la voie cutanée diluée ou, dès 30 mois, la diffusion, après un test de tolérance, et on conseille un avis médical si la toux persiste. On range le flacon hors de portée."
+  },
+  {
+   "situation": "Un adulte demande la menthe poivrée pour ses ballonnements et pense la diffuser dans toute la maison.",
+   "reponse": "La diffusion n'est pas préconisée. Par voie orale, 1 à 3 gouttes par jour suffisent souvent, 12 au maximum, pendant une semaine au plus, jamais le soir. Elle est déconseillée s'il est asthmatique et contre-indiquée s'il est épileptique."
+  },
+  {
+   "situation": "Un client veut de la sarriette sur toute la peau pour des verrues et des champignons.",
+   "reponse": "Elle est dermocaustique : sur les verrues uniquement, très localisée, diluée, peau saine protégée, avec une cure courte d'environ 7 jours. Pas de diffusion, pas de voie orale en cas de gastrite ou d'ulcère, ni avant 7 ans."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle lavande est admise chez l'enfant de 30 mois à 7 ans ?",
+   "choix": [
+    "Le lavandin",
+    "La lavande stoechade",
+    "La lavande fine",
+    "La lavande aspic"
+   ],
+   "bon": 2,
+   "expl": "Seule la lavande fine, à moins de 1 % de camphre, convient à cet âge."
+  },
+  {
+   "q": "À partir de quel âge évite-t-on la voie orale pour la plupart de ces huiles ?",
+   "choix": [
+    "Avant 7 ans",
+    "Avant 30 mois seulement",
+    "Avant 12 ans",
+    "Avant 18 ans"
+   ],
+   "bon": 0,
+   "expl": "Voie orale à éviter avant 7 ans ; voie cutanée diluée ou diffusion possibles dès 30 mois."
+  },
+  {
+   "q": "Quelle durée maximale pour la menthe poivrée par voie orale ?",
+   "choix": [
+    "Un mois",
+    "Trois mois",
+    "Une semaine",
+    "Un an"
+   ],
+   "bon": 2,
+   "expl": "Un usage oral prolongé est à éviter : une semaine au maximum."
+  },
+  {
+   "q": "Pourquoi ne prend-on pas la menthe poivrée le soir ?",
+   "choix": [
+    "Elle abaisse la tension",
+    "Elle peut gêner l'endormissement",
+    "Elle est inactive la nuit",
+    "Elle tache les dents"
+   ],
+   "bon": 1,
+   "expl": "Son effet tonique peut empêcher de s'endormir ; on privilégie la fin d'après-midi."
+  },
+  {
+   "q": "Quelle dose d'huile d'eucalyptus radié par voie orale est suffisante chez l'adulte ?",
+   "choix": [
+    "Environ 150 gouttes par jour",
+    "Environ 8 gouttes par jour",
+    "Environ 500 gouttes par jour",
+    "Aucune limite chiffrée"
+   ],
+   "bon": 1,
+   "expl": "Les intoxications graves étaient dues à des prises de 150 à 900 gouttes ; 8 gouttes suffisent chez l'adulte et 4 chez l'enfant de plus de 7 ans."
+  },
+  {
+   "q": "Comment dilue-t-on l'eucalyptus citronné avant application cutanée ?",
+   "choix": [
+    "Aucune, on l'applique pure",
+    "chaque goutte avec 4 à 8 gouttes d'huile végétale",
+    "Une goutte d'eau pour dix d'huile essentielle",
+    "La dilution dans l'alcool pur"
+   ],
+   "bon": 1,
+   "expl": "Une bonne dilution fait disparaître presque entièrement les irritations."
+  },
+  {
+   "q": "Quel est le risque principal de la menthe pouliot ?",
+   "choix": [
+    "Elle colore la peau en bleu",
+    "Elle est neurotoxique et hépatotoxique à cause de la pulégone",
+    "Elle est trop chère pour être vendue",
+    "Elle provoque une hypotension"
+   ],
+   "bon": 1,
+   "expl": "La menthe pouliot est fortement déconseillée en usage thérapeutique."
+  },
+  {
+   "q": "Que conseille-t-on avec l'arnica ?",
+   "choix": [
+    "Prise orale en gouttes, matin et soir",
+    "Application sur plaie ouverte pour cicatriser",
+    "Usage externe sur peau intacte, jamais par voie orale",
+    "Bain de bouche quotidien"
+   ],
+   "bon": 2,
+   "expl": "Hors homéopathie, la voie orale est à proscrire ; l'application sur traumatisme ouvert est à éviter."
+  },
+  {
+   "q": "Quel usage cutané est réservé à la sarriette vivace ?",
+   "choix": [
+    "Le massage du dos",
+    "Le soin des brûlures",
+    "Les verrues, très localisé et dilué",
+    "Le contour des yeux"
+   ],
+   "bon": 2,
+   "expl": "Elle est dermocaustique : usage localisé sur les verrues, peau saine protégée."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle d'eucalyptus radié, idéale pour la toux grasse (07/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-deucalyptus-radie-ideale-pour-la-toux-grasse"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de menthe poivrée, digestion, migraine et fatigue (26/12/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-menthe-poivree-digestion-migraine-et-fatigue"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de sarriette vivace (24/02/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-sarriette-vivace-lanti-infectieux-majeur-a-utiliser-avec-methode"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle d'eucalyptus citronné (27/04/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-deucalyptus-citronne-utile-pour-les-douleurs-et-les-inflammations-aigues"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'huile essentielle de lavande fine (04/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/lhuile-essentielle-de-lavande-fine-reine-de-laromatherapie"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Huile essentielle de myrte rouge (20/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/huile-essentielle-de-myrte-rouge-le-couteau-suisse-de-la-toux"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : L'arnica (30/05/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/larnica"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Huiles essentielles : règles de sécurité",
+  "a_retenir": "Avant toute huile : grossesse, âge, asthme ou épilepsie, peau. | Voie orale à éviter avant 7 ans ; dose chiffrée et durée écrites (menthe poivrée : une semaine au plus, jamais le soir). | Lire le nom latin et le chémotype ; diluer sur la peau ; ne jamais confondre lavande fine, lavandin, aspic et stoechade.",
+  "orienter": "Orienter vers le médecin ou le centre antipoison en cas de prise massive, et vers le médecin pour l'asthmatique, l'épileptique, la femme enceinte ou allaitante.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

@@ -159,7 +159,7 @@
    "titre": "Huiles essentielles : règles de sécurité",
    "requete": "huile essentielle|aromatherapie|toxicite|neurotox|cetone|phenol|photosensib|voie orale|diffusion|epilep",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA26, 29/12/2026)"
   },
   {
    "slug": "interactions",
@@ -167,7 +167,7 @@
    "titre": "Plantes et médicaments : interactions",
    "requete": "interaction|anticoagul|antiagreg|millepertuis|pamplemousse|reglisse|inducteur|cytochrome|contracepti|antivitamine|ciclosporine|chimiotherapie",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA27, 29/12/2026)"
   },
   {
    "slug": "enfant-grossesse",

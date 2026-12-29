@@ -1,0 +1,264 @@
+{
+ "id": "PA27",
+ "titre": "Plantes et médicaments : les interactions à connaître au comptoir",
+ "duree": "11 min",
+ "maj": "29/12/2026",
+ "objectifs": [
+  "Demander le traitement en cours avant toute plante.",
+  "Connaître les interactions majeures du millepertuis.",
+  "Repérer les plantes qui majorent le risque de saignement.",
+  "Reconnaître le risque de la réglisse chez l'hypertendu et au-delà.",
+  "Savoir quand écarter un produit ou renvoyer vers le médecin."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : le traitement avant la plante",
+   "blocs": [
+    {
+     "p": "Une plante en vente libre n'est pas anodine à côté d'un médicament. La première question est toujours : quels médicaments prenez-vous, et lesquels en dernier ?"
+    },
+    {
+     "ol": [
+      "Anticoagulant ou antiagrégant : plusieurs plantes ajoutent un risque de saignement ou modifient l'effet du traitement.",
+      "Traitement à marge étroite ou vital : anticonvulsivant, immunosuppresseur, digoxine, inhibiteur de protéases ou de tyrosine kinases, contraceptif hormonal. Le millepertuis peut en réduire l'efficacité.",
+      "Antidépresseur ou tramadol : association au millepertuis à risque de syndrome sérotoninergique, et hypertension : réglisse à proscrire."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Patient sous anticoagulant ou antiagrégant qui souhaite une plante : avis du médecin ou du pharmacien référent (voir CC46).",
+      "Patient sous antidépresseur qui demande du millepertuis : refus et avis médical (voir CC47).",
+      "Symptômes évocateurs de syndrome sérotoninergique : nausées, vertiges, diarrhée, agitation, tachycardie, sueurs, confusion."
+     ]
+    },
+    {
+     "cle": "Une seule question change tout : « Quels médicaments prenez-vous ? »"
+    }
+   ]
+  },
+  {
+   "titre": "2. Le millepertuis : inducteur enzymatique puissant",
+   "blocs": [
+    {
+     "p": "Il active plusieurs cytochromes P450 (3A4, 2C9, 2C19) et la glycoprotéine P : le médicament associé perd de son efficacité. C'est la plante qui a le plus d'interactions."
+    },
+    {
+     "ul": [
+      "Contre-indiqué avec : anticonvulsivants (acide valproïque, lamotrigine…), antifongiques azolés, antivitamines K, contraceptifs œstroprogestatifs et progestatifs, digoxine, immunosuppresseurs, inhibiteurs de protéases et de tyrosine kinases.",
+      "Rivaroxaban et apixaban : ne pas associer, l'effet anticoagulant risque de baisser.",
+      "Clopidogrel : le millepertuis augmente sa transformation en métabolite actif, sans influencer l'aspirine.",
+      "Avec un ISRS (et peut-être un tricyclique, un IMAO ou le tramadol), le risque est celui d'un syndrome sérotoninergique.",
+      "Photosensibilisation : protéger la peau du soleil. Déconseillé avant 18 ans, pendant la grossesse et l'allaitement."
+     ]
+    },
+    {
+     "p": "Pour un patient sans traitement : épuisement mental passager, infusion de 1,5 à 2 g dans 150 ml, 2 à 3 fois par jour, ou extrait sec de 180 à 360 mg par jour ; avis médical au-delà de 2 semaines. Troubles digestifs légers : 2 g en infusion, 2 fois par jour, avis médical après 1 semaine. Dépression : prise en charge médicale."
+    }
+   ]
+  },
+  {
+   "titre": "3. Plantes et saignement : antiagrégants et anticoagulants",
+   "blocs": [
+    {
+     "ul": [
+      "Effet antiagrégant bien établi : grande camomille (partenelle), gingembre, ginseng, saule blanc, et à un degré moindre reine-des-prés (dérivés salicylés).",
+      "Le ginkgo : les monographies des médicaments qui en contiennent signalent le risque avec les antiagrégants.",
+      "À confirmer : chirette verte (andrographis), marronnier d'Inde, vigne rouge, quinquina, curcuma (interaction démontrée avec des anticoagulants).",
+      "Anticoagulants dont l'effet peut changer : ginkgo, ginseng, plantes salicylées, mélilot.",
+      "Antivitamines K : l'apport alimentaire en vitamine K (chou, épinard, natto, foie gras, notamment) peut aussi interférer."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Spécialité à base de ginkgo",
+       "q": "Ne pas délivrer sous anticoagulant ou antiagrégant sans avis médical.",
+       "e": "Tanakan, Ginkor Fort"
+      },
+      {
+       "t": "Naturel",
+       "n": "Complément anti-rhume à la chirette verte (andrographis)",
+       "q": "Risque antiagrégant à confirmer : poser la question du traitement avant de proposer.",
+       "e": "Actirub, Flash'Rub, Granions Nez-Gorge"
+      },
+      {
+       "t": "Naturel",
+       "n": "Veinotonique au mélilot",
+       "q": "Interaction possible avec un anticoagulant : vérifier les médicaments.",
+       "e": "Esberiven Fort"
+      },
+      {
+       "t": "Naturel",
+       "n": "Tisane ou extrait de millepertuis, réservé au patient sans aucun traitement",
+       "q": "À proposer uniquement après avoir vérifié l'absence d'interaction.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. La réglisse : le piège de l'aliment",
+   "blocs": [
+    {
+     "ul": [
+      "Elle se cache dans confiseries, chewing-gums, boissons, sirops, pastis et boissons à l'anis, bière et certains médicaments.",
+      "Sa glycyrrhizine provoque une hypertension, une rétention hydrosodée et une baisse du potassium ; l'effet peut durer de 2 à 6 mois après l'arrêt.",
+      "Au-delà de l'hypertendu : en 2012-2021, sur 64 personnes intoxiquées, 42 % ont présenté des symptômes graves, hypertension et troubles cardiaques ; l'antécédent d'hypertension n'était connu que dans 20 % des cas.",
+      "Repère de l'Anses : ne pas dépasser 10 mg par jour de glycyrrhizine, toutes sources comprises."
+     ]
+    },
+    {
+     "p": "Au comptoir : on demande les aliments et boissons à la réglisse avant de délivrer une tisane ou un sirop qui en contient, surtout à un patient hypertendu (voir CC13)."
+    }
+   ]
+  },
+  {
+   "titre": "5. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Avant toute plante, dites-moi vos médicaments, même ceux que vous prenez rarement. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander le traitement complet, y compris contraception, anticoagulant et antidépresseur.",
+      "Écarter le millepertuis dès qu'un médicament à marge étroite ou un antidépresseur est cité.",
+      "Écrire sur l'ordonnance ou le dossier la plante délivrée pour que tous les soignants la voient."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une cliente prend une pilule et demande du millepertuis pour son moral.",
+   "reponse": "Le millepertuis est contre-indiqué avec les contraceptifs hormonaux : il peut en réduire l'efficacité. On ne le délivre pas, on explique pourquoi, et on oriente vers le médecin pour la baisse de moral, voir CC03."
+  },
+  {
+   "situation": "Un patient sous anticoagulant veut du gingembre, du curcuma et du ginkgo pour ses articulations.",
+   "reponse": "Tous trois peuvent modifier le risque de saignement ou l'effet de l'anticoagulant. Avis du médecin ou du pharmacien référent avant toute délivrance, voir CC46."
+  },
+  {
+   "situation": "Un hypertendu consomme chaque jour des boissons à base de réglisse et se plaint de jambes gonflées.",
+   "reponse": "La glycyrrhizine peut élever la tension, retenir l'eau et faire baisser le potassium, pendant 2 à 6 mois après l'arrêt. On l'incite à arrêter ses sources de réglisse et à voir son médecin."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quel mécanisme explique les nombreuses interactions du millepertuis ?",
+   "choix": [
+    "Il inhibe les cytochromes",
+    "Il active des cytochromes P450 et la glycoprotéine P",
+    "Il se fixe sur l'albumine",
+    "Il acidifie les urines"
+   ],
+   "bon": 1,
+   "expl": "Inducteur enzymatique puissant, il fait baisser l'efficacité de nombreux médicaments."
+  },
+  {
+   "q": "Quel médicament est contre-indiqué avec le millepertuis ?",
+   "choix": [
+    "Un contraceptif œstroprogestatif",
+    "Un collyre",
+    "Un antiacide simple",
+    "Un antihistaminique local"
+   ],
+   "bon": 0,
+   "expl": "Les contraceptifs hormonaux, anticonvulsivants, antivitamines K, digoxine et immunosuppresseurs sont contre-indiqués."
+  },
+  {
+   "q": "Quel risque l'association millepertuis et antidépresseur ISRS comporte-t-elle ?",
+   "choix": [
+    "Une hypoglycémie",
+    "Une photosensibilisation unique",
+    "Une perte d'audition",
+    "Un syndrome sérotoninergique"
+   ],
+   "bon": 3,
+   "expl": "Nausées, vertiges, agitation, tachycardie, sueurs, confusion : arrêt et avis médical."
+  },
+  {
+   "q": "Quels anticoagulants oraux ne doivent pas être associés au millepertuis ?",
+   "choix": [
+    "Le rivaroxaban et l'apixaban",
+    "Les héparines uniquement",
+    "Aucun",
+    "L'aspirine seule"
+   ],
+   "bon": 0,
+   "expl": "Son action inductrice risque de réduire l'effet anticoagulant."
+  },
+  {
+   "q": "Quelle plante a un effet antiagrégant bien établi ?",
+   "choix": [
+    "La mélisse",
+    "Le thym",
+    "La grande camomille",
+    "La guimauve"
+   ],
+   "bon": 2,
+   "expl": "Son effet est souligné dans les monographies de l'OMS, comme celui du gingembre, du ginseng et du saule blanc."
+  },
+  {
+   "q": "Que dit-on d'un patient sous clopidogrel et millepertuis ?",
+   "choix": [
+    "Le millepertuis n'a aucun effet",
+    "Le millepertuis potentialise son effet antiagrégant",
+    "Le millepertuis annule le clopidogrel",
+    "Le millepertuis ne change que l'aspirine"
+   ],
+   "bon": 1,
+   "expl": "Il augmente la transformation en métabolite actif, mais n'influence pas l'aspirine."
+  },
+  {
+   "q": "Quelle limite de glycyrrhizine recommande l'Anses ?",
+   "choix": [
+    "10 mg par jour, toutes sources confondues",
+    "100 mg par jour",
+    "1 g par jour",
+    "Aucune limite chiffrée"
+   ],
+   "bon": 0,
+   "expl": "Il faut aussi éviter de multiplier les sources de réglisse."
+  },
+  {
+   "q": "Combien de temps peut durer le pseudo-hyperaldostéronisme après l'arrêt de la réglisse ?",
+   "choix": [
+    "Quelques heures",
+    "2 à 6 mois",
+    "Quelques minutes",
+    "Toute la vie"
+   ],
+   "bon": 1,
+   "expl": "Hypertension, rétention d'eau et baisse du potassium peuvent persister 2 à 6 mois."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Le millepertuis pour chasser la dépression légère à modérée (11/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-millepertuis-pour-chasser-la-depression-legere-a-moderee"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Quelles plantes peuvent interagir avec les traitements anticoagulants ou antiagrégants ? (15/07/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/quelles-plantes-peuvent-interagir-avec-les-traitements-anticoagulants-ou-antiagregants-2"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Réglisse, le goût du risque (30/03/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/reglisse-le-gout-du-risque"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Plantes et médicaments : interactions",
+  "a_retenir": "Toujours demander le traitement avant la plante. | Millepertuis : contre-indiqué avec contraceptifs, anticoagulants, anticonvulsivants et antidépresseurs. | Réglisse : 10 mg par jour de glycyrrhizine au plus, surtout chez l'hypertendu.",
+  "orienter": "Orienter vers le médecin ou le pharmacien référent dès qu'un médicament à marge étroite, un anticoagulant ou un antidépresseur est en cours.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
