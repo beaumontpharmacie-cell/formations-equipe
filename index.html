@@ -282,6 +282,9 @@ main,#niveau,#qui{max-width:1040px!important}
 .sem7 span.plein{background:linear-gradient(135deg,#12a37a,#0b6b52);color:#fff}
 .sem7 span.auj{box-shadow:0 0 0 3px var(--orclair),0 0 0 4px var(--or)}
 .tuto .plustard{display:block;margin-top:6px}
+.tuto .pas>summary{list-style:none}
+.tuto .pas>summary::-webkit-details-marker{display:none}
+.tuto .pas[open]>summary{display:none}
 .pasapas{list-style:none;margin:10px 0;padding:0}
 .pasapas li{display:flex;gap:12px;align-items:center;background:var(--fond);border-radius:14px;padding:10px 12px;margin:6px 0;font-size:15px}
 .pasapas .i{width:24px;height:24px;color:var(--navy)}
@@ -313,11 +316,17 @@ main,#niveau,#qui{max-width:1040px!important}
 const D = {};
 const DEPUIS_RAPPEL = /[?&]src=rappel/.test(location.search);
 if (DEPUIS_RAPPEL) { try { history.replaceState(history.state, '', location.pathname + location.hash); } catch (e) {} }
-const VERSION = '31/12/2026 à 22h54'; // version du code de la page, identique à version.json (outils/version.py)
+const VERSION = '31/12/2026 à 23h18'; // version du code de la page, identique à version.json (outils/version.py)
 const CLE = 'winpilot_vus';
 let vus = {};
 try { vus = JSON.parse(localStorage.getItem(CLE) || '{}'); } catch (e) { vus = {}; }
-function sauver() { try { localStorage.setItem(CLE, JSON.stringify(vus)); } catch (e) {} }
+function sauver() { try { localStorage.setItem(CLE, JSON.stringify(vus)); } catch (e) {} noterLues(); }
+// Copie des actualités lues pour sw.js, qui n'a pas accès au stockage de la page : le rappel du matin n'annonce pas une actu déjà lue.
+function noterLues() {
+  if (!('caches' in window)) return;
+  const l = {}; Object.keys(vus).forEach(k => { if (/^AC\d/.test(k)) l[k] = vus[k]; });
+  caches.open('winpilot-lues').then(c => c.put('./lues.json', new Response(JSON.stringify(l)))).catch(() => {});
+}
 let prenom = '';
 try { prenom = localStorage.getItem('winpilot_prenom') || ''; } catch (e) {}
 function envoyer(id, vu) {
@@ -621,13 +630,14 @@ function blocRappel() {
   const tard = '<button class="plustard" data-rtard="1" type="button">Plus tard</button>';
   if (estIOS && !installe()) {
     if (!tutoCompte) { tutoCompte = true; compter('installation-proposee', 'Installation sur l\'écran d\'accueil proposée', true); }
-    return '<div class="acc tuto"><span class="et">Sur votre iPhone</span><h3>Installer WinPilot</h3><p>Une icône sur l\'écran d\'accueil, comme une application' + (D.cfg.vapid ? ', et un rappel le matin quand la séance du jour est prête' : '') + '.</p>' +
-      '<ol class="pasapas"><li>' + ICR.partage + '<span>Touchez le bouton <b>Partager</b> de Safari.</span></li><li>' + ICR.plus + '<span>Choisissez <b>Sur l\'écran d\'accueil</b>.</span></li><li>' + IC.coche + '<span>Touchez <b>Ajouter</b>, puis ouvrez WinPilot depuis la nouvelle icône.</span></li></ol>' +
-      (D.cfg.reprise && (prenom || points() > 0) ? '<p class="note">Vos points et votre niveau ne suivent pas tout seuls vers la nouvelle icône. Avant d\'installer, demandez un code, puis saisissez-le à la première ouverture.</p>' + htmlReprise('Obtenir mon code de reprise') : '') + tard + '</div>';
+    return '<div class="acc tuto">' + (D.cfg.vapid ? '<span class="et">Rappel du matin</span><h3>L\'actu du jour sur votre iPhone</h3><p>Une notification à 8 h 15, du lundi au samedi. Il faut d\'abord installer l\'icône WinPilot : une minute, une seule fois.</p>' : '<span class="et">Sur votre iPhone</span><h3>Installer WinPilot</h3><p>Une icône sur l\'écran d\'accueil, comme une application.</p>') +
+      '<details class="pas"><summary class="btn">Voir les étapes</summary>' +
+      (D.cfg.reprise && (prenom || points() > 0) ? '<p class="note">Vos points ne suivent pas tout seuls vers la nouvelle icône : demandez d\'abord un code, à saisir à la première ouverture.</p>' + htmlReprise('Obtenir mon code de reprise') : '') +
+      '<ol class="pasapas"><li>' + ICR.partage + '<span>Touchez le bouton <b>Partager</b> de Safari.</span></li><li>' + ICR.plus + '<span>Choisissez <b>Sur l\'écran d\'accueil</b>.</span></li><li>' + IC.coche + '<span>Touchez <b>Ajouter</b>, puis ouvrez WinPilot depuis la nouvelle icône' + (D.cfg.vapid ? ' et touchez <b>Activer le rappel</b>' : '') + '.</span></li></ol></details>' + tard + '</div>';
   }
   const bInst = invite && !installe() ? '<button class="btn clair" data-installer="1" type="button">Installer WinPilot</button>' : '';
   if (pushPossible() && !rappelActif && Notification.permission !== 'denied')
-    return '<div class="acc tuto"><span class="et">Rappel</span><h3>Un rappel le matin</h3><p>Une notification quand la séance du jour est prête. Rien d\'autre, et vous l\'arrêtez quand vous voulez dans Mon suivi.</p><button class="btn" data-rappel="1" type="button">Activer le rappel</button>' + bInst + tard + '</div>';
+    return '<div class="acc tuto"><span class="et">Rappel du matin</span><h3>L\'actu du jour à 8 h 15</h3><p>Une notification du lundi au samedi, rien d\'autre. Vous l\'arrêtez quand vous voulez dans Mon suivi.</p><button class="btn" data-rappel="1" type="button">Activer le rappel</button>' + bInst + tard + '</div>';
   if (bInst) return '<div class="acc tuto"><span class="et">Sur votre téléphone</span><h3>Installer WinPilot</h3><p>Une icône sur l\'écran d\'accueil, comme une application.</p>' + bInst + tard + '</div>';
   return '';
 }
@@ -791,7 +801,7 @@ function vueAccueil() {
   const sC = CC_ORDRE.find(i => D.modules[i] && !estPA(i) && !reussi(i)), sP = CC_ORDRE.find(i => D.modules[i] && estPA(i) && !reussi(i));
   const titreW = f => { const t = D.tutos[f.id]; return t ? t.texte.split('\n')[0].replace(/^#\s*/, '').replace(/^\S+\s+[–-]\s+/, '') : f.ressource; };
   const barre = (n, t) => '<div class="barre"><div style="width:' + Math.round(100 * n / t) + '%"></div></div>';
-  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2></div>' + blocActu() + '<div id="zj">' + blocJour(false) + '</div><div id="zr">' + blocRappel() + '</div>' +
+  vue.innerHTML = '<div class="intro"><h2>' + (p ? 'Bonjour ' + esc(p) : 'Bienvenue') + '</h2></div>' + blocActu() + '<div id="zr">' + blocRappel() + '</div><div id="zj">' + blocJour(false) + '</div>' +
     '<div class="acc"><span class="et">Logiciel</span><h3>Formations Winpharma</h3><p>Apprendre à utiliser le logiciel, pas à pas : facturation, tiers payant, stock, commandes.</p>' + barre(nW, tW) +
       '<p class="mini">' + nW + ' vue' + (nW > 1 ? 's' : '') + ' sur ' + tW + '</p>' +
       (sW ? '<button class="btn" data-suite="' + esc(sW.id) + '">Continuer : ' + esc(titreW(sW)) + '</button>' : '') +
@@ -1366,6 +1376,7 @@ function reafficher() {
 const actualiser = () => rafraichir().then(ch => { if (ch) reafficher(); }).catch(() => {});
 function lancer() {
   pret = true;
+  noterLues();
   sansEtape(() => { if (!ouvrirLien()) aller('accueil'); });
   const m = location.hash.match(/^#conseil=([A-Za-z0-9_-]+)/);
   try { history.replaceState(m && D.modules[m[1]] ? { v: estPA(m[1]) ? 'phyto' : 'conseils', mod: m[1], i: 0 } : { v: courante, i: 0 }, ''); } catch (e) {}
