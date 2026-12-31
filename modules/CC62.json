@@ -1,0 +1,470 @@
+{
+ "id": "CC62",
+ "titre": "La ménopause au comptoir",
+ "duree": "12 min",
+ "maj": "31/12/2026",
+ "objectifs": [
+  "Reconnaître la périménopause et la ménopause derrière une plainte de sommeil, d'humeur ou de confort intime.",
+  "Composer un panier de plusieurs produits selon la gêne dominante : bouffées de chaleur, sécheresse intime, nuits, os.",
+  "Écarter les plantes à effet hormonal quand le terrain l'interdit.",
+  "Sécuriser la délivrance d'un traitement hormonal, de Veoza et des traitements de l'ostéoporose."
+ ],
+ "sections": [
+  {
+   "titre": "1. Orienter",
+   "blocs": [
+    {
+     "alerte": "Avis médical",
+     "ul": [
+      "Saignement après la ménopause, ou saignement inattendu sous traitement hormonal : consultation.",
+      "Mollet douloureux ou gonflé, essoufflement brutal, anomalie au sein sous traitement hormonal : consultation sans attendre.",
+      "Arrêt des règles avant 40 ans : insuffisance ovarienne prématurée à explorer. Entre 40 et 45 ans, la ménopause est dite anticipée.",
+      "Bouffées de chaleur et sueurs nocturnes : elles vont de pair avec un risque cardiovasculaire plus élevé de 70 %. Proposer un bilan médical, en plus du panier."
+     ]
+    },
+    {
+     "h": "Les repères pour reconnaître"
+    },
+    {
+     "ul": [
+      "Ménopause : plus de règles depuis plus d'un an, à 51 ans en moyenne. Le diagnostic est clinique : ni dosage hormonal ni échographie.",
+      "Périménopause : 2 à 4 ans avant, parfois dès la quarantaine. Le syndrome prémenstruel s'aggrave et les cycles se dérèglent. Viennent ensuite bouffées de chaleur, mauvais sommeil, « brouillard » mental, humeur basse, sécheresse intime.",
+      "90 % des femmes ont des symptômes. Seules 10 à 20 % échappent aux bouffées de chaleur."
+     ]
+    },
+    {
+     "cle": "Une femme de 45 à 55 ans qui demande « quelque chose pour dormir » : demander si la chaleur la réveille. Le panier change."
+    }
+   ]
+  },
+  {
+   "titre": "2. Les produits à conseiller",
+   "blocs": [
+    {
+     "p": "Partir de la gêne qui pèse le plus, puis ajouter un produit par rôle."
+    },
+    {
+     "h": "Bouffées de chaleur"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Bêta-alanine 400 mg",
+       "q": "Bouffées de chaleur, sans hormone : 1 à 2 comprimés par jour, 3 si besoin, en cures de 5 à 10 jours à renouveler si elles reviennent. Pas en cas d'allergie au blé. Bénéfice modeste, proche du placebo selon la HAS : fixer un point après la première cure.",
+       "e": "Abufène"
+      },
+      {
+       "t": "Naturel",
+       "n": "Actée à grappes noires",
+       "q": "L'équivalent de 40 mg de racine par jour. Annoncer le délai : 4 à 6 semaines avant de juger. 3 mois au plus. Études discordantes : le dire.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Isoflavones de soja",
+       "q": "Soulagent environ 30 % des femmes, contre 70 % avec les hormones. Ne pas dépasser 1 mg par kilo et par jour, soit 60 mg pour 60 kg : lire l'étiquette.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Houblon",
+       "q": "Bouffées de chaleur de la nuit avec sommeil haché. Effet phyto-œstrogène : mêmes interdits que le soja. Doses : module Phytoaroma « Sommeil, stress et nervosité au naturel ».",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Brumisateur",
+       "q": "Dans le sac et sur la table de nuit, avec des vêtements amples en coton.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "h": "Sécheresse intime"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Hydratant vaginal à l'acide hyaluronique",
+       "q": "Le produit de fond, d'action prolongée. En première intention.",
+       "e": "Mucogyne, Ainara, Idracare, Hyalidra"
+      },
+      {
+       "t": "Classique",
+       "n": "Lubrifiant intime",
+       "q": "Le produit du moment, avant un rapport. Il s'ajoute à l'hydratant. Préférer une base aqueuse à un corps gras.",
+       "e": "Saforelle lubrifiant, Monasens"
+      },
+      {
+       "t": "Classique",
+       "n": "Ovules sans hormone à l'acide hyaluronique",
+       "q": "Autre forme si le gel ne convient pas. Exemple de schéma : 1 au coucher pendant 7 jours, puis 1 tous les 3 jours. Attendre 30 minutes avant un rapport ou un préservatif. Pas sur une muqueuse lésée.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Probiotiques",
+       "q": "Troubles vulvaires, vaginaux ou urinaires, hors cystite, en complément de l'hydratant.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "h": "Nuits, humeur, os"
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Safran (30 mg par jour)",
+       "q": "Humeur basse légère : fait mieux que le placebo. Si un antidépresseur est déjà prescrit, avis médical d'abord.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Calcium",
+       "q": "Quand les apports n'atteignent pas 1 g par jour. Compléments destinés aux femmes de 50 ans et plus : au moins 400 mg par portion.",
+       "e": ""
+      },
+      {
+       "t": "Classique",
+       "n": "Vitamine D",
+       "q": "Avec le calcium. Prise quotidienne ou mensuelle : les prises plus espacées marchent moins bien. Vérifier qu'elle n'est pas déjà prescrite.",
+       "e": ""
+      },
+      {
+       "t": "Matériel",
+       "n": "Pessaire",
+       "q": "Fuites à l'effort ou descente d'organe : première intention, avec la rééducation. Remboursé sur prescription (médecin, sage-femme ou kinésithérapeute formés).",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "p": "Cystites à répétition : section 8 du module « Antibiotiques sans ordonnance : angine et cystite ». Sommeil : module « Les troubles du sommeil ». Œil sec et cheveux ont aussi leurs modules."
+    }
+   ]
+  },
+  {
+   "titre": "3. Les pièges de délivrance",
+   "blocs": [
+    {
+     "alerte": "Avant une plante à effet hormonal",
+     "ul": [
+      "Cancer du sein ou de l'utérus, actuel ou ancien : ni soja, ni trèfle rouge, ni houblon, ni actée, ni DHEA.",
+      "Antiaromatase à l'historique (anastrozole, létrozole, exémestane) : jamais de phyto-œstrogènes. Hydratant et lubrifiant sans hormone restent possibles.",
+      "Actée : à éviter en cas de maladie du foie ou de cancer dans la famille. Pas avec un traitement hormonal, un antihypertenseur ou un immunosuppresseur. À distance du fer."
+     ]
+    },
+    {
+     "h": "Traitement hormonal de la ménopause"
+    },
+    {
+     "ul": [
+      "Utérus en place : l'œstrogène ne va jamais seul. Vérifier qu'un progestatif figure sur l'ordonnance, en général progestérone micronisée ou dydrogestérone, 12 jours par mois au moins.",
+      "Gel ou patch : montrer la zone, changer d'endroit à chaque fois, jamais sur les seins.",
+      "Contre-indications : cancer du sein, cancer de l'endomètre, infarctus, AVC, saignement génital inexpliqué, maladie grave du foie. Antécédent de phlébite : au médecin d'en juger.",
+      "Suivi : réévaluation tous les ans, mammographie tous les 2 ans. Voie orale et facteur de risque cardiovasculaire : le passage à la voie cutanée se discute avec le médecin.",
+      "Œstrogène vaginal à faible dose, sur ordonnance, si l'hydratant ne suffit pas. Contre-indiqué en cas de cancer du sein, actuel ou ancien.",
+      "Médrogestone, nomégestrol, chlormadinone : attestation d'information, voir le module « Médicaments à dispensation particulière »."
+     ]
+    },
+    {
+     "h": "Deux ordonnances à lire de près"
+    },
+    {
+     "ul": [
+      "Veoza (fézolinétant) : sans hormone, liste I, non remboursé. Bilan du foie avant et pendant les premiers mois. Fatigue, nausées, urines foncées ou jaunisse : médecin. En périménopause, contraception efficace non hormonale obligatoire.",
+      "Gel de testostérone au nom d'une femme : aucun n'est autorisé chez elle en France. Appeler le prescripteur pour l'indication et la dose. Prévenir du transfert par la peau, surtout aux enfants."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Les os : calcium, protéines et traitements",
+   "blocs": [
+    {
+     "ul": [
+      "Calcium : environ 1 g par jour, soit 2 à 3 laitages. À défaut, eaux à 250-300 mg par litre : Hépar, Courmayeur, Contrex, Rozana. Le calculateur du site grio.org fait le compte en ligne.",
+      "Protéines : 1 à 1,2 g par kilo et par jour après la ménopause. C'est l'apport qu'on oublie.",
+      "Activité : marche ou danse pour l'impact, renforcement musculaire, tai-chi pour l'équilibre. Le matin, ou 3 heures avant le coucher.",
+      "Terrain à repérer : IMC sous 19, tabac, corticoïdes au long cours, fracture après une simple chute, antécédents familiaux. Parler d'ostéodensitométrie au médecin."
+     ]
+    },
+    {
+     "h": "Quand un traitement est prescrit"
+    },
+    {
+     "ul": [
+      "Bisphosphonate oral : à jeun, avec de l'eau peu minéralisée, 30 minutes debout ou assise. L'eau calcique et le calcium attendent au moins 2 heures. Risédronate gastrorésistant : règles différentes.",
+      "Dénosumab : une injection tous les 6 mois. Noter la date suivante sur la boîte. Un arrêt sans relais expose à des fractures.",
+      "Raloxifène : mollet rouge, chaud et gonflé, avis médical. À interrompre si la patiente est immobilisée longtemps.",
+      "Dentiste avant de commencer un bisphosphonate, puis tous les ans."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Panier conseil et réponses aux objections",
+   "blocs": [
+    {
+     "cle": "Trois niveaux : essentiel (le produit de la gêne dominante), confort (un second produit pour la nuit ou l'intime), complet (calcium et vitamine D selon les apports, et un point à un mois). À dire : « On calme ce qui vous gêne aujourd'hui, et on protège vos os pour demain. »"
+    },
+    {
+     "ul": [
+      "Bouffées de chaleur, sans antécédent : bêta-alanine ou actée, brumisateur, calcium si les apports sont bas. Une seule plante de la ménopause à la fois.",
+      "Bouffées de chaleur après un cancer du sein : aucune plante à effet hormonal. Bêta-alanine, brumisateur, hydratant intime si besoin. Traitement anticancéreux en cours : prévenir l'équipe soignante.",
+      "Sécheresse intime : hydratant en fond, lubrifiant pour les rapports, probiotiques en complément. En espace de confidentialité.",
+      "Nuits hachées par la chaleur : houblon en mélange le soir, brumisateur au chevet, chambre à 19 °C, dîner léger et tôt.",
+      "Périménopause avec seins tendus et irritabilité : panier du syndrome prémenstruel, dans le module « La contraception hormonale régulière »."
+     ]
+    },
+    {
+     "h": "Les phrases qui ouvrent la discussion"
+    },
+    {
+     "ul": [
+      "« Beaucoup de femmes me parlent aussi de sécheresse à ce moment-là. Est-ce votre cas ? » La question directe évite à la patiente d'avoir à se lancer.",
+      "« C'est naturel, donc sans danger ? » « Certaines plantes imitent les hormones. Avez-vous eu un cancer du sein, vous ou une proche ? »",
+      "« Les hormones, ça donne le cancer. » « Le risque dépend du produit et de la durée. Avec l'estradiol associé à la progestérone, il n'augmente pas nettement sur moins de 5 ans. Votre médecin fait le point avec vous chaque année. »",
+      "« J'ai essayé le soja, ça ne marche pas. » Vérifier la dose et la durée, puis changer de famille plutôt que d'additionner. Gêne forte : il existe des traitements sur ordonnance.",
+      "« On m'a vanté la testostérone sur Internet. » Pas de produit autorisé chez la femme. Acné, pilosité et voix plus grave peuvent rester."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « La ménopause n'est pas une maladie, mais rien ne vous oblige à la subir en silence : on a de quoi vous soulager. »"
+    },
+    {
+     "h": "Ce que fait un expert au comptoir"
+    },
+    {
+     "ul": [
+      "Il pose trois questions avant une plante : cancer du sein ou de l'utérus, maladie du foie, traitements en cours.",
+      "Il associe hydratant et lubrifiant : l'un agit dans la durée, l'autre au moment du rapport.",
+      "Il donne une date avec la boîte : la fin de la cure pour la bêta-alanine, 6 semaines pour l'actée.",
+      "Il profite du renouvellement du gel ou du patch pour demander la date de la dernière mammographie."
+     ]
+    },
+    {
+     "h": "Le produit auquel on ne pense pas"
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Eau riche en calcium",
+       "q": "Pour celle qui ne mange pas de laitages : 1 litre apporte 250 à 300 mg de calcium. Jamais avec le bisphosphonate du matin.",
+       "e": "Hépar, Courmayeur, Contrex, Rozana"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme de 52 ans demande un complément au soja contre ses bouffées de chaleur. Son dossier montre du létrozole.",
+   "reponse": "Pas de soja : le létrozole traite un cancer du sein hormonodépendant et les phyto-œstrogènes sont exclus, comme le houblon et l'actée. Proposer la bêta-alanine (pas d'allergie au blé ?) et un brumisateur. Demander si elle souffre de sécheresse intime, fréquente sous ce traitement : hydratant et lubrifiant sans hormone. Lui demander aussi si une ostéodensitométrie est prévue, et signaler la gêne à l'équipe d'oncologie : près d'une femme sur trois arrêterait son hormonothérapie à cause des effets indésirables."
+  },
+  {
+   "situation": "Une femme de 49 ans, aux règles irrégulières, veut « un somnifère léger ». Elle se réveille en sueur vers 3 heures.",
+   "reponse": "Périménopause probable : c'est la chaleur qui la réveille. Sans antécédent de cancer du sein ou de l'utérus : houblon en mélange le soir, brumisateur au chevet, chambre à 19 °C, dîner léger. Bêta-alanine si les bouffées gênent aussi le jour. Conseiller un bilan médical, tension comprise, et rappeler que la contraception reste d'actualité."
+  },
+  {
+   "situation": "Une patiente de 54 ans présente une ordonnance de gel d'estradiol seul. Elle a toujours son utérus.",
+   "reponse": "Un œstrogène seul expose l'endomètre : appeler le prescripteur pour le progestatif, sauf s'il est déjà délivré ailleurs. Puis montrer l'application : zone, rotation, jamais sur les seins. Rappeler la mammographie et la réévaluation annuelle, et les signes qui font consulter : saignement inattendu, mollet douloureux, essoufflement brutal."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Comment pose-t-on le diagnostic de ménopause vers 51 ans ?",
+   "choix": [
+    "Dosage hormonal répété à 3 mois d'intervalle",
+    "Échographie montrant des ovaires au repos",
+    "Absence de règles depuis plus d'un an",
+    "Bouffées de chaleur depuis plus de 6 mois"
+   ],
+   "bon": 2,
+   "expl": "Le diagnostic est clinique : plus de règles depuis plus d'un an. Dosages et échographie sont inutiles à cet âge."
+  },
+  {
+   "q": "Patiente sous anastrozole gênée par des bouffées de chaleur : que peut-on lui proposer ?",
+   "choix": [
+    "Bêta-alanine et brumisateur",
+    "Isoflavones de soja à faible dose",
+    "Actée à grappes noires, 3 mois",
+    "Houblon en tisane composée"
+   ],
+   "bon": 0,
+   "expl": "Sous antiaromatase, aucune plante à effet hormonal. La bêta-alanine n'est pas une hormone ; vérifier l'absence d'allergie au blé."
+  },
+  {
+   "q": "Sécheresse intime après la ménopause : quel panier en première intention ?",
+   "choix": [
+    "Un lubrifiant seul, à chaque gêne",
+    "Des probiotiques seuls, pendant un mois",
+    "Un œstrogène vaginal, dès la première demande",
+    "Un hydratant de fond et un lubrifiant"
+   ],
+   "bon": 3,
+   "expl": "On associe une action prolongée et une action courte. L'œstrogène local vient ensuite, sur ordonnance, si cela ne suffit pas."
+  },
+  {
+   "q": "Actée à grappes noires : qu'annoncer à la patiente ?",
+   "choix": [
+    "Effet dès le premier soir, un mois au plus",
+    "Effet en 4 à 6 semaines, 3 mois au plus",
+    "Effet en 48 heures, sans limite de durée",
+    "Effet en 6 mois, à prendre toute l'année"
+   ],
+   "bon": 1,
+   "expl": "Sans ce délai annoncé, la plante est abandonnée trop tôt. Pas en cas de maladie du foie ni d'antécédent de cancer du sein."
+  },
+  {
+   "q": "Isoflavones de soja : quelle limite quotidienne pour une femme de 60 kg sans antécédent ?",
+   "choix": [
+    "6 mg",
+    "30 mg",
+    "60 mg",
+    "600 mg"
+   ],
+   "bon": 2,
+   "expl": "La limite de l'Anses est de 1 mg par kilo et par jour. La dose ne figure pas toujours sur l'emballage : la chercher avant de conseiller."
+  },
+  {
+   "q": "Ordonnance d'estradiol en patch chez une femme qui a son utérus : que vérifier d'abord ?",
+   "choix": [
+    "La présence d'un progestatif",
+    "Un dosage hormonal récent",
+    "L'accord préalable de la caisse",
+    "Une prescription de vitamine E"
+   ],
+   "bon": 0,
+   "expl": "Le progestatif protège l'endomètre. L'œstrogène seul se conçoit après ablation de l'utérus."
+  },
+  {
+   "q": "Veoza délivré à une femme en périménopause : quel point rappeler ?",
+   "choix": [
+    "À arrêter dès la première semaine sans bouffée",
+    "À associer à une plante à effet hormonal",
+    "À prendre seulement les jours de forte chaleur",
+    "Bilan du foie et contraception non hormonale"
+   ],
+   "bon": 3,
+   "expl": "Le foie se surveille avant et pendant les premiers mois. Tant que la ménopause n'est pas confirmée, une contraception non hormonale efficace est obligatoire."
+  },
+  {
+   "q": "Une patiente avale son bisphosphonate du matin avec un verre d'Hépar. Que lui dire ?",
+   "choix": [
+    "C'est idéal, le calcium renforce l'effet",
+    "Eau peu minéralisée, calcium 2 heures après",
+    "Eau calcique permise, mais le soir au coucher",
+    "Remplacer l'eau par un verre de lait tiède"
+   ],
+   "bon": 1,
+   "expl": "Le calcium se prend à distance du bisphosphonate, au moins 2 heures après. Rester debout ou assise 30 minutes."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : La ménopause, on en cause (03/07/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/preparateurs/accompagnement/la-menopause-on-en-cause/"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Comment prendre en charge le syndrome génito-urinaire de la ménopause ? (01/02/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/comment-prendre-en-charge-le-syndrome-genito-urinaire-de-la-menopause"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Ménopause : le traitement hormonal a de nouveau la côte (26/06/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/recherche-et-innovation/menopause-le-traitement-hormonal-a-de-nouveau-la-cote"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Symptômes vasomoteurs de la ménopause : Veoza en quatre points clés (07/04/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/fiches-medicaments/symptomes-vasomoteurs-de-la-menopause-veoza-en-quatre-points-cles"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La testostérone, le nouveau produit miracle de la ménopause ? (01/04/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/vigilances/testosterone-nouveau-produit-miracle-de-la-menopause"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Pharmacologie : l'essentiel sur les antiaromatases (08/11/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/pharmacologie-lessentiel-sur-les-antiaromatases/"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Cancer et sexualité : l'officine est aussi un espace pour parler de l'intime (31/10/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/nouvelles-missions/entretiens-et-bilans/cancer-et-sexualite-lofficine-est-aussi-un-espace-pour-parler-de-lintime/"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Même : des ovules pour le confort intime (20/03/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/autres/meme-des-ovules-pour-le-confort-intime"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le point sur les pessaires gynécologiques (22/01/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/produits/materiel/le-point-sur-les-pessaires-gynecologiques"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Tout savoir sur l'ostéoporose (19/03/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/preparateurs/savoirs/tout-savoir-sur-losteoporose/"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Ostéoporose : comment accompagner les patients au comptoir ? (13/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/osteoporose-comment-accompagner-les-patients-au-comptoir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Quelle alimentation faut-il adopter pour une bonne santé osseuse ? (30/09/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/dietetique/quelle-alimentation-faut-il-adopter-pour-une-bonne-sante-osseuse"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le dénosumab, bientôt substituable ? (17/07/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/mieux-delivrer/le-denosumab-bientot-substituable/"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Acide tranexamique oral : un médicament sans prescription (16/09/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/therapeutique/medicaments/fiches-medicaments/acide-tranexamique-oral-un-medicament-sans-prescription"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Dépression, anxiété, insomnies : les compléments alimentaires peuvent-ils soigner la santé mentale ? (09/05/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/depression-anxiete-insomnies-les-complements-alimentaires-peuvent-ils-soigner-la-sante-mentale"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Tout savoir sur le cancer de la prostate (15/05/2025), pour le confort lors des bouffées de chaleur",
+   "url": "https://www.lemoniteurdespharmacies.fr/preparateurs/savoirs/tout-savoir-sur-le-cancer-de-la-prostate/"
+  },
+  {
+   "nom": "Base de données publique des médicaments : Abufène 400 mg",
+   "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64728712/extrait"
+  },
+  {
+   "nom": "Vidal Recommandations : ménopause",
+   "url": "https://www.vidal.fr/maladies/recommandations/menopause-1711.html"
+  },
+  {
+   "nom": "Vidal : les compléments alimentaires contre la ménopause",
+   "url": "https://www.vidal.fr/maladies/sexualite-contraception/menopause/complements-alimentaires.html"
+  },
+  {
+   "nom": "Vidal : actée à grappes noires",
+   "url": "https://www.vidal.fr/parapharmacie/phytotherapie-plantes/actee-grappes-noires-actea-racemosa.html"
+  },
+  {
+   "nom": "Vidal : les traitements sans ordonnance de la ménopause",
+   "url": "https://www.vidal.fr/maladies/sexualite-contraception/menopause/traitements-sans-ordonnance.html"
+  }
+ ],
+ "carte": {
+  "rubrique": "Conseil au comptoir",
+  "sujet": "Ménopause : bouffées de chaleur, sécheresse intime, os",
+  "a_retenir": "Bouffées de chaleur : bêta-alanine en cures de 5 à 10 jours, actée (4 à 6 semaines pour juger) ou soja (1 mg par kilo et par jour au plus), avec un brumisateur ; aucune plante à effet hormonal après un cancer du sein ou de l'utérus. | Sécheresse intime : hydratant à l'acide hyaluronique en fond et lubrifiant pour les rapports, toujours les deux ; œstrogène local sur ordonnance si cela ne suffit pas. | Ordonnances : progestatif obligatoire si l'utérus est en place, foie surveillé sous Veoza, calcium 2 heures après le bisphosphonate, dénosumab jamais arrêté sans relais.",
+  "orienter": "Médecin si saignement après la ménopause, règles arrêtées avant 40 ans, mollet douloureux, essoufflement brutal ou anomalie au sein ; bilan cardiovasculaire en cas de bouffées de chaleur.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}
