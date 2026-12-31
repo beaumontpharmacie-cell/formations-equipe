@@ -103,6 +103,7 @@ lancer([
     contexte: { userAgent: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Mobile/15E148 Safari/604.1' },
     async jouer(p, ok, envois) {
       ok(await p.locator('#zr .pasapas li').count() === 3, 'pas à pas absent');
+      await p.locator('#zr .pas>summary').click();
       await p.locator('#zr [data-reprise]').click(); await p.waitForTimeout(200);
       ok(/123 456/.test(await p.locator('#coderep').innerText()), 'code non affiché');
       const d = envois.find(e => /rpc\/deposer_reprise/.test(e.u));
