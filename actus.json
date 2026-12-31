@@ -1,7 +1,137 @@
 {
  "_mode_emploi": "Actualités affichées dans l'onglet Actualités. Une ligne par information. 60 au maximum. Pas de rappels de lots (l'équipe les reçoit dans Winpharma). retirer_le = date de retrait automatique (AAAA-MM-JJ). ajoute_le = date d'ajout (AAAA-MM-JJ), sert au badge Nouveau pendant 7 jours. detail = facultatif, précisions affichées sous « En savoir plus », séparées par « | ». Les plus récentes en premier dans chaque catégorie.",
- "maj": "2026-12-10",
+ "maj": "2026-12-31",
  "actus": [
+  {
+   "id": "AC66",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/01/2027",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-30",
+   "titre": "Remboursements : les nouveaux taux s'appliquent au 1er janvier 2027",
+   "a_retenir": "Service médical faible : 5 % au lieu de 15 %. Service modéré : 15 % au lieu de 30 %. Dispositifs médicaux : 50 % au lieu de 60 %. Prévenir le patient que sa part ou celle de sa mutuelle augmente.",
+   "detail": "Les médicaments remboursés à 65 % ou à 100 % ne changent pas. | En ALD, les médicaments à service médical faible ne sont plus pris en charge à 100 %. | Les honoraires de dispensation suivent le taux du médicament. | Arrêté du 18/12/2026, Journal officiel du 19/12/2026."
+  },
+  {
+   "id": "AC65",
+   "categorie": "Vaccination",
+   "date": "30/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-30",
+   "titre": "Papillomavirus : rattrapage recommandé jusqu'à 26 ans, filles et garçons",
+   "a_retenir": "Proposer le vaccin HPV aux 15-26 ans non vaccinés, quel que soit leur genre : le pharmacien peut le prescrire et l'injecter. Après l'injection, faire patienter 15 minutes en position assise.",
+   "detail": "Vaccin à utiliser : Gardasil 9 (Cervarix seulement pour finir un schéma déjà commencé avec lui) | En cas de retard, compléter les doses manquantes sans tout recommencer | Possible le même jour qu'un rappel dTcaP, un vaccin méningocoque ACWY ou hépatite B | Le rendez-vous de prévention des 18-25 ans est une bonne occasion d'en parler"
+  },
+  {
+   "id": "AC64",
+   "categorie": "Ruptures et remplacements",
+   "date": "29/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-04-10",
+   "titre": "Céfixime enfants 100 mg/5 ml en tension jusqu'à début mars 2027",
+   "a_retenir": "Cefixime Arrow enfants et Oroken enfants (poudre pour suspension buvable) sont en tension en ville : livraisons contingentées, retour prévu début mars 2027. Voir un pharmacien.",
+   "detail": "Cause : ventes en hausse, production insuffisante | Antibiotique de l'enfant, utilisé notamment dans des infections ORL et urinaires | Point de situation de l'ANSM du 29/12/2026"
+  },
+  {
+   "id": "AC63",
+   "categorie": "Délivrance et remboursement",
+   "date": "01/01/2027",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-30",
+   "titre": "Médecins non conventionnés : lire la mention portée sur l'ordonnance",
+   "a_retenir": "Dès le 01/01/2027, l'ordonnance d'un médecin non conventionné porte une mention : non remboursable, pour lui-même ou pour un proche soigné gratuitement. La respecter pour facturer. Voir un pharmacien.",
+   "detail": "Seules les prescriptions pour le médecin lui-même ou pour un proche soigné gratuitement restent remboursables | Si la pharmacie ne tient pas compte de la mention, l'Assurance maladie peut lui réclamer les sommes versées | Décret du 26/12/2026"
+  },
+  {
+   "id": "AC62",
+   "categorie": "Délivrance et remboursement",
+   "date": "24/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-24",
+   "titre": "Prescription réservée : vérifier aussi les compétences complémentaires du médecin",
+   "a_retenir": "Depuis le 24/12/2026, un médicament à prescription réservée peut relever d'une compétence complémentaire du médecin : elle doit figurer sur l'ordonnance et être enregistrée à la délivrance. Voir un pharmacien.",
+   "detail": "Titres reconnus : qualification de spécialiste, DESC de groupe I ou II, option ou formation spécialisée transversale (FST), droit d'exercice complémentaire | Les conditions restent propres à chaque médicament | Renouvellement inchangé quand seule la prescription initiale est réservée | Décret n° 2026-1230 du 21/12/2026"
+  },
+  {
+   "id": "AC61",
+   "categorie": "Ruptures et remplacements",
+   "date": "23/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-04-15",
+   "titre": "Clomipramine 25 et 75 mg en tension : pas de nouveau traitement",
+   "a_retenir": "Clomipramine en tension : l'ANSM demande aux médecins de ne pas commencer de nouveau traitement. Patients déjà traités : délivrance à poursuivre, commandes via le grossiste. Voir un pharmacien.",
+   "detail": "25 mg : retour à la normale estimé à la mi-mars 2027 | 75 mg : nouvelles livraisons annoncées à partir de février 2027 | Passer par le grossiste-répartiteur plutôt qu'en direct, pour une répartition équitable | Début de traitement : le médecin choisit une autre solution adaptée"
+  },
+  {
+   "id": "AC60",
+   "categorie": "Ruptures et remplacements",
+   "date": "24/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-24",
+   "titre": "Teralithe LP 400 mg en rupture : Priadel 400 mg importé à la place",
+   "a_retenir": "Teralithe LP 400 mg est en rupture : délivrer le Priadel 400 mg importé (boîte de 100). Remettre le courrier patient et ne pas décommissionner la boîte. Voir un pharmacien.",
+   "detail": "Comprimé rond gravé « Priadel » au lieu du comprimé allongé « LP 400 » ; boîte blanche et rose, à garder sous 25 °C | Étui sans code CIP, sans pictogrammes conduite et grossesse, sans mention Liste I | Le médecin fait le relais à dose égale, sans pause ni chevauchement ; une lithémie est prévue 5 à 7 jours après le changement | Contingentement maintenu, fin de la rupture non annoncée"
+  },
+  {
+   "id": "AC59",
+   "categorie": "Ruptures et remplacements",
+   "date": "17/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-03-31",
+   "titre": "Capvaxive : boîtes italiennes de décembre 2026 à février 2027",
+   "a_retenir": "Vaccin pneumococcique en tension : boîtes importées d'Italie, sans CIP ni mentions en français. Deux aiguilles fournies : utiliser la bleue (25G), en injection intramusculaire uniquement.",
+   "detail": "Lot A011986, périmé le 31/05/2028 | Même vaccin que la boîte française (composition, posologie, conservation au réfrigérateur entre 2 et 8 °C, sans congeler) | Pas de pictogramme conduite sur l'étui | Recommandé aussi depuis le 16/11/2026 chez les 2-17 ans à haut risque, mais non remboursé à ces âges"
+  },
+  {
+   "id": "AC58",
+   "categorie": "Ruptures et remplacements",
+   "date": "18/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-07-31",
+   "titre": "Venlafaxine LP 75 mg : comprimé suédois et gélule anglaise importés",
+   "a_retenir": "Tension jusqu'au 1er semestre 2027. Comprimé suédois (Sandoz) : même posologie que la gélule, à avaler entier, CIP à saisir à la main. Gélule anglaise (Viatris) : boîte de 28, scanner le sachet. Voir un pharmacien.",
+   "detail": "Comprimé Venlafaxin Medical Valley 75 mg (boîte de 30) : contient du lactose, peut ressortir intact dans les selles, à éviter si le patient avale mal | Notice française dans le sachet ; pas de pictogramme conduite ; braille scandinave : redire le dosage aux malvoyants ; ne pas décommissionner une boîte au code illisible | Gélule Venlasov XL 75 mg : notice traduite et courrier dans la boîte, pas de pictogrammes grossesse ni conduite | Le 37,5 mg est aussi en tension ; les deux importations ne concernent que le 75 mg"
+  },
+  {
+   "id": "AC57",
+   "categorie": "Vaccination",
+   "date": "14/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-01-20",
+   "titre": "Vaccins Covid : pas de commande possible avant les 4 et 5 janvier 2027",
+   "a_retenir": "Portail de commande de Santé publique France fermé du 21/12 au 03/01. Prochaine commande les 4 et 5 janvier, livrée environ 10 jours plus tard : anticiper les besoins en Comirnaty XFG.",
+   "detail": "Livraison le jeudi ou le vendredi de la semaine qui suit la commande | Confirmation visible dans l'outil le lendemain de la fermeture de la session, en général le mercredi à 18 h"
+  },
+  {
+   "id": "AC56",
+   "categorie": "Délivrance et remboursement",
+   "date": "11/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-17",
+   "titre": "Vicks Vaporub pommade 35 g : présentable en accès direct",
+   "a_retenir": "Depuis le 11/12/2026, la pommade Vicks Vaporub 35 g fait partie de la médication officinale : elle peut être placée en accès direct, avec l'accompagnement du pharmacien.",
+   "detail": "Seule la présentation de 35 g est concernée | Composition : camphre, huiles essentielles de térébenthine et d'eucalyptus, lévomenthol, thymol | Indication : troubles de la sphère ORL"
+  },
+  {
+   "id": "AC55",
+   "categorie": "Ruptures et remplacements",
+   "date": "08/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-04-15",
+   "titre": "Nozinan 25 mg : rupture attendue de janvier à début mars 2027",
+   "a_retenir": "Déjà contingenté. Pour les patients traités, anticiper le passage au Nozinan 100 mg sécable ou à la solution buvable 40 mg/ml, selon la dose. Changer de molécule relève du médecin. Voir un pharmacien.",
+   "detail": "Nouveau patient : autre présentation ou autre traitement, choisi par le médecin. | Le comprimé de 100 mg ne convient que si la dose par prise le permet ; sinon, la solution buvable permet de garder la posologie prescrite. | Retour à la normale annoncé début mars 2027."
+  },
+  {
+   "id": "AC54",
+   "categorie": "Délivrance et remboursement",
+   "date": "09/12/2026",
+   "ajoute_le": "2026-12-31",
+   "retirer_le": "2027-06-09",
+   "titre": "Trod et autotests : enregistrement obligatoire dès le 1er janvier 2027",
+   "a_retenir": "À partir du 01/01/2027, pour chaque autotest vendu (VIH, grippe, Covid, VRS) : noter nom, prénom et coordonnées de la personne, numéro de lot et date. Même chose pour chaque Trod fait à l'officine.",
+   "detail": "Trod faits à l'officine (grippe, Covid, VRS) : identité du patient (INS, ou à défaut nom, prénom, sexe, date et lieu de naissance), identifiant ou lot du test, date. | Données à conserver 3 ans pour les autotests ; durée encore à préciser pour les Trod. | But : retrouver vite les personnes concernées si un lot pose problème. | Ces données sont confidentielles ; la personne doit être informée de ses droits."
+  },
   {
    "id": "AC49",
    "categorie": "Délivrance et remboursement",
@@ -9,7 +139,7 @@
    "ajoute_le": "2026-12-10",
    "retirer_le": "2027-06-10",
    "titre": "ALD : les médicaments à service médical rendu faible ne sont plus remboursés à 100 %",
-   "a_retenir": "Depuis le 01/10/2026, ils sont remboursés à 15 %, même sur une ordonnance d'ALD. Le reste va à la complémentaire ou au patient : l'expliquer avant de facturer.",
+   "a_retenir": "Même sur une ordonnance d'ALD, ils sont remboursés à 5 % depuis le 01/01/2027 (15 % depuis le 01/10/2026). Le reste va à la complémentaire ou au patient : l'expliquer avant de facturer.",
    "detail": "Exemples : Gaviscon, Spasfon, Météospasmyl, Dexeryl. | Rien à régler dans le logiciel, le taux s'applique tout seul. | Les autres traitements de l'ALD restent pris en charge à 100 %."
   },
   {
@@ -340,15 +470,6 @@
    "detail": "Relais possibles, à décider par le prescripteur : leuproréline ou triptoréline. | À faire dès maintenant : repérer les patients concernés dans l'historique."
   },
   {
-   "id": "AC22",
-   "categorie": "Délivrance et remboursement",
-   "date": "01/01/2027",
-   "ajoute_le": "2026-11-15",
-   "retirer_le": "2027-06-30",
-   "titre": "Baisse de remboursement annoncée au 1er janvier 2027",
-   "a_retenir": "Médicaments à service médical faible : 5 % au lieu de 15 %. Service modéré : 15 % au lieu de 30 %. Dispositifs médicaux : 50 % au lieu de 60 %, hors ALD et C2S. Sous réserve de la parution des textes : prévoir l'explication au comptoir."
-  },
-  {
    "id": "AC23",
    "categorie": "Délivrance et remboursement",
    "date": "01/10/2026",
@@ -385,7 +506,7 @@
    "ajoute_le": "2026-11-15",
    "retirer_le": "2027-06-30",
    "titre": "ALD : les médicaments à service médical faible ne sont plus à 100 %",
-   "a_retenir": "Ils sont remboursés à 15 %, même prescrits en ALD. Un reste à charge est possible selon la mutuelle : l'expliquer au patient."
+   "a_retenir": "Même prescrits en ALD, ils sont remboursés à 5 % depuis le 01/01/2027 (15 % depuis le 01/10/2026). Un reste à charge est possible selon la mutuelle : l'expliquer au patient."
   },
   {
    "id": "AC27",
