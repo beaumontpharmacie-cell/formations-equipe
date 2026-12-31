@@ -56,6 +56,9 @@ Conséquences pratiques :
 2. Si `index.html` a changé : `python3 outils/version.py`.
 3. `node outils/tester_page.js CC50` : OK.
 
+## L'actu du jour (haut de l'accueil)
+Trois actualités de `actus.json` non lues, tirées chaque jour (fonction `actusDuJour` dans `index.html`) : d'abord celles datées de la veille, du jour ou du lendemain, puis les ajouts de la semaine, puis les autres. Le trio change chaque jour, même sans nouvelle publication ; une actualité lue un jour précédent ne revient pas. Essais : `node outils/essais/actu.js`. Lecture depuis l'accueil comptée dans GoatCounter sous `actu-accueil-lue`.
+
 ## Hors connexion
 `sw.js` garde une copie de la page et des fichiers pour l'ouvrir sans réseau après une première visite. Il demande toujours le réseau d'abord (copie utilisée seulement si le réseau est absent ou plus lent que 5 secondes) : une nouvelle version publiée est donc toujours vue en ligne. Pour forcer le renouvellement de toutes les copies, changer le nom `CACHE` dans `sw.js`.
 
