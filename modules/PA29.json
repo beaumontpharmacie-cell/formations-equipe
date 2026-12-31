@@ -1,0 +1,394 @@
+{
+ "id": "PA29",
+ "titre": "Compléments alimentaires : conseiller sans risque et lire l'étiquette",
+ "duree": "11 min",
+ "maj": "31/12/2026",
+ "objectifs": [
+  "Poser les vérifications qui évitent l'accident : allergie, médicaments en cours, terrain, grossesse.",
+  "Donner la dose, la durée et la forme pour la gelée royale et savoir lire son étiquette.",
+  "Connaître les précautions du gingembre chez la femme enceinte, du ginkgo, de la levure rouge de riz et du millepertuis.",
+  "Annoncer honnêtement ce que valent les compléments pour l'humeur et le stress.",
+  "Savoir déclarer un effet indésirable à la nutrivigilance."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : quatre questions",
+   "blocs": [
+    {
+     "p": "Un complément alimentaire n'a pas d'autorisation de mise sur le marché, mais il peut renfermer des substances actives. L'Anses et les réseaux de vigilance ont rapporté des atteintes du foie, des troubles rénaux, des réactions cutanées et des accidents allergiques, surtout avec les produits pour maigrir, pour la performance ou pour l'énergie."
+    },
+    {
+     "ol": [
+      "Allergies : les compléments à base de pollens, de gelée royale ou de propolis ont provoqué des allergies sévères. Éviter la gelée royale si le patient réagit aux piqûres d'abeille ou aux produits de la ruche, et chez les profils atopiques (asthme, dermatite atopique, rhinite allergique). Relire la composition : certains allergènes sont peu visibles sur l'étiquette.",
+      "Médicaments en cours : le millepertuis peut réduire l'efficacité de certains traitements ou majorer leurs effets indésirables. Gingembre et ginkgo : prudence avec les anticoagulants. Levure rouge de riz : jamais avec une autre statine ni un fibrate.",
+      "Terrain : grossesse et allaitement (ginkgo contre-indiqué pendant la grossesse, levure rouge de riz déconseillée), foie, thyroïde (radis noir), calculs biliaires (gingembre, radis noir).",
+      "Ce qui se cache derrière la demande : fatigue persistante, baisse de moral, troubles de la mémoire. Le complément accompagne, il ne remplace pas une prise en charge."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Dépression installée : une prise en charge médicale s'impose. Le millepertuis ne se délivre que sous la supervision d'un médecin.",
+      "Urticaire, rhinite, difficulté à respirer, crise d'asthme ou œdème après la prise : arrêt du produit et avis médical.",
+      "Saignements, ou ginkgo sans bénéfice ou avec aggravation au-delà de trois mois : réévaluation par un médecin.",
+      "Effet indésirable suspecté : le déclarer à la nutrivigilance de l'Anses. Les signalements peuvent venir des professionnels de santé comme des particuliers."
+     ]
+    },
+    {
+     "cle": "Allergie, médicaments, terrain : trois points à vérifier avant de choisir le produit."
+    }
+   ]
+  },
+  {
+   "titre": "2. Choisir selon le besoin",
+   "blocs": [
+    {
+     "p": "Les compléments qui reviennent le plus au comptoir, et où trouver le détail dans les autres modules."
+    },
+    {
+     "ul": [
+      "Fatigue, convalescence : gelée royale (section 3).",
+      "Nausées de la grossesse : gingembre, avec ses limites (section 4).",
+      "Mémoire, circulation : ginkgo en spécialité dosée (section 5). Le module Phytoaroma sur la mémoire et la concentration (PA24) détaille cet usage.",
+      "Cholestérol : levure rouge de riz, à manier avec prudence (section 5). Le module Phytoaroma sur le cholestérol et la glycémie (PA23) complète le sujet.",
+      "Digestion des repas gras : radis noir, voir le module Phytoaroma sur le foie et le drainage (PA17).",
+      "Perte de poids : module Phytoaroma PA22. Sommeil et stress : module PA01."
+     ]
+    },
+    {
+     "p": "Règle utile : quand une plante existe en spécialité pharmaceutique, comme le ginkgo, elle est mieux dosée que la plupart des compléments, dont la qualité est parfois inégale."
+    }
+   ]
+  },
+  {
+   "titre": "3. Gelée royale : dose, forme, étiquette",
+   "blocs": [
+    {
+     "p": "Proposée en cas de fatigue ou de convalescence. À dire franchement : aucune étude clinique n'étaye ses propriétés et aucune allégation de santé ne lui est reconnue."
+    },
+    {
+     "ul": [
+      "Adulte : 0,5 à 1 g de gelée fraîche par jour, soit 150 à 500 mg en lyophilisée, en cure de deux à quatre semaines. Ne jamais dépasser 2 g par jour. Les doses hautes sont pour la fatigue importante ou la convalescence.",
+      "Première fois : débuter vers 500 mg par jour pour tester la tolérance, puis augmenter si besoin.",
+      "Enfant : pas avant 6 ans, avec la moitié de la dose adulte. Repères : 0,25 g par jour de 6 à 12 ans, 0,50 g de 12 à 15 ans.",
+      "Gummies et sirops pour enfants : regarder s'ils contiennent de l'échinacée, déconseillée avant 12 ans.",
+      "Prise le matin à jeun, pure sous la langue si elle est fraîche, ou mélangée à du miel ou de la confiture."
+     ]
+    },
+    {
+     "h": "Lire l'étiquette"
+    },
+    {
+     "ul": [
+      "Origine : la gelée française, souvent en pot frais, n'a jamais été congelée. L'asiatique, qui fait 98 % du marché, a forcément été congelée puis décongelée. La française coûte deux à trois fois plus cher.",
+      "Qualité : la teneur en 10-HDA sert de repère, autour de 2,3 % pour la française ; minimum de 1,4 % pour l'asiatique selon la norme ISO 12824.",
+      "Forme : ampoules (gelée fraîche avec sirop, miel ou jus), gélules lyophilisées (déshydratées à froid), gummies et sirops (chauffés, donc potentiellement altérés).",
+      "Conservation du pot : au froid, plusieurs mois tant qu'il est fermé ; une fois entamé, compter trois à quatre semaines maximum."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Gelée royale fraîche en pot, d'origine française",
+       "q": "Cure d'adulte fatigué ; cuillère-mesure de 1 g fournie ; au réfrigérateur, jamais congelée.",
+       "e": "Ballot-Flurin, Propolia"
+      },
+      {
+       "t": "Naturel",
+       "n": "Gelée royale en ampoules",
+       "q": "Quand le goût de la gelée pure gêne ; vérifier l'origine et ce qui est ajouté.",
+       "e": "Dietaroma La Ruche"
+      },
+      {
+       "t": "Naturel",
+       "n": "Gélules de gelée royale lyophilisée",
+       "q": "Format pratique, de 150 à 500 mg ; lire la teneur en 10-HDA et l'origine.",
+       "e": "Arkopharma"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Gingembre et grossesse : des avis qui divergent",
+   "blocs": [
+    {
+     "p": "Aucune malformation ni toxicité néonatale n'a été identifiée, mais les autorités ne sont pas d'accord. À connaître pour répondre à une femme enceinte qui souffre de nausées."
+    },
+    {
+     "ul": [
+      "OMS : efficacité reconnue contre les vomissements de la grossesse, à 250 mg 4 fois par jour, recommandé avant les médicaments.",
+      "Assurance maladie : le cite pour les symptômes modérés, à la même posologie.",
+      "Agence européenne des médicaments : données insuffisantes, déconseille par précaution.",
+      "Anses : aucune mise en garde particulière pour un complément pris sur une courte durée, 1 semaine."
+     ]
+    },
+    {
+     "alerte": "Contre-indications du gingembre",
+     "ul": [
+      "Anticoagulants : leur action peut être perturbée.",
+      "Calculs biliaires, à cause de son effet cholagogue.",
+      "Surveiller l'apparition de maux d'estomac."
+     ]
+    },
+    {
+     "p": "Conduite : exposer honnêtement la divergence, limiter à une courte durée (1 semaine), vérifier les contre-indications. Si les nausées dépassent le cadre modéré, relais médical."
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Complément à base de gingembre",
+       "q": "Nausées modérées de la grossesse ; courte durée ; jamais avec un anticoagulant ni en cas de calculs biliaires.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Ginkgo, levure rouge de riz, millepertuis : les pièges",
+   "blocs": [
+    {
+     "h": "Ginkgo biloba"
+    },
+    {
+     "ul": [
+      "Extrait normalisé : 120 à 240 mg par jour, au long cours, au moins huit semaines. Pas de tisane : les principes actifs se dissolvent mal dans l'eau.",
+      "Saignements : avis médical avant de commencer en cas d'anticoagulant, d'antiagrégant plaquettaire ou d'AINS ; à suspendre 3 ou 4 jours avant tout geste invasif ou chirurgical.",
+      "Contre-indiqué avec l'éfavirenz et pendant la grossesse ; non recommandé pendant l'allaitement."
+     ]
+    },
+    {
+     "h": "Levure rouge de riz"
+    },
+    {
+     "ul": [
+      "Elle renferme de la monacoline K, qui agit comme une statine, avec les mêmes effets indésirables (foie, peau, muscles). Depuis juin 2022, les compléments doivent contenir moins de 3 mg de monacolines, mais des effets ont été vus dès 3 mg par jour.",
+      "Déconseillée avant 18 ans, après 70 ans, pendant la grossesse et l'allaitement, en cas de troubles hépatiques, d'insuffisance rénale, de maladie musculaire ou d'hypothyroïdie non traitée.",
+      "Association à proscrire avec une statine ou un fibrate ; déconseillée avec l'alcool, le pamplemousse et certains macrolides ou azolés.",
+      "Piège classique : les patients qui ont mal toléré une statine s'y tournent volontiers, alors que ce sont les premiers à qui elle est déconseillée."
+     ]
+    },
+    {
+     "h": "Millepertuis et radis noir"
+    },
+    {
+     "ul": [
+      "Millepertuis : peut diminuer l'effet de certains traitements ; toujours sous supervision médicale.",
+      "Radis noir : préférer extrait ou jus stabilisé à la poudre ; contre-indiqué en cas de calculs biliaires, prudence en cas de trouble thyroïdien, de gastrite, d'ulcère ou de reflux."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Spécialité à base d'extrait normalisé de ginkgo",
+       "q": "Dosage fiable, 120 à 240 mg par jour, au moins huit semaines.",
+       "e": "Tanakan, Ginkogink"
+      },
+      {
+       "t": "Naturel",
+       "n": "Extrait ou jus stabilisé de radis noir",
+       "q": "Digestion des repas gras ; suivre la dose du fabricant ; exclure calculs biliaires et gastrite.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "6. Humeur et stress : ce que les preuves permettent de dire",
+   "blocs": [
+    {
+     "p": "L'allégation sur la dépression est interdite : on parle de « baisse de moral » ou de « déprime ». Les niveaux de preuve diffèrent beaucoup d'une substance à l'autre."
+    },
+    {
+     "ul": [
+      "Oméga 3 en complément des antidépresseurs : recommandation d'utilisation forte, le niveau le plus haut. Méthylfolate (vitamine B9 active) et zinc : recommandations provisoires.",
+      "Une méta-analyse de 2025 ajoute la vitamine D3, la L-théanine et la curcumine.",
+      "Safran : extraits à 30 mg par jour, supérieurs au placebo sur les symptômes légers à modérés, dans une prise en charge globale.",
+      "Rhodiole, valériane, mélisse, pavot de Californie, passiflore, houblon : essais encourageants, mais aucune méta-analyse concluante à ce jour (voir PA01).",
+      "Ashwagandha : quelques méta-analyses favorables dans l'anxiété transitoire légère à modérée, mais contre-indications hépatiques et thyroïdiennes : interrogatoire approfondi."
+     ]
+    },
+    {
+     "p": "Les extraits de plantes gagnent à être encadrés par un professionnel de santé ; les nutriments et acides gras laissent plus de latitude."
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « Naturel ne veut pas dire sans danger : dites-moi vos médicaments et vos allergies avant que je choisisse. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Demander allergies, médicaments et grossesse avant de sortir le produit.",
+      "Donner la dose, la durée de la cure et la forme, et lire l'origine et la composition sur l'étiquette avec le patient.",
+      "Signaler à la nutrivigilance tout effet indésirable suspecté, et le noter au dossier."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une femme enceinte souffre de nausées et demande un complément au gingembre.",
+   "reponse": "Expliquer que les avis divergent : l'OMS le recommande à 250 mg 4 fois par jour, l'Agence européenne des médicaments le déconseille par précaution, l'Anses ne voit pas de mise en garde pour 1 semaine de prise. Vérifier l'absence d'anticoagulant et de calculs biliaires, proposer une courte durée et un relais médical si les nausées dépassent le cadre modéré."
+  },
+  {
+   "situation": "Un patient sous anticoagulant veut du ginkgo pour sa mémoire.",
+   "reponse": "Risque de saignements : un avis médical est nécessaire avant de commencer, le même raisonnement valant pour les antiagrégants et les AINS. S'il est autorisé, une spécialité dosée de 120 à 240 mg par jour, au moins huit semaines, et une suspension de 3 ou 4 jours avant tout geste chirurgical."
+  },
+  {
+   "situation": "Un patient qui a eu des douleurs musculaires sous statine demande de la levure rouge de riz.",
+   "reponse": "C'est le profil à qui elle est déconseillée : la monacoline K donne les mêmes effets indésirables, dès 3 mg par jour. Ne pas la délivrer, orienter vers son médecin qui réévaluera le traitement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle est la dose quotidienne à ne jamais dépasser pour la gelée royale chez l'adulte ?",
+   "choix": [
+    "0,5 g par jour",
+    "1 g par jour",
+    "2 g par jour",
+    "3 g par jour"
+   ],
+   "bon": 2,
+   "expl": "Avec un produit de qualité, passer au-delà de ce plafond n'apporte rien de plus (Moniteur, 2023)."
+  },
+  {
+   "q": "À partir de quel âge la gelée royale est-elle préconisée chez l'enfant ?",
+   "choix": [
+    "6 ans",
+    "12 ans",
+    "15 ans",
+    "18 ans"
+   ],
+   "bon": 0,
+   "expl": "Pas avant 6 ans, avec la moitié de la dose adulte (Moniteur, 2023)."
+  },
+  {
+   "q": "Avec quels traitements le gingembre ne doit-il pas être associé ?",
+   "choix": [
+    "Les antihistaminiques",
+    "Les anticoagulants",
+    "Les antiacides",
+    "Les vitamines du groupe B"
+   ],
+   "bon": 1,
+   "expl": "Son association avec un anticoagulant peut perturber l'action de ce dernier ; il est aussi à éviter en cas de calculs biliaires (Moniteur, 2026)."
+  },
+  {
+   "q": "Que dit l'Anses du gingembre en complément chez la femme enceinte ?",
+   "choix": [
+    "Il est strictement interdit",
+    "Il n'est conseillé qu'en fin de grossesse",
+    "Il est réservé aux prescriptions médicales",
+    "Pas de mise en garde particulière sur une courte durée"
+   ],
+   "bon": 3,
+   "expl": "L'Anses ne formule aucune mise en garde pour une prise de courte durée, 1 semaine, alors que l'Agence européenne des médicaments le déconseille par précaution (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle teneur en monacolines les compléments à base de levure rouge de riz doivent-ils respecter depuis juin 2022 ?",
+   "choix": [
+    "Moins de 3 mg",
+    "Moins de 10 mg",
+    "Moins de 12 mg",
+    "Aucune limite fixée"
+   ],
+   "bon": 0,
+   "expl": "Moins de 3 mg ; des effets indésirables ont pourtant été rapportés dès 3 mg par jour (Moniteur, 2023)."
+  },
+  {
+   "q": "Combien de temps avant une chirurgie faut-il interrompre le ginkgo ?",
+   "choix": [
+    "Aucun arrêt n'est nécessaire",
+    "La veille de l'intervention",
+    "3 ou 4 jours avant",
+    "Un mois avant"
+   ],
+   "bon": 2,
+   "expl": "À cause de son effet anticoagulant, on le suspend 3 ou 4 jours avant un geste invasif ou chirurgical (Moniteur, 2023)."
+  },
+  {
+   "q": "Que retenir pour le millepertuis en complément ?",
+   "choix": [
+    "Il se prend toujours sous supervision médicale",
+    "Il est sans interaction connue",
+    "Il est réservé aux enfants",
+    "Il remplace un antidépresseur"
+   ],
+   "bon": 0,
+   "expl": "Il peut réduire l'efficacité de certains traitements et sa prescription doit être supervisée par un médecin (Moniteur, 2026)."
+  },
+  {
+   "q": "Quel complément, associé aux antidépresseurs, obtient une recommandation d'utilisation forte ?",
+   "choix": [
+    "La valériane",
+    "La rhodiole",
+    "La mélisse",
+    "Les oméga 3"
+   ],
+   "bon": 3,
+   "expl": "Les oméga 3 ont le plus haut niveau de recommandation ; méthylfolate et zinc n'ont que des recommandations provisoires (Moniteur, 2026)."
+  },
+  {
+   "q": "Quelle teneur en 10-HDA sert de repère de qualité pour la gelée royale française ?",
+   "choix": [
+    "Environ 2,3 %",
+    "Environ 15 %",
+    "Environ 5 %",
+    "Aucun repère n'existe"
+   ],
+   "bon": 0,
+   "expl": "Environ 2,3 % pour la française ; la gelée asiatique doit atteindre au moins 1,4 % selon la norme ISO 12824 (Moniteur, 2023)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Gingembre et grossesse, compléments alimentaires (13/12/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/peut-on-conseiller-sans-risque-des-complements-alimentaires-a-base-de-gingembre-durant-la-grossesse"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Dépression, anxiété, insomnies et compléments alimentaires (09/05/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/depression-anxiete-insomnies-les-complements-alimentaires-peuvent-ils-soigner-la-sante-mentale"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Compléments alimentaires, un succès qui inquiète les allergologues (27/04/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/complements-alimentaires-un-succes-qui-inquiete-les-allergologues"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le radis noir (23/02/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-radis-noir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La gelée royale (29/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-gelee-royale"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La levure rouge de riz (02/09/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/la-levure-rouge-de-riz"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le ginkgo biloba (30/08/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/le-ginkgo-biloba"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Compléments alimentaires : conseiller sans risque et lire l'étiquette",
+  "a_retenir": "Avant tout complément : allergies, médicaments en cours, grossesse et terrain ; le millepertuis ne se délivre que sous supervision médicale. | Gelée royale : 0,5 à 1 g par jour en cure de deux à quatre semaines, 2 g au maximum, pas avant 6 ans, et origine à lire sur l'étiquette. | Levure rouge de riz et ginkgo exposent aux mêmes risques que des médicaments : jamais avec une statine ou un anticoagulant sans avis médical.",
+  "orienter": "Orienter vers le médecin en cas de dépression installée, de saignements, de réaction allergique ou d'effet indésirable, et le déclarer à la nutrivigilance.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

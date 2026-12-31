@@ -1,0 +1,316 @@
+{
+ "id": "PA30",
+ "titre": "Probiotiques : choisir la souche selon la situation",
+ "duree": "10 min",
+ "maj": "31/12/2026",
+ "objectifs": [
+  "Vérifier la situation avant de proposer un probiotique : âge, cause écartée, médicaments en cours.",
+  "Choisir la souche selon l'indication : coliques du nourrisson, antibiotiques, troubles intestinaux persistants.",
+  "Donner la dose et la durée pour les souches documentées chez le nourrisson.",
+  "Poser les mesures hygiéno-diététiques avant la cure et évaluer l'essai après quelques semaines.",
+  "Répondre aux idées reçues : oméga 3 « probiotiques », probiotiques miracles."
+ ],
+ "sections": [
+  {
+   "titre": "1. Avant de conseiller : les vérifications",
+   "blocs": [
+    {
+     "p": "Un probiotique n'est pas une solution miracle. Il se justifie dans des situations précises, dès lors que les autres causes possibles sont écartées."
+    },
+    {
+     "ol": [
+      "Le symptôme est-il persistant ? Troubles digestifs chroniques (diarrhées, constipation, ballonnements, reflux), anxiété récurrente, infections hivernales fréquentes, éruptions cutanées répétées : ils peuvent évoquer une dysbiose, mais aucun signe ne s'interprète seul.",
+      "Le patient prend-il un médicament qui perturbe le microbiote ? Les antibiotiques bien sûr, mais aussi les inhibiteurs de la pompe à protons, entre autres, ainsi que la metformine, les AINS ou certains antipsychotiques récents. Près d'un quart des médicaments qui ne sont pas des antibiotiques sont concernés.",
+      "S'agit-il d'un nourrisson ? Les coliques ne se retiennent que si aucune pathologie n'est identifiée, comme un reflux.",
+      "Quel est le terrain ? Aucun article du dossier ne détaille de contre-indication des probiotiques : en cas de doute sur la situation du patient, demander l'avis du pharmacien référent."
+     ]
+    },
+    {
+     "alerte": "Orienter vers le médecin",
+     "ul": [
+      "Nourrisson qui pleure de façon prolongée avec une pathologie possible, comme un reflux : le probiotique ne règle pas ce cas.",
+      "Symptôme intestinal persistant dont la cause n'est pas écartée : avant de parler microbiote, il faut éliminer les autres causes.",
+      "Anxiété ou baisse de moral installée : les probiotiques ne remplacent pas une prise en charge médicale."
+     ]
+    },
+    {
+     "cle": "Probiotique : une souche pour une indication, jamais « un probiotique » au hasard."
+    }
+   ]
+  },
+  {
+   "titre": "2. Quelle souche pour quelle situation",
+   "blocs": [
+    {
+     "p": "La réponse dépend de la souche, pas de la marque. Les souches les mieux documentées sont peu nombreuses."
+    },
+    {
+     "ul": [
+      "Coliques du nourrisson de moins de 5 mois : Lactobacillus reuteri DSM 17938 ou Bifidobacterium lactis BB-12.",
+      "Prévention des diarrhées liées aux antibiotiques : Saccharomyces boulardii ou Lactobacillus rhamnosus GG.",
+      "Troubles intestinaux persistants avec intolérances alimentaires, symptômes cutanés ou ressenti psychologique altéré : piste à explorer, mais peu d'essais solides en double aveugle comparent chaque souche au placebo ; les bactéries lactiques semblent les plus indiquées.",
+      "Probiotiques dits d'ancienne génération : le dossier de l'EFSA a été remis à zéro en 2006, ils sont dans un vide juridique ; ils peuvent fonctionner chez certaines personnes, sans conclusion officielle."
+     ]
+    },
+    {
+     "p": "Pour les troubles du transit ou la digestion courante, voir aussi les modules Phytoaroma sur le transit (PA16) et la digestion (PA05)."
+    }
+   ]
+  },
+  {
+   "titre": "3. Coliques du nourrisson : souche, dose, durée",
+   "blocs": [
+    {
+     "p": "Définition : crises répétées de pleurs et d'agitation avant l'âge de 5 mois, quand rien n'explique le tableau et qu'aucune pathologie n'est identifiée. Le microbiote est impliqué : les bactéries productrices de gaz y sont plus nombreuses, les bifidobactéries et les lactobacilles moins."
+    },
+    {
+     "ul": [
+      "Dose : 10⁸ CFU par jour.",
+      "Durée : au moins 21 jours pour le lactobacille, de 21 à 28 jours pour la bifidobactérie.",
+      "Effet attendu : diminution de la durée des pleurs ou de l'agitation.",
+      "Bénéfice surtout chez le nourrisson allaité ; plus incertain chez celui nourri au lait infantile."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Probiotique à Lactobacillus reuteri DSM 17938",
+       "q": "Coliques du nourrisson : 10⁸ CFU par jour pendant au moins 21 jours ; contrôler le nom exact de la souche.",
+       "e": "BioGaia"
+      },
+      {
+       "t": "Naturel",
+       "n": "Probiotique à Bifidobacterium lactis BB-12",
+       "q": "Coliques du nourrisson : de 21 à 28 jours minimum ; même dose quotidienne.",
+       "e": "Calmosine CLQ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "4. Antibiotiques et médicaments qui perturbent le microbiote",
+   "blocs": [
+    {
+     "p": "L'association d'un probiotique à un antibiotique est jugée solide scientifiquement : l'Organisation mondiale de gastroentérologie la recommande, même si ces produits ne sont plus remboursés dans cette indication."
+    },
+    {
+     "ul": [
+      "Souches les plus documentées : Saccharomyces boulardii et Lactobacillus rhamnosus GG.",
+      "Autres médicaments à effet démontré sur le microbiote : metformine, AINS, antipsychotiques de deuxième génération et inhibiteurs de la pompe à protons. D'autres classes sont évoquées : statines, opioïdes, inhibiteurs calciques, hormones thyroïdiennes.",
+      "Demander au patient ce qu'il prend avant de parler d'un trouble digestif « inexpliqué »."
+     ]
+    },
+    {
+     "produits": [
+      {
+       "t": "Naturel",
+       "n": "Probiotique à Saccharomyces boulardii",
+       "q": "En accompagnement d'une antibiothérapie ; contrôler la souche sur l'étiquette.",
+       "e": ""
+      },
+      {
+       "t": "Naturel",
+       "n": "Probiotique à Lactobacillus rhamnosus GG",
+       "q": "Même indication, alternative bactérienne à la levure.",
+       "e": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "5. Ce qui vient avant la cure",
+   "blocs": [
+    {
+     "p": "Le probiotique n'intervient qu'après les mesures hygiéno-diététiques. Le facteur qui pèse le plus sur le microbiote est l'alimentation."
+    },
+    {
+     "ul": [
+      "Prébiotiques : des fibres alimentaires, en particulier celles des légumes, qui nourrissent les bactéries favorables.",
+      "Mode de vie favorable : activité physique et sommeil suffisant et de qualité.",
+      "À limiter : excès de sucres et de graisses, stress chronique, alcool en excès, tabac, usage trop fréquent de désinfectants.",
+      "Yaourts : une source de bactéries lactiques, surtout faits maison, fermentés jusqu'à 30 heures contre 4 heures environ pour ceux du commerce."
+     ]
+    },
+    {
+     "p": "Piège fréquent : les oméga 3 ne sont pas des probiotiques, ni des prébiotiques au sens strict. On parle d'un effet modulateur possible du microbiote, étudié surtout chez l'animal."
+    }
+   ]
+  },
+  {
+   "titre": "6. Ce qu'on peut promettre, et ce qu'on ne peut pas",
+   "blocs": [
+    {
+     "ul": [
+      "Pas d'effet spectaculaire : la réponse à une souche est imprévisible, le microbiote du patient peut empêcher certains probiotiques de s'installer.",
+      "Méthode : tester pendant quelques semaines, évaluer, puis changer de souche si rien ne se passe.",
+      "Recherche en cours, sans produit à conseiller : protection du microbiote contre les émulsifiants par Akkermansia muciniphila, étudiée chez la souris ; rôle des bactéries intestinales contre les résistances aux antibiotiques, qui n'est pas prouvé.",
+      "Santé mentale : le lien intestin-cerveau est étudié, mais les probiotiques ne remplacent pas un traitement."
+     ]
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
+   "blocs": [
+    {
+     "cle": "La phrase dont le patient se souviendra : « On choisit la souche pour votre problème, on la teste quelques semaines, et si elle ne marche pas, on en change. »"
+    },
+    {
+     "h": "Les trois gestes qui font la différence"
+    },
+    {
+     "ul": [
+      "Noter le nom complet de la souche sur l'ordonnance verbale ou le conseil remis, pas seulement la marque.",
+      "Demander les médicaments en cours : antibiotique, inhibiteur de la pompe à protons, metformine.",
+      "Associer systématiquement les conseils alimentaires : fibres, sommeil, activité physique, avant d'attendre un miracle du flacon."
+     ]
+    }
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "situation": "Une maman allaite un bébé de moins de 5 mois qui pleure beaucoup le soir. Aucun reflux n'a été diagnostiqué.",
+   "reponse": "Les coliques sont une indication documentée : Lactobacillus reuteri DSM 17938 ou Bifidobacterium lactis BB-12, à 10⁸ CFU par jour, au moins 21 jours pour le premier et de 21 à 28 jours pour le second. L'effet est plus net chez les nourrissons allaités."
+  },
+  {
+   "situation": "Un patient commence une antibiothérapie et craint la diarrhée.",
+   "reponse": "Associer un probiotique est recommandé par l'Organisation mondiale de gastroentérologie. Souches les mieux documentées : Saccharomyces boulardii ou Lactobacillus rhamnosus GG. Vérifier le nom de la souche sur la boîte."
+  },
+  {
+   "situation": "Une cliente prend des oméga 3 parce qu'une amie lui a dit que ce sont des probiotiques.",
+   "reponse": "Ce n'est pas exact : les oméga 3 ne nourrissent pas directement les bactéries, ce ne sont donc pas des prébiotiques au sens strict, et encore moins des probiotiques. On parle d'un possible effet modulateur du microbiote. Si elle cherche un soutien intestinal, revenir aux fibres et, si besoin, à une souche adaptée."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Quelle dose quotidienne vise-t-on pour les probiotiques dans les coliques du nourrisson ?",
+   "choix": [
+    "10⁸ CFU par jour",
+    "10 CFU par jour",
+    "Un sachet par repas",
+    "Aucune dose n'est connue"
+   ],
+   "bon": 0,
+   "expl": "Les souches documentées s'utilisent à 10⁸ CFU par jour (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelle durée minimale pour Lactobacillus reuteri DSM 17938 dans les coliques ?",
+   "choix": [
+    "Une semaine",
+    "Au moins 21 jours",
+    "Trois jours",
+    "Six mois"
+   ],
+   "bon": 1,
+   "expl": "Au moins 21 jours pour le lactobacille, de 21 à 28 jours pour la bifidobactérie (Moniteur, 2025)."
+  },
+  {
+   "q": "Quelles souches sont les plus documentées pour prévenir les diarrhées liées aux antibiotiques ?",
+   "choix": [
+    "Akkermansia muciniphila et Bacteroides fragilis",
+    "Bifidobacterium lactis BB-12 uniquement",
+    "Lactobacillus reuteri DSM 17938 uniquement",
+    "Saccharomyces boulardii et Lactobacillus rhamnosus GG"
+   ],
+   "bon": 3,
+   "expl": "Ces deux souches sont les plus documentées dans cette indication (Moniteur, 2023)."
+  },
+  {
+   "q": "Les coliques du nourrisson concernent un bébé de quel âge ?",
+   "choix": [
+    "De moins de 5 mois",
+    "De plus de 2 ans",
+    "De 12 à 15 ans",
+    "De plus de 70 ans"
+   ],
+   "bon": 0,
+   "expl": "Pleurs et agitation récurrents avant 5 mois, sans cause ni pathologie identifiée comme un reflux (Moniteur, 2025)."
+  },
+  {
+   "q": "Chez quels nourrissons le bénéfice des probiotiques dans les coliques est-il le plus net ?",
+   "choix": [
+    "Ceux nourris au lait infantile",
+    "Ceux qui sont allaités",
+    "Ceux qui ont un reflux",
+    "Ceux qui ont une fièvre"
+   ],
+   "bon": 1,
+   "expl": "Le bénéfice est surtout observé chez les nourrissons allaités ; il paraît moins clair avec le lait infantile (Moniteur, 2025)."
+  },
+  {
+   "q": "Que dire des oméga 3 par rapport aux prébiotiques ?",
+   "choix": [
+    "Ce sont des probiotiques vivants",
+    "Ils remplacent les fibres alimentaires",
+    "Ils ont un effet modulateur du microbiote, sans être prébiotiques au sens strict",
+    "Ils détruisent les bactéries intestinales"
+   ],
+   "bon": 2,
+   "expl": "Ils ne sont pas une source d'énergie directe pour les bactéries ; on parle d'un effet modulateur possible (Moniteur, 2026)."
+  },
+  {
+   "q": "Après combien de temps évalue-t-on l'intérêt d'un probiotique en dehors des cas documentés ?",
+   "choix": [
+    "Après une seule prise",
+    "Après plusieurs années",
+    "Après quelques semaines d'essai",
+    "Il ne s'évalue jamais"
+   ],
+   "bon": 2,
+   "expl": "On teste quelques semaines, on évalue les bénéfices, puis on change de souche s'il n'y en a pas (Moniteur, 2023)."
+  },
+  {
+   "q": "Dans la liste des médicaments non antibiotiques qui perturbent le microbiote, lequel figure ?",
+   "choix": [
+    "Le paracétamol",
+    "La vitamine C",
+    "Les inhibiteurs de la pompe à protons",
+    "L'homéopathie"
+   ],
+   "bon": 2,
+   "expl": "Effet démontré pour les IPP, la metformine, les AINS et les antipsychotiques de deuxième génération (Moniteur, 2023)."
+  },
+  {
+   "q": "Combien d'heures fermente un yaourt fait maison, contre environ 4 heures pour ceux du commerce ?",
+   "choix": [
+    "Jusqu'à 30 heures",
+    "10 minutes",
+    "2 heures",
+    "Une semaine"
+   ],
+   "bon": 0,
+   "expl": "Les yaourts faits maison fermentent jusqu'à 30 heures, ce qui en fait une source précieuse de bactéries lactiques (Moniteur, 2023)."
+  }
+ ],
+ "sources": [
+  {
+   "nom": "Le Moniteur des pharmacies : Peut-on parler d'un effet prébiotique des oméga 3 ? (14/11/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/peut-on-parler-dun-effet-prebiotique-des-omega-3"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Probiotiques et coliques du nourrisson (01/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/les-probiotiques-ont-ils-un-interet-dans-les-coliques-du-nourrisson"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Prévention des troubles intestinaux, quelle place pour les probiotiques ? (04/11/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/prevention-des-troubles-intestinaux-quelle-place-pour-les-probiotiques"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Protéger le microbiote des additifs alimentaires (04/03/2023)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/sante-naturelle/peut-on-proteger-le-microbiote-intestinal-des-effets-deleteres-des-additifs-alimentaires"
+  }
+ ],
+ "carte": {
+  "rubrique": "Phytoaroma",
+  "sujet": "Probiotiques : choisir la souche selon la situation",
+  "a_retenir": "Coliques du nourrisson de moins de 5 mois : Lactobacillus reuteri DSM 17938 ou Bifidobacterium lactis BB-12, à 10⁸ CFU par jour, au moins 21 jours. | Avec un antibiotique : Saccharomyces boulardii ou Lactobacillus rhamnosus GG, les souches les mieux documentées. | Hors cas documentés : mesures hygiéno-diététiques d'abord, puis essai de quelques semaines et changement de souche si rien ne se passe.",
+  "orienter": "Orienter vers le médecin pour un symptôme intestinal persistant dont la cause n'est pas écartée, ou un nourrisson dont les pleurs peuvent venir d'une pathologie comme un reflux.",
+  "lien_cahier": "",
+  "date_cahier": "",
+  "equipe": "oui"
+ }
+}

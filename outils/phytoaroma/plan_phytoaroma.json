@@ -191,7 +191,7 @@
    "titre": "Compléments alimentaires : conseiller et lire l'étiquette",
    "requete": "complement|etiquette|nutrivigilance|forme galenique|allegation|extrait sec|titrage|qualite",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA29, 31/12/2026)"
   },
   {
    "slug": "probiotiques",
@@ -199,7 +199,7 @@
    "titre": "Probiotiques : bien choisir",
    "requete": "probiotique|prebiotique|microbiote|flore|ferment|lactobacill|bifidobact|saccharomyces",
    "maxi_articles": 14,
-   "statut": "à faire"
+   "statut": "fait (PA30, 31/12/2026)"
   },
   {
    "slug": "beaute-micronutrition",
