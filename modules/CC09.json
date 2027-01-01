@@ -1,8 +1,8 @@
 {
  "id": "CC09",
  "titre": "Les bilans de prévention",
- "duree": "7 min",
- "maj": "28/11/2026",
+ "duree": "8 min",
+ "maj": "01/01/2027",
  "objectifs": [
   "Connaître les personnes concernées et le déroulé.",
   "Repérer et inviter au comptoir.",
@@ -122,7 +122,54 @@
    ]
   },
   {
-   "titre": "5. Le conseil d'expert",
+   "titre": "5. Vaccins du senior et du patient obèse : les arguments qui décident",
+   "blocs": [
+    {
+     "p": "Aux tranches 60-65 et 70-75 ans, le vaccin s'obtient avec un argument précis, pas avec « c'est recommandé »."
+    },
+    {
+     "produits": [
+      {
+       "t": "Classique",
+       "n": "Zona",
+       "q": "Dès 65 ans, et dès 18 ans si immunodéprimé. 2 doses à 2 mois d'intervalle, remboursé à 65 %. Aussi après un ancien Zostavax, au moins 1 an après. Détail : module « Le zona ».",
+       "e": "Shingrix"
+      },
+      {
+       "t": "Classique",
+       "n": "VRS du senior",
+       "q": "Dès 75 ans, ou dès 65 ans avec une maladie respiratoire ou cardiaque chronique (BPCO, insuffisance cardiaque). Une dose, sans rappel établi. Arexvy : possible le jour du vaccin grippe. Annoncer le prix avant : Abrysvo n'était pas remboursé en ville à cet âge début décembre 2026.",
+       "e": "Abrysvo, Arexvy, mResvia"
+      },
+      {
+       "t": "Classique",
+       "n": "Grippe, version fortement dosée",
+       "q": "Pensée pour le senior, qui répond moins bien au vaccin.",
+       "e": "Efluelda"
+      },
+      {
+       "t": "Classique",
+       "n": "Rappel dTP",
+       "q": "Tous les 10 ans à partir de 65 ans, contre 20 ans auparavant. Demander la date du dernier.",
+       "e": ""
+      }
+     ]
+    },
+    {
+     "ul": [
+      "« Pourquoi si souvent, à mon âge ? » « Avec l'âge, les défenses apprennent moins bien et oublient plus vite. On compense par des vaccins plus dosés et des rappels plus rapprochés. »",
+      "« Le zona, j'ai le temps. » Un quart des plus de 75 ans gardent des douleurs après un zona. Le vaccin actuel protège à plus de 79 %, contre 46 % pour l'ancien.",
+      "Patient obèse, quel que soit l'âge : risque d'infection grave multiplié par 1,7, et par 3 à partir d'un IMC de 40. Lui proposer grippe, Covid et pneumocoque : les campagnes l'oublient souvent.",
+      "Une visite, deux vaccins : Shingrix se fait le même jour que la grippe (vaccin inactivé), le pneumocoque, le dTcaP ou le Covid à ARN, sur des sites différents."
+     ]
+    },
+    {
+     "cle": "La question qui ouvre : « De quand date votre dernier rappel ? » Elle mène au rappel dTP, puis au zona et au VRS."
+    }
+   ]
+  },
+  {
+   "titre": "6. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Un seul objectif en sortant d'ici, et c'est vous qui le choisissez. »"
@@ -227,6 +274,28 @@
    ],
    "bon": 1,
    "expl": "FACE est issu du repérage précoce et de l'intervention brève de la HAS. PHQ-4 explore anxiété et dépression ; Fagerström et Honc concernent le tabac."
+  },
+  {
+   "q": "À 68 ans, à quel rythme se fait le rappel dTP ?",
+   "choix": [
+    "Tous les 5 ans",
+    "Tous les 10 ans",
+    "Tous les 20 ans",
+    "Plus de rappel après 65 ans"
+   ],
+   "bon": 1,
+   "expl": "À partir de 65 ans, l'intervalle passe de 20 à 10 ans, car la mémoire du vaccin s'efface plus vite."
+  },
+  {
+   "q": "Chez qui proposer le vaccin contre le VRS à 67 ans ?",
+   "choix": [
+    "Toute personne de cet âge",
+    "Personne avant 75 ans",
+    "La personne en contact avec un bébé",
+    "La personne qui a une BPCO ou une insuffisance cardiaque"
+   ],
+   "bon": 3,
+   "expl": "Entre 65 et 74 ans, il faut une maladie respiratoire ou cardiaque chronique. Dès 75 ans, il est recommandé à tous."
   }
  ],
  "sources": [
@@ -237,6 +306,22 @@
   {
    "nom": "Haute Autorité de santé",
    "url": "https://www.has-sante.fr"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Infections à VRS : ce qu'il faut retenir (08/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/infections-a-vrs-ce-quil-faut-retenir"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : La vaccination contre le zona à l'officine (02/08/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/la-vaccination-contre-le-zona-a-lofficine"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Qu'est-ce que l'immunosénescence et comment influence-t-elle la réponse à une vaccination ? (19/05/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/quest-ce-que-limmunosenescence-et-comment-influence-t-elle-la-reponse-a-une-vaccination"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Obésité : un facteur de risque majeur d'infections graves (12/02/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/pathologies/obesite-un-facteur-de-risque-majeur-dinfections-graves"
   }
  ],
  "carte": {
