@@ -1,8 +1,8 @@
 {
  "id": "CC05",
  "titre": "Le sevrage tabagique dans les populations particulières",
- "duree": "9 min",
- "maj": "10/12/2026",
+ "duree": "10 min",
+ "maj": "02/01/2027",
  "objectifs": [
   "Doser et associer les substituts nicotiniques.",
   "Adapter le conseil : grossesse, maladie cardiaque, trouble psychiatrique, adolescent.",
@@ -143,7 +143,25 @@
    ]
   },
   {
-   "titre": "6. Le conseil d'expert",
+   "titre": "6. Vapoteur, tabac à rouler, adolescent : ouvrir le sevrage",
+   "blocs": [
+    {
+     "ul": [
+      "Deux vapoteurs sur trois (65 %) fument encore. Question à poser : « Il vous reste combien de cigarettes par jour ? » Ces cigarettes-là se remplacent par un patch et une forme orale.",
+      "Fumeur qui veut vapoter : option de passage, accompagnée et limitée dans le temps, pas une fin en soi. L'Anses (février 2026) retient des risques pour le cœur et les poumons quel que soit l'usage. Non-fumeur : on ne l'encourage jamais. Vente interdite aux mineurs.",
+      "Femme enceinte qui vapote pour « moins nocif » : lui préférer les substituts nicotiniques, avec un suivi.",
+      "Tabac à rouler : 3 à 6 fois plus de nicotine qu'une cigarette industrielle. Compter une roulée comme une cigarette conduit au sous-dosage : réévaluer dès la première semaine.",
+      "Adolescent : la dépendance s'installe avant l'usage quotidien, souvent en moins d'un an. Au test de Honc (10 questions, sur respadd.org), un seul « oui » montre déjà une perte de contrôle. Demander aussi chicha, cannabis et vapotage.",
+      "Traitement à l'historique, en plus de ceux de la section 4 : erlotinib, méthadone, halopéridol, chlorpromazine, zolpidem. Le prescripteur est prévenu avant la date d'arrêt, pas après."
+     ]
+    },
+    {
+     "cle": "À dire au vapoteur qui fume encore : « Vous avez déjà fait la moitié du chemin. Un patch pour le fond, une gomme pour les envies, et on termine. »"
+    }
+   ]
+  },
+  {
+   "titre": "7. Le conseil d'expert",
    "blocs": [
     {
      "cle": "La phrase dont le patient se souviendra : « Une envie de fumer dure 3 à 5 minutes : la gomme ou le spray sert à tenir ces minutes-là. »"
@@ -273,6 +291,28 @@
    ],
    "bon": 1,
    "expl": "Les produits oraux nicotinés hors médicaments sont interdits depuis le 1er avril 2026. Les substituts nicotiniques, qui sont des médicaments, restent disponibles."
+  },
+  {
+   "q": "Un client vapote et fume encore 6 cigarettes par jour. Que lui proposer ?",
+   "choix": [
+    "Un e-liquide plus dosé en nicotine",
+    "Un patch et une forme orale, avec un suivi",
+    "Rien, il est déjà presque sevré",
+    "Une plante du stress en cure d'un mois"
+   ],
+   "bon": 1,
+   "expl": "Le double usage concerne 65 % des vapoteurs. Les substituts nicotiniques servent à supprimer les cigarettes qui restent."
+  },
+  {
+   "q": "Pourquoi un fumeur de tabac à rouler est-il souvent sous-dosé en substituts ?",
+   "choix": [
+    "Le tabac à rouler accélère l'élimination du patch",
+    "Il fume toujours plus de cigarettes qu'il ne le dit",
+    "Une roulée apporte 3 à 6 fois plus de nicotine",
+    "Les formes orales sont inefficaces chez lui"
+   ],
+   "bon": 2,
+   "expl": "Le repère d'une cigarette pour 1 mg vaut pour une cigarette industrielle. Chez lui, réévaluer la dose dès la première semaine."
   }
  ],
  "sources": [
@@ -287,6 +327,18 @@
   {
    "nom": "Service-public.gouv.fr : produits oraux contenant de la nicotine interdits au 1er avril 2026",
    "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18450"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Cigarette électronique : pas de fumée sans danger ! (04/02/2026)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/cigarette-electronique-pas-de-fumee-sans-danger"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Entre les tests de Fagerström et de Honc, lequel utiliser pour évaluer la dépendance des adolescents fumeurs ? (03/11/2025)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/entre-les-tests-de-fagerstrom-et-de-honc-lequel-utiliser-pour-evaluer-la-dependance-des-adolescents-fumeurs"
+  },
+  {
+   "nom": "Le Moniteur des pharmacies : Le tabac influence-t-il la pharmacologie des médicaments ? (02/11/2024)",
+   "url": "https://www.lemoniteurdespharmacies.fr/conseils/maux-du-quotidien/en-quoi-fumer-ou-arreter-le-tabac-influence-t-il-la-pharmacologie-de-certains-medicaments"
   }
  ],
  "carte": {
